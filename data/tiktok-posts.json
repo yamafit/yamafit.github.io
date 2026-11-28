@@ -7,5 +7,14 @@
   "post_ids": [],
   "posted_at": "2026-11-28T15:39:15.943Z",
   "video": "img/reels/arcteryx-history.mp4"
+ },
+ "tiktok:gore-tex-membrane-reel.mp4": {
+  "publish_id": "v_inbox_file~v2.7713249789344942100",
+  "status": "SEND_TO_USER_INBOX",
+  "mode": "inbox",
+  "privacy": "",
+  "post_ids": [],
+  "posted_at": "2026-11-28T15:50:38.013Z",
+  "video": "img/articles/gore-tex-membrane-reel.mp4"
  }
 }
