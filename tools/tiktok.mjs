@@ -64,7 +64,7 @@ const auth = { Authorization: `Bearer ${tok.access_token}`, "Content-Type": "app
 
 // 2. 投稿できる範囲を確認（direct のときだけ）
 let init;
-const chunk = size < 5 * 1024 * 1024 ? size : 10 * 1024 * 1024; // 5MB未満は1回で送る。それ以上は10MBずつ（最後の1つは大きくなってよい）
+const chunk = size <= 64 * 1024 * 1024 ? size : 10 * 1024 * 1024; // 64MBまでは1回で送る（chunk_size は動画の大きさを超えてはいけない）。それ以上は10MBずつ（最後の1つは大きくなってよい）
 const total = Math.max(1, Math.floor(size / chunk));
 const source_info = { source: "FILE_UPLOAD", video_size: size, chunk_size: chunk, total_chunk_count: total };
 if (mode === "direct") {
