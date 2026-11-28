@@ -27,6 +27,10 @@ on:
         description: "1 にすると投稿せず、内容の確認だけ"
         required: false
         default: ""
+      force:
+        description: "1 にすると、投稿済みの動画でももう一度投稿する（デモ動画の撮影など）"
+        required: false
+        default: ""
 concurrency:
   group: tiktok-post
   cancel-in-progress: false
@@ -46,6 +50,7 @@ jobs:
       TIKTOK_PRIVACY: ${{ github.event.inputs.privacy }}
       TIKTOK_COVER_MS: ${{ github.event.inputs.cover_ms }}
       DRY_RUN: ${{ github.event.inputs.dry_run }}
+      TIKTOK_FORCE: ${{ github.event.inputs.force }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

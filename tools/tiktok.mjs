@@ -11,6 +11,7 @@
 //   TIKTOK_COVER_MS    表紙にする位置（ミリ秒）
 //   TIKTOK_BRAND_CONTENT=1  「広告・タイアップ」として申告する（自分のブランドではなく他社商品を紹介する投稿向け）
 //   DRY_RUN=1          API を呼ばず、投稿内容の確認だけする
+//   TIKTOK_FORCE=1     投稿済みの動画でも、もう一度投稿する（審査用のデモ動画を撮るときなど）
 import fs from "node:fs";
 import path from "node:path";
 
@@ -33,7 +34,7 @@ const size = fs.statSync(file).size;
 const key = `tiktok:${path.basename(file)}`;
 const posts = fs.existsSync(POSTS) ? JSON.parse(fs.readFileSync(POSTS, "utf8")) : {};
 
-if (posts[key] && !DRY) { log("この動画はもう投稿済みです:", posts[key].publish_id); process.exit(0); }
+if (posts[key] && !DRY && env.TIKTOK_FORCE !== "1") { log("この動画はもう投稿済みです:", posts[key].publish_id); process.exit(0); }
 if (DRY) {
   log(`DRY_RUN: ${file}（${(size / 1e6).toFixed(1)}MB） mode=${mode} privacy=${privacy}\n${caption}`);
   process.exit(0);
