@@ -13329,6 +13329,65 @@
    }
   },
   {
+   "id": "caravan-c1-dl-low",
+   "category": "boots",
+   "brand": "キャラバン",
+   "name": "C1_DL LOW",
+   "gender": "unisex",
+   "spec": "ゴアテックス・メンブレン／390g（約390g（26.0cm・片足標準。公式記載））",
+   "price": 17930,
+   "capacity_l": null,
+   "weight_g": 390,
+   "weight_note": "約390g（26.0cm・片足標準。公式記載）",
+   "material": "アッパー：ポリエステルメッシュ／TPU（トゥ・ヒール発泡TPUシート補強）、ミッドソール：EVA、アウトソール：キャラバンオリジナルLITEソール、インソール：高通気ヒールユニットインソール（ハーフインソール付属）",
+   "waterproof": "ゴアテックス・メンブレン",
+   "warmth": null,
+   "size_note": "23.0〜29.0cm、30.0cm（ワイズ3E）",
+   "season": [],
+   "features": [
+    "片足約390g（26.0cm）と軽い",
+    "ゴアテックス・メンブレンで防水透湿",
+    "3Dスタビリティーパーツで土踏まずを左右から支える",
+    "ワイズ3E、ハーフインソール付属",
+    "¥17,930（税込）"
+   ],
+   "cons": [
+    "ローカットのため足首の支えはミッドカットより弱い"
+   ],
+   "for_whom": "軽いローカットで雪のない山道を歩きたい人・幅にゆとりのある靴を探している人",
+   "not_for": "足首をしっかり支えてほしい人・雪や凍結のある山に行く人",
+   "terrain": [],
+   "uses": [],
+   "concerns": [],
+   "reasons": {},
+   "default_reason": "ゴアテックス・メンブレンを内蔵した、片足約390gのローカットのトレッキングシューズです。",
+   "fit": "ワイズ3E（NEWラスト。公式記載）。ハーフインソール付属",
+   "image": "",
+   "ai_image": "",
+   "ai_article": "",
+   "sources": [
+    {
+     "url": "https://www.caravan-web.com/c/category/shoes/shoes-trekking/0010121",
+     "checked_at": "2026-11-28"
+    }
+   ],
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.caravan-web.com/c/category/shoes/shoes-trekking/0010121",
+     "affiliate_url": "",
+     "in_stock": null,
+     "checked_at": "2026-11-28"
+    }
+   ],
+   "related": [],
+   "affiliate": {
+    "amazon": "",
+    "rakuten": "",
+    "yahoo": ""
+   }
+  },
+  {
    "id": "coleman-2253788",
    "category": "tent",
    "brand": "コールマン",

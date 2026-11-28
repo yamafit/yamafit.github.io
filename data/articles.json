@@ -794,5 +794,18 @@
   "day": 5,
   "slot": "pack",
   "image": "img/articles/2026-11-28-mammut-alto-22.jpg"
+ },
+ {
+  "slug": "2026-11-29-caravan-c1-dl-low",
+  "title": "キャラバン C1_DL LOW：晴れた日曜の低山へ、片足約390gの軽量ロー",
+  "category": "登山靴",
+  "date": "2026-11-29",
+  "desc": "キャラバンのC1_DL LOWは片足約390gのゴアテックス内蔵ローカット。3Dスタビリティーパーツの安定感や3Eのフィット、足首の支えが弱い点など、晴れた日の低山ハイクに向くかを解説します。",
+  "cats": [
+   "boots"
+  ],
+  "week": "2026-11-23",
+  "day": 6,
+  "slot": "shoes"
  }
 ]
