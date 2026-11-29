@@ -779,10 +779,259 @@
     ]
    },
    "errors": []
+  },
+  {
+   "at": "2026-11-29T23:09:02.899Z",
+   "date": "2026-11-30",
+   "range": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+   },
+   "prev_range": {
+    "start": "2026-11-16",
+    "end": "2026-11-22"
+   },
+   "ga4_total": {
+    "prev": {
+     "views": 82,
+     "sessions": 60,
+     "users": 51
+    },
+    "week": {
+     "views": 72,
+     "sessions": 58,
+     "users": 45
+    }
+   },
+   "ga4_pages": [
+    {
+     "pagePath": "/",
+     "pageTitle": "ヤマフィット｜登山装備の選び方と、条件に合う装備の診断",
+     "screenPageViews": 17,
+     "sessions": 7
+    },
+    {
+     "pagePath": "/index.html",
+     "pageTitle": "ヤマフィット｜登山装備の選び方と、条件に合う装備の診断",
+     "screenPageViews": 13,
+     "sessions": 12
+    },
+    {
+     "pagePath": "/articles/2026-11-26-zamberlan-fujiyama-nw-gt.html",
+     "pageTitle": "ザンバラン フジヤマ NW GT：霜と泥の冷えた山道に、縫いの革ブーツ｜ヤマフィット",
+     "screenPageViews": 5,
+     "sessions": 5
+    },
+    {
+     "pagePath": "/articles/2026-11-29-caravan-c1-dl-low.html",
+     "pageTitle": "キャラバン C1_DL LOW：晴れた日曜の低山へ、片足約390gの軽量ロー｜ヤマフィット",
+     "screenPageViews": 4,
+     "sessions": 4
+    },
+    {
+     "pagePath": "/tokushu/down.html",
+     "pageTitle": "ダウンジャケット特集｜ヤマフィット",
+     "screenPageViews": 4,
+     "sessions": 4
+    },
+    {
+     "pagePath": "/articles/2026-11-23-mammut-microlayer-3-hs-hooded-jacket-af-m.html",
+     "pageTitle": "マイクロレイヤー 3.0：雨に備えて常備する301gの2.5層シェル｜ヤマフィット",
+     "screenPageViews": 3,
+     "sessions": 3
+    },
+    {
+     "pagePath": "/articles/2026-11-24-gregory-stout-35.html",
+     "pageTitle": "グレゴリー スタウト35：背面長を合わせて冬の荷物を背負う35L｜ヤマフィット",
+     "screenPageViews": 3,
+     "sessions": 3
+    },
+    {
+     "pagePath": "/articles/2026-11-27-arcteryx-beta-jacket-m.html",
+     "pageTitle": "ベータ ジャケット：雨の低山にも街にも使える375gの3層シェル｜ヤマフィット",
+     "screenPageViews": 3,
+     "sessions": 3
+    },
+    {
+     "pagePath": "/products/columbia-steens-peak-2-outdry-w.html",
+     "pageTitle": "コロンビア スティーンズピーク ツー アウトドライ｜ヤマフィット",
+     "screenPageViews": 3,
+     "sessions": 3
+    },
+    {
+     "pagePath": "/articles/2026-11-25-montbell-1101675.html",
+     "pageTitle": "ライトアルパイン ダウンパーカ Women's：寒気に強い326gダウン｜ヤマフィット",
+     "screenPageViews": 2,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/articles/2026-11-28-mammut-alto-22.html",
+     "pageTitle": "マムート アルト 22：雨の土曜も街も低山も、撥水リップストップの22L｜ヤマフィット",
+     "screenPageViews": 2,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/products/columbia-conos-trs-outdry-w.html",
+     "pageTitle": "コロンビア コノス ティーアールエス アウトドライ｜ヤマフィット",
+     "screenPageViews": 2,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/products/hellyhansen-hy92330.html",
+     "pageTitle": "ヘリーハンセン ステティンド30｜ヤマフィット",
+     "screenPageViews": 2,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/products/millet-mis01301.html",
+     "pageTitle": "ミレー パルマラン 35｜ヤマフィット",
+     "screenPageViews": 2,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/products/millet-mis10042.html",
+     "pageTitle": "ミレー ピエラメント プロ｜ヤマフィット",
+     "screenPageViews": 2,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/products/aigle-zbhbz26.html",
+     "pageTitle": "エーグル 透湿防水 レインパック フーデッドジャケット｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/marmot-all-weather-parka.html",
+     "pageTitle": "マーモット All Weather Parka｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/patagonia-torrentshell-3l-jacket-m.html",
+     "pageTitle": "パタゴニア トレントシェル 3L・レイン・ジャケット｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/tiktoki6QYVD7INylSasoGIOcp1B4WxIiMUdww.txt",
+     "pageTitle": "ページが見つかりません｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/tokushu/inner.html",
+     "pageTitle": "山のインナー特集｜ベースレイヤー｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    }
+   ],
+   "ga4_sources": [
+    {
+     "channel": "Organic Social",
+     "source": "facebook.com",
+     "sessions": 18
+    },
+    {
+     "channel": "Organic Social",
+     "source": "m.facebook.com",
+     "sessions": 18
+    },
+    {
+     "channel": "Direct",
+     "source": "(direct)",
+     "sessions": 13
+    },
+    {
+     "channel": "Organic Social",
+     "source": "ig",
+     "sessions": 4
+    },
+    {
+     "channel": "Organic Search",
+     "source": "google",
+     "sessions": 2
+    },
+    {
+     "channel": "Unassigned",
+     "source": "(not set)",
+     "sessions": 2
+    },
+    {
+     "channel": "Organic Social",
+     "source": "l.facebook.com",
+     "sessions": 1
+    },
+    {
+     "channel": "Organic Social",
+     "source": "lm.facebook.com",
+     "sessions": 1
+    },
+    {
+     "channel": "Organic Social",
+     "source": "tiktok.com",
+     "sessions": 1
+    }
+   ],
+   "ga4_events": [
+    {
+     "eventName": "select_item",
+     "pagePath": "/",
+     "eventCount": 2
+    },
+    {
+     "eventName": "affiliate_click",
+     "pagePath": "/products/aigle-zbhbz26.html",
+     "eventCount": 1
+    }
+   ],
+   "ga4_affiliate_items": null,
+   "ga4_note": "商品ごとのクリック（item_id）は、GA4 のカスタムディメンションに未登録のため未取得",
+   "gsc": {
+    "site": "https://yamafit.github.io/",
+    "range_week": {
+     "start": "2026-11-20",
+     "end": "2026-11-26"
+    },
+    "range_28d": {
+     "start": "2026-10-30",
+     "end": "2026-11-26"
+    },
+    "total_week": {
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 32
+    },
+    "total_28d": {
+     "clicks": 0,
+     "impressions": 7,
+     "ctr": 0,
+     "position": 14.1
+    },
+    "queries_28d": [
+     {
+      "query": "site:github.io",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 1.8
+     }
+    ],
+    "pages_28d": [
+     {
+      "page": "https://yamafit.github.io/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 14.1
+     }
+    ]
+   },
+   "errors": []
   }
  ],
  "last_run": {
-  "at": "2026-11-23T02:18:59.949Z",
+  "at": "2026-11-29T23:09:02.899Z",
   "errors": []
  }
 }
