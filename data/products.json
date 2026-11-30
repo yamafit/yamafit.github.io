@@ -16147,6 +16147,78 @@
    }
   },
   {
+   "id": "gregory-zulu-24-lt",
+   "category": "pack",
+   "brand": "グレゴリー",
+   "name": "ベイパースパン ズール24 LT",
+   "gender": "unisex",
+   "spec": "1050g（公式記載（1.05kg））",
+   "price": 26400,
+   "capacity_l": 24,
+   "weight_g": 1050,
+   "weight_note": "公式記載（1.05kg）",
+   "material": "ナイロン60%、ポリエステル40%",
+   "waterproof": null,
+   "warmth": null,
+   "size_note": "ワンサイズ（寸法 55.0 x 29.0 x 19.0cm）",
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "features": [
+    "ベイパースパン通気性バックパネルの背面（公式記載）",
+    "ヒップベルト・サイド・フロント・上部にポケット（公式記載）",
+    "トレッキングポール取付とハイドレーションスリーブに対応（公式記載）"
+   ],
+   "cons": [
+    "重量 1.05kgと24Lとしては重め",
+    "レインカバーの公式記載なし"
+   ],
+   "for_whom": "背中の蒸れが気になる人・日帰りの低山で小物をすぐ出したい人",
+   "not_for": "軽さを最優先する人",
+   "terrain": [
+    "low",
+    "mid"
+   ],
+   "uses": [
+    "low",
+    "mid"
+   ],
+   "concerns": [
+    "sweat"
+   ],
+   "reasons": {
+    "sweat": "背面パネルと背中の間に空間ができる構造（公式記載）"
+   },
+   "default_reason": "背面が背中から離れるベイパースパン通気性バックパネルを備えた、24Lの日帰り向けザック。",
+   "fit": "ワンサイズ。背面長の公式記載なし",
+   "image": "",
+   "ai_image": "",
+   "ai_article": "",
+   "sources": [
+    {
+     "url": "https://www.gregory.jp/vaporspan/zulu-24-lt/gr-149316-0662.html",
+     "checked_at": "2026-11-30"
+    }
+   ],
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.gregory.jp/vaporspan/zulu-24-lt/gr-149316-0662.html",
+     "affiliate_url": "",
+     "in_stock": null,
+     "checked_at": "2026-11-30"
+    }
+   ],
+   "related": [],
+   "affiliate": {
+    "amazon": "",
+    "rakuten": "",
+    "yahoo": ""
+   }
+  },
+  {
    "id": "hellyhansen-ho12554",
    "category": "rain",
    "brand": "ヘリーハンセン",

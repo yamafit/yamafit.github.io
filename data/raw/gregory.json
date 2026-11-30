@@ -52,5 +52,18 @@
   "price_min": 30800,
   "price_max": 30800,
   "checked_at": "2026-11-23"
+ },
+ "https://www.gregory.jp/vaporspan/zulu-24-lt/gr-149316-0662.html": {
+  "status": 200,
+  "price_text": [],
+  "availability": [],
+  "image": "https://www.gregory.jp/dw/image/v2/AAWQ_PRD/on/demandware.static/-/Sites-Gregory/default/dwf2dbd90c/images/gr-149316/hi-res/149316-0662_hi-res_FRONT34.jpg?sw=545&sh=750",
+  "url": "https://www.gregory.jp/vaporspan/zulu-24-lt/gr-149316-0662.html",
+  "category": "pack",
+  "name": "ベイパースパン ズール24 LT",
+  "title": "ベイパースパン ズール24 LT",
+  "price_min": 26400,
+  "price_max": 26400,
+  "checked_at": "2026-11-30"
  }
 }

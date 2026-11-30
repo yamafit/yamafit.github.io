@@ -822,5 +822,18 @@
   "day": 0,
   "slot": "outer",
   "image": "img/articles/2026-11-30-mhw-polartec-power-grid-fz-hoody.jpg"
+ },
+ {
+  "slug": "2026-12-01-gregory-zulu-24-lt",
+  "title": "グレゴリー ズール24 LT：暖かい師走の低山日帰りに、背中が浮く24L",
+  "category": "ザック",
+  "date": "2026-12-01",
+  "desc": "晴れて日中が暖かく、朝晩は冷える師走の低山日帰りに。背中から離れたベイパースパン背面で蒸れにくい、グレゴリーの24Lザック「ズール24 LT」の特徴と注意点を紹介します。",
+  "cats": [
+   "pack"
+  ],
+  "week": "2026-11-30",
+  "day": 1,
+  "slot": "pack"
  }
 ]

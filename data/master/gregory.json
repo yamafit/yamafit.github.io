@@ -304,6 +304,81 @@
     ],
     "concern_reasons": {}
    }
+  },
+  {
+   "id": "gregory-zulu-24-lt",
+   "brand": "グレゴリー",
+   "name": "ベイパースパン ズール24 LT",
+   "category": "pack",
+   "gender": "unisex",
+   "price": 26400,
+   "weight_g": 1050,
+   "weight_note": "公式記載（1.05kg）",
+   "capacity_l": 24,
+   "material": "ナイロン60%、ポリエステル40%",
+   "waterproof": null,
+   "waterproof_level": null,
+   "warmth": null,
+   "size_note": "ワンサイズ（寸法 55.0 x 29.0 x 19.0cm）",
+   "sources": [
+    {
+     "url": "https://www.gregory.jp/vaporspan/zulu-24-lt/gr-149316-0662.html",
+     "checked_at": "2026-11-30"
+    }
+   ],
+   "image": {
+    "url": "https://www.gregory.jp/dw/image/v2/AAWQ_PRD/on/demandware.static/-/Sites-Gregory/default/dwf2dbd90c/images/gr-149316/hi-res/149316-0662_hi-res_FRONT34.jpg?sw=545&sh=750",
+    "angle": "main",
+    "src_page": "https://www.gregory.jp/vaporspan/zulu-24-lt/gr-149316-0662.html",
+    "checked_at": "2026-11-30",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.gregory.jp/vaporspan/zulu-24-lt/gr-149316-0662.html",
+     "affiliate_url": "",
+     "in_stock": null,
+     "checked_at": "2026-11-30"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-11-30",
+    "season": [
+     "spring",
+     "summer",
+     "autumn"
+    ],
+    "uses": [
+     "low",
+     "mid"
+    ],
+    "concerns": [
+     "sweat"
+    ],
+    "fit": "ワンサイズ。背面長の公式記載なし",
+    "summary": "背面が背中から離れるベイパースパン通気性バックパネルを備えた、24Lの日帰り向けザック。",
+    "pros": [
+     "ベイパースパン通気性バックパネルの背面（公式記載）",
+     "ヒップベルト・サイド・フロント・上部にポケット（公式記載）",
+     "トレッキングポール取付とハイドレーションスリーブに対応（公式記載）"
+    ],
+    "cons": [
+     "重量 1.05kgと24Lとしては重め",
+     "レインカバーの公式記載なし"
+    ],
+    "good_for": [
+     "背中の蒸れが気になる人",
+     "日帰りの低山で小物をすぐ出したい人"
+    ],
+    "not_for": [
+     "軽さを最優先する人"
+    ],
+    "concern_reasons": {
+     "sweat": "背面パネルと背中の間に空間ができる構造（公式記載）"
+    }
+   }
   }
  ]
 }
