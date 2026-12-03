@@ -26259,7 +26259,7 @@
    "default_reason": "日帰りのスキーツーリング向けのザック。ロールトップとサイドジップ、スキーホルダーやセーフティコンパートメントを備える。",
    "fit": "不明（公式にサイズ感の記載なし）",
    "image": "",
-   "ai_image": "",
+   "ai_image": "img/products/millet-mis2440.jpg",
    "ai_article": "",
    "sources": [
     {
@@ -50386,8 +50386,8 @@
    "default_reason": "H2Noパフォーマンス・スタンダードを満たす、シンプルな3層構造のレインジャケットです。",
    "fit": "不明（公式の記載を確認していません）",
    "image": "",
-   "ai_image": "img/products/patagonia-torrentshell-3l-jacket-m.jpg",
-   "ai_article": "",
+   "ai_image": "img/articles/2026-12-04-patagonia-torrentshell-3l-jacket-m.jpg",
+   "ai_article": "2026-12-04-patagonia-torrentshell-3l-jacket-m",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/mens-torrentshell-3-layer-rain-jacket/85241.html",

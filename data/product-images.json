@@ -773,12 +773,11 @@
   "alt": "マムート アルト 22の特徴をまとめたイメージ画像（AI生成）"
  },
  "patagonia-torrentshell-3l-jacket-m": {
-  "image": "img/products/patagonia-torrentshell-3l-jacket-m.jpg",
+  "image": "img/articles/2026-12-04-patagonia-torrentshell-3l-jacket-m.jpg",
   "w": 1280,
   "h": 1600,
-  "article": "",
-  "date": "2026-11-29",
-  "noon": "2026-11-29",
+  "article": "2026-12-04-patagonia-torrentshell-3l-jacket-m",
+  "date": "2026-12-04",
   "alt": "パタゴニア トレントシェル 3L・レイン・ジャケットの特徴をまとめたイメージ画像（AI生成）"
  },
  "caravan-c1-dl-low": {
@@ -856,5 +855,14 @@
   "date": "2026-12-03",
   "noon": "2026-12-03",
   "alt": "ワークマン ソロテックス(R)使用アーバンレインポンチョの特徴をまとめたイメージ画像（AI生成）"
+ },
+ "millet-mis2440": {
+  "image": "img/products/millet-mis2440.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-04",
+  "noon": "2026-12-04",
+  "alt": "ミレー M-ホワイト 32の特徴をまとめたイメージ画像（AI生成）"
  }
 }
