@@ -39,7 +39,7 @@ for (const a of ARTICLES) {
   ${s.note ? `<p class="sub">${esc(s.note)}</p>` : ""}
   ${s.products && s.products.length ? `<div class="prod-list" data-products="${s.products.join(",")}"></div>` : ""}
 </section>`).join("\n");
-  const ld = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: a.title, datePublished: a.date, dateModified: a.date, author: { "@type": "Organization", name: AUTHOR }, publisher: { "@type": "Organization", name: "ヤマフィット" } })}</script>\n`;
+  const ld = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: a.title, datePublished: a.date, dateModified: a.date, author: { "@type": "Organization", name: AUTHOR }, publisher: { "@type": "Organization", name: "YAMAFIT" } })}</script>\n`;
   const related = (a.related || []).map((s) => bySlug[s]).filter(Boolean);
   // 記事の写真（毎朝の画像生成で入る。AIで作ったイメージであることを必ず添える）
   const hero = a.image ? `<figure style="margin: 0; display: flex; flex-direction: column; gap: 6px">

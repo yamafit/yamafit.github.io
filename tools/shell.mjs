@@ -13,7 +13,10 @@ export const head = (title, desc, path, extra = "") => `<!doctype html>
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:type" content="${path.startsWith("/articles/") ? "article" : "website"}">
-<meta property="og:site_name" content="ヤマフィット">
+<meta property="og:site_name" content="YAMAFIT">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 ${SITE_URL ? `<link rel="canonical" href="${SITE_URL}${path}">` : ""}
 <link rel="stylesheet" href="${path.split("/").length > 2 ? "../" : ""}css/style.css?v=${V}">
 ${extra}</head>`;
