@@ -65,6 +65,78 @@
     ],
     "concern_reasons": {}
    }
+  },
+  {
+   "id": "salomon-trailblazer-20",
+   "brand": "サロモン",
+   "name": "TRAILBLAZER 20",
+   "category": "pack",
+   "gender": "unisex",
+   "price": 11550,
+   "weight_g": 434,
+   "weight_note": "434g（公式記載）",
+   "capacity_l": 20,
+   "material": "本体：ナイロン100%（PFCフリー撥水加工）、YKKジッパー",
+   "waterproof": null,
+   "waterproof_level": "water_repellent",
+   "warmth": null,
+   "size_note": "48×26×21cm（背面長48cm）",
+   "sources": [
+    {
+     "url": "https://salomon.jp/products/trailblazer-20-lc24628",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "image": {
+    "url": "https://salomon.jp/cdn/shop/files/LC2462800_0_GHO_TRAILBLAZER_20_SEDONA_SAGE-SEAGRASS-C.png?v=1738026789",
+    "angle": "main",
+    "src_page": "https://salomon.jp/products/trailblazer-20-lc24628",
+    "checked_at": "2026-12-04",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://salomon.jp/products/trailblazer-20-lc24628",
+     "affiliate_url": "",
+     "in_stock": null,
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-12-04",
+    "season": [],
+    "uses": [
+     "low",
+     "town"
+    ],
+    "concerns": [
+     "light",
+     "budget"
+    ],
+    "fit": "",
+    "summary": "20L・434gの軽量なデイパックで、3D軽量ハーネスやベルトジップポケットを備えています。",
+    "pros": [
+     "434gと軽量",
+     "通気穴あきフォームの3D軽量ハーネスとベルト",
+     "ベルトジップポケット・サイドジップポケット・両サイドのストレッチポケット",
+     "PCスリーブとポールホルダーを装備"
+    ],
+    "cons": [
+     "洗濯不可（公式）"
+    ],
+    "good_for": [
+     "日帰りの低山ハイクや街歩きで、軽い20Lを使いたい人"
+    ],
+    "not_for": [
+     "テント泊など荷物の多い山行が中心の人"
+    ],
+    "concern_reasons": {
+     "light": "434gと軽量",
+     "budget": "税込11,550円"
+    }
+   }
   }
  ]
 }

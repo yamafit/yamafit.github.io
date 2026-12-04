@@ -51149,6 +51149,75 @@
    }
   },
   {
+   "id": "salomon-trailblazer-20",
+   "category": "pack",
+   "brand": "サロモン",
+   "name": "TRAILBLAZER 20",
+   "gender": "unisex",
+   "spec": "434g（434g（公式記載））",
+   "price": 11550,
+   "capacity_l": 20,
+   "weight_g": 434,
+   "weight_note": "434g（公式記載）",
+   "material": "本体：ナイロン100%（PFCフリー撥水加工）、YKKジッパー",
+   "waterproof": null,
+   "warmth": null,
+   "size_note": "48×26×21cm（背面長48cm）",
+   "season": [],
+   "features": [
+    "434gと軽量",
+    "通気穴あきフォームの3D軽量ハーネスとベルト",
+    "ベルトジップポケット・サイドジップポケット・両サイドのストレッチポケット",
+    "PCスリーブとポールホルダーを装備"
+   ],
+   "cons": [
+    "洗濯不可（公式）"
+   ],
+   "for_whom": "日帰りの低山ハイクや街歩きで、軽い20Lを使いたい人",
+   "not_for": "テント泊など荷物の多い山行が中心の人",
+   "terrain": [
+    "low"
+   ],
+   "uses": [
+    "low",
+    "town"
+   ],
+   "concerns": [
+    "light",
+    "budget"
+   ],
+   "reasons": {
+    "light": "434gと軽量",
+    "budget": "税込11,550円"
+   },
+   "default_reason": "20L・434gの軽量なデイパックで、3D軽量ハーネスやベルトジップポケットを備えています。",
+   "fit": null,
+   "image": "",
+   "ai_image": "",
+   "ai_article": "",
+   "sources": [
+    {
+     "url": "https://salomon.jp/products/trailblazer-20-lc24628",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://salomon.jp/products/trailblazer-20-lc24628",
+     "affiliate_url": "",
+     "in_stock": null,
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "related": [],
+   "affiliate": {
+    "amazon": "",
+    "rakuten": "",
+    "yahoo": ""
+   }
+  },
+  {
    "id": "scarpa-zodiac-tech-gtx-wmn",
    "category": "boots",
    "brand": "スカルパ",

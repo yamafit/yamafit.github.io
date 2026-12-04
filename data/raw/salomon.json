@@ -11,5 +11,18 @@
   "price_min": 25300,
   "price_max": 25300,
   "checked_at": "2026-11-11"
+ },
+ "https://salomon.jp/products/trailblazer-20-lc24628": {
+  "status": 200,
+  "price_text": [],
+  "availability": [],
+  "image": "https://salomon.jp/cdn/shop/files/LC2462800_0_GHO_TRAILBLAZER_20_SEDONA_SAGE-SEAGRASS-C.png?v=1738026789",
+  "url": "https://salomon.jp/products/trailblazer-20-lc24628",
+  "category": "pack",
+  "name": "TRAILBLAZER 20",
+  "title": "TRAILBLAZER 20",
+  "price_min": 11550,
+  "price_max": 11550,
+  "checked_at": "2026-12-04"
  }
 }

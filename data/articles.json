@@ -878,5 +878,18 @@
   "day": 4,
   "slot": "outer",
   "image": "img/articles/2026-12-04-patagonia-torrentshell-3l-jacket-m.jpg"
+ },
+ {
+  "slug": "2026-12-05-salomon-trailblazer-20",
+  "title": "サロモン トレイルブレイザー20：434gの軽さで低山も旅も身軽に",
+  "category": "ザック",
+  "date": "2026-12-05",
+  "desc": "サロモンの20Lデイパック「トレイルブレイザー20」。434gの軽さと細身の形、背負い心地や便利なポケット、街での合わせ方、注意点までまとめて紹介します。",
+  "cats": [
+   "pack"
+  ],
+  "week": "2026-11-30",
+  "day": 5,
+  "slot": "pack"
  }
 ]
