@@ -171,6 +171,32 @@
      "image": "https://itemimg.goldwin.co.jp/itemimg/GDW01/A0GDW00011KO/01_001.jpg"
     }
    ]
+  },
+  {
+   "from": "2026-12-06",
+   "title": "ダウンジャケット特集",
+   "until": "2027-02-28",
+   "page": "tokushu/down.html",
+   "items": [
+    {
+     "id": "montbell-1101708",
+     "label": "冬の岩や雪の山行に",
+     "comment": "800フィルパワーのEXダウンをボックス構造で封入したパーカ。ヘルメットの上から被れるフードと、ハーネスに干渉しにくいダブルスライダージッパー付き（平均455g）。",
+     "image": "https://webshop.montbell.jp/common/images/product/prod_c/c_1101708_bgn.jpg"
+    },
+    {
+     "id": "tnf-short-nuptse-jacket-w",
+     "label": "冬の街歩きに",
+     "comment": "1992年のヌプシジャケットのデザインを受け継いだ、レディースのショート丈ダウン。40デニールのリップストップナイロンで、ザックが当たる肩を厚手のナイロンで補強。",
+     "image": "https://itemimg.goldwin.co.jp/itemimg/GDW01/A0GDW0001KX0/01_001.jpg"
+    },
+    {
+     "id": "montbell-1101662",
+     "label": "一年中の中間着に",
+     "comment": "800フィルパワーのEXダウンを使ったレディースのダウン。厳冬期は中間着、春・秋は防寒着として使え、スタッフバッグで小さく持ち運べます（平均約160〜190g）。",
+     "image": "https://webshop.montbell.jp/common/images/product/prod_c/c_1101662_lv.jpg"
+    }
+   ]
   }
  ]
 }
