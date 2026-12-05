@@ -892,5 +892,18 @@
   "day": 5,
   "slot": "pack",
   "image": "img/articles/2026-12-05-salomon-trailblazer-20.jpg"
+ },
+ {
+  "slug": "2026-12-06-columbia-peakfreak-3-mid-outdry-wide",
+  "title": "ピークフリーク スリー ミッド アウトドライ ワイド：雨後の低山へ",
+  "category": "登山靴",
+  "date": "2026-12-06",
+  "desc": "コロンビアの防水ミッドカット登山靴「ピークフリーク スリー ミッド アウトドライ ワイド」。OutDryの防水透湿と幅広設計で、雨上がりの低山に。税込19,800円。保温材なし・アイゼン非対応の点も解説。",
+  "cats": [
+   "boots"
+  ],
+  "week": "2026-11-30",
+  "day": 6,
+  "slot": "shoes"
  }
 ]
