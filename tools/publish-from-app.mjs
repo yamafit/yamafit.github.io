@@ -16,6 +16,7 @@
 //                                        eval: { season, uses, concerns, fit, summary, pros, cons, good_for, not_for, concern_reasons } } } } }
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
+import { lintArticle } from "./lint-articles.mjs";
 
 const readJson = (p, d) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : d);
 const writeJson = (p, v) => fs.writeFileSync(p, JSON.stringify(v, null, 1));
@@ -156,11 +157,15 @@ for (const it of items) {
   if (refs.length) entry.ref_images = [...refs.filter((r) => r.role === "main").slice(0, 1), ...refs.filter((r) => r.role === "detail").slice(0, 3)];
   else if (prev.ref_images) entry.ref_images = prev.ref_images;
   for (const k of Object.keys(prev)) if (k.startsWith("image")) entry[k] = prev[k]; // 朝に作った記事の写真は残す
+  for (const s of entry.sections) if (/^導入[：:]/.test(s.h || "")) s.h = "導入"; // 導入の見出しはそろえる
   if (i >= 0) auto[i] = entry; else auto.push(entry);
+  // 書き方の点検（外部媒体名・レビュー・販売店・価格の評価など）。公開は止めず、結果を RESULT に載せる（毎晩21:00の定例で直す）
+  const lint = lintArticle(entry).map((x) => `${x.where}: ${x.msg}`);
+  if (lint.length) console.error(`点検で見つかった点（${slug}）:\n  - ` + lint.join("\n  - "));
   const official = (p.offers || []).find((o) => o.shop === "official");
   const dest = rakutenSearch(p);
   results.push({ app_id: it.app_id, slug, url: `${SITE_URL}articles/${slug}.html`, product_id: siteId, category: p.category,
-    official_url: official ? official.url : "", rakuten_dest: dest, rakuten_aff: rakutenLink ? rakutenLink(dest) : "" });
+    official_url: official ? official.url : "", rakuten_dest: dest, rakuten_aff: rakutenLink ? rakutenLink(dest) : "", lint });
 }
 auto.sort((a, b) => a.date.localeCompare(b.date) || (a.day ?? 0) - (b.day ?? 0));
 writeJson(AUTO_PATH, auto);
