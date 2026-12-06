@@ -1325,10 +1325,326 @@
     }
    ],
    "errors": []
+  },
+  {
+   "at": "2026-12-06T23:08:42.026Z",
+   "date": "2026-12-07",
+   "range": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+   },
+   "prev_range": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+   },
+   "ga4_total": {
+    "prev": {
+     "views": 72,
+     "sessions": 58,
+     "users": 45
+    },
+    "week": {
+     "views": 51,
+     "sessions": 41,
+     "users": 40
+    }
+   },
+   "ga4_pages": [
+    {
+     "pagePath": "/",
+     "pageTitle": "YAMAFIT（ヤマフィット）｜登山装備の選び方と、条件に合う装備の診断",
+     "screenPageViews": 10,
+     "sessions": 5
+    },
+    {
+     "pagePath": "/articles/2026-12-01-gregory-zulu-24-lt.html",
+     "pageTitle": "グレゴリー ズール24 LT：暖かい師走の低山日帰りに、背中が浮く24L｜ヤマフィット",
+     "screenPageViews": 5,
+     "sessions": 5
+    },
+    {
+     "pagePath": "/articles/2026-12-02-montbell-1101529.html",
+     "pageTitle": "プラズマ1000ダウン Women's：寒暖差の山に常備する116g｜ヤマフィット",
+     "screenPageViews": 5,
+     "sessions": 5
+    },
+    {
+     "pagePath": "/products/montbell-1133469.html",
+     "pageTitle": "モンベル ポケッタブル ライトパック 10｜ヤマフィット",
+     "screenPageViews": 5,
+     "sessions": 5
+    },
+    {
+     "pagePath": "/",
+     "pageTitle": "ヤマフィット｜登山装備の選び方と、条件に合う装備の診断",
+     "screenPageViews": 4,
+     "sessions": 3
+    },
+    {
+     "pagePath": "/articles/2026-12-03-mammut-ducan-3-low-gtx-w.html",
+     "pageTitle": "デュカン ３ ロー ゴアテックス：晴れた低山を長く歩く女性用ロー｜ヤマフィット",
+     "screenPageViews": 3,
+     "sessions": 3
+    },
+    {
+     "pagePath": "/products/mammut-ducan-3-high-gtx-m.html",
+     "pageTitle": "マムート デュカン 3 ハイ ゴアテックス｜ヤマフィット",
+     "screenPageViews": 3,
+     "sessions": 3
+    },
+    {
+     "pagePath": "/articles/2026-11-30-mhw-polartec-power-grid-fz-hoody.html",
+     "pageTitle": "ポーラテックパワーグリッドFZフーディ：寒暖差の低山で着る425g｜ヤマフィット",
+     "screenPageViews": 2,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/index.html",
+     "pageTitle": "ヤマフィット｜登山装備の選び方と、条件に合う装備の診断",
+     "screenPageViews": 2,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/articles/2026-12-04-patagonia-torrentshell-3l-jacket-m.html",
+     "pageTitle": "トレントシェル 3L メンズ：週末の雨に備える400gの3層レイン｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/articles/2026-12-05-salomon-trailblazer-20.html",
+     "pageTitle": "サロモン トレイルブレイザー20：434gの軽さで低山も旅も身軽に｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/articles/2026-12-06-columbia-peakfreak-3-mid-outdry-wide.html",
+     "pageTitle": "ピークフリーク スリー ミッド アウトドライ ワイド：雨後の低山へ｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/category.html",
+     "pageTitle": "カテゴリ｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/category.html",
+     "pageTitle": "登山靴｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/aigle-zbhbj99.html",
+     "pageTitle": "エーグル ゴアテックス2レイヤー フーデッドロングジャケット T-KIT｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/arcteryx-consola-fleece-midlayer-m.html",
+     "pageTitle": "アークテリクス コンソラ フリース ミッドレイヤー メンズ｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/millet-mis2440.html",
+     "pageTitle": "ミレー M-ホワイト 32｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/montbell-1133522.html",
+     "pageTitle": "モンベル トレッキングパック 30｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/tnf-tellus-45.html",
+     "pageTitle": "ザ・ノース・フェイス テルス45｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/workman-g2300068499029.html",
+     "pageTitle": "ワークマン ソロテックス(R)使用アーバンレインポンチョ｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/tokushu/fleece.html",
+     "pageTitle": "フリース特集｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    }
+   ],
+   "ga4_sources": [
+    {
+     "channel": "Organic Social",
+     "source": "facebook.com",
+     "sessions": 19
+    },
+    {
+     "channel": "Organic Social",
+     "source": "m.facebook.com",
+     "sessions": 13
+    },
+    {
+     "channel": "Direct",
+     "source": "(direct)",
+     "sessions": 4
+    },
+    {
+     "channel": "Organic Social",
+     "source": "ig",
+     "sessions": 4
+    },
+    {
+     "channel": "Organic Social",
+     "source": "tiktok.com",
+     "sessions": 1
+    }
+   ],
+   "ga4_events": [
+    {
+     "eventName": "affiliate_click",
+     "pagePath": "/category.html",
+     "eventCount": 1
+    },
+    {
+     "eventName": "affiliate_click",
+     "pagePath": "/products/arcteryx-consola-fleece-midlayer-m.html",
+     "eventCount": 1
+    },
+    {
+     "eventName": "select_item",
+     "pagePath": "/category.html",
+     "eventCount": 1
+    }
+   ],
+   "ga4_affiliate_items": null,
+   "ga4_note": "商品ごとのクリック（item_id）は、GA4 のカスタムディメンションに未登録のため未取得",
+   "gsc": {
+    "site": "https://yamafit.github.io/",
+    "range_week": {
+     "start": "2026-11-27",
+     "end": "2026-12-03"
+    },
+    "range_28d": {
+     "start": "2026-11-06",
+     "end": "2026-12-03"
+    },
+    "total_week": {
+     "clicks": 3,
+     "impressions": 14,
+     "ctr": 0.2143,
+     "position": 2.4
+    },
+    "total_28d": {
+     "clicks": 3,
+     "impressions": 21,
+     "ctr": 0.1429,
+     "position": 6.3
+    },
+    "queries_28d": [
+     {
+      "query": "site:github.io",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 1.8
+     }
+    ],
+    "pages_28d": [
+     {
+      "page": "https://yamafit.github.io/",
+      "clicks": 3,
+      "impressions": 21,
+      "ctr": 0.1429,
+      "position": 6.3
+     },
+     {
+      "page": "https://yamafit.github.io/articles.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+     },
+     {
+      "page": "https://yamafit.github.io/products.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+     }
+    ]
+   },
+   "gsc_sitemaps": [
+    {
+     "path": "https://yamafit.github.io/sitemap.xml",
+     "lastSubmitted": "2026-12-01T12:35:31.629Z",
+     "lastDownloaded": null,
+     "isPending": true,
+     "errors": 0,
+     "warnings": 0,
+     "submitted": 0,
+     "indexed": 0
+    }
+   ],
+   "gsc_inspect": [
+    {
+     "url": "https://yamafit.github.io/",
+     "verdict": "PASS",
+     "coverage": "送信して登録されました",
+     "lastCrawl": "2026-11-28T17:14:04Z",
+     "googleCanonical": "https://yamafit.github.io/",
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/articles.html",
+     "verdict": "PASS",
+     "coverage": "送信して登録されました",
+     "lastCrawl": "2026-12-03T13:37:50Z",
+     "googleCanonical": "https://yamafit.github.io/articles.html",
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/products.html",
+     "verdict": "PASS",
+     "coverage": "送信して登録されました",
+     "lastCrawl": "2026-12-03T13:37:48Z",
+     "googleCanonical": "https://yamafit.github.io/products.html",
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/articles/2026-12-07-marmot-gtx-nika-jacket-2-w.html",
+     "verdict": "NEUTRAL",
+     "coverage": "URL が Google に認識されていません",
+     "lastCrawl": null,
+     "googleCanonical": null,
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/articles/2026-12-06-columbia-peakfreak-3-mid-outdry-wide.html",
+     "verdict": "NEUTRAL",
+     "coverage": "URL が Google に認識されていません",
+     "lastCrawl": null,
+     "googleCanonical": null,
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/articles/2026-12-05-salomon-trailblazer-20.html",
+     "verdict": "NEUTRAL",
+     "coverage": "URL が Google に認識されていません",
+     "lastCrawl": null,
+     "googleCanonical": null,
+     "sitemap": 0
+    }
+   ],
+   "errors": []
   }
  ],
  "last_run": {
-  "at": "2026-12-06T08:11:53.373Z",
+  "at": "2026-12-06T23:08:42.026Z",
   "errors": []
  }
 }
