@@ -1,0 +1,363 @@
+{
+ "week": {
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "report_date": "2026-12-07"
+ },
+ "prev_week": {
+  "start": "2026-11-23",
+  "end": "2026-11-29"
+ },
+ "instagram": {
+  "week": {
+   "reach": 27002,
+   "views": 33215,
+   "likes": 200,
+   "saved": 45,
+   "shares": 4,
+   "total_interactions": 258,
+   "n": 22,
+   "avg_reach": 1227.4
+  },
+  "prev": {
+   "reach": 14653,
+   "views": 17264,
+   "likes": 128,
+   "saved": 27,
+   "shares": 2,
+   "total_interactions": 159,
+   "n": 23,
+   "avg_reach": 637.1
+  },
+  "by_type": {
+   "VIDEO": {
+    "reach": 26189,
+    "views": 32065,
+    "likes": 186,
+    "saved": 44,
+    "shares": 4,
+    "total_interactions": 243,
+    "n": 8,
+    "avg_reach": 3273.6
+   },
+   "CAROUSEL_ALBUM": {
+    "reach": 326,
+    "views": 506,
+    "likes": 11,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 12,
+    "n": 9,
+    "avg_reach": 36.2
+   },
+   "IMAGE": {
+    "reach": 487,
+    "views": 644,
+    "likes": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "n": 5,
+    "avg_reach": 97.4
+   }
+  },
+  "posts": [
+   {
+    "ts": "11/30 06:06",
+    "type": "VIDEO",
+    "title": "ダウン、濡れたら寒くなる？⛰",
+    "reach": 1991,
+    "views": 2200,
+    "likes": 10,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 12
+   },
+   {
+    "ts": "11/30 07:02",
+    "type": "CAROUSEL_ALBUM",
+    "title": "【PR】登山ウェア（メンズ）｜マウンテンハードウェア ポーラテックパワーグリッドFZフーディ",
+    "reach": 42,
+    "views": 68,
+    "likes": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   },
+   {
+    "ts": "11/30 07:28",
+    "type": "VIDEO",
+    "title": "【L.L.Bean、日本撤退へ】約1分でわかる歴史と閉店セール",
+    "reach": 279,
+    "views": 321,
+    "likes": 2,
+    "saved": 1,
+    "shares": 1,
+    "total_interactions": 4
+   },
+   {
+    "ts": "11/30 12:02",
+    "type": "CAROUSEL_ALBUM",
+    "title": "【PR】登山ザック｜モンベル ポケッタブル ライトパック 10",
+    "reach": 23,
+    "views": 33,
+    "likes": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   },
+   {
+    "ts": "12/01 06:19",
+    "type": "VIDEO",
+    "title": "同じ35L、280gと5,850円の差⛰",
+    "reach": 3154,
+    "views": 3827,
+    "likes": 12,
+    "saved": 5,
+    "shares": 0,
+    "total_interactions": 18
+   },
+   {
+    "ts": "12/01 07:01",
+    "type": "CAROUSEL_ALBUM",
+    "title": "【PR】登山ザック｜グレゴリー ベイパースパン ズール24 LT",
+    "reach": 41,
+    "views": 63,
+    "likes": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 4
+   },
+   {
+    "ts": "12/01 12:01",
+    "type": "CAROUSEL_ALBUM",
+    "title": "【PR】防水登山靴（メンズ）｜マムート デュカン 3 ハイ ゴアテックス",
+    "reach": 47,
+    "views": 68,
+    "likes": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3
+   },
+   {
+    "ts": "12/02 06:20",
+    "type": "VIDEO",
+    "title": "モンベルって何？登山家が作った日本のブランド⛰",
+    "reach": 2884,
+    "views": 3356,
+    "likes": 41,
+    "saved": 13,
+    "shares": 1,
+    "total_interactions": 55
+   },
+   {
+    "ts": "12/02 07:02",
+    "type": "CAROUSEL_ALBUM",
+    "title": "【PR】ダウンジャケット（レディース）｜モンベル プラズマ1000 ダウン ジャケット",
+    "reach": 28,
+    "views": 54,
+    "likes": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   },
+   {
+    "ts": "12/02 12:33",
+    "type": "IMAGE",
+    "title": "【PR】登山ザック｜ザ・ノース・フェイス テルス45",
+    "reach": 43,
+    "views": 55,
+    "likes": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   },
+   {
+    "ts": "12/03 06:12",
+    "type": "VIDEO",
+    "title": "ローカットとミッドカット、どっちがいい？⛰",
+    "reach": 5259,
+    "views": 6665,
+    "likes": 18,
+    "saved": 8,
+    "shares": 1,
+    "total_interactions": 29
+   },
+   {
+    "ts": "12/03 07:02",
+    "type": "CAROUSEL_ALBUM",
+    "title": "【PR】防水登山靴（レディース）｜マムート デュカン 3 ロー ゴアテックス",
+    "reach": 48,
+    "views": 73,
+    "likes": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   },
+   {
+    "ts": "12/03 12:01",
+    "type": "IMAGE",
+    "title": "【PR】レインウェア｜ワークマン ソロテックス(R)使用アーバンレインポンチョ",
+    "reach": 44,
+    "views": 58,
+    "likes": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   },
+   {
+    "ts": "12/04 06:10",
+    "type": "VIDEO",
+    "title": "ノースフェイスって何？山の北壁の名前を持つブランド⛰",
+    "reach": 6499,
+    "views": 8224,
+    "likes": 67,
+    "saved": 9,
+    "shares": 1,
+    "total_interactions": 83
+   },
+   {
+    "ts": "12/04 07:02",
+    "type": "CAROUSEL_ALBUM",
+    "title": "【PR】レインウェア（メンズ）｜パタゴニア トレントシェル 3L・レイン・ジャケット",
+    "reach": 31,
+    "views": 49,
+    "likes": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   },
+   {
+    "ts": "12/04 12:00",
+    "type": "IMAGE",
+    "title": "【PR】登山ザック｜ミレー M-ホワイト 32",
+    "reach": 107,
+    "views": 150,
+    "likes": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   },
+   {
+    "ts": "12/05 07:01",
+    "type": "CAROUSEL_ALBUM",
+    "title": "【PR】登山ザック｜サロモン TRAILBLAZER 20",
+    "reach": 37,
+    "views": 54,
+    "likes": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   },
+   {
+    "ts": "12/05 07:55",
+    "type": "VIDEO",
+    "title": "日帰りは26Lで足りる？山と街、1つのザックで⛰",
+    "reach": 1388,
+    "views": 1682,
+    "likes": 4,
+    "saved": 3,
+    "shares": 0,
+    "total_interactions": 7
+   },
+   {
+    "ts": "12/05 12:00",
+    "type": "IMAGE",
+    "title": "【PR】登山ザック｜モンベル トレッキングパック 30",
+    "reach": 267,
+    "views": 351,
+    "likes": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2
+   },
+   {
+    "ts": "12/06 07:01",
+    "type": "CAROUSEL_ALBUM",
+    "title": "【PR】防水登山靴（メンズ）｜コロンビア ピークフリーク スリー ミッド アウトドライ ワイド",
+    "reach": 29,
+    "views": 44,
+    "likes": 1,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 2
+   },
+   {
+    "ts": "12/06 07:52",
+    "type": "VIDEO",
+    "title": "アークテリクスって何？鳥の化石の名前を持つブランド⛰",
+    "reach": 4735,
+    "views": 5790,
+    "likes": 32,
+    "saved": 3,
+    "shares": 0,
+    "total_interactions": 35
+   },
+   {
+    "ts": "12/06 12:00",
+    "type": "IMAGE",
+    "title": "【PR】レインウェア（メンズ）｜エーグル ゴアテックス2レイヤー フーデッドロングジャケット T-KIT",
+    "reach": 26,
+    "views": 30,
+    "likes": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  ]
+ },
+ "site_ga4": {
+  "week": {
+   "views": 51,
+   "sessions": 41,
+   "users": 40
+  },
+  "prev": {
+   "views": 72,
+   "sessions": 58,
+   "users": 45
+  },
+  "sources_sessions": {
+   "facebook.com": 19,
+   "m.facebook.com": 13,
+   "(direct)": 4,
+   "ig": 4,
+   "tiktok.com": 1
+  },
+  "affiliate_click": 1,
+  "affiliate_click_prev": 11,
+  "select_item": 1,
+  "select_item_prev": 7
+ },
+ "search_console": {
+  "range_week": {
+   "start": "2026-11-27",
+   "end": "2026-12-03"
+  },
+  "total_week": {
+   "clicks": 3,
+   "impressions": 14
+  },
+  "total_28d": {
+   "clicks": 3,
+   "impressions": 21
+  },
+  "queries_28d": [
+   {
+    "query": "site:github.io",
+    "impressions": 4
+   }
+  ],
+  "sitemap": {
+   "submitted": 0,
+   "indexed": 0,
+   "pending": true
+  }
+ },
+ "articles_published": 7,
+ "proposals": [
+  "【動画】解説動画（レビュー型ではなくブランドや選び方の解説）を週2〜3本に増やし、【PR】の写真投稿は減らす。動画の平均リーチは約3,300、写真・カルーセルは約40〜100。",
+  "【サイト】検索で記事が表示されない状態が続くので、記事一覧（articles.html）からの内部リンク強化と、サーチコンソールで記事URLを個別に送信する。",
+  "【成果】アフィリエイトのクリックが11→1に減ったので、商品ページの購入ボタンの位置と文言を確認し、クリックの多い商品（今週は数件）から手直しする。"
+ ]
+}
