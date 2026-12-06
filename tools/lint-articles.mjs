@@ -53,6 +53,8 @@ export function lintArticle(a) {
       else if (first.length < 15) add(w, `最初の文が短すぎます（${first.length}字）`);
     }
     if (/デメリット|注意/.test(s.h) && !(s.ul || []).length && !(s.p || []).length) add(w, "注意点が空です");
+    if (/デメリット|注意/.test(s.h)) for (const t of s.ul || []) { const head = txt(t).split(/[：:。]/)[0]; if (head.length > 30) add(w, `注意点は「短い見出し：本文」の形にする（画像に入るのは先頭だけ）：${head.slice(0, 20)}…`); }
+    if (s.table) for (const r of s.table.rows || []) if (/^(本体)?素材$/.test(txt(r[0])) && txt(r[1]).length > 40) add(w + "の表", `素材は40字以内にする（${txt(r[1]).length}字）`);
   });
   if (!S.some((s) => /デメリット|注意/.test(s.h))) add("本文", "「デメリット・注意点」の節がありません");
   if (!S.some((s) => /まとめ/.test(s.h))) add("本文", "「まとめ」の節がありません");
