@@ -906,5 +906,18 @@
   "day": 6,
   "slot": "shoes",
   "image": "img/articles/2026-12-06-columbia-peakfreak-3-mid-outdry-wide.jpg"
+ },
+ {
+  "slug": "2026-12-07-marmot-gtx-nika-jacket-2-w",
+  "title": "ニカジャケットⅡ ウィメンズ：音を抑えた310gのGORE-TEXレイン",
+  "category": "レインウェア",
+  "date": "2026-12-07",
+  "desc": "マーモットのウィメンズ用GORE-TEX PACLITE 2層レインジャケット。Mサイズ310gと軽く、衣擦れの音を抑えた作り。防水・透湿・防風の特徴と、逆開ファスナーなど気になる点を紹介します。",
+  "cats": [
+   "rain"
+  ],
+  "week": "2026-12-07",
+  "day": 0,
+  "slot": "outer"
  }
 ]
