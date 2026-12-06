@@ -1,0 +1,30 @@
+name: 新しいページを検索エンジン（IndexNow）に知らせる
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [sitemap.xml]
+  schedule:
+    - cron: "40 21 * * *"   # 日本時間 6:40（朝の記事の公開のあと）
+permissions:
+  contents: write
+concurrency: { group: indexnow, cancel-in-progress: false }
+jobs:
+  ping:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 鍵のファイルが公開されるまで待つ
+        run: sleep 60
+      - name: 知らせる
+        run: node tools/indexnow.mjs
+      - name: 記録を保存
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/indexnow-sent.json
+          git diff --cached --quiet && exit 0
+          git commit -m "IndexNow に知らせたURLを記録"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done; exit 1

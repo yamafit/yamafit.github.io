@@ -121,4 +121,24 @@ ${c.bottom}`);
   ids.push(p.id);
 }
 fs.writeFileSync("data/product-pages.json", JSON.stringify(ids));
+
+// 商品一覧（products.html）に、すべての商品ページへのリンクをHTMLで直接書く（検索エンジンがたどれるように。2026-12-06）
+// 画面の一覧は js が作るので、ここはブランド別に折りたたんだ一覧にする
+{
+  const made = new Set(ids);
+  const byBrand = {};
+  for (const p of masters) if (made.has(p.id)) (byBrand[p.brand] ||= []).push(p);
+  const block = `<!--all-products-->
+  <details class="all-products" style="margin-top: 24px">
+    <summary><b>すべての商品（ブランド別・${ids.length}件）</b></summary>
+    ${Object.keys(byBrand).sort((a, b) => a.localeCompare(b, "ja")).map((b) => `<h3 style="margin: 14px 0 6px; font-size: 15px">${esc(b)}</h3>
+    <ul style="margin: 0; padding-left: 18px; line-height: 1.9">${byBrand[b].sort((x, y) => x.name.localeCompare(y.name, "ja")).map((p) => `<li><a href="products/${p.id}.html">${esc(p.name)}</a></li>`).join("")}</ul>`).join("\n    ")}
+  </details>
+  <!--/all-products-->`;
+  const f = "products.html";
+  let h = fs.readFileSync(f, "utf8");
+  if (h.includes("<!--all-products-->")) h = h.replace(/<!--all-products-->[\s\S]*?<!--\/all-products-->/, block);
+  else h = h.replace('<div id="pf-list"></div>', `<div id="pf-list"></div>\n  ${block}`);
+  fs.writeFileSync(f, h);
+}
 console.log(`商品ページ ${ids.length}件`);

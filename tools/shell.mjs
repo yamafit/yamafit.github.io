@@ -17,7 +17,7 @@ export const head = (title, desc, path, extra = "") => `<!doctype html>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-${SITE_URL ? `<link rel="canonical" href="${SITE_URL}${path}">` : ""}
+${SITE_URL ? `<link rel="canonical" href="${SITE_URL.replace(/\/$/, "")}${path}">\n<meta property="og:url" content="${SITE_URL.replace(/\/$/, "")}${path}">` : ""}
 <link rel="stylesheet" href="${path.split("/").length > 2 ? "../" : ""}css/style.css?v=${V}">
 ${extra}</head>`;
 export const chrome = (rel) => ({

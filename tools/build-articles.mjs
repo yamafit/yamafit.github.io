@@ -37,7 +37,7 @@ for (const a of ARTICLES) {
   ${s.ul ? `<ul class="${listCls(s.h)}">${s.ul.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
   ${s.table ? `<div class="table-wrap"><table class="table"><thead><tr>${s.table.head.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${s.table.rows.map((r) => `<tr>${r.map((d) => `<td>${cell(d)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
   ${s.note ? `<p class="sub">${esc(s.note)}</p>` : ""}
-  ${s.products && s.products.length ? `<div class="prod-list" data-products="${s.products.join(",")}"></div>` : ""}
+  ${s.products && s.products.length ? `<div class="prod-list" data-products="${s.products.join(",")}">${s.products.map((id) => `<a href="../products/${esc(id)}.html">商品ページを見る</a>`).join(" ")}</div>` : ""}
 </section>`).join("\n");
   const ld = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: a.title, datePublished: a.date, dateModified: a.date, author: { "@type": "Organization", name: AUTHOR }, publisher: { "@type": "Organization", name: "YAMAFIT" } })}</script>\n`;
   const related = (a.related || []).map((s) => bySlug[s]).filter(Boolean);
@@ -63,12 +63,12 @@ ${c.top}
   ${hero}
   ${video}
   <p class="body-text">${esc(a.lead)}</p>
-  ${a.week && a.products && a.products.length ? `<div class="top-pick"><span class="eyebrow">この記事で紹介する商品</span><div class="prod-list" data-products="${a.products[0]}"${a.image ? " data-noimg" : ""}></div></div>` : ""}
+  ${a.week && a.products && a.products.length ? `<div class="top-pick"><span class="eyebrow">この記事で紹介する商品</span><div class="prod-list" data-products="${a.products[0]}"${a.image ? " data-noimg" : ""}><a href="../products/${esc(a.products[0])}.html">商品ページを見る</a></div></div>` : ""}
   ${body}
   <section>
     <h2 class="article-h2">この記事で紹介した商品</h2>
     <p class="sub" style="margin-bottom: 8px">価格・重量・在庫は各ブランド公式サイトの記載（確認日つき）にもとづきます。商品を押すと、購入先を選べます。</p>
-    <div class="prod-list" data-products="${a.products.join(",")}"${a.image ? " data-noimg" : ""}></div>
+    <div class="prod-list" data-products="${a.products.join(",")}"${a.image ? " data-noimg" : ""}>${a.products.map((id) => `<a href="../products/${esc(id)}.html">商品ページを見る</a>`).join(" ")}</div>
   </section>
   <a class="ig-banner" href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">
     <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
@@ -134,10 +134,19 @@ ${c.top}
 ${c.bottom}`);
 }
 
+// ホーム（index.html）の「記事」に、最新の記事5本へのリンクをHTMLで直接書く（検索エンジンがたどれるように。表示は js/articles.js が同じ形で上書きする。2026-12-06）
+{
+  const latest = [...ARTICLES].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
+  const inner = `<div class="news">${latest.map((a) => `<a class="news-item" href="articles/${a.slug}.html"><span class="news-meta"><span class="news-brand">${esc(a.category)}</span><span>${esc(a.date)}</span></span><span class="news-title">${esc(a.title)}</span></a>`).join("")}</div>`;
+  let h = fs.readFileSync("index.html", "utf8");
+  h = h.replace(/<div id="articles-latest">[\s\S]*?<\/div><!--\/articles-latest-->|<div id="articles-latest"><\/div>/, `<div id="articles-latest">${inner}</div><!--/articles-latest-->`);
+  fs.writeFileSync("index.html", h);
+}
+
 // sitemap / robots
 const pages = ["index.html", "articles.html", "weekly.html", "news.html", "about.html", "contact.html", "privacy.html", "products.html", ...(fs.existsSync("tokushu") ? fs.readdirSync("tokushu").filter((f) => f.endsWith(".html")).map((f) => `tokushu/${f}`) : []), ...JSON.parse(fs.readFileSync("data/product-pages.json", "utf8")).map((id) => `products/${id}.html`), ...ARTICLES.map((a) => `articles/${a.slug}.html`), ...["boots", "pack", "poles", "rain", "wear", "pants", "tent"].map((k) => `category.html?c=${k}`)];
 if (SITE_URL) {
-  fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => `  <url><loc>${SITE_URL}${p === "index.html" ? "" : p}</loc></url>`).join("\n")}\n</urlset>\n`);
+  fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => { const a = p.startsWith("articles/") && bySlug[p.slice(9, -5)]; return `  <url><loc>${SITE_URL}${p === "index.html" ? "" : p}</loc>${a && a.date ? `<lastmod>${a.date}</lastmod>` : ""}</url>`; }).join("\n")}\n</urlset>\n`);
   fs.writeFileSync("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}sitemap.xml\n`);
 }
 console.log(`記事 ${ARTICLES.length}本`);

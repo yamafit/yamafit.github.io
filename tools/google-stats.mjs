@@ -121,6 +121,29 @@ try {
   };
 } catch (e) { errors.push(`サーチコンソール: ${e.message}`); }
 
+// ---- サイトマップの状態と、主なページの登録状況（2026-12-06 追加。読み取り権限で取れる） ----
+try {
+  const tk = await token(["https://www.googleapis.com/auth/webmasters.readonly"]);
+  const base = `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(GSC_SITE)}`;
+  const r = await fetch(`${base}/sitemaps`, { headers: { authorization: `Bearer ${tk}` } });
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error?.message || r.status);
+  snap.gsc_sitemaps = (j.sitemap || []).map((m) => ({ path: m.path, lastSubmitted: m.lastSubmitted || null, lastDownloaded: m.lastDownloaded || null,
+    isPending: !!m.isPending, errors: +(m.errors || 0), warnings: +(m.warnings || 0),
+    submitted: (m.contents || []).reduce((n, c) => n + +(c.submitted || 0), 0), indexed: (m.contents || []).reduce((n, c) => n + +(c.indexed || 0), 0) }));
+  // 主なページを数件だけ調べる（1日の上限があるので少なく）
+  const arts = JSON.parse(fs.readFileSync("data/articles.json", "utf8")).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3).map((a) => `articles/${a.slug}.html`);
+  const urls = ["", "articles.html", "products.html", ...arts].map((u) => GSC_SITE.replace(/\/$/, "/") + u);
+  snap.gsc_inspect = [];
+  for (const u of urls) {
+    try {
+      const ir = await post("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect", tk, { inspectionUrl: u, siteUrl: GSC_SITE, languageCode: "ja" });
+      const x = ir.inspectionResult?.indexStatusResult || {};
+      snap.gsc_inspect.push({ url: u, verdict: x.verdict || null, coverage: x.coverageState || null, lastCrawl: x.lastCrawlTime || null, googleCanonical: x.googleCanonical || null, sitemap: (x.sitemap || []).length });
+    } catch (e) { snap.gsc_inspect.push({ url: u, error: e.message }); }
+  }
+} catch (e) { errors.push(`サイトマップの状態: ${e.message}`); }
+
 snap.errors = errors;
 const db = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : { _note: "GA4とサーチコンソールの数字（tools/google-stats.mjs が毎週更新）", snapshots: [] };
 db.snapshots = db.snapshots.filter((s) => s.date !== today);
@@ -132,5 +155,7 @@ fs.writeFileSync(OUT, JSON.stringify(db, null, 1) + "\n");
 const w = snap.ga4_total?.week;
 console.log(`GA4: ${w ? `閲覧 ${w.views}・セッション ${w.sessions}・ユーザー ${w.users}` : "取得できず"}`);
 console.log(`サーチコンソール: ${snap.gsc ? `28日 表示 ${snap.gsc.total_28d.impressions}・クリック ${snap.gsc.total_28d.clicks}` : "取得できず"}`);
+for (const m of snap.gsc_sitemaps || []) console.log(`サイトマップ ${m.path}: 送信 ${m.submitted}・登録 ${m.indexed}・最終読み込み ${m.lastDownloaded || "なし"}${m.isPending ? "（処理待ち）" : ""}`);
+for (const x of snap.gsc_inspect || []) console.log(`  ${x.url}: ${x.coverage || x.error || "不明"}`);
 if (errors.length) { for (const e of errors) console.log(`::warning::${e}`); }
 if (!snap.ga4_total && !snap.gsc) process.exit(1);
