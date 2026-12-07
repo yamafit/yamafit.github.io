@@ -907,6 +907,17 @@
  "2026-12-07": {
   "id": "tnf-tellus-25",
   "cat": "pack",
-  "image": "img/products/tnf-tellus-25.jpg"
+  "image": "img/products/tnf-tellus-25.jpg",
+  "posted": {
+   "media_id": "18084931637373243",
+   "permalink": "https://www.instagram.com/p/DgoagdZDtQZ/",
+   "account": "yama_fit2026",
+   "tagged": "thenorthfacejp",
+   "story": {
+    "skipped": true
+   },
+   "posted_at": "2026-12-07T03:00:41.928Z",
+   "image": "img/products/tnf-tellus-25.jpg"
+  }
  }
 }
