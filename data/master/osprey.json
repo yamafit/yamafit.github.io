@@ -71,6 +71,82 @@
     ],
     "concern_reasons": {}
    }
+  },
+  {
+   "id": "osprey-stratos-24",
+   "brand": "オスプレー",
+   "name": "ストラトス24",
+   "category": "pack",
+   "gender": "mens",
+   "price": 30800,
+   "weight_g": 1340,
+   "weight_note": "公式記載",
+   "capacity_l": 24,
+   "material": "メイン：bluesign認証リサイクル100D×210Dハニカムリップストップ（PFASフリーDWR）、ボトム：bluesign認証420Dリサイクルナイロン（PFASフリーDWR）",
+   "waterproof": null,
+   "waterproof_level": null,
+   "warmth": null,
+   "size_note": "ワンサイズ（背面長43〜56cm調整式、外寸60×34×24cm）",
+   "sources": [
+    {
+     "url": "https://www.bluesheep.co.jp/store/g/gOS50370001/",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "image": {
+    "url": "https://www.bluesheep.co.jp/img/goods/L/OS50370001_L.webp",
+    "angle": "main",
+    "src_page": "https://www.bluesheep.co.jp/store/g/gOS50370001/",
+    "checked_at": "2026-12-07",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.bluesheep.co.jp/store/g/gOS50370001/",
+     "affiliate_url": "",
+     "in_stock": null,
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-12-07",
+    "season": [
+     "spring",
+     "summer",
+     "autumn"
+    ],
+    "uses": [
+     "low"
+    ],
+    "concerns": [
+     "sweat"
+    ],
+    "fit": "背面長43〜56cmの範囲で調整できる",
+    "summary": "下部ポケットにレインカバーを収納し、風が抜ける背面を備えた24L・1.34kgの日帰りザック。",
+    "pros": [
+     "下部ポケットに収納できるレインカバー（公式記載）",
+     "ダブルジッパーでメイン荷室にアクセスできる（公式記載）",
+     "トップ・フロント・縦型・ヒップベルト×2のジップポケット（公式記載）",
+     "ストゥオンザゴー・ポールアタッチメント（公式記載）"
+    ],
+    "cons": [
+     "重量1.34kgと24Lの日帰りザックとしては軽い部類ではない",
+     "推奨パッキングウェイトは5〜14kg"
+    ],
+    "good_for": [
+     "雨の多い時期に日帰り登山をする人",
+     "登りで背中の蒸れが気になる人"
+    ],
+    "not_for": [
+     "軽さを最優先する人",
+     "小屋泊など荷物の多い山行"
+    ],
+    "concern_reasons": {
+     "sweat": "背面とザックの間に空間をつくるメッシュの背面（公式記載）"
+    }
+   }
   }
  ]
 }

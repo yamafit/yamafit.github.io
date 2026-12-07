@@ -11,5 +11,18 @@
   "price_min": 34100,
   "price_max": 34100,
   "checked_at": "2026-10-24"
+ },
+ "https://www.bluesheep.co.jp/store/g/gOS50370001/": {
+  "status": 200,
+  "price_text": [],
+  "availability": [],
+  "image": "https://www.bluesheep.co.jp/img/goods/L/OS50370001_L.webp",
+  "url": "https://www.bluesheep.co.jp/store/g/gOS50370001/",
+  "category": "pack",
+  "name": "ストラトス24",
+  "title": "ストラトス24(ニルヴァーナブルー): オスプレー | ブルーシープオンラインストア",
+  "price_min": 28000,
+  "price_max": 30800,
+  "checked_at": "2026-12-07"
  }
 }
