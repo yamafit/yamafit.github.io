@@ -1,8 +1,18 @@
 #!/bin/sh
 # 調査用（.github/workflows/probe.yml が実行し、結果を probe-out ブランチに置く）。中身は調べたいときに書き換える。
-curl -sS -m 30 -o /dev/null -w "webshop %{http_code} %{time_total}\n" -A "Mozilla/5.0" https://webshop.montbell.jp/ > out/probe/net.txt 2>&1
-curl -sS -m 30 -o /dev/null -w "www %{http_code} %{time_total}\n" -A "Mozilla/5.0" https://www.montbell.jp/ >> out/probe/net.txt 2>&1
-for id in 1102575 1101720 1106570 1102576; do
-  node tools/probe.mjs "https://webshop.montbell.jp/goods/disp.php?product_id=$id" > "out/probe/mb-$id.txt" 2>&1
+# 2026-12-08: ヒマラヤ・アルペンにつながるか確認し、記事の商品を各店で検索して商品ページのリンクを集める
+for u in https://www.himaraya.co.jp/ https://store.alpen-group.jp/; do
+  curl -sS -m 30 -o /dev/null -w "$u %{http_code} %{time_total}\n" -A "Mozilla/5.0" "$u" >> out/probe/net.txt 2>&1
 done
-node tools/probe.mjs "https://webshop.montbell.jp/goods/list_search.php?top_sk=%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89" --links "disp(_fo)?\.php\?product_id=" > out/probe/mb-search.txt 2>&1
+enc() { node -e 'process.stdout.write(encodeURIComponent(process.argv[1]).replace(/%20/g,"+"))' "$1"; }
+mkdir -p out/probe/hm out/probe/al
+while IFS="$(printf '\t')" read -r id kw; do
+  [ -z "$id" ] && continue
+  q=$(enc "$kw")
+  node tools/probe.mjs "https://www.himaraya.co.jp/search?q=$q" --links "/product/[0-9]+" > "out/probe/hm/$id.txt" 2>&1
+  node tools/probe.mjs "https://store.alpen-group.jp/Form/Product/ProductList.aspx?swrd=$q" --links "ProductDetail\.aspx" > "out/probe/al/$id.txt" 2>&1
+  sleep 1
+done < tools/probe-keywords.tsv
+# 検索ページの形を見るため、1件だけ本文も残す
+node tools/probe.mjs "https://www.himaraya.co.jp/search?q=$(enc 'オスプレー ストラトス24')" --full > out/probe/hm-sample.txt 2>&1
+node tools/probe.mjs "https://store.alpen-group.jp/Form/Product/ProductList.aspx?swrd=$(enc 'オスプレー ストラトス24')" --full > out/probe/al-sample.txt 2>&1
