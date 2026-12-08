@@ -15,5 +15,22 @@
   "price_min": 41690,
   "price_max": 41690,
   "checked_at": "2026-10-26"
+ },
+ "https://www.finetrack.com/c/wear-midlayer/wear-polygonul/wear-polygonul-men/FIM0311": {
+  "status": 200,
+  "price_text": [],
+  "availability": [
+   "InStock",
+   "LimitedAvailability",
+   "OutOfStock"
+  ],
+  "image": "https://finetrack.itembox.cloud/product/009/000000000995/000000000995-01.jpg",
+  "url": "https://www.finetrack.com/c/wear-midlayer/wear-polygonul/wear-polygonul-men/FIM0311",
+  "category": "wear",
+  "name": "ポリゴンULジャケット MEN'S",
+  "title": "ポリゴンULジャケット | アウトドアブランド ファイントラック",
+  "price_min": 26686,
+  "price_max": 26686,
+  "checked_at": "2026-12-08"
  }
 }

@@ -85,6 +85,88 @@
      "budget": "税込41,690円と、レインジャケットとしては高めです。"
     }
    }
+  },
+  {
+   "id": "finetrack-polygon-ul-jacket-m",
+   "brand": "ファイントラック",
+   "name": "ポリゴンULジャケット MEN'S",
+   "category": "wear",
+   "gender": "mens",
+   "price": 26686,
+   "weight_g": 185,
+   "weight_note": "メンズ",
+   "capacity_l": null,
+   "material": "表地：ナイロン100%／裏地：ナイロン100%／中わた：ポリエステル100%（ファインポリゴン®）",
+   "waterproof": null,
+   "waterproof_level": null,
+   "warmth": "シート状立体保温素材「ファインポリゴン®」を2枚封入",
+   "size_note": "S・M・L・XL",
+   "sources": [
+    {
+     "url": "https://www.finetrack.com/c/wear-midlayer/wear-polygonul/wear-polygonul-men/FIM0311",
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "image": {
+    "url": "https://finetrack.itembox.cloud/product/009/000000000995/000000000995-01.jpg",
+    "angle": "main",
+    "src_page": "https://www.finetrack.com/c/wear-midlayer/wear-polygonul/wear-polygonul-men/FIM0311",
+    "checked_at": "2026-12-08",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.finetrack.com/c/wear-midlayer/wear-polygonul/wear-polygonul-men/FIM0311",
+     "affiliate_url": "",
+     "in_stock": true,
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-12-08",
+    "season": [
+     "spring",
+     "autumn",
+     "winter"
+    ],
+    "uses": [
+     "low",
+     "mid",
+     "hut",
+     "tent"
+    ],
+    "concerns": [
+     "light",
+     "cold",
+     "sweat"
+    ],
+    "fit": "S・M・L・XL",
+    "summary": "化繊保温材ファインポリゴン®を2枚封入した、185gの化繊インサレーションジャケットです。",
+    "pros": [
+     "濡れてもロフトを維持し保温力の低下を防ぐ（公式記載）",
+     "汗処理性能と適度な通気性で蒸れにくい（公式記載）",
+     "換気ができるリンクベント®を装備",
+     "185gと軽く、内側右ポケットに収納できる"
+    ],
+    "cons": [
+     "生地が極薄手で、摩擦・面ファスナー・枝・硬い物との接触で傷むおそれがある（公式の注意書き）",
+     "防水ではなく、雨の中では雨具が必要"
+    ],
+    "good_for": [
+     "濡れやすい時期に行動中も保温着を着たい人",
+     "荷物を軽くしたい人"
+    ],
+    "not_for": [
+     "岩場や藪で生地をこすりやすい人"
+    ],
+    "concern_reasons": {
+     "light": "重量は185g（公式記載）で、内側右ポケットに収納できます。",
+     "cold": "化繊保温材を2枚封入し、濡れても保温力が落ちにくいとされています。",
+     "sweat": "汗処理性能と通気性、両脇のリンクベント®で蒸れを抑えます。"
+    }
+   }
   }
  ]
 }

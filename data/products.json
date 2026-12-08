@@ -15859,6 +15859,87 @@
    }
   },
   {
+   "id": "finetrack-polygon-ul-jacket-m",
+   "category": "wear",
+   "brand": "ファイントラック",
+   "name": "ポリゴンULジャケット MEN'S",
+   "gender": "mens",
+   "spec": "185g（メンズ）",
+   "price": 26686,
+   "capacity_l": null,
+   "weight_g": 185,
+   "weight_note": "メンズ",
+   "material": "表地：ナイロン100%／裏地：ナイロン100%／中わた：ポリエステル100%（ファインポリゴン®）",
+   "waterproof": null,
+   "warmth": "シート状立体保温素材「ファインポリゴン®」を2枚封入",
+   "size_note": "S・M・L・XL",
+   "season": [
+    "spring",
+    "autumn",
+    "winter"
+   ],
+   "features": [
+    "濡れてもロフトを維持し保温力の低下を防ぐ（公式記載）",
+    "汗処理性能と適度な通気性で蒸れにくい（公式記載）",
+    "換気ができるリンクベント®を装備",
+    "185gと軽く、内側右ポケットに収納できる"
+   ],
+   "cons": [
+    "生地が極薄手で、摩擦・面ファスナー・枝・硬い物との接触で傷むおそれがある（公式の注意書き）",
+    "防水ではなく、雨の中では雨具が必要"
+   ],
+   "for_whom": "濡れやすい時期に行動中も保温着を着たい人・荷物を軽くしたい人",
+   "not_for": "岩場や藪で生地をこすりやすい人",
+   "terrain": [
+    "low",
+    "mid",
+    "hut",
+    "tent"
+   ],
+   "uses": [
+    "low",
+    "mid",
+    "hut",
+    "tent"
+   ],
+   "concerns": [
+    "light",
+    "cold",
+    "sweat"
+   ],
+   "reasons": {
+    "light": "重量は185g（公式記載）で、内側右ポケットに収納できます。",
+    "cold": "化繊保温材を2枚封入し、濡れても保温力が落ちにくいとされています。",
+    "sweat": "汗処理性能と通気性、両脇のリンクベント®で蒸れを抑えます。"
+   },
+   "default_reason": "化繊保温材ファインポリゴン®を2枚封入した、185gの化繊インサレーションジャケットです。",
+   "fit": "S・M・L・XL",
+   "image": "",
+   "ai_image": "",
+   "ai_article": "",
+   "sources": [
+    {
+     "url": "https://www.finetrack.com/c/wear-midlayer/wear-polygonul/wear-polygonul-men/FIM0311",
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.finetrack.com/c/wear-midlayer/wear-polygonul/wear-polygonul-men/FIM0311",
+     "affiliate_url": "",
+     "in_stock": true,
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "related": [],
+   "affiliate": {
+    "amazon": "",
+    "rakuten": "",
+    "yahoo": ""
+   }
+  },
+  {
    "id": "gregory-zulu-30",
    "category": "pack",
    "brand": "グレゴリー",
