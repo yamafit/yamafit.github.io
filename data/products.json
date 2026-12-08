@@ -15937,6 +15937,13 @@
      "affiliate_url": "",
      "in_stock": true,
      "checked_at": "2026-12-08"
+    },
+    {
+     "shop": "alpen",
+     "url": "https://store.alpen-group.jp/Form/Product/ProductDetail.aspx?shop=0&pid=9229989116-0001",
+     "affiliate_url": "https://px.a8.net/svt/ejp?a8mat=4BEET5+EXMG1E+3OSK+BW8O2&a8ejpredirect=https%3A%2F%2Fstore.alpen-group.jp%2FForm%2FProduct%2FProductDetail.aspx%3Fshop%3D0%26pid%3D9229989116-0001",
+     "in_stock": null,
+     "checked_at": "2026-12-08"
     }
    ],
    "related": [],
@@ -25868,6 +25875,13 @@
      "url": "https://www.millet.jp/products/mis0777",
      "affiliate_url": "",
      "in_stock": true,
+     "checked_at": "2026-12-08"
+    },
+    {
+     "shop": "himaraya",
+     "url": "https://www.himaraya.co.jp/product/0000001253158",
+     "affiliate_url": "https://px.a8.net/svt/ejp?a8mat=4BEE11+9E68DU+575I+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.himaraya.co.jp%2Fproduct%2F0000001253158",
+     "in_stock": null,
      "checked_at": "2026-12-08"
     }
    ],
