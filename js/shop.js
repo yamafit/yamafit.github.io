@@ -42,6 +42,11 @@ function rankOffers(p) {
 }
 
 // 購入先ボタン（シートと商品ページで共通）。在庫あり → 未確認 → 在庫なし の順
+// A8の表示計測（1px画像）。A8経由のリンクのときだけ付ける
+const a8Pixel = (o) => {
+  const src = (SITE.a8Pixel || {})[o.shop];
+  return src && /a8\.net/.test(o.affiliate_url || "") ? `<img src="${escS(src)}" width="1" height="1" alt="" style="position:absolute;width:1px;height:1px;border:0;opacity:0;pointer-events:none">` : "";
+};
 function offerButtons(p) {
   const id = p.id;
   const offers = rankOffers(p);
@@ -51,7 +56,7 @@ function offerButtons(p) {
     const isAff = !!o.affiliate_url;
     const note = o.in_stock === true ? '<small class="stock stock-ok">在庫あり</small>' : o.in_stock === false ? "<small>在庫なし</small>" : "<small>在庫は各サイトで確認</small>";
     const cls = o.in_stock === false ? "shop-btn is-out" : "shop-btn";
-    return `<a class="${cls}" href="${escS(href)}" target="_blank" rel="${isAff ? "sponsored " : ""}noopener" data-shop="${o.shop}" data-item="${escS(id)}"><span>${SHOP_LABEL[o.shop] || o.shop}で見る</span><span style="display:flex;align-items:center;gap:6px">${note}${arrowS}</span></a>`;
+    return `<a class="${cls}" href="${escS(href)}" target="_blank" rel="${isAff ? "sponsored " : ""}noopener" data-shop="${o.shop}" data-item="${escS(id)}"><span>${SHOP_LABEL[o.shop] || o.shop}で見る</span><span style="display:flex;align-items:center;gap:6px">${note}${arrowS}</span></a>${a8Pixel(o)}`;
   }).join("") || '<span class="shop-btn is-off"><span>購入先</span><small>未設定</small></span>';
   return { offers, anyStock, buttons };
 }

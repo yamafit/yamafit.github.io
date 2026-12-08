@@ -14,6 +14,11 @@ const SITE = {
   // ヒマラヤ・アルペン（A8.net経由）。飛び先は各公式通販サイト内のページだけ（プログラムの規約）
   himarayaLink: (dest) => "https://px.a8.net/svt/ejp?a8mat=4BEE11+9E68DU+575I+BW8O2&a8ejpredirect=" + encodeURIComponent(dest),
   alpenLink: (dest) => "https://px.a8.net/svt/ejp?a8mat=4BEET5+EXMG1E+3OSK+BW8O2&a8ejpredirect=" + encodeURIComponent(dest),
+  // A8の表示計測用の1px画像（作成者がA8で作ったタグの2行目・2026-12-08）。購入ボタンを出すときに一緒に読み込む
+  a8Pixel: {
+    himaraya: "https://www13.a8.net/0.gif?a8mat=4BEE11+9E68DU+575I+BW8O2",
+    alpen: "https://www14.a8.net/0.gif?a8mat=4BEET5+EXMG1E+3OSK+BW8O2",
+  },
   instagramUrl: "https://www.instagram.com/yama_fit2026/", // InstagramのアカウントURL（空の間は導線を出さない）
   contactFormEmbed: "https://docs.google.com/forms/d/e/1FAIpQLSfvFy4hSFQVu8UjpPLeIzHWq9-jfRqji3tfP2HuQbCtkdDalw/viewform?embedded=true", // Googleフォームの「埋め込み」URL（https://docs.google.com/forms/d/e/…/viewform?embedded=true）。どちらか一方でOK
 };
