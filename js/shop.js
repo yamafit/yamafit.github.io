@@ -94,6 +94,19 @@ document.addEventListener("click", (e) => {
   if (shop && shop.getAttribute("href") === "#") e.preventDefault();
 });
 
+// 記事：導入のすぐ後と、最後の商品欄に、購入先ボタンをそのまま並べる（1回押せば各ショップへ）
+document.addEventListener("DOMContentLoaded", async () => {
+  const boxes = document.querySelectorAll(".buy-inline[data-pid]");
+  if (!boxes.length) return;
+  const all = await loadProducts().catch(() => []);
+  boxes.forEach((box) => {
+    const p = all.find((x) => x.id === box.dataset.pid);
+    if (!p) return;
+    const { buttons } = offerButtons(p);
+    box.innerHTML = `<div class="buy-list">${buttons}</div><p class="news-note"><span class="pr-badge">PR</span> アフィリエイトリンクを含みます。価格・在庫は各ショップでご確認ください。</p>`;
+  });
+});
+
 // 商品ページ：購入先ボタンと Instagram への導線
 document.addEventListener("DOMContentLoaded", async () => {
   const buy = document.getElementById("buy");

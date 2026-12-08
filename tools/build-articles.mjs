@@ -63,12 +63,13 @@ ${c.top}
   ${hero}
   ${video}
   <p class="body-text">${esc(a.lead)}</p>
-  ${a.week && a.products && a.products.length ? `<div class="top-pick"><span class="eyebrow">この記事で紹介する商品</span><div class="prod-list" data-products="${a.products[0]}"${a.image ? " data-noimg" : ""}><a href="../products/${esc(a.products[0])}.html">商品ページを見る</a></div></div>` : ""}
+  ${a.products && a.products.length ? `<div class="top-pick"><span class="eyebrow">この記事で紹介する商品</span><div class="prod-list" data-products="${a.products[0]}"${a.image ? " data-noimg" : ""}><a href="../products/${esc(a.products[0])}.html">商品ページを見る</a></div><div class="buy-inline" data-pid="${esc(a.products[0])}"></div></div>` : ""}
   ${body}
   <section>
     <h2 class="article-h2">この記事で紹介した商品</h2>
     <p class="sub" style="margin-bottom: 8px">価格・重量・在庫は各ブランド公式サイトの記載（確認日つき）にもとづきます。商品を押すと、購入先を選べます。</p>
     <div class="prod-list" data-products="${a.products.join(",")}"${a.image ? " data-noimg" : ""}>${a.products.map((id) => `<a href="../products/${esc(id)}.html">商品ページを見る</a>`).join(" ")}</div>
+    ${a.products.length ? `<div class="buy-inline" data-pid="${esc(a.products[0])}"></div>` : ""}
   </section>
   <a class="ig-banner" href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">
     <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
