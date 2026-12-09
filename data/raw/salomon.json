@@ -24,5 +24,20 @@
   "price_min": 11550,
   "price_max": 11550,
   "checked_at": "2026-12-04"
+ },
+ "https://salomon.jp/products/x-ultra-360-mid-gore-tex-l474476": {
+  "status": 200,
+  "price_text": [],
+  "availability": [
+   "https://schema.org/InStock"
+  ],
+  "image": "https://salomon.jp/cdn/shop/files/L47447600_0_GHO_XULTRA360MIDGTX_Black_Magnet_Pewter.png?v=1706606521&width=1445",
+  "url": "https://salomon.jp/products/x-ultra-360-mid-gore-tex-l474476",
+  "category": "boots",
+  "name": "X ULTRA 360 MID GORE-TEX",
+  "title": "X ULTRA 360 MID GORE-TEX（メンズ）",
+  "price_min": 20900,
+  "price_max": 20900,
+  "checked_at": "2026-12-09"
  }
 }

@@ -948,5 +948,18 @@
   "day": 2,
   "slot": "outer",
   "image": "img/articles/2026-12-09-finetrack-polygon-ul-jacket-m.jpg"
+ },
+ {
+  "slug": "2026-12-10-salomon-x-ultra-360-mid-gore-tex-m",
+  "title": "X ULTRA 360 MID GORE-TEX：雨の低山を軽く歩く防水ミッド",
+  "category": "登山靴",
+  "date": "2026-12-10",
+  "desc": "雨上がりのぬかるむ低山に。サロモンのX ULTRA 360 MID GORE-TEXは、GORE-TEXメンブレンとマッドガードを備えた393gのメンズ防水ミッド。特徴と注意点、向いている人をまとめました。",
+  "cats": [
+   "boots"
+  ],
+  "week": "2026-12-07",
+  "day": 3,
+  "slot": "shoes"
  }
 ]

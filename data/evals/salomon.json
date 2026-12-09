@@ -89,5 +89,48 @@
    }
   },
   "key": "https://salomon.jp/products/trailblazer-20-lc24628"
+ },
+ {
+  "id": "x-ultra-360-mid-gore-tex-m",
+  "name": "X ULTRA 360 MID GORE-TEX",
+  "gender": "mens",
+  "category": "boots",
+  "price": 20900,
+  "weight_g": 393,
+  "weight_note": "393g（公式記載）",
+  "capacity_l": null,
+  "material": "アッパー：合成素材／テキスタイル（リサイクル素材を最大50%使用）。ミッドソール：EnergyCell™（EVAフォーム）。アウトソール：All Terrain Contagrip®。インソール：成型OrthoLite®ソックライナー",
+  "waterproof": "GORE-TEX",
+  "waterproof_level": "waterproof",
+  "warmth": null,
+  "size_note": "25.0〜29.0cm（0.5cm刻み）、30.0cm、31.0cm",
+  "eval": {
+   "season": [],
+   "uses": [
+    "low"
+   ],
+   "concerns": [],
+   "fit": "",
+   "summary": "GORE-TEXメンブレンとマッドガードを備えた、393gのミッドカットのハイキングシューズです。",
+   "pros": [
+    "393gと軽量",
+    "GORE-TEXメンブレンで防水",
+    "Advanced Chassis™で横方向の安定性を高める",
+    "All Terrain Contagrip®アウトソールは濡れた路面や泥道を想定",
+    "プロテクティブトゥキャップとマッドガードを備える"
+   ],
+   "cons": [
+    "メンズのみ",
+    "在庫はサイズによって異なる"
+   ],
+   "good_for": [
+    "雨上がりの低山・里山を日帰りで歩く人"
+   ],
+   "not_for": [
+    "雪山・厳冬期の山行が中心の人"
+   ],
+   "concern_reasons": {}
+  },
+  "key": "https://salomon.jp/products/x-ultra-360-mid-gore-tex-l474476"
  }
 ]
