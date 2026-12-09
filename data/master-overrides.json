@@ -246,5 +246,42 @@
    "not_for": [],
    "concern_reasons": {}
   }
+ },
+ "arcteryx-euler-insulated-jacket-m": {
+  "name": "オイラー インサレーテッド ジャケット メンズ",
+  "gender": "mens",
+  "material": "3層GORE-TEX、マッピング構造の化繊中綿",
+  "warmth": "マッピング構造の化繊中綿",
+  "evaluation": {
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "uses": [
+    "low",
+    "mid",
+    "hut"
+   ],
+   "concerns": [],
+   "fit": "不明（公式にサイズ感の記載なし）",
+   "summary": "フードを襟にしまえる中綿入りのGORE-TEXジャケット",
+   "pros": [
+    "3層GORE-TEXの表地で寒さや雨雪から守る",
+    "マッピング構造の化繊中綿で体を温める",
+    "フードを襟の中にしまえる",
+    "マイクロフリース裏地のハンドポケット",
+    "袖口と裾のガスケットで風の侵入を防ぐ"
+   ],
+   "cons": [
+    "一体型：防水の表地と中綿が一体のため、保温の分だけを脱いで調整することはできない",
+    "重量：公式に重量の記載がない"
+   ],
+   "good_for": [
+    "寒い時期の雨や雪に、1枚で保温と防水をまかないたい人"
+   ],
+   "not_for": [],
+   "concern_reasons": {}
+  }
  }
 }
