@@ -962,5 +962,18 @@
   "day": 3,
   "slot": "shoes",
   "image": "img/articles/2026-12-10-salomon-x-ultra-360-mid-gore-tex-m.jpg"
+ },
+ {
+  "slug": "2026-12-11-arcteryx-cerium-jacket-w",
+  "title": "セリウム ジャケット ウィメンズ：休憩にも通勤にも着る255gダウン",
+  "category": "ウェア",
+  "date": "2026-12-11",
+  "desc": "アークテリクス「セリウム ジャケット ウィメンズ」は重量255gの軽量ダウン。850フィルパワーのダウンと化繊を組み合わせ、休憩時の保温着にも、通勤や旅行にも使いやすい一着です。",
+  "cats": [
+   "wear"
+  ],
+  "week": "2026-12-07",
+  "day": 4,
+  "slot": "outer"
  }
 ]
