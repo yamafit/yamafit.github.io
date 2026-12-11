@@ -197,6 +197,32 @@
      "image": "https://webshop.montbell.jp/common/images/product/prod_c/c_1101662_lv.jpg"
     }
    ]
+  },
+  {
+   "from": "2026-12-13",
+   "title": "ダウンジャケット特集",
+   "until": "2027-02-28",
+   "page": "tokushu/down.html",
+   "items": [
+    {
+     "id": "tnf-zi-aconcagua-jacket-w",
+     "label": "冬の低山や小屋泊に",
+     "comment": "光電子ダウンを封入したレディースのダウン。20デニールのはっ水リップストップで、擦れやすい袖口と裾を補強。別売りのアウターと連結でき、スタッフサック付き（約345g）。",
+     "image": "https://itemimg.goldwin.co.jp/itemimg/GDW01/A0GDW0001EMT/01_001.jpg"
+    },
+    {
+     "id": "tnf-light-heat-jacket-w",
+     "label": "重ね着のインナーに",
+     "comment": "10デニールのはっ水ナイロンに光電子ダウンを入れたレディースのインナーダウン。ダウンが偏りにくいキルトで、ポケットに本体を収納できるポケッタブル仕様。",
+     "image": "https://itemimg.goldwin.co.jp/itemimg/GDW01/A0GDW0001KWY/01_001.jpg"
+    },
+    {
+     "id": "tnf-nuptse-jacket",
+     "label": "冬の街歩きに",
+     "comment": "40デニールのはっ水リップストップナイロンに、一部リサイクルダウンを使った中わたのダウン。ザックが当たる肩をナイロンで補強した、男女兼用の定番モデル（約760g）。",
+     "image": "https://itemimg.goldwin.co.jp/itemimg/GDW01/A0GDW0001KWC/01_001.jpg"
+    }
+   ]
   }
  ]
 }
