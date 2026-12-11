@@ -760,6 +760,79 @@
      "light": "重量369gで、内ポケットに本体を収納できます。"
     }
    }
+  },
+  {
+   "id": "patagonia-terravia-pack-22l",
+   "brand": "パタゴニア",
+   "name": "テラヴィア・パック 22L",
+   "category": "pack",
+   "gender": "unisex",
+   "price": 20350,
+   "weight_g": 672,
+   "weight_note": null,
+   "capacity_l": 22,
+   "material": "本体：70デニール・リサイクル・ナイロン100%リップストップ（ポリウレタン・コーティング）",
+   "waterproof": "取り外し可能なレインカバー付属（ポリウレタン・コーティング、DWR加工）",
+   "waterproof_level": null,
+   "warmth": null,
+   "size_note": "S（46×28×17cm）・M（50×28×17cm）・L（53×28×17cm）",
+   "sources": [
+    {
+     "url": "https://www.patagonia.jp/product/terravia-pack-22-liters/48906.html",
+     "checked_at": "2026-12-11"
+    }
+   ],
+   "image": {
+    "url": "https://dis.patagonia.jp/dw/image/v2/BDJB_PRD/on/demandware.static/-/Sites-patagonia-master/default/dw0fe77cf9/images/hi-res/48906_BLSG.jpg?sw=768&sh=768&sfrm=png&q=95&bgcolor=f3f4ef",
+    "angle": "main",
+    "src_page": "https://www.patagonia.jp/product/terravia-pack-22-liters/48906.html",
+    "checked_at": "2026-12-11",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.patagonia.jp/product/terravia-pack-22-liters/48906.html",
+     "affiliate_url": "",
+     "in_stock": null,
+     "checked_at": "2026-12-11"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-12-11",
+    "season": [],
+    "uses": [
+     "low",
+     "town"
+    ],
+    "concerns": [
+     "sweat"
+    ],
+    "fit": "S・M・Lの3サイズで背面長が異なる",
+    "summary": "エアメッシュの背面と取り外し式レインカバーを備えた、672gの22Lデイパックです。",
+    "pros": [
+     "取り外し式のレインカバーが底のポケットに収まる",
+     "背面パネルとショルダーにエアメッシュ",
+     "キークリップ付きの上部ポケットと前面のジッパーポケット",
+     "ハイドレーションスリーブとトレッキングポールホルダー付き",
+     "フェアトレード・サーティファイド工場で製造"
+    ],
+    "cons": [
+     "22Lのため荷物の多い山行には容量が足りないことがある",
+     "洗濯は手洗いのみ"
+    ],
+    "good_for": [
+     "日帰りの低山に出かける人",
+     "通勤や旅行にも使えるパックを探す人"
+    ],
+    "not_for": [
+     "冬山や小屋泊で荷物が多い人"
+    ],
+    "concern_reasons": {
+     "sweat": "背面パネルとショルダーにエアメッシュを使っていると公式に記載があります。"
+    }
+   }
   }
  ]
 }
