@@ -842,5 +842,20 @@
    "38Lまで拡張でき、小屋泊装備も背負いやすい。"
   ],
   "checked_at": "2026-10-07"
+ },
+ "https://www.columbiasports.co.jp/shop/g/gBL4910012--5-5000/": {
+  "status": 200,
+  "price_text": [],
+  "availability": [
+   "InStock"
+  ],
+  "image": "https://www.columbiasports.co.jp/img/goods/L/F26_BL4910_012_1.jpg",
+  "url": "https://www.columbiasports.co.jp/shop/g/gBL4910012--5-5000/",
+  "category": "boots",
+  "name": "ピークフリーク タイタニアム ミッド アウトドライ(ウィメンズ)",
+  "title": "ピークフリーク タイタニアム ミッド アウトドライ(ウィメンズ) BL4910",
+  "price_min": 25300,
+  "price_max": 25300,
+  "checked_at": "2026-12-12"
  }
 }

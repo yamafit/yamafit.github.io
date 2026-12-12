@@ -990,5 +990,18 @@
   "day": 5,
   "slot": "pack",
   "image": "img/articles/2026-12-12-patagonia-terravia-pack-22l.jpg"
+ },
+ {
+  "slug": "2026-12-13-columbia-peakfreak-titanium-mid-outdry-w",
+  "title": "ピークフリーク タイタニアム ミッド：濡れた山道へ女性用防水靴",
+  "category": "登山靴",
+  "date": "2026-12-13",
+  "desc": "コロンビアの女性用ミッドカット登山靴。ヴィブラム メガグリップとOutDryの防水透湿で、雨上がりの岩や木の根、濡れ落ち葉の低山道を歩く人へ。392g（24.0cm）。",
+  "cats": [
+   "boots"
+  ],
+  "week": "2026-12-07",
+  "day": 6,
+  "slot": "shoes"
  }
 ]

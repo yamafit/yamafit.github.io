@@ -1255,6 +1255,78 @@
     ],
     "concern_reasons": {}
    }
+  },
+  {
+   "id": "columbia-peakfreak-titanium-mid-outdry-w",
+   "brand": "コロンビア",
+   "name": "ピークフリーク タイタニアム ミッド アウトドライ（ウィメンズ）",
+   "category": "boots",
+   "gender": "womens",
+   "price": 25300,
+   "weight_g": 392,
+   "weight_note": "24.0cm、目安",
+   "capacity_l": null,
+   "material": "ポリエステル、シンセティックレザー、TPU",
+   "waterproof": "OutDry（防水透湿メンブレン）",
+   "waterproof_level": "waterproof",
+   "warmth": null,
+   "size_note": "22.5〜26cm（0.5cm刻み）",
+   "sources": [
+    {
+     "url": "https://www.columbiasports.co.jp/shop/g/gBL4910012--5-5000/",
+     "checked_at": "2026-12-12"
+    }
+   ],
+   "image": {
+    "url": "https://www.columbiasports.co.jp/img/goods/L/F26_BL4910_012_1.jpg",
+    "angle": "main",
+    "src_page": "https://www.columbiasports.co.jp/shop/g/gBL4910012--5-5000/",
+    "checked_at": "2026-12-12",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.columbiasports.co.jp/shop/g/gBL4910012--5-5000/",
+     "affiliate_url": "",
+     "in_stock": true,
+     "checked_at": "2026-12-12"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-12-12",
+    "season": [
+     "spring",
+     "summer",
+     "autumn"
+    ],
+    "uses": [
+     "low",
+     "mid"
+    ],
+    "concerns": [],
+    "fit": "不明（公式にサイズ感の記載なし）",
+    "summary": "ヴィブラム メガグリップとOutDryの防水透湿を備えた、女性用のミッドカット防水登山靴です。",
+    "pros": [
+     "ヴィブラム メガグリップで濡れた路面のグリップと記載",
+     "OutDryの防水透湿",
+     "TPUシャンクとジオケージで安定性と記載",
+     "ナビックフィットで足元のブレを抑えると記載"
+    ],
+    "cons": [
+     "保温材の記載がなく、雪山向けではない",
+     "サイズは22.5〜26cmのみ"
+    ],
+    "good_for": [
+     "雨上がりの濡れた山道を歩く女性",
+     "低山〜中級山岳の日帰り"
+    ],
+    "not_for": [
+     "積雪期の雪山に行く人"
+    ],
+    "concern_reasons": {}
+   }
   }
  ]
 }
