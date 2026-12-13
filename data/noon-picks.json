@@ -1003,6 +1003,17 @@
  "2026-12-13": {
   "id": "millet-miv10209",
   "cat": "rain",
-  "image": "img/products/millet-miv10209.jpg"
+  "image": "img/products/millet-miv10209.jpg",
+  "posted": {
+   "media_id": "17894691090619795",
+   "permalink": "https://www.instagram.com/p/Dg33Q35jECR/",
+   "account": "yama_fit2026",
+   "tagged": "millet.japan.store",
+   "story": {
+    "skipped": true
+   },
+   "posted_at": "2026-12-13T03:00:34.094Z",
+   "image": "img/products/millet-miv10209.jpg"
+  }
  }
 }
