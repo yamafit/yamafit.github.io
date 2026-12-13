@@ -1,0 +1,115 @@
+{
+ "week": {
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "report_date": "2026-12-14"
+ },
+ "prev_week": {
+  "start": "2026-11-30",
+  "end": "2026-12-06"
+ },
+ "instagram": {
+  "week": {
+   "n": 19,
+   "reach": 6787,
+   "views": 8399,
+   "likes": 80,
+   "saved": 10,
+   "shares": 2,
+   "total_interactions": 97,
+   "avg_reach": 357.2,
+   "by_type": {
+    "VIDEO": {
+     "n": 5,
+     "reach": 5387,
+     "views": 6551,
+     "likes": 44,
+     "saved": 6,
+     "shares": 2,
+     "total_interactions": 56,
+     "avg_reach": 1077.4
+    },
+    "CAROUSEL_ALBUM": {
+     "n": 7,
+     "reach": 403,
+     "views": 630,
+     "likes": 17,
+     "saved": 3,
+     "shares": 0,
+     "total_interactions": 20,
+     "avg_reach": 57.6
+    },
+    "IMAGE": {
+     "n": 7,
+     "reach": 997,
+     "views": 1218,
+     "likes": 19,
+     "saved": 1,
+     "shares": 0,
+     "total_interactions": 21,
+     "avg_reach": 142.4
+    }
+   }
+  },
+  "prev": {
+   "reach": 27002,
+   "views": 33215,
+   "likes": 200,
+   "saved": 45,
+   "shares": 4,
+   "total_interactions": 258,
+   "n": 22,
+   "avg_reach": 1227.4
+  },
+  "followers": {
+   "2026-12-06": 78,
+   "2026-12-13": 112
+  }
+ },
+ "site_ga4": {
+  "week": {
+   "views": 56,
+   "sessions": 50,
+   "users": 44
+  },
+  "prev": {
+   "views": 51,
+   "sessions": 41,
+   "users": 40
+  },
+  "sources_sessions": {
+   "facebook系": 37,
+   "(direct)": 8,
+   "instagram系": 5
+  },
+  "affiliate_click": 4,
+  "affiliate_click_prev": 1,
+  "select_item": 2
+ },
+ "search_console": {
+  "total_week": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "total_28d": {
+   "clicks": 3,
+   "impressions": 19,
+   "ctr": 0.158,
+   "position": 6.9
+  },
+  "queries_28d": [],
+  "sitemap": {
+   "submitted": 0,
+   "indexed": 0,
+   "pending": true,
+   "lastSubmitted": "2026-12-01"
+  },
+  "inspect": "トップ・記事一覧・商品一覧の3ページは登録済み（前回と同じ）"
+ },
+ "articles_published": 7,
+ "proposals": [
+  "【動画】解説動画は平均リーチが写真・カルーセルより大きい。動画の継続・増加を検討（承認待ち）。",
+  "【成果】アフィリエイトのクリックが1→4に戻った。押された商品の購入ボタンの文言と位置を確認し、同じ形を広げるか決める（承認待ち）。",
+  "【サイト】サイトマップは12/1から処理待ちのまま。Search Console で再送信するか、記事URLを個別に送るかを決める（承認待ち）。"
+ ]
+}
