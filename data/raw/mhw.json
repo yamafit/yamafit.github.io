@@ -812,5 +812,20 @@
    "サイズ :"
   ],
   "checked_at": "2026-11-12"
+ },
+ "https://www.mountainhardwear.jp/shop/g/gOM0785405----M000/": {
+  "status": 200,
+  "price_text": [],
+  "availability": [
+   "InStock"
+  ],
+  "image": "https://www.mountainhardwear.jp/img/goods/L/F26_OM0785_405_1.jpg",
+  "url": "https://www.mountainhardwear.jp/shop/g/gOM0785405----M000/",
+  "category": "wear",
+  "name": "ゴーストウィスパラーフーディ",
+  "title": "ゴーストウィスパラーフーディ(M Astral Blue)│マウンテンハードウェア(Mountain Hardwear)公式サイト",
+  "price_min": 42900,
+  "price_max": 42900,
+  "checked_at": "2026-12-13"
  }
 }

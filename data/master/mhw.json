@@ -854,6 +854,87 @@
      "sweat": "裏面のグリッド構造で汗を逃がしやすいと記載されています。"
     }
    }
+  },
+  {
+   "id": "mhw-ghost-whisperer-hoody",
+   "brand": "マウンテンハードウェア",
+   "name": "ゴーストウィスパラーフーディ",
+   "category": "wear",
+   "gender": "mens",
+   "price": 42900,
+   "weight_g": 249,
+   "weight_note": "Mサイズの目安",
+   "capacity_l": null,
+   "material": "表地：ナイロン100%（10Dリップストップ、リサイクルナイロン）、裏地：ナイロン100%",
+   "waterproof": null,
+   "waterproof_level": null,
+   "warmth": "800フィルRDS認定ダウン（ダウン90%・フェザー10%）、両袖口のファーストバッフルに化繊インサレーション",
+   "size_note": "S、M、L",
+   "sources": [
+    {
+     "url": "https://www.mountainhardwear.jp/shop/g/gOM0785405----M000/",
+     "checked_at": "2026-12-13"
+    }
+   ],
+   "image": {
+    "url": "https://www.mountainhardwear.jp/img/goods/L/F26_OM0785_405_1.jpg",
+    "angle": "main",
+    "src_page": "https://www.mountainhardwear.jp/shop/g/gOM0785405----M000/",
+    "checked_at": "2026-12-13",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.mountainhardwear.jp/shop/g/gOM0785405----M000/",
+     "affiliate_url": "",
+     "in_stock": true,
+     "checked_at": "2026-12-13"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-12-13",
+    "season": [
+     "autumn",
+     "winter"
+    ],
+    "uses": [
+     "low",
+     "mid",
+     "hut",
+     "tent"
+    ],
+    "concerns": [
+     "light",
+     "cold"
+    ],
+    "fit": "インターナショナルフィット（REGULAR・通常のフィッティング）",
+    "summary": "800フィルのダウンを10Dリップストップで包んだ、フード付きで約249g（Mサイズ）の軽量ダウンです。",
+    "pros": [
+     "フード付きで約249g（Mサイズの目安）",
+     "800フィルのRDS認定ダウン",
+     "両袖口に化繊インサレーションを使い、袖口の濡れ対策をしている",
+     "カラビナループ付きのハンドポケットに収納できる"
+    ],
+    "cons": [
+     "価格が42,900円と高め",
+     "表地は10Dと薄手",
+     "サイズはS・M・Lのみ"
+    ],
+    "good_for": [
+     "休憩や山頂で羽織る軽いダウンを探す人",
+     "荷物を軽くしたい人"
+    ],
+    "not_for": [
+     "雨の中で外側に着る上着を探す人",
+     "予算を抑えたい人"
+    ],
+    "concern_reasons": {
+     "light": "フード付きで約249g（Mサイズの目安）です。",
+     "cold": "800フィルのダウンを使ったフード付きの保温着です。"
+    }
+   }
   }
  ]
 }

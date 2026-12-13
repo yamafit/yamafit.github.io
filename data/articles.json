@@ -1004,5 +1004,18 @@
   "day": 6,
   "slot": "shoes",
   "image": "img/articles/2026-12-13-columbia-peakfreak-titanium-mid-outdry-w.jpg"
+ },
+ {
+  "slug": "2026-12-14-mhw-ghost-whisperer-hoody",
+  "title": "ゴーストウィスパラーフーディ：寒気の山に足す249gのフード付きダウン",
+  "category": "ウェア",
+  "date": "2026-12-14",
+  "desc": "800フィルのダウンを10Dリップストップで包み、フード付きで約249g（M）。袖口に化繊わたを入れ、ポケットに収納できる。冬の低山の休憩や山頂で羽織る軽量ダウン。",
+  "cats": [
+   "wear"
+  ],
+  "week": "2026-12-14",
+  "day": 0,
+  "slot": "outer"
  }
 ]
