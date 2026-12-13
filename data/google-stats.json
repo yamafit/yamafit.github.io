@@ -1641,10 +1641,328 @@
     }
    ],
    "errors": []
+  },
+  {
+   "at": "2026-12-13T23:07:56.946Z",
+   "date": "2026-12-14",
+   "range": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+   },
+   "prev_range": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+   },
+   "ga4_total": {
+    "week": {
+     "views": 56,
+     "sessions": 50,
+     "users": 44
+    },
+    "prev": {
+     "views": 51,
+     "sessions": 41,
+     "users": 40
+    }
+   },
+   "ga4_pages": [
+    {
+     "pagePath": "/articles/2026-11-23-mammut-microlayer-3-hs-hooded-jacket-af-m.html",
+     "pageTitle": "マイクロレイヤー 3.0：雨に備えて常備する301gの2.5層シェル｜ヤマフィット",
+     "screenPageViews": 6,
+     "sessions": 6
+    },
+    {
+     "pagePath": "/",
+     "pageTitle": "YAMAFIT（ヤマフィット）｜登山装備の選び方と、条件に合う装備の診断",
+     "screenPageViews": 5,
+     "sessions": 5
+    },
+    {
+     "pagePath": "/articles/2026-12-08-osprey-stratos-24.html",
+     "pageTitle": "オスプレー ストラトス24：雨がちな初冬の低山へ、カバー内蔵の24L｜ヤマフィット",
+     "screenPageViews": 5,
+     "sessions": 5
+    },
+    {
+     "pagePath": "/articles/2026-12-07-marmot-gtx-nika-jacket-2-w.html",
+     "pageTitle": "ニカジャケットⅡ ウィメンズ：音を抑えた310gのGORE-TEXレイン｜ヤマフィット",
+     "screenPageViews": 4,
+     "sessions": 4
+    },
+    {
+     "pagePath": "/articles/2026-12-10-salomon-x-ultra-360-mid-gore-tex-m.html",
+     "pageTitle": "X ULTRA 360 MID GORE-TEX：雨の低山を軽く歩く防水ミッド｜ヤマフィット",
+     "screenPageViews": 4,
+     "sessions": 4
+    },
+    {
+     "pagePath": "/articles/2026-12-13-columbia-peakfreak-titanium-mid-outdry-w.html",
+     "pageTitle": "ピークフリーク タイタニアム ミッド：濡れた山道へ女性用防水靴｜ヤマフィット",
+     "screenPageViews": 4,
+     "sessions": 4
+    },
+    {
+     "pagePath": "/index.html",
+     "pageTitle": "YAMAFIT（ヤマフィット）｜登山装備の選び方と、条件に合う装備の診断",
+     "screenPageViews": 4,
+     "sessions": 3
+    },
+    {
+     "pagePath": "/articles/2026-12-09-finetrack-polygon-ul-jacket-m.html",
+     "pageTitle": "ポリゴンULジャケット：濡れても冷えにくい185gの化繊保温着｜ヤマフィット",
+     "screenPageViews": 3,
+     "sessions": 3
+    },
+    {
+     "pagePath": "/articles/2026-12-11-arcteryx-cerium-jacket-w.html",
+     "pageTitle": "セリウム ジャケット ウィメンズ：休憩にも通勤にも着る255gダウン｜ヤマフィット",
+     "screenPageViews": 3,
+     "sessions": 3
+    },
+    {
+     "pagePath": "/products/montbell-1128733.html",
+     "pageTitle": "モンベル ストームクルーザー ジャケット Men's｜ヤマフィット",
+     "screenPageViews": 3,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/articles/2026-12-12-patagonia-terravia-pack-22l.html",
+     "pageTitle": "テラヴィア・パック 22L：カバー付きで低山にも街にもなじむ672g｜ヤマフィット",
+     "screenPageViews": 2,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/products/arcteryx-euler-insulated-jacket-m.html",
+     "pageTitle": "アークテリクス オイラー インサレーテッド ジャケット メンズ｜ヤマフィット",
+     "screenPageViews": 2,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/products/marmot-atlas-down-sweater-1000fp-m.html",
+     "pageTitle": "マーモット 1000FP Atlas Down Sweater｜ヤマフィット",
+     "screenPageViews": 2,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/products/millet-mis0777.html",
+     "pageTitle": "ミレー サースフェー NX ジップ 30｜ヤマフィット",
+     "screenPageViews": 2,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/products/coleman-2205756.html",
+     "pageTitle": "コールマン ウォーカー33｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/mammut-ducan-3-low-gtx-m.html",
+     "pageTitle": "マムート デュカン 3 ロー ゴアテックス｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/millet-miv10209.html",
+     "pageTitle": "ミレー セネカ ゴアテックス 2L ジャケット｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/montbell-1101712.html",
+     "pageTitle": "モンベル パーマフロスト ダウンパーカ｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/tnf-summit-verte-sa-gtx.html",
+     "pageTitle": "ザ・ノース・フェイス サミット ヴェルト SA ゴアテックス｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/tnf-tellus-25.html",
+     "pageTitle": "ザ・ノース・フェイス テルス25｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/tokushu/montbell-snow.html",
+     "pageTitle": "モンベルのスノーボードウエア特集｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    }
+   ],
+   "ga4_sources": [
+    {
+     "channel": "Organic Social",
+     "source": "m.facebook.com",
+     "sessions": 20
+    },
+    {
+     "channel": "Organic Social",
+     "source": "facebook.com",
+     "sessions": 15
+    },
+    {
+     "channel": "Direct",
+     "source": "(direct)",
+     "sessions": 8
+    },
+    {
+     "channel": "Organic Social",
+     "source": "ig",
+     "sessions": 3
+    },
+    {
+     "channel": "Organic Social",
+     "source": "instagram.com",
+     "sessions": 2
+    },
+    {
+     "channel": "Organic Social",
+     "source": "l.facebook.com",
+     "sessions": 1
+    },
+    {
+     "channel": "Organic Social",
+     "source": "lm.facebook.com",
+     "sessions": 1
+    }
+   ],
+   "ga4_events": [
+    {
+     "eventName": "affiliate_click",
+     "pagePath": "/products/marmot-atlas-down-sweater-1000fp-m.html",
+     "eventCount": 2
+    },
+    {
+     "eventName": "affiliate_click",
+     "pagePath": "/products/montbell-1101712.html",
+     "eventCount": 2
+    },
+    {
+     "eventName": "select_item",
+     "pagePath": "/",
+     "eventCount": 2
+    }
+   ],
+   "ga4_affiliate_items": null,
+   "ga4_note": "商品ごとのクリック（item_id）は、GA4 のカスタムディメンションに未登録のため未取得",
+   "gsc": {
+    "site": "https://yamafit.github.io/",
+    "range_week": {
+     "start": "2026-12-04",
+     "end": "2026-12-10"
+    },
+    "range_28d": {
+     "start": "2026-11-13",
+     "end": "2026-12-10"
+    },
+    "total_week": {
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 3
+    },
+    "total_28d": {
+     "clicks": 3,
+     "impressions": 19,
+     "ctr": 0.1579,
+     "position": 6.9
+    },
+    "queries_28d": [],
+    "pages_28d": [
+     {
+      "page": "https://yamafit.github.io/",
+      "clicks": 3,
+      "impressions": 18,
+      "ctr": 0.1667,
+      "position": 7.1
+     },
+     {
+      "page": "https://yamafit.github.io/articles.html",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
+     },
+     {
+      "page": "https://yamafit.github.io/products.html",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5.5
+     }
+    ]
+   },
+   "gsc_sitemaps": [
+    {
+     "path": "https://yamafit.github.io/sitemap.xml",
+     "lastSubmitted": "2026-12-01T12:35:31.629Z",
+     "lastDownloaded": null,
+     "isPending": true,
+     "errors": 0,
+     "warnings": 0,
+     "submitted": 0,
+     "indexed": 0
+    }
+   ],
+   "gsc_inspect": [
+    {
+     "url": "https://yamafit.github.io/",
+     "verdict": "PASS",
+     "coverage": "送信して登録されました",
+     "lastCrawl": "2026-11-28T17:14:04Z",
+     "googleCanonical": "https://yamafit.github.io/",
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/articles.html",
+     "verdict": "PASS",
+     "coverage": "送信して登録されました",
+     "lastCrawl": "2026-12-03T13:37:50Z",
+     "googleCanonical": "https://yamafit.github.io/articles.html",
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/products.html",
+     "verdict": "PASS",
+     "coverage": "送信して登録されました",
+     "lastCrawl": "2026-12-03T13:37:48Z",
+     "googleCanonical": "https://yamafit.github.io/products.html",
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/articles/2026-12-14-mhw-ghost-whisperer-hoody.html",
+     "verdict": "NEUTRAL",
+     "coverage": "URL が Google に認識されていません",
+     "lastCrawl": null,
+     "googleCanonical": null,
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/articles/2026-12-13-columbia-peakfreak-titanium-mid-outdry-w.html",
+     "verdict": "NEUTRAL",
+     "coverage": "URL が Google に認識されていません",
+     "lastCrawl": null,
+     "googleCanonical": null,
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/articles/2026-12-12-patagonia-terravia-pack-22l.html",
+     "verdict": "NEUTRAL",
+     "coverage": "URL が Google に認識されていません",
+     "lastCrawl": null,
+     "googleCanonical": null,
+     "sitemap": 0
+    }
+   ],
+   "errors": []
   }
  ],
  "last_run": {
-  "at": "2026-12-07T03:01:47.152Z",
+  "at": "2026-12-13T23:07:56.946Z",
   "errors": []
  }
 }
