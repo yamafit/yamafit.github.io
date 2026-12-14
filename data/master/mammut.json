@@ -1397,6 +1397,76 @@
     ],
     "concern_reasons": {}
    }
+  },
+  {
+   "id": "mammut-ducan-32",
+   "brand": "マムート",
+   "name": "デュカン 32",
+   "category": "pack",
+   "gender": "unisex",
+   "price": 28600,
+   "weight_g": null,
+   "weight_note": "国内公式に記載なし",
+   "capacity_l": 32,
+   "material": null,
+   "waterproof": null,
+   "waterproof_level": null,
+   "warmth": null,
+   "size_note": "32L（実寸 幅約23.5×高さ約57.5×マチ約14cm、国内公式）",
+   "sources": [
+    {
+     "url": "https://www.mammut.jp/items/2530-01300",
+     "checked_at": "2026-12-14"
+    }
+   ],
+   "image": {
+    "url": "https://mammt.store-image.jp/img01/201/2530-01300/o/trim_fce_item67c51e46e548c.jpg",
+    "angle": "main",
+    "src_page": "https://www.mammut.jp/items/2530-01300",
+    "checked_at": "2026-12-14",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.mammut.jp/items/2530-01300",
+     "affiliate_url": "",
+     "in_stock": true,
+     "checked_at": "2026-12-14"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-12-14",
+    "season": [],
+    "uses": [
+     "low",
+     "hut"
+    ],
+    "concerns": [],
+    "fit": "不明（公式に背面長などサイズ感の記載なし）",
+    "summary": "取り外し可能なレインカバーと一体型金属フレームを備えた、日帰り〜小屋泊向けの32Lハイキングバックパックです。",
+    "pros": [
+     "取り外し可能なレインカバーが付属",
+     "通気性を高めた背面システム",
+     "一体型の金属フレーム",
+     "前面・側面のトレッキングポールホルダー（Zポール対応）",
+     "ウォーターボトル用サイドポケットとジッパー付き外ポケット2つ"
+    ],
+    "cons": [
+     "重量と素材が国内公式に記載されていない",
+     "マチ約14cmの細身で、かさばる荷物は詰め方の工夫が要る"
+    ],
+    "good_for": [
+     "日帰りや小屋泊1泊で雨具と防寒着をまとめて持ちたい人",
+     "レインカバーを別に買わずにそろえたい人"
+    ],
+    "not_for": [
+     "テント泊など大きな荷物を運びたい人",
+     "重量の数値を比べてザックを選びたい人"
+    ],
+    "concern_reasons": {}
+   }
   }
  ]
 }

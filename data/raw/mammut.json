@@ -1335,5 +1335,20 @@
   "price_min": 17600,
   "price_max": 17600,
   "checked_at": "2026-11-27"
+ },
+ "https://www.mammut.jp/items/2530-01300": {
+  "status": 200,
+  "price_text": [],
+  "availability": [
+   "InStock"
+  ],
+  "image": "https://mammt.store-image.jp/img01/201/2530-01300/o/trim_fce_item67c51e46e548c.jpg",
+  "url": "https://www.mammut.jp/items/2530-01300",
+  "category": "pack",
+  "name": "デュカン 32（Ducan 32）",
+  "title": "デュカン 32（Ducan 32）（2530-01300）",
+  "price_min": 28600,
+  "price_max": 28600,
+  "checked_at": "2026-12-14"
  }
 }
