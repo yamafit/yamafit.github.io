@@ -697,3 +697,71 @@ img.photo { object-fit: cover; }
 .tk-banner--fleece .tk-banner-text small { color: #DCDDC6; } .tk-banner--fleece .tk-banner-text span { color: #ECEBDD; } .tk-banner--fleece .tk-banner-go { color: #1E2A1B; }
 .tk-banner--inner { background: linear-gradient(120deg, #10282B 0%, #1F5560 60%, #6FA3A8 100%); }
 .tk-banner--inner .tk-banner-text small { color: #BFDADC; } .tk-banner--inner .tk-banner-text span { color: #DDEBEC; } .tk-banner--inner .tk-banner-go { color: #10282B; }
+
+/* 画面下のナビ */
+body.has-bnav { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+.bnav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; justify-content: center; background: var(--surface); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
+.bnav-item { flex: 1; max-width: 140px; height: 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: var(--ink-sub); text-decoration: none; background: none; border: 0; font: inherit; font-size: 11px; font-weight: 700; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.bnav-item[aria-current="page"] { color: var(--green); }
+.bnav-item[aria-current="page"] svg { stroke-width: 2.4; }
+.bnav-item:focus-visible { outline: 2px solid var(--green); outline-offset: -4px; border-radius: 8px; }
+
+/* カテゴリのシート */
+.cat-sheet { z-index: 55; }
+.cat-sheet .sheet { max-height: 85vh; padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+.cs-tabs { display: flex; background: var(--green-tint); border-radius: 10px; padding: 3px; }
+.cs-tabs button { flex: 1; min-height: 40px; border: 0; border-radius: 8px; background: none; font: inherit; font-size: 14px; font-weight: 700; color: var(--ink-sub); cursor: pointer; }
+.cs-tabs button[aria-selected="true"] { background: var(--surface); color: var(--green-deep); box-shadow: 0 1px 2px rgba(20, 35, 28, .15); }
+.cs-pane { display: flex; flex-direction: column; }
+.cs-pane[hidden] { display: none; }
+.cs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 8px; }
+.cs-tile { min-height: 64px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--surface); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: var(--ink); text-decoration: none; font-size: 14px; padding: 6px; text-align: center; }
+.cs-tile:hover { border-color: var(--green); }
+.cs-tile small, .cs-row small, .cs-brand small, .cs-bcats small { font-family: var(--mono); font-size: 11px; color: var(--ink-sub); font-weight: 400; }
+.cs-row { min-height: 48px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 500; }
+.cs-row span { flex: 1; }
+.cs-note { font-size: 13px; color: var(--ink-sub); margin: 0 0 6px; }
+.cs-brand { border-bottom: 1px solid var(--line); }
+.cs-brand summary { min-height: 48px; display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 15px; font-weight: 500; list-style: none; }
+.cs-brand summary::-webkit-details-marker { display: none; }
+.cs-brand summary span { flex: 1; }
+.cs-brand summary::after { content: ""; width: 8px; height: 8px; border-right: 2px solid var(--ink-sub); border-bottom: 2px solid var(--ink-sub); transform: rotate(45deg); margin: 0 4px 4px 4px; transition: transform .15s; }
+.cs-brand[open] summary::after { transform: rotate(-135deg); margin-bottom: -4px; }
+.cs-bcats { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 0 0 12px; }
+.cs-bcats a { min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 0 12px; border-radius: 8px; background: var(--green-tint); color: var(--green-deep); text-decoration: none; font-size: 14px; font-weight: 700; }
+
+/* 商品一覧：表示の切り替え */
+.pf-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.pf-view { display: flex; border: 1.5px solid var(--line); border-radius: 10px; overflow: hidden; }
+.pf-view button { min-height: 40px; min-width: 44px; padding: 0 10px; display: flex; align-items: center; gap: 4px; border: 0; background: var(--surface); color: var(--ink-sub); font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.pf-view button + button { border-left: 1.5px solid var(--line); }
+.pf-view button[aria-pressed="true"] { background: var(--green); color: #fff; }
+@media (max-width: 380px) { .pf-view button span { position: absolute; left: -9999px; } }
+.pf-list--grid .pf-items { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; padding-top: 8px; }
+.ptile { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ptile-img, .prow-img { position: relative; display: block; aspect-ratio: 1 / 1; border-radius: 10px; overflow: hidden; background: #fff; border: 1px solid var(--line); }
+.ptile-img img, .prow-img img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.ph-none { display: flex; align-items: center; justify-content: center; background: var(--green-tint); text-decoration: none; }
+.ph-none span { font-size: 12px; font-weight: 700; color: var(--green); text-align: center; padding: 6px; line-height: 1.3; }
+.rk-badge { position: absolute; left: 6px; bottom: 6px; font-style: normal; font-size: 10px; font-weight: 700; color: #fff; background: #BF0000; border-radius: 4px; padding: 1px 5px; }
+.ptile-body, .prow-body { display: flex; flex-direction: column; gap: 2px; color: var(--ink); text-decoration: none; min-width: 0; }
+.ptile-body b { font-size: 13px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.ptile-body .mono, .prow-body .mono { font-size: 12px; color: var(--ink-sub); }
+.ptile-body .eyebrow, .prow-body .eyebrow { font-size: 11px; }
+.prow { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.prow-img { width: 72px; flex-shrink: 0; }
+.prow-body { flex: 1; }
+.prow-body b { font-size: 14px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.prow button { flex-shrink: 0; min-height: 40px; padding: 0 12px; border-radius: 10px; border: 1.5px solid var(--ink); background: var(--surface); font: inherit; font-size: 13px; font-weight: 700; color: var(--ink); cursor: pointer; }
+.pf-list--detail .pcard-img { position: relative; }
+.pf-list--detail .pcard-img img[src*="rakuten"] { max-height: 280px; object-fit: contain; background: #fff; }
+
+/* 商品ページ：楽天市場の画像 */
+.rk-fig { margin: 4px 0 0; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.rk-fig img { width: min(100%, 320px); height: auto; border-radius: 12px; border: 1px solid var(--line); background: #fff; }
+.rk-fig figcaption { text-align: center; font-size: 12px; }
+.pf-bdet summary { min-height: 44px; display: flex; align-items: center; gap: 10px; cursor: pointer; list-style: none; border: 1.5px solid var(--line); border-radius: 10px; padding: 0 12px; background: var(--surface); }
+.pf-bdet summary::-webkit-details-marker { display: none; }
+.pf-bdet summary span { flex: 1; font-size: 13px; color: var(--ink-sub); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pf-bdet summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid var(--ink-sub); border-bottom: 2px solid var(--ink-sub); transform: rotate(45deg); margin-bottom: 3px; }
+.pf-bdet[open] summary::after { transform: rotate(-135deg); margin: 3px 0 0; }

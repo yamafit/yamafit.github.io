@@ -22,6 +22,8 @@ fs.mkdirSync("products", { recursive: true });
 for (const f of fs.readdirSync("products")) if (f.endsWith(".html")) fs.unlinkSync(`products/${f}`);
 // 今週の7選で作った写真（AI生成）。build-products.mjs が data/product-images.json に記録する（記事が入れ替わっても残す）
 const IMGS = fs.existsSync("data/product-images.json") ? JSON.parse(fs.readFileSync("data/product-images.json", "utf8")) : {};
+// 楽天市場で見つけた同じ商品の画像（tools/fetch-rakuten-images.mjs）。AI画像がないときに出し、楽天の商品ページへつなぐ（リンクは site.js の rakutenLink で計測つきにする）
+const RIMG = fs.existsSync("data/rakuten-images.json") ? JSON.parse(fs.readFileSync("data/rakuten-images.json", "utf8")) : {};
 
 const articlesOf = (p) => ARTICLES.filter((a) => a.products.some((id) => { const q = masters.find((m) => m.id === id); return q && q.category === p.category; })).slice(0, 3);
 const ids = [];
@@ -54,6 +56,9 @@ ${c.top}
     ${IMGS[p.id] && fs.existsSync(IMGS[p.id].image) ? `<figure style="margin: 4px 0 0; display: flex; flex-direction: column; gap: 6px">
       <img src="../${esc(IMGS[p.id].image)}" alt="${esc(p.brand + " " + p.name)}の特徴をまとめたイメージ画像（AI生成）" width="${IMGS[p.id].w}" height="${IMGS[p.id].h}" style="width: 100%; max-width: 640px; height: auto; border-radius: 12px; align-self: center" loading="eager">
       <figcaption class="sub" style="text-align: center">画像はAIで作成したイメージです。実際の商品とは細部が異なる場合があります。${IMGS[p.id].article ? `<a href="../articles/${esc(IMGS[p.id].article)}.html">紹介記事を読む →</a>` : ""}</figcaption>
+    </figure>` : RIMG[p.id] && RIMG[p.id].src ? `<figure class="rk-fig">
+      <a href="${esc(RIMG[p.id].url)}" data-rakuten target="_blank" rel="sponsored noopener"><img src="${esc(RIMG[p.id].src)}" alt="${esc(p.brand + " " + p.name)}の商品画像" width="400" height="400" loading="eager"></a>
+      <figcaption class="sub">画像：楽天市場（${esc(RIMG[p.id].shop || "")}）<span class="pr-badge">PR</span>　Supported by Rakuten Developers</figcaption>
     </figure>` : ""}
     ${p.price ? `<div class="price-big">¥${p.price.toLocaleString()}<small>（税込）</small></div>` : ""}
     <div class="meta"><span class="mono">${checked} 確認</span><span class="pr-badge">PR</span></div>

@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="YAMAFIT">
 <link rel="canonical" href="https://yamafit.github.io/products.html">
-<link rel="stylesheet" href="css/style.css?v=202610140800">
+<link rel="stylesheet" href="css/style.css?v=202612142136">
 </head>
 <body>
 <div class="page">
@@ -26,7 +26,7 @@
   <div class="stack" style="gap: 8px">
     <div class="crumb"><a href="index.html">ホーム</a> ／ 商品一覧</div>
     <h1>商品一覧</h1>
-    <p class="doc-lead">商品名・ブランドで検索し、カテゴリーやブランドで絞り込めます。価格・重量・素材は、各ブランド公式ページの記載（確認日つき）にもとづきます。</p>
+    <p class="doc-lead">商品名・ブランドで検索し、カテゴリーやブランドで絞り込めます。表示はタイル・リスト・くわしくから選べます。価格・重量・素材は、各ブランド公式ページの記載（確認日つき）にもとづきます。</p>
   </div>
   <form class="pf" id="pf" role="search" onsubmit="return false">
     <div class="search">
@@ -34,12 +34,13 @@
       <input class="input" id="pf-q" type="search" placeholder="商品名・ブランドで検索" autocomplete="off">
     </div>
     <div class="pf-row"><b>カテゴリー</b><div class="cats" id="pf-cats"></div></div>
-    <div class="pf-row"><b>ブランド（複数選べます）</b><div class="pf-brands" id="pf-brands"></div></div>
+    <details class="pf-row pf-bdet"><summary><b>ブランド</b><span id="pf-bsel">すべて</span></summary><div class="pf-brands" id="pf-brands" style="padding-top: 8px"></div></details>
     <div class="pf-row" id="pf-extra"></div>
     <div class="pf-row"><label for="pf-sort"><b>並び順</b></label><select id="pf-sort"><option value="">おすすめ順（カテゴリー・ブランド順）</option><option value="price-asc">価格が安い順</option><option value="price-desc">価格が高い順</option><option value="weight-asc">軽い順</option></select></div>
-    <div class="pf-count" id="pf-count" role="status"></div>
+    <div class="pf-bar"><div class="pf-count" id="pf-count" role="status"></div><div class="pf-view" id="pf-view" role="group" aria-label="表示の切り替え"></div></div>
   </form>
   <div id="pf-list"></div>
+  <p class="sub" id="pf-credit" hidden>「楽天」の印がある画像は、楽天市場で同じ商品を販売しているショップの画像です（タップすると楽天市場の商品ページへ移動します）。<a href="https://webservice.rakuten.co.jp/" target="_blank" rel="noopener">Supported by Rakuten Developers</a></p>
   <!--all-products-->
   <details class="all-products" style="margin-top: 24px">
     <summary><b>すべての商品（ブランド別・801件）</b></summary>
@@ -116,9 +117,9 @@
   </div>
 </footer>
 <script src="js/site.js?v=1792756278"></script>
-<script src="js/app.js?v=202610140800"></script>
-<script src="js/menu.js?v=202610140800"></script>
-<script src="js/products.js?v=202610140800"></script>
+<script src="js/app.js?v=202612142136"></script>
+<script src="js/menu.js?v=202612142136"></script>
+<script src="js/products.js?v=202612142136"></script>
 <script src="js/shop.js?v=1792756278"></script>
 </body>
 </html>

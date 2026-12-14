@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   try { brands = (await (await fetch(SITE_BASE + "data/brands.json", { cache: "no-cache" })).json()).brands; } catch {}
   try { products = (await (await fetch(SITE_BASE + "data/products.json", { cache: "no-cache" })).json()).products; } catch {}
   const CAT_LABEL = { boots: "靴", pack: "ザック", wear: "ウェア", rain: "レインウェア", pants: "パンツ", poles: "ポール", tent: "テント" };
-  const CAT_ORDER = ["boots", "pack", "wear", "rain", "pants", "poles", "tent"];
+  const CAT_ORDER = ["rain", "wear", "pants", "boots", "pack", "poles", "tent"];
 
   const overlay = document.createElement("div");
   overlay.className = "menu-overlay";
@@ -59,7 +59,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const mine = products.filter((p) => p.brand === b.name);
       const cats = CAT_ORDER.filter((c) => mine.some((p) => p.category === c));
       box.innerHTML = brandSelect(bi) + `<h3 class="menu-sub">${escM(b.name)}のカテゴリ</h3>` +
-        (cats.length ? cats.map((c) => `<button class="menu-row" type="button" data-go="items" data-b="${bi}" data-c="${c}"><span>${CAT_LABEL[c]}</span><small>${mine.filter((p) => p.category === c).length}件</small>${arrow}</button>`).join("") : '<p class="menu-note">このブランドの商品は、まだ掲載していません。</p>') +
+        (cats.length ? `<a class="menu-row" href="${SITE_BASE}products.html?brand=${encodeURIComponent(b.name)}"><span>すべての商品（写真つき一覧）</span><small>${mine.length}件</small>${arrow}</a>` + cats.map((c) => `<a class="menu-row" href="${SITE_BASE}products.html?brand=${encodeURIComponent(b.name)}&amp;g=${c}"><span>${CAT_LABEL[c]}</span><small>${mine.filter((p) => p.category === c).length}件</small>${arrow}</a>`).join("") : '<p class="menu-note">このブランドの商品は、まだ掲載していません。</p>') +
         rakutenSearch(b) +
         `<a class="menu-row" href="${SITE_BASE}news.html?q=${encodeURIComponent(b.name)}"><span>${escM(b.name)}の最新ニュース</span>${arrow}</a>` + officialLink(b);
     } else {

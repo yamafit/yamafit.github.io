@@ -14,6 +14,8 @@ for (const a of [...autoArts].sort((x, y) => x.date.localeCompare(y.date))) {
   for (const id of a.products || []) if (!reg[id] || reg[id].date < a.date || (reg[id].date === a.date && reg[id].article === a.slug)) reg[id] = { image: a.image, w: a.image_w || 1280, h: a.image_h || 1600, article: a.slug, date: a.date, alt: a.image_alt || "" };
 }
 fs.writeFileSync(REG, JSON.stringify(reg, null, 1) + "\n");
+// 楽天市場で見つけた同じ商品の画像（tools/fetch-rakuten-images.mjs が記録）。AI画像がない商品だけに使う
+const RIMG = fs.existsSync("data/rakuten-images.json") ? JSON.parse(fs.readFileSync("data/rakuten-images.json", "utf8")) : {};
 for (const f of fs.readdirSync("data/master").filter((x) => x.endsWith(".json")).sort()) {
   for (const p of JSON.parse(fs.readFileSync(`data/master/${f}`, "utf8")).products) {
     const e = p.evaluation;
@@ -31,6 +33,7 @@ for (const f of fs.readdirSync("data/master").filter((x) => x.endsWith(".json"))
       concerns: e.concerns, reasons: e.concern_reasons || {}, default_reason: e.summary, fit: e.fit || null,
       image: process.env.PRODUCT_IMAGES === "1" && p.image && p.image.ok !== false ? p.image.url : "", // 公式画像の直リンクは権利確認ができるまで出さない（出すときは PRODUCT_IMAGES=1）
       ai_image: reg[p.id] && fs.existsSync(reg[p.id].image) ? reg[p.id].image : "", ai_article: reg[p.id] ? reg[p.id].article : "",
+      rakuten_image: RIMG[p.id] && RIMG[p.id].src ? { src: RIMG[p.id].src, url: RIMG[p.id].url, shop: RIMG[p.id].shop } : null,
       sources: p.sources,
       offers: [...p.offers.filter((o) => !(ovr[p.id] && ovr[p.id][o.shop])).map((o) => ({ shop: o.shop, url: o.url, affiliate_url: o.affiliate_url || "", in_stock: o.in_stock, checked_at: o.checked_at })),
         ...Object.entries(ovr[p.id] || {}).map(([shop, o]) => ({ shop, url: o.url, affiliate_url: o.affiliate_url || "", in_stock: null, checked_at: o.checked_at || "" }))],
