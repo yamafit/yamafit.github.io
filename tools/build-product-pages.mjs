@@ -21,6 +21,7 @@ const unknown = (v) => (v === null || v === undefined || v === "" ? "不明（�
 fs.mkdirSync("products", { recursive: true });
 for (const f of fs.readdirSync("products")) if (f.endsWith(".html")) fs.unlinkSync(`products/${f}`);
 // 今週の7選で作った写真（AI生成）。build-products.mjs が data/product-images.json に記録する（記事が入れ替わっても残す）
+const RKI = fs.existsSync("data/rakuten-images.json") ? JSON.parse(fs.readFileSync("data/rakuten-images.json", "utf8")) : {}; // 楽天の販売ページの画像（AIの写真が無い商品だけ使う）
 const IMGS = fs.existsSync("data/product-images.json") ? JSON.parse(fs.readFileSync("data/product-images.json", "utf8")) : {};
 
 const articlesOf = (p) => ARTICLES.filter((a) => a.products.some((id) => { const q = masters.find((m) => m.id === id); return q && q.category === p.category; })).slice(0, 3);
@@ -54,6 +55,9 @@ ${c.top}
     ${IMGS[p.id] && fs.existsSync(IMGS[p.id].image) ? `<figure style="margin: 4px 0 0; display: flex; flex-direction: column; gap: 6px">
       <img src="../${esc(IMGS[p.id].image)}" alt="${esc(p.brand + " " + p.name)}の特徴をまとめたイメージ画像（AI生成）" width="${IMGS[p.id].w}" height="${IMGS[p.id].h}" style="width: 100%; max-width: 640px; height: auto; border-radius: 12px; align-self: center" loading="eager">
       <figcaption class="sub" style="text-align: center">画像はAIで作成したイメージです。実際の商品とは細部が異なる場合があります。${IMGS[p.id].article ? `<a href="../articles/${esc(IMGS[p.id].article)}.html">紹介記事を読む →</a>` : ""}</figcaption>
+    </figure>` : RKI[p.id] && RKI[p.id].image ? `<figure style="margin: 4px 0 0; display: flex; flex-direction: column; gap: 6px; align-items: center">
+      <img src="${esc(RKI[p.id].image)}" alt="${esc(p.brand + " " + p.name)}" width="400" height="400" style="width: 100%; max-width: 320px; height: auto; border-radius: 12px; background: #fff; border: 1px solid var(--line)" loading="eager" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">
+      <figcaption class="sub" style="text-align: center">画像：楽天市場の販売ページ（${esc(RKI[p.id].shop || "")}）より。色・仕様は販売ページでご確認ください。</figcaption>
     </figure>` : ""}
     ${p.price ? `<div class="price-big">¥${p.price.toLocaleString()}<small>（税込）</small></div>` : ""}
     <div class="meta"><span class="mono">${checked} 確認</span><span class="pr-badge">PR</span></div>

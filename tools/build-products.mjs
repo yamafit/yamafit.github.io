@@ -14,6 +14,8 @@ for (const a of [...autoArts].sort((x, y) => x.date.localeCompare(y.date))) {
   for (const id of a.products || []) if (!reg[id] || reg[id].date < a.date || (reg[id].date === a.date && reg[id].article === a.slug)) reg[id] = { image: a.image, w: a.image_w || 1280, h: a.image_h || 1600, article: a.slug, date: a.date, alt: a.image_alt || "" };
 }
 fs.writeFileSync(REG, JSON.stringify(reg, null, 1) + "\n");
+// 楽天市場の販売ページの画像（tools/fetch-rakuten-images.mjs が探して記録）。AIの写真が無い商品に使う
+const RK = fs.existsSync("data/rakuten-images.json") ? JSON.parse(fs.readFileSync("data/rakuten-images.json", "utf8")) : {};
 for (const f of fs.readdirSync("data/master").filter((x) => x.endsWith(".json")).sort()) {
   for (const p of JSON.parse(fs.readFileSync(`data/master/${f}`, "utf8")).products) {
     const e = p.evaluation;
@@ -29,7 +31,9 @@ for (const f of fs.readdirSync("data/master").filter((x) => x.endsWith(".json"))
       season: e.season, features: e.pros, cons: e.cons, for_whom: (e.good_for || []).join("・"), not_for: (e.not_for || []).join("・"),
       terrain: (e.uses || []).filter((u) => ["low", "mid", "hut", "tent"].includes(u)), uses: e.uses,
       concerns: e.concerns, reasons: e.concern_reasons || {}, default_reason: e.summary, fit: e.fit || null,
-      image: process.env.PRODUCT_IMAGES === "1" && p.image && p.image.ok !== false ? p.image.url : "", // 公式画像の直リンクは権利確認ができるまで出さない（出すときは PRODUCT_IMAGES=1）
+      image: process.env.PRODUCT_IMAGES === "1" && p.image && p.image.ok !== false ? p.image.url : (RK[p.id] && RK[p.id].image) || "", // 公式画像の直リンクは権利確認ができるまで出さない（出すときは PRODUCT_IMAGES=1）。それまでは楽天の販売ページの画像
+      image_src: !(process.env.PRODUCT_IMAGES === "1" && p.image && p.image.ok !== false) && RK[p.id] && RK[p.id].image ? "rakuten" : "",
+      rakuten_url: (RK[p.id] && RK[p.id].image && RK[p.id].url) || "",
       ai_image: reg[p.id] && fs.existsSync(reg[p.id].image) ? reg[p.id].image : "", ai_article: reg[p.id] ? reg[p.id].article : "",
       sources: p.sources,
       offers: [...p.offers.filter((o) => !(ovr[p.id] && ovr[p.id][o.shop])).map((o) => ({ shop: o.shop, url: o.url, affiliate_url: o.affiliate_url || "", in_stock: o.in_stock, checked_at: o.checked_at })),

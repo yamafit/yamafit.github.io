@@ -131,7 +131,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   brandSel.addEventListener("change", () => { st.brand = brandSel.value; st.price = "all"; shownN = PAGE; drawBrands(); drawPrice(); draw(); save(); });
   priceSel.addEventListener("change", () => { st.price = priceSel.value; shownN = PAGE; drawPrice(); draw(); save(); });
   sortSel.addEventListener("change", () => { st.sort = sortSel.value; shownN = PAGE; draw(); save(); });
-  const row = (p) => `<a class="res-item" href="#" data-product="${esc(p.id)}"><div class="res-row">${imgTag(p)}<span class="res-text">
+  VIEW.attach(itemsEl, document.getElementById("cat-view"));
+  const row = (p) => `<a class="res-item" href="#" data-product="${esc(p.id)}"><div class="res-row">${imgOrNone(p)}<span class="res-text">
       <span class="eyebrow">${esc(p.brand)}</span><b>${esc(p.name)}</b><span class="spec">${esc(p.spec)}</span>${p.price ? `<span class="price-tag" style="font-size:18px">¥${p.price.toLocaleString()}<small>（税込）</small></span>` : '<span class="sub">価格：不明</span>'}</span></div></a>`;
   const draw = () => {
     const list = mine.filter((p) => (!st.brand || p.brand === st.brand) && inRange(p, st.price)).sort(sorter[st.sort] || sorter.reco);

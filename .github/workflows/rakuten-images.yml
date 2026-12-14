@@ -1,0 +1,40 @@
+name: 楽天から商品画像を探す
+# 写真の無い商品を楽天市場の商品検索APIで探し、販売ページの画像を data/rakuten-images.json に記録してサイトに反映する。
+# 必要なシークレット：RAKUTEN_APP_ID（アプリID）・RAKUTEN_ACCESS_KEY（アクセスキー）。楽天ウェブサービスのアプリに https://yamafit.github.io/ を登録しておく。
+on:
+  schedule:
+    - cron: "30 19 * * *"   # 毎日 4:30（日本時間）。商品の追加（3:00）・価格の更新（3:30）のあと
+  workflow_dispatch:
+    inputs:
+      max: { description: "最大件数", default: "400" }
+  push:
+    branches: [main]
+    paths: [".github/workflows/rakuten-images.yml", "tools/fetch-rakuten-images.mjs"]
+concurrency:
+  group: rakuten-images
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: 楽天で画像を探す
+        env:
+          RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
+          RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
+        run: node tools/fetch-rakuten-images.mjs "${{ github.event.inputs.max || '400' }}"
+      - name: サイトに反映
+        run: |
+          node tools/build-products.mjs
+          node tools/build-product-pages.mjs
+      - name: 変更があれば保存
+        run: |
+          git config user.name "yamafit-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A data/rakuten-images.json data/products.json data/product-images.json data/product-pages.json products
+          git diff --cached --quiet || (git commit -m "楽天の商品画像を追加（$(node -e 'console.log(Object.values(require("./data/rakuten-images.json")).filter(r=>r.image).length)')件）" && git pull --rebase --autostash && git push)

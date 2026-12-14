@@ -13,9 +13,10 @@ function close() { if (!overlay) return; overlay.hidden = true; document.body.st
 const SHOP_LABEL = { official: "公式サイト", amazon: "Amazon", rakuten: "楽天市場", yahoo: "Yahoo!ショッピング", himaraya: "ヒマラヤ", alpen: "アルペン" };
 const SHOP_ORDER = { amazon: 0, rakuten: 1, yahoo: 2, himaraya: 3, alpen: 4, official: 5 };
 const arrowS = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>';
-// 写真：今週の7選で作ったAIの写真（ai_image）を優先。無ければ公式画像（許可が出たときだけ products.json に入る）
+// 写真：今週の7選で作ったAIの写真（ai_image）を優先。無ければ image（楽天市場の販売ページの画像。tools/fetch-rakuten-images.mjs が探す）
 const imgSrc = (p) => (p.ai_image ? SITE_BASE + p.ai_image : p.image || "");
-const imgTag = (p, cls) => imgSrc(p) ? `<img class="thumb ${cls || ""}" src="${escS(imgSrc(p))}" alt="${escS(p.brand + " " + p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=\\'photo photo--thumb\\'>写真</div>'">` : "";
+const imgTag = (p, cls) => imgSrc(p) ? `<img class="thumb ${cls || ""}" src="${escS(imgSrc(p))}" alt="${escS(p.brand + " " + p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=\\'noimg\\'>写真なし</div>'">` : "";
+const imgOrNone = (p, cls) => imgTag(p, cls) || '<div class="noimg">写真なし</div>';
 
 // 購入先の並び：在庫あり → 未確認 → 在庫なし。同じ状態なら Amazon・楽天・Yahoo!・公式の順
 function rankOffers(p) {
@@ -23,6 +24,10 @@ function rankOffers(p) {
   const offers = (p.offers && p.offers.length ? p.offers : SHOPS.map(([k]) => ({ shop: k, url: "", affiliate_url: (p.affiliate || {})[k] || "", in_stock: null })))
     .filter((o) => o.url || o.affiliate_url);
   // 楽天：全商品に「楽天市場で検索」のアフィリエイトリンクを付ける（SITE.rakutenLink が入っているときだけ）
+  // 楽天：画像を探したときに見つかった販売ページがあれば、検索ではなくその商品ページへ
+  if (SITE.rakutenLink && p.rakuten_url && !offers.some((o) => o.shop === "rakuten" && o.affiliate_url)) {
+    offers.push({ shop: "rakuten", url: p.rakuten_url, affiliate_url: SITE.rakutenLink(p.rakuten_url), in_stock: null });
+  }
   if (SITE.rakutenLink && !offers.some((o) => o.shop === "rakuten" && o.affiliate_url)) {
     const q = encodeURIComponent(`${p.brand} ${p.name}`.replace(/\s*(Men's|Women's|メンズ|レディース|ユニセックス)\s*/g, " ").trim());
     const dest = `https://search.rakuten.co.jp/search/mall/${q}/`;

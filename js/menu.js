@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       <h2>カテゴリから探す</h2>
       <a href="${SITE_BASE}category.html?c=boots">登山靴</a><a href="${SITE_BASE}category.html?c=pack">ザック</a><a href="${SITE_BASE}category.html?c=poles">ポール</a><a href="${SITE_BASE}category.html?c=gtx">ゴアテックス</a><a href="${SITE_BASE}category.html?c=rain">レインウェア</a><a href="${SITE_BASE}category.html?c=down">ダウン</a><a href="${SITE_BASE}category.html?c=wear">ウェア</a><a href="${SITE_BASE}category.html?c=pants">パンツ</a><a href="${SITE_BASE}category.html?c=tent">テント泊</a>
       <h2>サイト</h2>
-      <a href="${SITE_BASE}question.html">装備診断</a><a href="${SITE_BASE}products.html">商品一覧</a><a href="${SITE_BASE}articles.html">記事</a><a href="${SITE_BASE}weekly.html">今週の7選</a><a href="${SITE_BASE}news.html">最新記事</a><a href="${SITE_BASE}about.html">運営者情報</a><a href="${SITE_BASE}privacy.html">プライバシーポリシー</a><a href="${SITE_BASE}contact.html">お問い合わせ</a>
+      <a href="${SITE_BASE}question.html">装備診断</a><a href="${SITE_BASE}categories.html">ブランド・カテゴリから探す</a><a href="${SITE_BASE}products.html">商品一覧</a><a href="${SITE_BASE}osusume.html">今週のおすすめ</a><a href="${SITE_BASE}articles.html">記事</a><a href="${SITE_BASE}weekly.html">今週の7選</a><a href="${SITE_BASE}news.html">最新記事</a><a href="${SITE_BASE}about.html">運営者情報</a><a href="${SITE_BASE}privacy.html">プライバシーポリシー</a><a href="${SITE_BASE}contact.html">お問い合わせ</a>
     </nav></div>`;
   document.body.appendChild(overlay);
 
@@ -59,7 +59,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       const mine = products.filter((p) => p.brand === b.name);
       const cats = CAT_ORDER.filter((c) => mine.some((p) => p.category === c));
       box.innerHTML = brandSelect(bi) + `<h3 class="menu-sub">${escM(b.name)}のカテゴリ</h3>` +
-        (cats.length ? cats.map((c) => `<button class="menu-row" type="button" data-go="items" data-b="${bi}" data-c="${c}"><span>${CAT_LABEL[c]}</span><small>${mine.filter((p) => p.category === c).length}件</small>${arrow}</button>`).join("") : '<p class="menu-note">このブランドの商品は、まだ掲載していません。</p>') +
+        (cats.length ? `<a class="menu-row" href="${SITE_BASE}categories.html?b=${encodeURIComponent(b.name)}"><span><b>すべての商品を写真つきで見る</b></span><small>${mine.length}件</small>${arrow}</a>` +
+          cats.map((c) => `<a class="menu-row" href="${SITE_BASE}categories.html?b=${encodeURIComponent(b.name)}&c=${c}"><span>${CAT_LABEL[c]}</span><small>${mine.filter((p) => p.category === c).length}件</small>${arrow}</a>`).join("") : '<p class="menu-note">このブランドの商品は、まだ掲載していません。</p>') +
         rakutenSearch(b) +
         `<a class="menu-row" href="${SITE_BASE}news.html?q=${encodeURIComponent(b.name)}"><span>${escM(b.name)}の最新ニュース</span>${arrow}</a>` + officialLink(b);
     } else {
