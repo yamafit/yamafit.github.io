@@ -14843,6 +14843,20 @@
      "affiliate_url": "",
      "in_stock": true,
      "checked_at": "2026-12-14"
+    },
+    {
+     "shop": "himaraya",
+     "url": "https://www.himaraya.co.jp/product/0000001032771",
+     "affiliate_url": "https://px.a8.net/svt/ejp?a8mat=4BEE11+9E68DU+575I+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.himaraya.co.jp%2Fproduct%2F0000001032771",
+     "in_stock": null,
+     "checked_at": "2026-12-15"
+    },
+    {
+     "shop": "alpen",
+     "url": "https://store.alpen-group.jp/Form/Product/ProductDetail.aspx?shop=0&pid=7200100432-0001",
+     "affiliate_url": "https://px.a8.net/svt/ejp?a8mat=4BEET5+EXMG1E+3OSK+BW8O2&a8ejpredirect=https%3A%2F%2Fstore.alpen-group.jp%2FForm%2FProduct%2FProductDetail.aspx%3Fshop%3D0%26pid%3D7200100432-0001",
+     "in_stock": null,
+     "checked_at": "2026-12-15"
     }
    ],
    "related": [],
