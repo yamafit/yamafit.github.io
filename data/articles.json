@@ -1032,5 +1032,18 @@
   "day": 1,
   "slot": "pack",
   "image": "img/articles/2026-12-15-mammut-ducan-32.jpg"
+ },
+ {
+  "slug": "2026-12-16-marmot-gtx-frey-jacket-m",
+  "title": "マーモット GTXフレイジャケット：冷たい雨に備える323gの防水シェル",
+  "category": "レインウェア",
+  "date": "2026-12-16",
+  "desc": "冷たい雨と冷え込みが交互に来る12月の山に、マーモットのGTXフレイジャケット。GORE-TEX ePEとC-KNITバッカーで雨風を止めつつ汗を逃がし、Lサイズ323gで常に持ち歩ける。保温材はなく冬は重ね着前提。",
+  "cats": [
+   "rain"
+  ],
+  "week": "2026-12-14",
+  "day": 2,
+  "slot": "outer"
  }
 ]
