@@ -11,5 +11,20 @@
   "price_min": 25300,
   "price_max": 25300,
   "checked_at": "2026-10-22"
+ },
+ "https://merrell.jp/products/mens_moab-speed-2-mid-gore-tex": {
+  "status": 200,
+  "price_text": [],
+  "availability": [
+   "InStock"
+  ],
+  "image": "https://merrell.jp/cdn/shop/files/OLIVINE_1_e8c7a037-7aab-4cde-8577-e15a73f6ad66.jpg?v=1787715656",
+  "url": "https://merrell.jp/products/mens_moab-speed-2-mid-gore-tex",
+  "category": "boots",
+  "name": "MOAB SPEED 2 MID GORE-TEX",
+  "title": "MOAB SPEED 2 MID GORE-TEX® モアブ スピード 2 ミッド ゴアテックス®［メンズ］",
+  "price_min": 25300,
+  "price_max": 25300,
+  "checked_at": "2026-12-16"
  }
 }

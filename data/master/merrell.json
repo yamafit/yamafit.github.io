@@ -65,6 +65,77 @@
     ],
     "concern_reasons": {}
    }
+  },
+  {
+   "id": "merrell-moab-speed-2-mid-gore-tex-m",
+   "brand": "メレル",
+   "name": "モアブ スピード 2 ミッド ゴアテックス メンズ",
+   "category": "boots",
+   "gender": "mens",
+   "price": 25300,
+   "weight_g": 400,
+   "weight_note": "約400g（27.0cm・片足。公式記載）",
+   "capacity_l": null,
+   "material": "アッパー：リップストップナイロン×TPU補強。ミッドソール：FLOATPRO™ EVAフォーム＋FLEXPLATE™。アウトソール：Vibram TC5+（Vibram TRACTION LUG、ラグ4mm）",
+   "waterproof": "GORE-TEXメンブレン",
+   "waterproof_level": "waterproof",
+   "warmth": null,
+   "size_note": "25.0〜30.0cm（0.5cm刻み）",
+   "sources": [
+    {
+     "url": "https://merrell.jp/products/mens_moab-speed-2-mid-gore-tex",
+     "checked_at": "2026-12-16"
+    }
+   ],
+   "image": {
+    "url": "https://merrell.jp/cdn/shop/files/OLIVINE_1_e8c7a037-7aab-4cde-8577-e15a73f6ad66.jpg?v=1787715656",
+    "angle": "main",
+    "src_page": "https://merrell.jp/products/mens_moab-speed-2-mid-gore-tex",
+    "checked_at": "2026-12-16",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://merrell.jp/products/mens_moab-speed-2-mid-gore-tex",
+     "affiliate_url": "",
+     "in_stock": true,
+     "checked_at": "2026-12-16"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-12-16",
+    "season": [],
+    "uses": [
+     "low"
+    ],
+    "concerns": [
+     "light"
+    ],
+    "fit": "",
+    "summary": "GORE-TEXメンブレンとFLEXPLATE™を備えた、片足約400gの男性向け防水ミッドカットのハイキングシューズです。",
+    "pros": [
+     "GORE-TEXメンブレンで防水",
+     "片足約400g（27.0cm）と軽い",
+     "FLOATPRO™フォームとFLEXPLATE™",
+     "Vibram TC5+アウトソール（ラグ4mm）"
+    ],
+    "cons": [
+     "メンズのみ（25.0〜30.0cm）",
+     "保温材やアイゼン対応の記載はない",
+     "ラグは4mm"
+    ],
+    "good_for": [
+     "雨の日や雨上がりの低山・里山を日帰りで歩く人"
+    ],
+    "not_for": [
+     "積雪のある山や冬の高い山に行く人"
+    ],
+    "concern_reasons": {
+     "light": "公式記載で片足約400g（27.0cm）"
+    }
+   }
   }
  ]
 }
