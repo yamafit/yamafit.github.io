@@ -536,5 +536,63 @@
    }
   },
   "key": "https://www.patagonia.jp/product/terravia-pack-22-liters/48906.html"
+ },
+ {
+  "id": "r1-air-full-zip-hoody-w",
+  "name": "ウィメンズ・R1エア・フルジップ・フーディ",
+  "gender": "womens",
+  "category": "wear",
+  "price": 25300,
+  "weight_g": 309,
+  "weight_note": "公式記載",
+  "material": "中空糸を使ったリサイクル・ポリエステル100%の5.7オンス・ジャカード・フリース（ブルーサイン認証）",
+  "waterproof": null,
+  "waterproof_level": null,
+  "warmth": "中空糸のジャカード・フリース",
+  "size_note": "スリム・フィット／XXS〜XL",
+  "eval": {
+   "season": [
+    "spring",
+    "autumn",
+    "winter"
+   ],
+   "uses": [
+    "low",
+    "mid",
+    "winter",
+    "town"
+   ],
+   "concerns": [
+    "sweat",
+    "light"
+   ],
+   "fit": "スリム・フィットと記載",
+   "summary": "中空糸のジャカード・フリースで通気性と速乾性を重視した、309gのフード付き行動用中間着です。",
+   "pros": [
+    "通気性があり吸湿発散性・速乾性に優れると記載",
+    "フルレングスのフロントジッパーで換気しやすい",
+    "スリムなフードはヘルメットや別のフードの下に重ねやすいと記載",
+    "位置をずらした肩の縫い目でザックのストラップの下でも快適と記載",
+    "ジッパー付きポケットが3つ"
+   ],
+   "cons": [
+    "雨や強い風を防ぐ作りではない",
+    "スリム・フィットなので、厚手の服を重ねにくい"
+   ],
+   "good_for": [
+    "歩いている間も着ていたい人",
+    "汗をかきやすい人",
+    "山と街で着回したい人"
+   ],
+   "not_for": [
+    "1枚で雨風を防ぎたい人",
+    "休憩中の防寒着を探す人"
+   ],
+   "concern_reasons": {
+    "sweat": "通気性と吸湿発散性・速乾性に優れると記載されています。",
+    "light": "309gと軽量です。"
+   }
+  },
+  "key": "https://www.patagonia.jp/product/womens-r1-air-full-zip-technical-fleece-hoody/40260.html"
  }
 ]

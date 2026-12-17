@@ -1060,5 +1060,18 @@
   "day": 3,
   "slot": "shoes",
   "image": "img/articles/2026-12-17-merrell-moab-speed-2-mid-gore-tex-m.jpg"
+ },
+ {
+  "slug": "2026-12-18-patagonia-r1-air-full-zip-hoody-w",
+  "title": "ウィメンズ・R1エア・フルジップ・フーディ：309gの行動用フリース",
+  "category": "ウェア",
+  "date": "2026-12-18",
+  "desc": "パタゴニアのウィメンズ・R1エア・フルジップ・フーディは、中空糸のジャカード・フリースで汗を逃がす309gの行動用中間着。フルジップでの換気や細身のフード、街での合わせ方も紹介します。",
+  "cats": [
+   "wear"
+  ],
+  "week": "2026-12-14",
+  "day": 4,
+  "slot": "outer"
  }
 ]

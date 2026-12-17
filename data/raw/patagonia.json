@@ -354,5 +354,18 @@
   "price_min": 20350,
   "price_max": 20350,
   "checked_at": "2026-12-11"
+ },
+ "https://www.patagonia.jp/product/womens-r1-air-full-zip-technical-fleece-hoody/40260.html": {
+  "status": 200,
+  "price_text": [],
+  "availability": [],
+  "image": "https://dis.patagonia.com/dw/image/v2/BDJB_PRD/on/demandware.static/-/Sites-patagonia-master/default/dw1fefee1d/images/hi-res/40261_STYM.jpg?sw=768&sh=768&sfrm=png&q=95&bgcolor=f3f4ef",
+  "url": "https://www.patagonia.jp/product/womens-r1-air-full-zip-technical-fleece-hoody/40260.html",
+  "category": "wear",
+  "name": "ウィメンズ・R1エア・フルジップ・フーディ",
+  "title": "ウィメンズ・R1エア・フルジップ・フーディ - パタゴニア公式オンラインショップ",
+  "price_min": 25300,
+  "price_max": 25300,
+  "checked_at": "2026-12-17"
  }
 }
