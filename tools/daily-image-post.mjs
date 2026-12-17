@@ -641,11 +641,15 @@ function noonPickFor(date, skip = new Set()) {
   const morningBrand = product ? product.brand : ""; // 朝の記事と同じブランドは避ける
   const brandsRecent = Object.entries(picks).sort((a, b) => b[0].localeCompare(a[0])).slice(0, 3).map(([, x]) => (masters.find((p) => p.id === x.id) || {}).brand);
   // 一時的に昼の候補から外すブランド（data/noon-settings.json の skip_brands。例：公式サイトが止まっているとき）
-  const skipBrands = readJSON("data/noon-settings.json", {}).skip_brands || [];
-  const ok = (p) => p && !skipBrands.includes(p.brand) && !skip.has(p.id) && !used.has(p.id) && !weekIds.has(p.id) && p.image && p.image.url && p.price && !/^US /.test(p.name) && !brandsRecent.includes(p.brand) && p.brand !== morningBrand;
-  for (const c of order) {
-    const fromRec = ((rec.categories || {})[c] || []).map((x) => masters.find((p) => p.id === x.id)).find(ok);
-    const any = fromRec || masters.filter((p) => p.category === c && ok(p)).sort((a, b) => (b.evaluation?.pros?.length || 0) - (a.evaluation?.pros?.length || 0))[0];
+  const noonSet = readJSON("data/noon-settings.json", {});
+  const skipBrands = noonSet.skip_brands || [];
+  const skipIds = noonSet.skip_ids || []; // 昼に出さない商品（登山向けでないもの等）
+  const base2 = (p) => p && !skipBrands.includes(p.brand) && !skipIds.includes(p.id) && !skip.has(p.id) && !used.has(p.id) && !weekIds.has(p.id) && p.image && p.image.url && p.price && !/^US /.test(p.name) && !brandsRecent.includes(p.brand) && p.brand !== morningBrand;
+  // 【2026-12-14 作成者「画像の作り直しを減らす」】特徴が4つ以上ある商品を先に選ぶ（仮の文・特徴の薄い商品は作り直しの原因になる）
+  const rich = (p) => base2(p) && ((p.evaluation || {}).pros || []).length >= 4;
+  for (const okf of [rich, base2]) for (const c of order) {
+    const fromRec = ((rec.categories || {})[c] || []).map((x) => masters.find((p) => p.id === x.id)).find(okf);
+    const any = fromRec || masters.filter((p) => p.category === c && okf(p)).sort((a, b) => (b.evaluation?.pros?.length || 0) - (a.evaluation?.pros?.length || 0))[0];
     if (any) { picks[date] = { id: any.id, cat: c }; return { picks, pick: picks[date] }; }
   }
   return { picks, pick: null };
