@@ -1,11 +1,633 @@
 {
-  "updated": "2026-12-18T07:45:15.178Z",
+  "updated": "2026-12-18T14:40:32.094Z",
   "items": [
     {
+      "title": "スノーピークの2026年秋冬ダウンジャケット5選",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rZm9VekZaM2dwZzJuZVQ5X2duRE1scllmUzVOYS04bXRELUVXS0xjMnNfUXF1RmJmYVZnYlRxOF8xSnJOUDVNZXZia0RfZ2xEZ3ZLVlVnaTVSdjNsb3BmbXlZQVlGWlh6NFladU1PQ3NZT3N0azc0WHRTZw?oc=5",
+      "source": "ニコニコニュース",
+      "date": "2026-12-18T13:30:29.000Z",
+      "brands": [
+        "スノーピーク"
+      ]
+    },
+    {
+      "title": "アメアスポーツジャパン、展開する「アークテリクス」と「サロモン」の2ブランドにおいて、顧客エンゲージメント基盤として",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EY1g1aXZSZk5xWmsxQmxzV0xrYS1XMHJkMW5RNGgzeUNRZWZfRmZZQ3lLWDJWUUtHZHYtNk9FS0trZGM2NUZldTV2YUF2MTc4RUJpTWVCd3p4Nnc5Sm4xMFZLREw5VjBfUkk4Q2pORVdwcHo5aHc?oc=5",
+      "source": "ニコニコニュース",
+      "date": "2026-12-18T13:30:21.000Z",
+      "brands": [
+        "アークテリクス"
+      ]
+    },
+    {
+      "title": "「タイツと2枚ばきしなくても済む」 ワークマンの“2500円防寒パンツ”が好評 「今年も追加購入」「トイレも楽チン！」「オシャレっぽいのに暖かい」（ねとらぼ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wZWtPWDQtRk9LYmp3enA3LU5sbXExcE1kMXE2SUVVM3lmQWVMOHZ1aTEyUGtFb2dXeVJGTTZNVVNYZm1CcGw0V2lNSEZySTdUd0ZHcTFjc2tLSFA0MEpsUUVjWWUtVGtFcG4xWVBhR1c4MUhzUmM4N0tsajhwVkE?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-18T13:20:00.000Z",
+      "brands": [
+        "ワークマン"
+      ]
+    },
+    {
+      "title": "画像1 / 5＞キャンパー必見！【キャプテンスタッグ、コールマンなど】アウトドアチェアが超安い！今すぐAmazonセールに急げ",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CX2NmWFdFaDF6N3hZZjZfUC1yaUM5d2NqNWNLVHdZTmtwU29RQ1BGUnpMZjF5S3dYWGxaOHY2bU5nem1SNUhsQlJHLUJTSnJNVHpIMzhLdkEtalNraW52b1hBcUc3bFV5a09yNUVR?oc=5",
+      "source": "ウォーカープラス",
+      "date": "2026-12-18T13:12:29.000Z",
+      "brands": [
+        "コールマン"
+      ]
+    },
+    {
+      "title": "「想像していたより遥かに暖かい」 ノースフェイスの“インナーを外して3WAYで着られる万能ジャケット”が大好評「1枚ずつ別々に着れて気温調節できる」「インナーだけでも充分暖かい」の声",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HWkIzWUtYNS12cF9sMkpZcDFpVU52dE9OTlFaNjloYjllRmNtcXhTTFpnTUZpbUppWC1ISTVmTGpvdnZuVkJSSjFnNC1MZ0N1SWctSzRJZ1ZJUVZIX2huakJQZ0RUamJl?oc=5",
+      "source": "Infoseek",
+      "date": "2026-12-18T12:45:00.000Z",
+      "brands": [
+        "ザ・ノース・フェイス"
+      ]
+    },
+    {
+      "title": "モンベル好きスタイリストが選ぶ 「冬のmont-bell」BEST30",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41ME5ZZ0VvNFcwRjFDV19YODN4aVRhMS1sMWRSakRyV2NFb3hueGV1cG9PSklsWFRHN1A5M2tVRzM0MHVZWGozUXRTVDVRZG8zN0NtbFFiS1BTWndEaHFfNC1HUXM?oc=5",
+      "source": "UOMO",
+      "date": "2026-12-18T12:36:08.000Z",
+      "brands": [
+        "モンベル"
+      ]
+    },
+    {
+      "title": "【スノーピークランド ステーション 赤城】9月にオープンしたスノーピークランド ステーション 赤城へ。夏も冬も楽しめそうな赤城山です。【群馬県前橋市】【赤城山】",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SWHJjSjRFUElJd1lFM1VUa1RZY3ZHYmRCYUp6dlVSTThodDhmOFFRdlFqVEN3eURnRmFPYlMyX2xTbmk0M3lIOHVGX0NLV3NmVVE?oc=5",
+      "source": "LEE",
+      "date": "2026-12-18T12:31:57.000Z",
+      "brands": [
+        "スノーピーク"
+      ]
+    },
+    {
+      "title": "「想像していたより遥かに暖かい」　ノースフェイスの“インナーを外して3WAYで着られる万能ジャケット”が大好評「1枚ずつ別々に着れて気温調節できる」「インナーだけでも充分暖かい」の声 | ウェア ねとらぼリサーチ",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11LVNha2VRMC10UEl2d0cybVpGTjEwQy05MGFaLUhzNW85NjBDT3NpSWFqNGRaa0tPSExsSThqcjBrLVpKWU40dzNBdVJ0ZzB4REJ2SDFJcFB1NHNDdjFhUzAxSdIBaEFVX3lxTE5MREZEWGVTYWp1SWJLRVBRMFpEUDhnb0REcTRuWUVWMXk1cnRXUHFFOVBvbENJc2NScDhtTkFLWGtMc3RzbkhJNXFoQmdhTkJPQ01KQnZVeDhpS0NjZHVIWGwzYXV2cmJC?oc=5",
+      "source": "ねとらぼ",
+      "date": "2026-12-18T12:20:36.000Z",
+      "brands": [
+        "ザ・ノース・フェイス"
+      ]
+    },
+    {
+      "title": "＜画像4 / 4＞今年流行したファッションは「パタゴニア」に「ムームードレス」！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwZDE3WmRPR1lIR1drUjYycDhvV1E0Tll5M3Q1TUJLN01kZDJqTW5mMExaMEZJREhoeTZTMnVyYmt0bUpLSjFndmk4ZVltUnFocl8zb2ZVOHBHQkQza0hHdWV6WWFlZktXaDdR?oc=5",
+      "source": "ウォーカープラス",
+      "date": "2026-12-18T12:06:57.000Z",
+      "brands": [
+        "パタゴニア"
+      ]
+    },
+    {
+      "title": "アメアスポーツジャパン、展開する「アークテリクス」と「サロモン」の2ブランドにおいて、顧客エンゲージメント基盤として「Braze」を採用 (2026年12月18日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rdmlBTE1KT25zdUhqaHhnSy1sSEdJTVBKQkhaNVFBWXAzVVhoaWJmdTBWRzJvUWlhSGlBTUotZHdMTGRiMmlET3BzNzh2UFJZenRIWEtCNk1rdm1IOUVFOEZR?oc=5",
+      "source": "ライブドアニュース",
+      "date": "2026-12-18T11:20:55.000Z",
+      "brands": [
+        "アークテリクス"
+      ]
+    },
+    {
+      "title": "「愛用して3シーズン目に突入」ワークマンの1900円“伸びるあったかパンツ”が寒い時期に大活躍（Fav-Log by ITmedia）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hcmdybHN0SUUxZDdrT1JCQ3N5b0FlZlBMUGZQLXB0WUxyai03eGRiRWVydDE1RElzQVZfRFVxejktNkRSQ0F4SXJmNzROTWtiYUtUcVF1NW5BUC05TGVLZWFXeG04MzFuR2dkeTR1bXZtQ2VkVHhkY0FPMDVna1k?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-18T11:05:00.000Z",
+      "brands": [
+        "ワークマン"
+      ]
+    },
+    {
+      "title": "Supreme x The North Face S Logo Mountain Jacket \"Black\"の新品/中古服・ブランド古着通販｜スニダン",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PM3dtd21GZmJ1dlBfRTlva1BGSk9kWjN2dkVtZkpjRHBMTkVTUkNwQzJIZ3lJQ3ZubkhZcUh2a29KZlZiMGRiWk9R?oc=5",
+      "source": "SNKRDUNK",
+      "date": "2026-12-18T11:04:27.000Z",
+      "brands": [
+        "ザ・ノース・フェイス"
+      ]
+    },
+    {
+      "title": "アーカイブの面影を残して、街に似合う一着へ。マーモットとディセンダントが開発した、渾身の別注ダウン。",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TNm5NRXdQTVltd0p6S2FMREJ4TjJzSnBSNUpMWGRXaGwwY29iTW4wTG83b2Q2R19RRVEwcG01RUd1dDFfSGRyX3ctdG10amROQVZLWHJtX2J1YnFJM2lIQThNMGFCeUkxbUtmbFNMN2xzSlFpNWc?oc=5",
+      "source": "ニコニコニュース",
+      "date": "2026-12-18T11:03:32.000Z",
+      "brands": [
+        "マーモット"
+      ]
+    },
+    {
+      "title": "ミレーの作品鑑賞 写真撮影もＯＫ、県立美術館で来月３日",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85cWFmZjRnQ0g0SDRpcUpyZ3dNVl9ObTlFd1I2RVc3STQ4eGdUMUdHc1Z3UGp6U0dkN0diR3VSdWlSRHJxeVJpSU15Z2VKSV91WGl1Xy1VWm8wNm5YdkMyblY2QlY?oc=5",
+      "source": "sannichi.co.jp",
+      "date": "2026-12-18T10:21:44.000Z",
+      "brands": [
+        "ミレー"
+      ]
+    },
+    {
+      "title": "本日の【イチオシ決算】 長栄、コロンビア、ロボホーム (12月18日)(株探ニュース)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT3c5T1N1V2YwSkZkWXdxVXhJUTQ2dTlYaVdkTzFOZGZkRTluWndiS1liOVdFbGtlYnZGS2hXdnhjTTFHeTRhd3hldV91YmVRYmpNWkxIZ1lLSnQzSkV6aWdseUg3bHJwdHlSY0lTR3J2LTB1aVljTklWLVBxamFBTWtMUzlyazA?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "date": "2026-12-18T10:16:41.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "中綿入りなのにわずか64g。モンベルの「防風グローブ」は、手首まで暖かくて日常使いにぴったり",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tVkp6OU5Gb2tLR3Nkc1NGOTlsSUdBZldQNTFCODB6WEFtemF5azhvYWtCakZhYnQ0bjQyenl4bnJFam1WakF3UGRvcEFtN0k?oc=5",
+      "source": "ROOMIE（ルーミー）",
+      "date": "2026-12-18T09:58:51.000Z",
+      "brands": [
+        "モンベル"
+      ]
+    },
+    {
+      "title": "【ザ・ノース・フェイス】セシリー バンセンとのコラボ集大成！大人可愛いバッグやシューズが登場（＠BAILA）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40QmYwN01JZ2c0SVI4M0N1V2YzUU5yQ3FHc3NmN2E1WmdkU21JUFVGYXN6emdCd09UcVcwSDVsMS03eXg0aTFTcS0wTEJWN2YyT3NPaloycFRJdWdSLVcxdE1pOHowNE1FSmYyQlJUUXFNUmRIemhKVzZqQ2xETkU?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-18T09:50:15.000Z",
+      "brands": [
+        "ザ・ノース・フェイス"
+      ]
+    },
+    {
+      "title": "【1万円でお釣りが来る】暖かくてコスパ優秀！「今時期にちょうどいい」モンベル、コロンビア…本格ブランドの極上フリースアウター3選",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uM0NtQUM4Y1dzN3VLMVMwNkktOHVTU3dYNGpvSXpJRkFKVkdOV2hOQWQ5RDA4LXVEMXB4OFdwVjFUNTVBV3ZoXy1IaGRUMDhkUjdici1fcWVITFRldU1XV1J6S1p6TzRIMjFkZHJB?oc=5",
+      "source": "MonoMax web",
+      "date": "2026-12-18T09:49:14.000Z",
+      "brands": [
+        "モンベル",
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "「家族全員分を買い足し」の声も！コールマンの寝袋がSALE価格8800円に フリースを外せば暖かい季節まで使える2レイヤー",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yTGxYYXNoSm1meW5QaUxRN3E1M1pNTUdvank2bzNIcmUxRTRhSlFYV1gtNjRGQzJVbzI4Z19Fbl96OWFfTFBvZ0tiX1dRSFlwazlXZ0szX3NwWWZsNmxidnp0ZERJeW4xMG5ZUlNxRGt5bGx0Wm05Q3V3SjBjbDg?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-18T09:45:00.000Z",
+      "brands": [
+        "コールマン"
+      ]
+    },
+    {
+      "title": "【コールマン】「頭まですっぽり」と好評！寝袋「マルチレイヤーコットンバッグ」がSALE価格8800円 重ねて冬キャンプにも対応",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91WklxUzZVSUl2UVZPNU5NZHpJcXRKNmkxQUo3eDBQUEdwZC1WQ1pEbEFXVmRfOXFla05KUk41clhiN0VFcm9Sbmc2MU0?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "date": "2026-12-18T09:45:00.000Z",
+      "brands": [
+        "コールマン"
+      ]
+    },
+    {
+      "title": "【キャンプから街歩きまで】スノーピークの今季のダウン5選",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE84cDdtRmRkYTZBZDhzUWZxY1d6WDdDTTBwWFVBYzczbFFaSWJkZUE5NVRhS1VLQkMwaGQ0cDgyVTFES2J5?oc=5",
+      "source": "にいがた経済新聞",
+      "date": "2026-12-18T09:33:52.000Z",
+      "brands": [
+        "スノーピーク"
+      ]
+    },
+    {
+      "title": "ボルトルームとマーモットのコラボ第二弾。ゲームがつないだフレンドシップ、モデルにはralphの登場です。",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvRG1KbzlqNy10cm1jcVI3TWlNUHFxTWtZX0hFMlRKazM1M1JQSGU5dlhpczdQd3AwZElXZXNsX3JjYzVQTHZZd3hBS215UmM?oc=5",
+      "source": "HOUYHNHNM（フイナム）",
+      "date": "2026-12-18T09:16:04.000Z",
+      "brands": [
+        "マーモット"
+      ]
+    },
+    {
+      "title": "The second collaboration between Bolt Room and Marmot. A friendship forged through gaming—featuring ralph as the model. | news | HOUYHNHNM (HOUYHNHNM)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PNFdTUGIzdExpNVl0NmxTYkk1eEstODJkM0JJdGRsbVB3dHNXbFZMWDBYX3VubFpkM2xUbGNjaV92dkFQTjA0SVdIQnFEbk12Y3h3?oc=5",
+      "source": "HOUYHNHNM（フイナム）",
+      "date": "2026-12-18T09:16:04.000Z",
+      "brands": [
+        "マーモット"
+      ]
+    },
+    {
+      "title": "ワークマン「組み立て式の小物トレー搭載!?」3,900円の多機能リュック。傷を防ぐフリース裏地＆PC収納も充実、仕事も休日も活躍する理由とは（MonoMax Web）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wUV9UMlJCNF9vOF9vTEhMYUswUWpfMkZsaElXUUtSclB5QnBPMlNxLW5oUk1vRHlubFRtNUo0SnoyRmdnR2xTdUhpdW0zZ3JlQ1RYM1c0ZnNjNlIwbUJWZFFRd0xaeXo4Vk9ERm9ualZSRXZOcTlEd1FTUWc2TEU?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-18T09:04:02.000Z",
+      "brands": [
+        "ワークマン"
+      ]
+    },
+    {
+      "title": "「4枚購入し、さらに2枚リピート」 ワークマンの“980円フリース”が大好評 「真冬必須ウェア」「体温調節もしやすい」「洗濯も簡単、すぐに乾きます」（ねとらぼ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CNXoxUXBUNTRJWWpUSllLYkwyMDItWWFEemxsZjlXcjIwaDAzN0owNDEtSmdXUmloT09ZSzM0ODRtZ0lxdWhvczVkeEx1VHBIdF9iM3lORzJlS0FkUnZTV0VlSmVXd0pZcEVtbUE5eVBjZWczR3FSaTg0RFBhRDg?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-18T09:00:00.000Z",
+      "brands": [
+        "ワークマン"
+      ]
+    },
+    {
+      "title": "ゴールドウイン渡辺社長「開発体制が遅れた」と反省の弁 「ザ・ノース・フェイス」成長に壁",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WZ0NlZ2tBQnBBeUM5dzVYSk5PVjl5OHRBUnotbDB1SURIRkY0Si1uZTM1TFRocG1DWmJoMGlsU2xKRGhDTFhyMXRJVUJHRElUMnhxaWFSUGVUbFh1RFA3eEQ3WUpqU3ZUZEFfYnVpYzAwaEQ5bXF5RmhtcVdhcWc?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-18T08:45:00.000Z",
+      "brands": [
+        "ザ・ノース・フェイス"
+      ]
+    },
+    {
+      "title": "「有名スニーカーに劣らない」ワークマンの2900円“ウォーキングシューズ”が人気「履いて歩くと感動する」「迷わず2足買い」",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxakhIV2p2c1dodWlSU0QtenY2bmVDT3cwUlpFWEJ0UTktSGpDamk1QzcxRG0wdUFKOWFJSzNSWDRNZ1lpRmtzQW80TWZKOFlzSUFFUThlRXdNeVJYR3FRTXZ5d0F6ampLV2ozeVhsaGxHX2hWZnJlQzFpRmxCN0k?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-18T08:30:00.000Z",
+      "brands": [
+        "ワークマン"
+      ]
+    },
+    {
+      "title": "写真1/31｜マーモット×ディセンダントのふっくらダウンジャケット、90年代の“寝袋カラー”で",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QUFhjYk8xeUhIUWVyYnVNQnI4amI3T08zdkZtVkd3ZmhOaE16U25YeC1vbTI4bFBReUtJZ3JPaTAzOHdDNDhodU9aa05GWEk2blA4ejFCeHdRSTJOaVh5eFM5aUN1eFcw?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T08:10:54.000Z",
+      "brands": [
+        "マーモット"
+      ]
+    },
+    {
+      "title": "スター・ウォーズ×コロンビアのアパレル商品発売、アップデートした2016年復刻モデル登場",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ScGZNTFR6dmlObUVvbGtydkRpNm9neURBYmxvMjI1VlFjQmlYQWRyeTRfMGZyU29Yd2pZdmRRQVRZQ05UdExFMjl1VQ?oc=5",
+      "source": "ナタリー",
+      "date": "2026-12-18T08:05:00.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "マウンテンハードウェアが、カリフォルニアのトレイルシーンを舞台にしたドキュメンタリーを制作。東京・原宿で映像写真展を開催！",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95cVlsdDVqc3liQWNvOEtoZS1FUmRrdXI1YUtyZ3M5UmlFSXIxaTBiSEZMZ2pEQkpIcERnOXpFM3FJeThuVlJMazYyT2RlNmVHX1JrMU5ERjhGczBKYXc5SGZ1VEZ3YThPQmdBNGdfNDNxYUcxcVE?oc=5",
+      "source": "ニコニコニュース",
+      "date": "2026-12-18T08:03:28.000Z",
+      "brands": [
+        "マウンテンハードウェア"
+      ]
+    },
+    {
+      "title": "冬は下半身も暖かく、窮屈さは減らしたい！ノースフェイスのフリースパンツがセール中（ポロンノCamp） - エキスパート",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeVVDVnRHRXhBRnJVaGJ5czM5OU9zNnltbGxrVGdCVGRaMVJMdEVOM01JNWJ5QzUzZENEcXNoNHltUGIwYVBuS29OWURpUjV1NmprRWFDcFEtemItampZQ1RnUnEyVWZ2Tm41emx3QmdveG56WklYVUQ0WHpMUlBmSGtLVVU2eVB4?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-18T08:01:32.000Z",
+      "brands": [
+        "ザ・ノース・フェイス"
+      ]
+    },
+    {
+      "title": "でかマーモット「ビスケ」を親子で探そう 吉祥寺「マモテラス」に6歳未満も入れるファミリーデー開催",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90UDBxSHc2SWZodG55T0x0Zy1zOWx6eUt0c3hpVTkyQkxBRUVWSjZwa3JBbjR6VV9kb3Y0QTdRS3Z0b1FMN2hGak02THZhc2FYekNrNGdZSHVRdGhhbmFz?oc=5",
+      "source": "ライブドアニュース",
+      "date": "2026-12-18T08:00:00.000Z",
+      "brands": [
+        "マーモット"
+      ]
+    },
+    {
+      "title": "でかマーモット「ビスケ」を親子で探そう 吉祥寺「マモテラス」に6歳未満も入れるファミリーデー開催(全文表示)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ncU1rXzdERUs0UkpuU18wWjVhOFMtRlNPSTFiTzhxQWxEY3ZHMTBYOE91aHo0aTFPUEhDVnI0TktlSzdYVng1VV9KaEhDd3FuMmljN241c2NkQQ?oc=5",
+      "source": "Jタウンネット",
+      "date": "2026-12-18T08:00:00.000Z",
+      "brands": [
+        "マーモット"
+      ]
+    },
+    {
+      "title": "＜画像1 / 12＞CHUMSの広報担当者に聞いた！2021年春のキャンプギア売り上げトップ10",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lOVhzVXpDR2hPS3NFRFFmXy1aNlBzQ0FpYUNOTGo1SHJFek81LWQ2eThES2tpdk1YTkd2Rk8wT0loMTJkQjRmU09kOTJPdXZXemFtMW4zVkViYU9tLWVJTkYycUx2TUtKVmJndmV3?oc=5",
+      "source": "ウォーカープラス",
+      "date": "2026-12-18T07:58:21.000Z",
+      "brands": [
+        "チャムス"
+      ]
+    },
+    {
+      "title": "「5枚まとめて購入しました」 ワークマンの“980円長袖Tシャツ”が大好評 「周りからも評判が良かったので2着目を買ってしまった」「異次元の着心地」（ねとらぼ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pODlXdUdvVHlmZGlhd0k3cGJVNVlFandIa3k3WlFEaVNDN0Y4b2o5ZnJxSTMzbWwxRHg1ZmNSZ19CMHpJamhqU3ZMU2ZzTndZazhkVHpyZVZwd2dsYnFGVEZWNlhKUjRFLVhpUzNXZmNhTGZ4T21DTDFVWEt0TUk?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-18T07:50:00.000Z",
+      "brands": [
+        "ワークマン"
+      ]
+    },
+    {
+      "title": "全方向から炎を眺められる、スノーピークの最新薪ストーブ「アルマストーブ」（GOETHE）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRT1BybWFuSEpBemw0dmhmaDdPWVJIdm9KUkNvbWtxb1ZHTFdqSWd3R2NQel9IYzlvQWNDM000S1BuZTVCa0pmdmxNN0JhclA0Q3ItQVRBT2F0dWJBSmxONkRDT0gtbmE2dW1XN0dWNWJYSTJrQlRTN1MtNTVuTk0?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-18T07:30:05.000Z",
+      "brands": [
+        "スノーピーク"
+      ]
+    },
+    {
       "title": "コロンビアが２６年１２月期配当予想を増額修正",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FdXNkSEdNOGhZZTlUUlhYQXdXekhWV0VqenptdlpWVWVvSEM3QUw5a21mWDlmaGRPNG9JRVZMR1pablpIb214dzNrQ3ZBVnpBUUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IZVhZV1pHU19fYThXcUt5S2R4QnZhMVlSQm0yS09HVjVtdjlLcktZQVJmM093QkFBZUxRVjRNVjJ2a0M4VlFUSXhka3B4WVpDSWdQX3JqSjBnZjJpdHE5SDFB?oc=5",
       "source": "株探",
       "date": "2026-12-18T07:22:00.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真36/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoUV8wZ0pTaGY2NnRWeUt4V3hIbnBPSERKN0tkUHhieHRickkxWUtuZC1TdnhBdzM3T1lvTy1IRTBWQzhMN2xSX19KNUU4OG90NnUyNEVQYzF1b1FxWDNBNWRvZGJ6M0wy?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:45.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真40/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CRE5mYmc3MkhkYUZXcXJOVG9FR1ptcklGeEJUY3Juc1JkYXIyd3o0dkg4VlFJcExNSTZGeEp4WmJ6bGhZSG1vdjA3Nzg5bUt6YXVGRVlXYTN5T1JPa3EzMXRUaE0wOEIy?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:45.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真42/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nSkZLNTBDaF9MdVVJOEtUVmRHelkyWGhXNFR2MWQxQnlfMEpnUWRobzBaVnlPeWFJbnZEMnpXMm9hZ1BMaVpmR0ZteXY3MFoyTkVBR3liSVdHM08xWUsyWUExQkNBMWpW?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:44.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真16/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOWmZjY08xTGZqM2VMNTc3dnlEOV9FQWFyUEVGSU9DeDR1RWxicXlDZWZnTFJSX2NkZ2NVRTk1bndZbmZSZ3Q0ZkFDdnhKa0d2RVpIdFlxOFJNRHJTdXN5ZlMxSXRGUUtW?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:43.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真19/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14b08zc2N6cFNudlhGclllVDYyZ29xMkU1YkJWUE5RalVVS1JmUFF2dEZfWVFGVEZxeGFFUnJIdXNWUUF0Xy1JMzZXSTByY0xHUjBrUXpOWWFFUzJQNjVCMVR2MGM3ZWVU?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:42.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真44/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mcjEyVGJRLV8xOXU2VlJDaTJhYUF0MC1lY3lKdEdrbk42dzcwalRwMkVDbFVMUHk3RUg4MU5seGJ3b1VlU1FDQ2VxUjhsQjM1b3VGTGdlY3pTTmYyVGxkQWNqZzJvem5v?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:42.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真15/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJdHVCLW15U2hFNml6ZklfUHBaTy1tT2tFUFZOSE45UUxjUVp3MmNZQXZWUU9uRW1jNTJQUWl6b2ZfVzkzQnRFNFgtTXBJOUEtdDJTNF83ZnJFVjZsTTlHUGc0c1ZoR3FB?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:41.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真24/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBTDNqakNzaWxTM3VyM0dubkItampLb0tVdno0S0lydHA3TWV0dkRVUzJ1eExZZDF3X1BuYms1TTBWREpJTXNFY25UZzc2TFFjNFFzVGFIYWFNOEtITXhJdGx6MjJIblZY?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:41.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真12/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XRkF6YVRQMHduRERtNU56LWpfZHpzbk5LRXZtZjNUTWFEOHVkc2dDZnJFSTN3U2xjM2pTUlgtRDVJMkppSlNGczRObF94WmVYVW9JN0VnWUItMUszRHBwejlkTkQwVUkw?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:40.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真23/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XQTlHcE5oYWNlQTJoQVNpcUdXWGJDcE1VUXJ4S1RqWWVKMEkwSkVqTlpITkx5QkN0M2MtcE0wY2tpaXlyNTRuWjJmU0JZak1FLVZsMmRCTklwZ21PZkE3RTdlQmUzUU1P?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:40.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真52/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05QUtlOTNmMjRSdnExN3VFYkFFbUN5TmdfSmRHci1zNU12YmVmQlJaSmxlWlM3NGdTTDhUbVZ4YWUzQ251bzgxVjdwaWwtT3JNY2ZlRWpFdzNIbnlhLVFDQ1U3X2V4SGFh?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:39.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真20/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLRmd3UTZoc0pKSW9LVzdIRXNibzFoZk9rSVdPSmY4b0RBNXdOMGNWRkE5Uld6QU81YXZhcUtXNWlhQWlQSUhiTTlyN0dGLUItZFJzQXpJN0VVMENBNnBEVU9fWllxOHBL?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:39.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真3/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzWHQ0bDB0QUxwVmtNSEh5WGRmTUVBSlJyNTM3aHF5TVA1UFdCbnI3Zmh6TGpPVl81eHBZZ0hjVE9RVlY3Z3JRbUF5YnY0bWxVSEFWZEVKVlhXVnRaRlBPNEJmOXlyb0tW?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:38.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真10/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vdmd4YkFzUlRuNXBkQ3RhOGxoQ09FemJHRVBIMlBsSllOVGJHZnlqSGtOWGpPSlFWMkdWcW9lYld1eEdKeVpMcG5DY3V1LTZVOUZaT09mVUpIOHo5QkZoUlFjdV9ObWZS?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:38.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真45/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WZmpIa3NTTVFOZDc3WHR3R0wxS1JLN1FicERsY09qRmx3S1VRaHlKT2ZMNm5BQ01VWTVxdzNLS09vVG5QMFNXRGRENWY2OFk0U2M2cmNDTFZ3NEZLYUljSmJ3UmdaOVFG?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:37.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真22/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xWjBEOTkwWGNNMDJ5NDRJaUhtekRuWUw2bXYyTmIwbXVaRGFRZU9CU29QbGw5ZDdaTk9wMkZ1MW5QanJTZFd1ZjhGTGE4Rk9MdVhnc3Q3RVo4eGRpN0pQdloxNl9ZTkNR?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:37.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真14/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94d0FaUEhqYnJtWG5sLUlpS3dtam5OczhwR2RJUFdlTDVha1BTUXpMNWJLUEFoUFRJYjNyQmJzLVBEdFo3clMxQ1pnVHp4SEQwQ1AxQUdPZ2lDZ1VZeVp3WXN0cGx2MHNh?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:36.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真37/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjbkpWN0xmVFVJTC1HNVJUUlJUR1pfb2Y2N0VpLXVybGFRY1ZyaTBpdnliU3BqdVhLS3FRa2FKcHF0YkgxVXQ0OWZaRi12cDdoLW1EN2JMVWFTSFBPaURGVlBkTHRXOGVa?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:34.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真8/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xNkNDcFNZLU96bVU2M0NYM0x6X09acTEyN1FzaEhrdFBiLVJ2cGN1eWtzcnlIY1N3Mno3T0pISmtPQ1c1bmJtakJXYVB5TUF0cnd2cEx6TmRiUW9rWlhjREhaTTVnRXY3?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:34.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真28/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pU2NsRVk0RW9aNU5rN2doMmlCWHk2OVRvS0hFR2FqU3R6dVRaREFUTFFva0Q5MDgxakVNQll2TEh5Q1ZUR3VLaVF0eEJfRTJWaTFOS1ZINHhnN1RGVDNIbS1pUHRnQjAz?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:33.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真46/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15bzR1LW9YU2VwSEN0X0NYVWphczlSS2J4TlhzS0VqclNnb1Exa2E4STVxTENvT29Ob1ViNXpWaEhpQlZ2a0oxLW1GeTctbmhFVmJCN2V5TzBPTlZ1SE9QS3hPd21Sc0pD?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:32.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真2/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wT3g5bnBPdGxHT1pRcU9DSDV5ZzRzWmJFS3RzUzFqZGN0OVJONFBLdzdrLThnWXZMRm1JQTlQNUJOS0JSREY1cVF0RWVKYTRTOVNDbWc2WGNUZnpSS2ZTMTM5eHljSWtM?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:32.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真35/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwVWxIZU1WejliVVpvQXZOa1c5M3F0aTRNUnFwM0IyR3g5cmVMNlhOV3VhSWpqUVJCbDBNbFduelBrNEoxbm5ZRFZOWFNmLUZQUmViak0zMlFRbGJMeFl3X0U2bDk2RmNj?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:32.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真29/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZTmpKak1ibTFENm5qYW8wVUJtcGhYVk1CWWI3VFFtZkNpemU3b1NnYUN0UlNob3ZHeWpjWTFOQWpWWkNzRGVOUTBRWXAwNXlQbFJsRUozckxkV3ZXeDVpSUhwYU1PbVlY?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:31.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真33/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiMHZVeTdfT1JIaHVjalBLZ3FramFYbF94VTlkSkNlRUNpOFZ2R2hLUlVpWThnZ3hsYkRGTUdwUjdVUkRVWWdzZVU5M0ZqbWpXMjIzN1JfMEpmR0hEcHI0VmxDd2xPeUJL?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:29.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真21/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43c2N5bDNWTUVyOTk1a2VxMGpGeGdOZDRKZjFHOFVZM3FzSE1YTGtYRVVHbFhxa2lOTDQxRmRTbkhFTGM3TWRWUk5FZEZtOGFDaGxHU2Q4SG5NUl9WOUhpeTNMNWgtRVpJ?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:29.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真26/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pNktKeWlwMUZxUjZKWE52cjJYR0tsVUZRbEJfLVpybmp4REp4V3lCOFRwbTZtUkV0b3Etb3dqaFZzVEtzelhGckVWX3hVYVRyM3NfX3lITHBoX1RnX1h1X2hoLU94ZkVI?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:29.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真18/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5laWlCUnVqeWlRTFFKYkR6SGFKd19aelRuYTVjRWxrN085Q3VMOTl6VWNfOC12TGVuSmEzWWJTam5LTzBKaFFSTUhnQTMtLUxEeDB3LWFJckVmMjZhcld2MFlxTEF5ZWtu?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:29.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真41/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DX09mMWdvVmlOb2JsQnJqTWt6QUVwOEdwYkYxVlk2THZRZUhHRnFmdjFhb3ZpbGNjaWZleGR0TGNHYnFScmppMk5YSVRaSG90bmRfY1N3Z2Zxbk5IYWxEMWdfeXNaQVVf?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:28.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真13/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByblRsR1p4VDQtZTVBM3dWbVE0c2J3RERtRFhrOXhDdDY1dWZkdmlEaVRnNmtxVjdvNm1YYjNvanp3aWQzMm9IN0N6M2RlS0VvQm5qYTRuSS1SWTVwMHh1a0wzMzRiWUlJ?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:27.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真51/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Vb0dwSl80XzcyaGNIMzNEcFM0cVI3S2lfTUxtMlB1NkJaWVFtQ1FZS1c3Z0RBb3JoWmFUQzNYdWlEdElUa2liaVZma2U0aDJaMG5LX0RFdVpINGhvSm9BQWJReldVVUVT?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:27.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真47/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DTEYyUmVTZ1ZfV0tMd1JkUHhYeXJSbFBKUmlma0lpWUxMQ2ZSb3FBNXFEazZBRUpSdTZSbUpCTUFlb0duV3AtVlQyMW9fbURjamJkVURyQUlGZW5yWWdlaVp5MmNlN1ly?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:26.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "写真31/52｜コロンビア『スター・ウォーズ』“劇中衣装”着想のファー付きジャケット＆通信機パッチ付きベスト",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HZHk5Sm1TcDdQTzRYYTgzRkJOS2ZKbFlVekEzeXFlTklYU3hRQmdvclNKNFV5SVdjSDZSMk5fRnkxNGZuQXMxRFE1RVRTd3dzdWlkRk9UQlBrTThOdFMwUnk1NmlMZVJH?oc=5",
+      "source": "ファッションプレス",
+      "date": "2026-12-18T07:17:25.000Z",
       "brands": [
         "コロンビア"
       ]
@@ -20,8 +642,17 @@
       ]
     },
     {
+      "title": "【決算速報】コロンビア、今期配当を30円増額修正(株探ニュース)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmJhZksxZHFXVlNpS0hkRVhUaXVqdlY4eGxiS2ZZYkZLRTFITUF3d0ZFMlc3Y0FIWnNVZXo4ZWhjQ3g2TU9XdXFzVEhNTDk1VEc5VVJCckh1Q1NhREZ2dF9yRWUxeHhBYTROZVE3N0o3aU5lS1diYUlzOWxGLTlQNnpQOGR3Mjg?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "date": "2026-12-18T07:01:02.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
       "title": "「スター・ウォーズ」とコロンビア、10周年を迎えた記念すべきコレクションが登場 『THE CASSIAN ANDOR COLLECTION』",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYbVB0OE1XWjVNTXJ0Q0FjWGxxaWNhaUlnYVg2S2RxVmhYajRUZ3ZWU3NjVGpERWxKSFI5YjhBWW9zMm1NTldOUU5KRF9oMlkxOWNWc3J0cXM0REx5NjJZUG9qYlJpSXdDUkwwWjVMaGpwWmRQaFUyeg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41M3hUN0swNHBCekF6SUpuZHVFTkpXQVM4eHBObWdpVmtXMi1iZXdwdmVDR3A4clRDVzFPZndYNnJQMmw3ZlMwc1IxLTdHaDJyb2d2Uw?oc=5",
       "source": "ニコニコニュース",
       "date": "2026-12-18T07:00:34.000Z",
       "brands": [
@@ -74,15 +705,6 @@
       ]
     },
     {
-      "title": "スノーピークの2026年秋冬ダウンジャケット5選",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QUDZJd3dTUWFkMVhoWTRzVTJYUnEyOXQ5bjkyMHY1aU5aRjdRWTlWNVRNa2UwcE1GTjdENEdSWVlPcXRHWXI3V0t4VkhnVnlqMXFPamJHcmxURlFPdkgxVjhxZkFjeXRsTEN4SDkyMzlEN28?oc=5",
-      "source": "Excite エキサイト",
-      "date": "2026-12-18T06:15:00.000Z",
-      "brands": [
-        "スノーピーク"
-      ]
-    },
-    {
       "title": "米国がコロンビアとの相互貿易協定の実質合意を発表、米国の関税措置低減の可能性にも言及（米国、コロンビア）",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4VzdOWEZpUGtfZGJaZ3FQTTRaWnNkM0o0cVVKVVFMa1ZPc3VkV3UyUTU4UHg0ZGxnQU5JUnBqZFRCeXZfSFAyVU94U2t6U2ZiUDUtdkJCdXJ6bGFBa3dUOGcta2JGTW54RW1R?oc=5",
       "source": "Infoseek",
@@ -98,6 +720,24 @@
       "date": "2026-12-18T04:00:12.000Z",
       "brands": [
         "コロンビア"
+      ]
+    },
+    {
+      "title": "スノーピーク、2026年秋冬ダウンジャケット5モデルを紹介",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xQWtpV21zcl8zdUprcFVIRVBQazVoX1ZBWVE3dHdMRUxBTExfNlljQlAxWk9CMGtzUFZTTVlZM2pxLTd6YnZj?oc=5",
+      "source": "Dellows News",
+      "date": "2026-12-18T04:00:02.000Z",
+      "brands": [
+        "スノーピーク"
+      ]
+    },
+    {
+      "title": "アークテリクスとサロモン、顧客エンゲージメント基盤にBrazeを採用",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDSW9lWWw0aml6RkotY21BclZuMU1ZSV91WWRpWG1qY09FX1BlenVGME9kcy1YemZPUUN2SllmXzBTaU42SXRF?oc=5",
+      "source": "Dellows News",
+      "date": "2026-12-18T04:00:02.000Z",
+      "brands": [
+        "アークテリクス"
       ]
     },
     {
@@ -119,6 +759,24 @@
       ]
     },
     {
+      "title": "コロンビア「THE CASSIAN ANDOR COLLECTION」｜『スター・ウォーズ』キャシアン・アンドー着想の全12種",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aZUtyUmg5Q2w0amw4dERsc0ItaTFDWV9xWjJQcFJDdDlVNEpxUDg1TVFPOVp4TmhaaHpROGMwOGxQT2tRTEtKM2Z6RkNBdWM?oc=5",
+      "source": "TRILL",
+      "date": "2026-12-18T02:57:34.000Z",
+      "brands": [
+        "コロンビア"
+      ]
+    },
+    {
+      "title": "小さいバッグだと秋の荷物が入らない…5Lで余裕が持てるノースフェイスの200gショルダーがセール",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUTlkZHFPdWRqS2ZUS2dWdGtxZ0xELXp5cVVONW43QXNiZE9BbUI5N1BXZU5RdENWYnRaMk9BcHhQdHlXbC0xLTlac09HWUNIa3V3Y0ZTcExuTnRZOTRYUXp1ZFVVQ3BmeUtOaGpmOVNHajBvMWlkdnV0Y3RFN0hTSThSVWZWNzZa?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-18T02:56:46.000Z",
+      "brands": [
+        "ザ・ノース・フェイス"
+      ]
+    },
+    {
       "title": "【ベストバイ2026】パタゴニアのバッグ、サロモンのスニーカー、DAWNの水着！子連れおでかけに活躍した愛用品／スタイリスト高橋美帆さん（LEE）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFOUFjMXZsMHY2VXJlLWFzRTFWY2JVTWtpS2xSdmJuSGNQeXo4WS1SZlVCTTlybHpaVnhMY0VqYVFsV0g1M1dMMEUwMjJDZEZUMUstS3ZUTzU2a29Mc2lOYm5hazFPQjlvVnV6MUNXT04tWjJqTm9XYVFMRFRhTmM?oc=5",
       "source": "Yahoo!ニュース",
@@ -137,12 +795,12 @@
       ]
     },
     {
-      "title": "コロンビア「THE CASSIAN ANDOR COLLECTION」｜『スター・ウォーズ』キャシアン・アンドー着想の全12種",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZTXNsNlRxUFdpRXUwWkFwLVJWLURpcjZ3QWdYZmFwbGF0RlJlN29WOERmbGhCMl9jUzdlNl9PVl8wU0ZWeXc?oc=5",
-      "source": "Dtimes",
-      "date": "2026-12-18T02:35:50.000Z",
+      "title": "パタゴニア2026年新作ダウン5選！ビジネスでも使える新型ダウンセーターから“超タフ仕様”までスタッフが徹底解説",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95NEU4MEd2RG1vbUF3Q0lHU3VvMVcxWmQ5TGIxcGRpdTFmN29tUnMxSXB2X2RRbnhTUllFeFZtZUt6bFRwYlZwOHg0bDhZZ2ZTNEJHczh1SQ?oc=5",
+      "source": "OCEANS オーシャンズ",
+      "date": "2026-12-18T02:17:46.000Z",
       "brands": [
-        "コロンビア"
+        "パタゴニア"
       ]
     },
     {
@@ -165,7 +823,7 @@
     },
     {
       "title": "ワークマンの防水防寒ウェアが爆売れ 上下セットで4900円、手ごろな価格が魅力",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLUDY0OUZrX1JIalpSM3ZxbTJvNWVHc3pXSU9fdjVOUGJFanBYVnQ4U2EyelhXdlhHOEJIaE5JclV5UXRETnpraDRONkRMbF9Md1Z3VXF5cmNsZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZODVCbGp6cmZqZFlRQnROLUpiaGtTTVZsMmROeUlIRkNZWGFLVC1oR09pdVlvRGxZTjVQX3lERGt2clRjUkU2NlVKNmFiZ1h6aExITg?oc=5",
       "source": "ASCII.jp",
       "date": "2026-12-18T01:20:00.000Z",
       "brands": [
@@ -263,6 +921,24 @@
       ]
     },
     {
+      "title": "Supreme x The North Face Split Nuptse Jacket \"Black\" ND02400I / NF0A875Fの新品/中古服・ブランド古着通販｜スニダン",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NNFpYeUNWeGs2SXpWM0VxLWpRN092STJPRHd5blJVbWNuVmlEeGFhUkZuek9Ea2R4M0hkMUpqVUJ4cHBsTHM2TmhJSUI?oc=5",
+      "source": "SNKRDUNK",
+      "date": "2026-12-17T21:58:18.000Z",
+      "brands": [
+        "ザ・ノース・フェイス"
+      ]
+    },
+    {
+      "title": "画像 | 《10万のジャケットも売れる》カナダ発｢アークテリクス｣が急成長､アウトドアガチ勢\"以外\"にもささるワケ",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkNlNFN2ZMN1Y1bEk3bzR3amljQ25WdllYckFoU1YzdkYzcmQ2XzRtVm5mY1pNcDItMVBGWGxwRmlITmU1VjZ6bzRYTGZUU0Y2T2RiYzJCQQ?oc=5",
+      "source": "東洋経済オンライン",
+      "date": "2026-12-17T21:45:00.000Z",
+      "brands": [
+        "アークテリクス"
+      ]
+    },
+    {
       "title": "「La Fonda Colombiana」：Jonesのシェフがパリにコロンビア料理の期間限定レストランをオープン",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVTZxRE5kRy1rdC1vaGsyb2xSSHJKb19vZzBzQWQzWkkwUFMwRk95dVFUY0tTTEVMbE5uVmlKaERlQWZ6TlEtMGxQVkpvT3BDak1kaTNuQ0ZsR3c5SzJhdkFDeHJaVXg0WWhnVnpnQmFEcFdaVEk2OHc2Q3VRc2tHbHBJTGkxYko5b3RDMmlMOU4td3FkWTFlRTBGWHVjWk9BaHVfMUhyejVxR2JrTG10djJNM08yX3VUVjlYeWRyQ1FJcU81S3FjOGRrTzdkVjRjRzZWVEpyb0VXa3kzWXRfYlY4Wmk3djRCcE9TeWJUb1lLX1lWTndxUnBEMW0waXlObFE?oc=5",
       "source": "Sortir à Paris",
@@ -299,6 +975,15 @@
       ]
     },
     {
+      "title": "西日本最大級のアウトレットモール「神戸三田プレミアム・アウトレット」に「スノーピーク 神戸三田プレミアム・アウトレット」が11月20日（金）にオープン",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkQVRycjZPR0ZEV3pKVEdhemptS3hiUm1iZ21YbFE2VHI4ZVMtdlFVMkFSNEFGSTJQODA1bzNPQW5xTHZnazdubGRwVFVpMmZGdl9NRkQ4UWRUekk?oc=5",
+      "source": "朝日新聞",
+      "date": "2026-12-17T20:19:55.000Z",
+      "brands": [
+        "スノーピーク"
+      ]
+    },
+    {
       "title": "キャンプ好きは必見！【コールマン、キャプテンスタッグ、バンドック】アウトドアチェアが最大59%OFF！Amazonセールで今が狙い目",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kRkxtREJMU1ZnbmFEUlB3clA3M2V2SW52XzVabmhaOHQwd1ZnSVVoMG9FUEdjUlM2d2gtdC10MXFtVXdPYlIzWWRscGlKRDFnMV9CRVdB0gFbQVVfeXFMTnl6b0ZfSWc5d00xelhjSVUyejlISU1rdDhkOFVxUXVZaVZ5RDhTMEZNT3NPaGQ4T25lWjZ0OTFNMEJuLVVZZ04zU2pvZGFqTDF3aGNPV1FhbEowZw?oc=5",
       "source": "ウォーカープラス",
@@ -308,21 +993,21 @@
       ]
     },
     {
+      "title": "スノーピークとフィッシュパス、環境DNAを活用した生物多様性調査の共同実証を実施",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WZFp6SkRIWWhsNzBfVTdPdGdEM1F1anpmRHBrRlpuSUxNVzNBa2tVNzJPY05LaWV6Tk5CeUtLV1ljendJLWNOV1pBVDVCWldMemFQa1F1SmpMS0RWSFA1UHUwMTZoS1VSSmpmdVNMNA?oc=5",
+      "source": "山陽新聞",
+      "date": "2026-12-17T19:41:15.000Z",
+      "brands": [
+        "スノーピーク"
+      ]
+    },
+    {
       "title": "画像1 / 20＞カタチ、容量、デザインすべてがパーフェクトな【マムート】ショルダーバッグを最大27%OFFで手に入れるチャンス。Amazonで即買いすべし",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hWV9CUjU4c0lMQkp6T0JJaGtOTlhmTnpPa2lGbmYyWnNxeFJrRWl5MG1QRE1lS2ZCS296elNFWW1feDVFelpaNHdsR2hHUC1FSlBuZzVWT0U1NHJiNFhSbzlmR1N6VVhsbk1IdXZB?oc=5",
       "source": "ウォーカープラス",
       "date": "2026-12-17T18:19:49.000Z",
       "brands": [
         "マムート"
-      ]
-    },
-    {
-      "title": "スノーピークとフィッシュパス、環境DNAを活用した生物多様性調査の共同実証を実施",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03N3MxRXVOdXJ0RDZHRDRNZjlvSC1oTTcteGFLMXM4U0ZvRHBUR2RwZUhITnlSYXVqYjNVbndHREVRYzhBajk5M3pZaXo4Z3k4QzRFQWVUek03aUVHZFo3eEdGdEUydWV6X1pUM3ZLNA?oc=5",
-      "source": "山陽新聞",
-      "date": "2026-12-17T17:42:10.000Z",
-      "brands": [
-        "スノーピーク"
       ]
     },
     {
@@ -407,8 +1092,8 @@
       ]
     },
     {
-      "title": "「夫が買って私も欲しくなり購入しました」 ワークマンの“1280円スウェット”を着ると…… リラックス感のあるシルエットに「安っぽく見えない」「良すぎて全色買いました」の声 (ねとらぼ)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYURMZnlQNlQ4Y09DWnhfcFF3VkJZU19YN0xXc215el9Da1NFcFZXcUtsWjdtZ0FkeGU2dklZdW1DSDJLbndoQnlOZ1hiLWlDdEJoOC1LNXkyd2phLXNGYUxFMU91bHNfVVNNbl9pWGhHZW9Ua1FzQkVaSDNBYWtrUG1YZVliMHg2aXVzdkRR?oc=5",
+      "title": "「夫が買って私も欲しくなり購入しました」 ワークマンの“1280円スウェット”を着ると…… リラックス感のあるシルエットに「安っぽく見えない」「良すぎて全色買いました」の声（ねとらぼ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwTDAtYW1rZ1JHWGdFbWt0dTJ0SG1vN3RObDVQQUJSN1pXRU9sQlJLVW5YUC1tLU5xNnVpdGMwMFpUR0M4RlVNdV83RmFUWEk0NU1kdTgxd25NcmQwbHZkbnFMbExubHcxZUE3SGZHOGtoTXM4eDA1emd6dTJYXzQ?oc=5",
       "source": "Yahoo!ニュース",
       "date": "2026-12-17T13:40:00.000Z",
       "brands": [
@@ -416,8 +1101,8 @@
       ]
     },
     {
-      "title": "「夫が買って私も欲しくなり購入しました」 ワークマンの“1280円スウェット”を着ると…… リラックス感のあるシルエットに「安っぽく見えない」「良すぎて全色買いました」の声（ねとらぼ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwTDAtYW1rZ1JHWGdFbWt0dTJ0SG1vN3RObDVQQUJSN1pXRU9sQlJLVW5YUC1tLU5xNnVpdGMwMFpUR0M4RlVNdV83RmFUWEk0NU1kdTgxd25NcmQwbHZkbnFMbExubHcxZUE3SGZHOGtoTXM4eDA1emd6dTJYXzQ?oc=5",
+      "title": "「夫が買って私も欲しくなり購入しました」 ワークマンの“1280円スウェット”を着ると…… リラックス感のあるシルエットに「安っぽく見えない」「良すぎて全色買いました」の声 (ねとらぼ)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYURMZnlQNlQ4Y09DWnhfcFF3VkJZU19YN0xXc215el9Da1NFcFZXcUtsWjdtZ0FkeGU2dklZdW1DSDJLbndoQnlOZ1hiLWlDdEJoOC1LNXkyd2phLXNGYUxFMU91bHNfVVNNbl9pWGhHZW9Ua1FzQkVaSDNBYWtrUG1YZVliMHg2aXVzdkRR?oc=5",
       "source": "Yahoo!ニュース",
       "date": "2026-12-17T13:40:00.000Z",
       "brands": [
@@ -449,6 +1134,15 @@
       "date": "2026-12-17T13:20:00.000Z",
       "brands": [
         "ワークマン"
+      ]
+    },
+    {
+      "title": "「労働は大変なもの」という価値観からの脱却。スノーピークが仕掛ける新しい働き方とは？(1/3)",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VNXJaT1FtX08wek5McWNjN3pxWVlqb2J5Rm1sNXhRSzY5dDdiSV9iMG9JNV9RTHpIeTZ0MXhKODhqdWdKSExOV09qZzdndG1rR0k0NDFB0gFbQVVfeXFMTU5NbEFCTnByb1Zud2ExR3dUbnl3NkFQZ3FWbHBXNW8zRmNoRDFoMHh3akQzR0JlRDd5QkFGV3VJQ3Iyd2FuR29TbnE5dHM3aURIQzVYd1poai1mbw?oc=5",
+      "source": "ウォーカープラス",
+      "date": "2026-12-17T12:58:50.000Z",
+      "brands": [
+        "スノーピーク"
       ]
     },
     {
@@ -590,16 +1284,6 @@
       ]
     },
     {
-      "title": "濡れた氷上でも滑りにくい！ コロンビアの防水チャッカブーツが19％オフ（GetNavi web）",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3BLWGtrMUVGaUhsbl9NcmhhblQzVGs1TkhJclhRUS1sbTRJWE9OYnYwRXV5TDQ3cW50SU9yNkJtUG1lbzhGYVgzSzNOaEJudGN2aWN0bzM1T1RXc1RPREFkZ0RSb3N4MjBkN2hZZjFId281X2ZvRVJIeUs1VHJkTm1ETzJ0RnRJU0tjV0tnOUFmZw?oc=5",
-      "source": "ｄメニューニュース",
-      "date": "2026-12-17T10:45:00.000Z",
-      "brands": [
-        "コロンビア",
-        "KAVU"
-      ]
-    },
-    {
       "title": "【付録】ニュアンスブルーがおしゃれ！ コールマンのミニポーチと「マンダロリアン＆グローグー」のチャームが登場 オトナミューズ3月号増刊（Fav-Log by ITmedia）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90Skl6S3M0aGZKbjhzd0ZqUnhmMW11SlFfdHRNNmRqeHNUM01obnRiczJsYmN4eUNJMlQ4U2phdUlaUEJjVG43TTh4WS1fLTVOZExXWWJjWk94RjNPQ3RBVlRVVzc3WDMzX1JMVkQtZ3JuRWxCSlRuM3BRNURLWHM?oc=5",
       "source": "Yahoo!ニュース",
@@ -624,6 +1308,16 @@
       "date": "2026-12-17T10:45:00.000Z",
       "brands": [
         "ワークマン"
+      ]
+    },
+    {
+      "title": "濡れた氷上でも滑りにくい！ コロンビアの防水チャッカブーツが19％オフ（GetNavi web）",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3BLWGtrMUVGaUhsbl9NcmhhblQzVGs1TkhJclhRUS1sbTRJWE9OYnYwRXV5TDQ3cW50SU9yNkJtUG1lbzhGYVgzSzNOaEJudGN2aWN0bzM1T1RXc1RPREFkZ0RSb3N4MjBkN2hZZjFId281X2ZvRVJIeUs1VHJkTm1ETzJ0RnRJU0tjV0tnOUFmZw?oc=5",
+      "source": "ｄメニューニュース",
+      "date": "2026-12-17T10:45:00.000Z",
+      "brands": [
+        "コロンビア",
+        "KAVU"
       ]
     },
     {
@@ -918,7 +1612,7 @@
     },
     {
       "title": "【Amazon便利グッズ】アウトドア以外にも！日常使いしやすい小型クーラーボックスのコールマンテイク6",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdmxQWkVULWVUZVJhT1MyZHRYTDh3UTlSWnZJWVJCUldJTlJxMmo2NzByTGo2V2Z3cHpxVVpzZF9PSHlLQmhSWDJTdmJLUmNOU2g0Q2pKdVJ3T0Y3eXhNaDl3QXJKRkI5dE9xdDRsSGNYVF9GcVkxLWd0Z1JNYlVOYXZRRHc2WGNuTmo2TkxJVUxOZkV4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjSmZJZHhkQnAyN3lqQjhqcFBlbmdOUzNxWU9LNjJvNGRJWDE0MVBpYmxhSnozU0R2RVZJTFllQ2JOcUFkRW8tZnMtVVNqc1hjTXV6djN4ZHVPWmd1OGc?oc=5",
       "source": "ライブドアニュース",
       "date": "2026-12-17T05:57:03.000Z",
       "brands": [
@@ -1016,10 +1710,19 @@
       ]
     },
     {
+      "title": "【ザ・ノース・フェイス】セシリー バンセンとのコラボ集大成！大人可愛いバッグやシューズが登場（写真）",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HTzRNWU1yMkVYYVdXRWphM05nZTVUVGFWODdtbGlwQzFYS05VMlRnY3pOcU1PbHJwSWNVQmRUWFR6QVJ5TVNVYlhuMGJycVc5dTlyTldn?oc=5",
+      "source": "BAILA（バイラ）",
+      "date": "2026-12-17T03:32:00.000Z",
+      "brands": [
+        "ザ・ノース・フェイス"
+      ]
+    },
+    {
       "title": "vaultroom と Marmot がコラボレーション第2弾を発表 ── 新作ジャケットを含む全3型を展開",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOanVjMFoxZmpUbVZFN0VzakJTSXAxV2RoNmtQNEdHVVRyOGVpbFFNZHVyNlhvUzJjM0FiUF9TYjJXWUI2aGF3ekZhRVVpU0gxaVVpVzNpSkUxUW9HVFdXNXBjb2xxaWpsaE91UnhnSk5CQmZNUHF6UnFXYTVhU3E2RFU1ZkxUcFk?oc=5",
       "source": "Hypebeast",
-      "date": "2026-12-17T03:00:46.000Z",
+      "date": "2026-12-17T03:03:33.000Z",
       "brands": [
         "マーモット"
       ]
@@ -1286,15 +1989,6 @@
       ]
     },
     {
-      "title": "画像1 / 5＞キャンパー必見！【キャプテンスタッグ、コールマンなど】アウトドアチェアが超安い！今すぐAmazonセールに急げ",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CX2NmWFdFaDF6N3hZZjZfUC1yaUM5d2NqNWNLVHdZTmtwU29RQ1BGUnpMZjF5S3dYWGxaOHY2bU5nem1SNUhsQlJHLUJTSnJNVHpIMzhLdkEtalNraW52b1hBcUc3bFV5a09yNUVR?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-16T21:46:38.000Z",
-      "brands": [
-        "コールマン"
-      ]
-    },
-    {
       "title": "通勤・通学からデートまで！マルチに使える【ザノースフェイス】のリュックサック各種がAmazonセールにお買い得価格で登場中！",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95Y2JXekxod3Z1LWdFSEUxSF9LNDFFYk9mMnVEa2JsMHJjckt1aVJlMFFQN3oyYU1tWlpsUHZwYUUzN1MxTE9kaFZBV2FiLWQ4UWlOZ01B0gFbQVVfeXFMUHRuU3ZSSzNoNjVkMDQ5MHpmOTBOMGdJMjlfbDJPT201cEVQVHBZdVZnNDhwYWZEVEduM3I3aTBPRkx6X0d0N1kwaVcwUml4aERiRS1RamxhdHgwQQ?oc=5",
       "source": "ウォーカープラス",
@@ -1328,15 +2022,6 @@
       "date": "2026-12-16T18:39:19.000Z",
       "brands": [
         "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "＜画像4 / 4＞今年流行したファッションは「パタゴニア」に「ムームードレス」！",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwZDE3WmRPR1lIR1drUjYycDhvV1E0Tll5M3Q1TUJLN01kZDJqTW5mMExaMEZJREhoeTZTMnVyYmt0bUpLSjFndmk4ZVltUnFocl8zb2ZVOHBHQkQza0hHdWV6WWFlZktXaDdR?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-16T18:01:50.000Z",
-      "brands": [
-        "パタゴニア"
       ]
     },
     {
@@ -1382,15 +2067,6 @@
       "date": "2026-12-16T16:34:46.000Z",
       "brands": [
         "コールマン"
-      ]
-    },
-    {
-      "title": "Supreme x The North Face S Logo Mountain Jacket \"Black\"の新品/中古服・ブランド古着通販｜スニダン",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PM3dtd21GZmJ1dlBfRTlva1BGSk9kWjN2dkVtZkpjRHBMTkVTUkNwQzJIZ3lJQ3ZubkhZcUh2a29KZlZiMGRiWk9R?oc=5",
-      "source": "SNKRDUNK",
-      "date": "2026-12-16T15:48:33.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
       ]
     },
     {
@@ -1500,15 +2176,6 @@
       "date": "2026-12-16T12:00:00.000Z",
       "brands": [
         "ワークマン"
-      ]
-    },
-    {
-      "title": "＜画像1 / 12＞CHUMSの広報担当者に聞いた！2021年春のキャンプギア売り上げトップ10",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lOVhzVXpDR2hPS3NFRFFmXy1aNlBzQ0FpYUNOTGo1SHJFek81LWQ2eThES2tpdk1YTkd2Rk8wT0loMTJkQjRmU09kOTJPdXZXemFtMW4zVkViYU9tLWVJTkYycUx2TUtKVmJndmV3?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-16T11:58:36.000Z",
-      "brands": [
-        "チャムス"
       ]
     },
     {
@@ -1764,18 +2431,18 @@
       ]
     },
     {
-      "title": "「薄手に感じるのに驚くほど暖かい」 マムートの“断熱中わたジャケット”が大好評「デンマークの厳しい冬から救ってくれた」「マイナス5度の雪の中でも完璧に防寒してくれる」の声 (ねとらぼ)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWJETDUtMngtODBWOXRDa0YyZ3dvR1RvR0dRYTVkcUF4ZUlDVFl4RXh4a1hnSzFPZEZXRFdHNFQ3MVJRYVlxZHZEQjZmdlF3XzFQYi1SWF95bFNGUXg5M0dGbGNKVFU2MXhHZ0JZZ2FmUXBxQ3FEUWh0RE9CNWFxaVc0Z0VPYjdWYVBYbjJB?oc=5",
-      "source": "Yahoo!ニュース",
+      "title": "「薄手に感じるのに驚くほど暖かい」 マムートの“断熱中わたジャケット”が大好評「デンマークの厳しい冬から救ってくれた」「マイナス5度の雪の中でも完璧に防寒してくれる」の声",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DT0g3NVpITmxCa1VaYmhVUkxPOWxIZXRlaVV5b1ppdUNCeUlmOEtEVFR3bnNyckFzTXo3UGJFYXNxN2Fhd1ZJLU1BdEs1MFVENGdfR3ptaWMxR2JjTGViQU82ekw1Zw?oc=5",
+      "source": "ねとらぼ",
       "date": "2026-12-16T06:00:00.000Z",
       "brands": [
         "マムート"
       ]
     },
     {
-      "title": "「薄手に感じるのに驚くほど暖かい」 マムートの“断熱中わたジャケット”が大好評「デンマークの厳しい冬から救ってくれた」「マイナス5度の雪の中でも完璧に防寒してくれる」の声",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DT0g3NVpITmxCa1VaYmhVUkxPOWxIZXRlaVV5b1ppdUNCeUlmOEtEVFR3bnNyckFzTXo3UGJFYXNxN2Fhd1ZJLU1BdEs1MFVENGdfR3ptaWMxR2JjTGViQU82ekw1Zw?oc=5",
-      "source": "ねとらぼ",
+      "title": "「薄手に感じるのに驚くほど暖かい」 マムートの“断熱中わたジャケット”が大好評「デンマークの厳しい冬から救ってくれた」「マイナス5度の雪の中でも完璧に防寒してくれる」の声 (ねとらぼ)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWJETDUtMngtODBWOXRDa0YyZ3dvR1RvR0dRYTVkcUF4ZUlDVFl4RXh4a1hnSzFPZEZXRFdHNFQ3MVJRYVlxZHZEQjZmdlF3XzFQYi1SWF95bFNGUXg5M0dGbGNKVFU2MXhHZ0JZZ2FmUXBxQ3FEUWh0RE9CNWFxaVc0Z0VPYjdWYVBYbjJB?oc=5",
+      "source": "Yahoo!ニュース",
       "date": "2026-12-16T06:00:00.000Z",
       "brands": [
         "マムート"
@@ -1990,7 +2657,7 @@
     },
     {
       "title": "タフなうえに収納力も申し分なし。厳冬期を快適に乗り切るカリマーのダウンジャケットが秀逸。",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93TVNnMHlpMGNuVnhyY3BYVl9TWU5FaHdDc2U1LTU2U1UxeVJGaEMwRFI3SGp3TWI5LVIyejVfMHpGSVFKVTlxdkdZVVo3eWIxSk1nRVRKT2pJUEI3eldyd210bmREVUJ0emJLaEJQUlcyMFc0Qk1pVFdSbw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81N01SN1pBUkR4bVk4U19Bbmk1TkwwLWZhTGxMN2RGVVlZUXU4bmc0SWxjR25fcFp6cDRqalJfRExBc3FLdFVpcW9LSFlQTWQtS1JEaGIzRENCdHg1VXEzWXlXZkRqY2YtVVN4RE9QTUN0WDVra3c?oc=5",
       "source": "ニコニコニュース",
       "date": "2026-12-16T02:33:29.000Z",
       "brands": [
@@ -2040,672 +2707,6 @@
       "date": "2026-12-16T01:10:00.000Z",
       "brands": [
         "ワークマン"
-      ]
-    },
-    {
-      "title": "ワークマン／リカバリーウェア「メディヒール」27年は最大2000万着・340億円の販売目指す",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41ZTlNRnR6Mm9NUkkyRXZlcmxteVVfa2VWUVpvUEZyRl9TbVY5c3dDTVl6UGpJS3dlODFxMEpkWDhXc0lFcURsMUplRG05YS1QdU11RXl4cEtFdw?oc=5",
-      "source": "流通ニュース",
-      "date": "2026-12-16T01:05:00.000Z",
-      "brands": [
-        "ワークマン"
-      ]
-    },
-    {
-      "title": "東京・吉祥寺のマーモット専門施設に「ファミリーデー」が登場。冬休みの12月29日スタート",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12ODIwU0ZTV1dUX1JuWUktMU9uVGJKOFRBQm91WVNrWndOZEhFaDk1QW9HWFhLSEFQc0RIUDVYYlo3Z25OV2tNVjM4TmFLYldNemRmVjVpTXpYaWM?oc=5",
-      "source": "朝日新聞",
-      "date": "2026-12-16T00:43:24.000Z",
-      "brands": [
-        "マーモット"
-      ]
-    },
-    {
-      "title": "＜画像1 / 4＞『借りぐらしのアリエッティ』主人公のショルダーバッグがAIGLEで商品化！",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XYjZKOTQ1LS11b0V6S0FkX1ZINzROTDRvR09DZUtUQUQ2THgzUHpRajNUZUZoYTk4d1djTS1fTl82eklWVHc2RlhUV2M1cWJWUlA3czhFRmpFTXoxaVBRemhIeGpuLVU?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-16T00:41:00.000Z",
-      "brands": [
-        "エーグル"
-      ]
-    },
-    {
-      "title": "画像7 / 15＞新生活SALE！出し入れしやすい大口ポケットが使いやすすぎ！【マムート】のリュックサックがAmazonでセール中！新生活におすすめ！",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55ZGRrblFuUkthbnRHQmluNzlvcGg5YlI0Rmd2aEYzZ1RhLUhiUkdtNGg4dlRNeDNHY0k5elp6ZjQxTVU5dWx5dm1YTkJoaDVIRTVvRW9jbVRZM3hVQUNFc1lDcmRkTUc2ZURMNU5B?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-16T00:36:52.000Z",
-      "brands": [
-        "マムート"
-      ]
-    },
-    {
-      "title": "通勤や通学から旅行にまで！マルチに使える【ザノースフェイス】のリュックが今アツい！気になったらAmazonセールをすぐにチェック！",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83clIxc1ZLY0QzM0NnOXUwcV9IcXVCU0ZqdE5nRE94TzhxVmxkRGpER1B6WXlaRk10YmlrdWtGcWp6ZGhqa1YwV040akFhcGdNenBUREpn0gFbQVVfeXFMUG0zV3lIM2tpdGNEZG5LQ3BMRXEzUWVvZFc1WE54QllLcVk1WWI4VDRaUHJpeUhmRzdZSmozaEVIMlhnbl8xSVNrTUxQM2ZENXhSZ2JsdW5uazBBMA?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-16T00:31:07.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "コロンビアがキューバとニカラグアと断交…くすぶる「米国のキューバ侵攻説」意識か（中央日報日本語版）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMMHRySFFxTWM2ZWp4cjVxcWNVSHdieVE3blVWOFAxSy1WejFSVTRGSVFNQmZ2X29MQlFWTEprckVRUEkxNnRDNlVEN0FVV1VUcll0WEdDOU1BeUNjclc4eWdoN0J5NlpFV1VHbGNnM3JaaWotUTBCX1dVaFU2VUE?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-16T00:23:01.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "コロンビアがキューバとニカラグアと断交…くすぶる「米国のキューバ侵攻説」意識か (中央日報日本語版)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaDhEcExNdUMxckpqMDZUdjA1WG9idkFXTzhGLW5IWmVmbGdic1hWWnFKeUpnQ0JKYzJkQ2o0TzJmOExTRTd6WHZTWUIxcVFfaGt0RlBoZXdLZUpNRlhoZl82cEdaUE05RDJ6a240WmJKcDlBdTlNa096QUFYNDNUZUxMaExQUlV5RmNwRHBR?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-16T00:23:01.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "「10年で3着購入」　パタゴニアの“フリース”が好評　「機能性保温性に申し分なし」「何も考えずに着て成立」 | ウェア ねとらぼリサーチ",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94eUlud0pfTndsZTVOYWhsSGhYOXZpX3lSVGI1VGRQbzZQVFNXRWhIMVpSMDU0LW1KOXljN1FNdG1xYWNfNG9NUV80MHpiMVRWUWw3ZXNuVlN0T0Z1SGdQd05SNNIBaEFVX3lxTE9hNW9MTlNMZjNLbVJvZDB5OU1IZXk2NnZLUUZ1RmRTV1Z3VWhlVUR3NUMyTjJ3T0hWQTBZTDFlUlJWU2dEREJFa09MRUl0MGY5eHNUWUQyTXVSYUhDTlVkbllQQjREZ0F0?oc=5",
-      "source": "ねとらぼ",
-      "date": "2026-12-16T00:00:00.000Z",
-      "brands": [
-        "パタゴニア"
-      ]
-    },
-    {
-      "title": "コロンビア下院、ビール税案の施行を2027年5月まで延期する案を検討",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTWVlZDV2d25RRExVWldhMmxDTC1SblowNlg4OGpuTEFkYjB6eTVWUU9Na2Q4VlVEMnY0dmZ0ckNtNUN4V0MzQVhaQTljc2FPNGxZTFpLR0JzQUxtNTVmUWZ6WDVZNThIbUZ4X2VNQThlTHNCT1pqTzVzVVIwTDNtSmU5WFkzajdCeTB4Q2JlVHVQb0M0Smtsa1NTeVRCcUM4eExsUWZ0bnB2Q1p5OXI4Y0xndHBqN2VXUzNZ0gHAAUFVX3lxTE84NDVSaVpZVW1ZNGtSX2NvTHNQcGJHamRmUkV2NUUxV1h6LWVIWTJwUUFtQk1Oa2xRS3NMSHE0WmdoWlJkaUtXaGhNQUd2UFlCM2N4bFJRS2laNUZ2RFVUcXZIcVlLLWh6SXE3MEp5bGpnMnhlTjN0emhFTGItengxLUtXeTlwMEZuX1hXdnpJa0JTTTV3WEtOZVRVMURJV0hBVEE3emY3UGJMSE5jdnljQkxxRFBVc1Nza3dEd2ZNQw?oc=5",
-      "source": "Vinetur",
-      "date": "2026-12-15T23:42:38.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "「親戚から大絶賛」ワークマンの3900円“裏アルミ フェイクレザーブルゾン”が好評「高見えする」「軽くてすごく暖かい」",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hNEtEajdLUmdqekp6Y2wwbHpJT2diYlNMSmhrZkQ4dEFKcEJJR0hRRWxvakxKamxVcHUtdVNwNU9rNC1PdHVvRlEtOGtBUDFBbTl2cjFzZlBrdXg5ZUd2b0dtU2kwdWVDb3g3QklRR3dydkFZcmEtNmRFUlJHWU0?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T23:15:00.000Z",
-      "brands": [
-        "ワークマン"
-      ]
-    },
-    {
-      "title": "わずか147g！ 「モンベル」の軽量アウターは、秋冬キャンプでどこまで使える？（fashion tech news）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54WkNSNUhNLW0wU09BU01LeU40aWRKbWpfZWlwTnI2emRvanVVc1IzT3pabnpBTXNScXNxTUdCeVZqUnBxVVZIaTZoc2J3VFhXVDMzMXFQUGVXZnJZS3UyQVZDcXFwT1k4MHNnOWdPTDc5ODNBNXlEaTZjd192RWs?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T23:10:01.000Z",
-      "brands": [
-        "モンベル"
-      ]
-    },
-    {
-      "title": "わずか147g！ 「モンベル」の軽量アウターは、秋冬キャンプでどこまで使える？ (fashion tech news)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOURFX0ctaE10czJyTkV6STBQTDhfYkgwbmNnZU4xa2F3RmJPQkRsclVQcmZsM3JEZVVNUzVWUFJtMmh5Uy0zVHZfaVY1M3Qyb3dYbUswN1ZHZmwyYWFQNjNDaUtob0FORFF4NjNTVnpWX2tQMUlRaC1zVklGRGh2N3VLSmZaOG5YQ2sydmdB?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T23:10:01.000Z",
-      "brands": [
-        "モンベル"
-      ]
-    },
-    {
-      "title": "トップ交代で環境理念は消える？ パタゴニアなど4社の対策",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ydXlQV0tVdFFOWG4tbEp6eTRrQl9aQjRvUlBwcEFCYnhvWlRIc21OV0JKZnhEdEN2VHNLblBJdVMtR2FlYVF5bTd1bUcyOEFUUURWOGFCSmNNQQ?oc=5",
-      "source": "Sustainable Brands Japan",
-      "date": "2026-12-15T23:02:04.000Z",
-      "brands": [
-        "パタゴニア"
-      ]
-    },
-    {
-      "title": "ザノースフェイス マウンテンライトジャケット（メンズ） \"ブラック\" NP62236",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtLTh3NlhGM002bklCNWE5akRrdkZIaFcyU015S1N5Nl9ON2lXY3hjNEVyTEVOeGdJdFFtcEZHc0VmbHlPQ1UyV1NjM01ISkxUZ0VLdVFEYlFaUl9CZkE?oc=5",
-      "source": "SNKRDUNK",
-      "date": "2026-12-15T22:49:59.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "ARC'TERYX x BEAMS \"KOYO\" Jogen Pants \"24K Black\"の新品/中古服・ブランド古着通販｜スニダン",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56YTVDT2NEN3lNcVJISml5alpQaUlVVzBZUzFqc1pOUENMN0JDaVRYekRCaEUwV3VDSnFXaE5RM09jTGg0QjVtcm40cGU?oc=5",
-      "source": "SNKRDUNK",
-      "date": "2026-12-15T22:37:25.000Z",
-      "brands": [
-        "アークテリクス"
-      ]
-    },
-    {
-      "title": "コロンビア、キューバ断交 米政権と関係強化図る (2026年12月16日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wU0xKZ1dfM2JUbWpfb19oeXRjRVFiQ0tYeFEzTFRvS3BqZzZ1SXJLZGQzbzFEbF9Kb0xwYnMwTDZNUi1zR2lkTWp0b3ZreU9tWEZYNHJoNEpfaWxCWlE?oc=5",
-      "source": "ライブドアニュース",
-      "date": "2026-12-15T22:35:10.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "画像18 / 20＞京都・城陽にLOGOS LAND(ロゴスランド)第1期オープン！室内キャンプにアウトドアも",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VZXVCVWNncmhDOTlZNVlldmwzbERBeVBjdXNTUmU4OXlIQmNPX0FKLWphc3hVOS1QTXViSjNMbWtoeW9xd1BoQjVWMU9CSG16V1NEeC1IaU1yLWZRTjlXZWlLN2g1OGJtVDVQeV8zY2FyNlFELWtQQ2xKWQ?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-15T22:32:36.000Z",
-      "brands": [
-        "ロゴス"
-      ]
-    },
-    {
-      "title": "シュプリーム x ザノースフェイス エクスペディション フリース ジャケット \"ホワイト\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yZzZLMVpyR1BYWmNGV1VRSmlRZGJ6Z05iSzE3dlFTVUl0TUNST3B2ajhOMm4tWkhNZVVzWFJ1b1JNbktzY0dxOFdpSk95b291X2Q5SjAtOV9qcXJs?oc=5",
-      "source": "SNKRDUNK",
-      "date": "2026-12-15T22:26:07.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "コロンビアのデラエスプリエジャ大統領＝8月25日、ボゴタ（ロイター＝共同）",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWW1ZUXZ4YmNCbGJ0Umh5SmpLZUxrNWlEeXpINjA4dVVUMGR5R2hkYl9vbS1qRjJiMC1MTER3b0NxSjZIYTFPSk1FQWk5WTZtZXpwdVA3SVFEQ1M5RkpBZzE3enBYQ3REdXJhcEhaYU53MXlFRm1IdVl4LVNFb0tzYS03a1g5QU45aFoyTlVVS2VGZ3RIbW8tbWg5c0poWllZS2c?oc=5",
-      "source": "産経ニュース",
-      "date": "2026-12-15T22:23:49.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "「ダウンジャケットはいらない」　ノースフェイスの“王道ダウンベスト”が大人気　「軽量で暖かい」「脱いだ後もダウンジャケットほど荷物にならない」 | ウェア ねとらぼリサーチ",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpMFlVY0sta2I2aGNyNlFBQVBYQ1lsSzgwcExETHU2a3NuTzhscmNaaHpaYzVPTlNvdDkwQmFvY3pfZm1neE5GYVNMNWxFYmM0dGhhRHV5a2NKR0NYY2xQN2Z3SdIBaEFVX3lxTE9DaDN5dzZxbERFU0NROURjZl9kQzhDQjFMM0RLWnZOQm5aRG0tVUZ3bXBWYk1OSFhLVmFIR25Oa3lnZ3NNZ2NpcFlXZGJlbjZ2RmhlbndXX2FIX1cySVpCWU9pNUYyTWRR?oc=5",
-      "source": "ねとらぼ",
-      "date": "2026-12-15T22:10:00.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "「ダウンジャケットはいらない」 ノースフェイスの“王道ダウンベスト”が大人気 「軽量で暖かい」「脱いだ後もダウンジャケットほど荷物にならない」（画像） | ウェア ねとらぼリサーチ",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yZUk1ck1BbkpsMzhDc3BfOUJTZFBiSElnNGhTZ2NLd1V6VDREbnphT3VnNjRfWkludU1vNWdrWHFpdTRHY19CNXV0cWNNTUw3eTl4SEdzUU1JQUNjOV9NWkxWV0RuYmo2akdN?oc=5",
-      "source": "ねとらぼ",
-      "date": "2026-12-15T22:10:00.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "3383パーツで組むF1直系の機能美。「メルセデスAMG ONE」1/8ブロックモデルに7速ギアも動くパタゴニアレッド仕様",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02eXk0YXU3VFNhTlZVeGl5M1VnbHprV3ktd2M5d0tJUlhYVXhtOGtKREN2b1Q2QU5Wdm9OMnppMU15RGhUcjJLVE12WUlPWkk?oc=5",
-      "source": "LE VOLANT WEB",
-      "date": "2026-12-15T22:00:00.000Z",
-      "brands": [
-        "パタゴニア"
-      ]
-    },
-    {
-      "title": "ベストセラーアイテム登場中！あの【ザノースフェイス】から場面を選ばない使い勝手最強のリュック各種がAmazonセールに大特価登場中！",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aTEZWZ1o5TjNoSWwzZUlaaFhPNGhlSU12Z1RqMW9ucE1PdzFWanZMNUxyY3Y1YzhMbWZrV25lcE0tdkVyeXlVczZzMi1wdTAtUERjSm9R0gFbQVVfeXFMTnRIZVZrU08zTjU3RjBXWTZrNFk5VXpzTEhHV2pUYTljRlQ3N3RISE5aU1lEZGl6ZnhhejJOVzZmRDN3UzYxeGo0cXBoeHgzOFY5blNfT2hXSDl1UQ?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-15T21:37:27.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "《私のビジネス日記帳》ファクトリーブランドではない ナンガ社長 横田智之",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10NlNMMHdQN25zUHRvVEVjSDVmbDFKR1dNdzZ4V1BlUURNd2RsbU1UWkZhR3VWUkhPalpFUEJTaTl3RWdfa0NKbk9wS3JDZk1zNVBUblFFUVdVdGlWNVFWTA?oc=5",
-      "source": "繊研新聞",
-      "date": "2026-12-15T21:25:00.000Z",
-      "brands": [
-        "ナンガ"
-      ]
-    },
-    {
-      "title": "コロンビア、キューバ断交",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MemE3RTRSdlVRUGVPUnQ2ZGd2SzVjR2tBX2VJcko0MTh6ckZTcnF3VmMtbWl1QkNmYVFKTHN4VFJURUlNOVhEM2w4UW5PNjJ5bEJwaVV3RmFIZXZ6cFFISWtpZTBkam1hOW5JNi05OEtjNy1Sa3dzUtIBhAFBVV95cUxOd21adGJxaURkeG9JYVJNWFRtbzRzOWdpN1gxbkhrS3RlX3o1MXZJblA4TkhWOFJpM3lGUE9yQzd0MC1nTEFoRXJtLU0tZ3hwV3d1ZElldGdYbFZZd3h3Y3JwM1FmMFdfb3BPUmhfaEEtWXpfVEpCQlBRb1VPaWFsMnZYTjQ?oc=5",
-      "source": "大分合同新聞",
-      "date": "2026-12-15T21:14:35.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "コロンビア、キューバ断交 米政権と関係強化図る（共同通信）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTR01hV0p4ZS1MMUVyQ0Vfc1Y4cFdZRzByd1YtSGtNcml4Tk9mRnhnVGhvMUhoUm1DR2s2YjUtYi1UV0NBcUJPd3k5V2FDazE0a1AxSHRFNzNuaE5VUzVqMHVrd3BoLURPQmFwS2hMQ2I1VHFwSllQYlBBY0tlZ3c?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T21:03:01.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "コロンビア、キューバ断交 米政権と関係強化図る",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WZUpxcGh4M1UwY0NjMDRmWEpFMEd0TkNOWkZ4SnhoZEVMVk4tYy1tVGdiVGN2dmhzYmRFZC1rWFhNcWc0bEViT2dScVgzN3NyYUdGcHVQN0phVGZwbzBvcGZ3?oc=5",
-      "source": "中日新聞Web",
-      "date": "2026-12-15T21:03:01.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "【D (傷や汚れあり)】シュプリーム x ザノースフェイス アドベンチャートート \"ピンク\" FREEのブランド古着・中古服通販｜スニダン",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10S19sOFhteXFlMXpDNmxwZ1llRzB0NzJta0dRdmFDamJXQWVQcDliaHpoWmdzLWVKRUpkS2lQbXlhakotUkxkVjFDeF9LcEE2YS11OFROaTg1aFBWRUhycDVoRU5pYVkxYU5KMA?oc=5",
-      "source": "SNKRDUNK",
-      "date": "2026-12-15T20:51:49.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "2900円で裏ボアの防寒シューズ！ワークマン「ガレラス」は街中でも履けるシンプルなミッドカット丈で足首までカバー（LIMO）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CWExWdlB2dFdZSDdmNWlfUV9TWWkzd1MwUnZMN2pSQ2dFT1NPMmRvNFRPVEVVZ2s5VW95WXdhcURGNkc4aEV0T3FuLTJ1dnFuX1MxMnlNTEdmQ0tmdm52WWpEODlsd3FWbWgxM3VJQ0xUcE5vSGdMUUhIRnZ2RVk?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T20:45:00.000Z",
-      "brands": [
-        "ワークマン"
-      ]
-    },
-    {
-      "title": "2900円で裏ボアの防寒シューズ！ワークマン「ガレラス」は街中でも履けるシンプルなミッドカット丈で足首までカバー (LIMO)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZDkyNE1HblNUbm5xRjlobzlvZm9Da0w3VWROQnJrcmdxb2N0dF9qNGtYaXdxeFRHd1o3V1JhbTRTSVdNVmx6bkxjTGN1OGxqci1KaDBxX1g3VFlJMmxUTnYyQW5vOFhRQXJVZllNZGkzcUpWaE1SRUNBck53LWkwY3RwcDRnLXc1UkdhSS1R?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T20:45:00.000Z",
-      "brands": [
-        "ワークマン"
-      ]
-    },
-    {
-      "title": "画像1 / 5＞【エルエルビーン】Amazonブラックフライデーで最大68％OFF！機能性とデザインを両立したアウター5品を紹介",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TRlpQSF95b1FQRFk0bm1TdHZWSUVkTUg3emp0NmdQUUJnSzFZMUhyczdBX2MzVFdOQXh0MWZhZmdPWFZubzJsbDVyRUdyczE5M2ZRSHFiYXozaEp4X054YUZzZEowUjQ1Z3JEdE1B?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-15T20:32:21.000Z",
-      "brands": [
-        "エルエルビーン"
-      ]
-    },
-    {
-      "title": "写真4/36｜ナンガ×GDC、首元に“八芒星”を配したダウンジャケット＆もこもこボアフリース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ST3NzRW9kaDU4djA2UXBfV2lQTFZ1MnVtbTE3N1k3Sk5RbmJZUlEzaDdNQ1U5VTJCbFhVaVI5N0RLTlEzSzBFVWZvX2JSUjBkZlI0OVg5eTZkZ3BwQUdvV3VIM0RlelZu?oc=5",
-      "source": "ファッションプレス",
-      "date": "2026-12-15T20:15:56.000Z",
-      "brands": [
-        "ナンガ"
-      ]
-    },
-    {
-      "title": "Supreme x The North Face Leaves Mountain Light Jacket \"Leaves\"の新品/中古服・ブランド古着通販｜スニダン",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VNGhna1FTa2tnYjJaendpU3A2amJFUzM1Q0xlaEtZZW8tN05JbldXeER6RmM5Q2lUSVZMUnpYVy1fTEhSY3pTQzAzZw?oc=5",
-      "source": "SNKRDUNK",
-      "date": "2026-12-15T19:48:11.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "Haglofs HELMET BAG BOOK | 特集,ALL",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xZWhVZWtVcG02YnlsVWdidXBCZVFOZ2pyb0QtbWNLTE9nV1BBMVFhdjFYSk9YdkZiTUNlaE1qRm1SbUtLYnlGREVyRzYxUGcxdWFaVTNoWFQ2S1NRUE5EbVhnclBfdUNnUDdFbU4tQ0FidXB3?oc=5",
-      "source": "宝島チャンネル",
-      "date": "2026-12-15T19:47:41.000Z",
-      "brands": [
-        "ホグロフス"
-      ]
-    },
-    {
-      "title": "写真13/36｜ナンガ×GDC、首元に“八芒星”を配したダウンジャケット＆もこもこボアフリース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TZXY5TzNWNGdIZzg5UldWQmtWSi1POFJvdzN2WVFzQUl2ajkzQnJiemhqQklOcHFYbWt2bkNKS0RReHBSSE1rc3B2ZmlYVUNGMjdtVGxjdGFTeHVjSXdfM3lFTmVhQ2Zt?oc=5",
-      "source": "ファッションプレス",
-      "date": "2026-12-15T18:19:07.000Z",
-      "brands": [
-        "ナンガ"
-      ]
-    },
-    {
-      "title": "Supreme x The North Face Denim Dot Shot Jacket \"Denim\"の新品/中古服・ブランド古着通販｜スニダン",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EUzBUT2lkREpsREE5LUhvaG8tdDNuVzI4V0NHSDRiYVB1MnBkZXdVdnl3cUYzVFBpd0FIdzNaYTB2WWtaclprRlcwZw?oc=5",
-      "source": "SNKRDUNK",
-      "date": "2026-12-15T16:22:10.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "コロンビアの最新税制法案、ビール新税の導入を2027年5月1日に延期へ",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMVZDMndiVFQ2bGhUOXVYLXNiUzlWTm5DdHU5WGtpd05FZW9vTHJ2c05vR19rWHdJZjV3Njh6TlNjT3NxMGFseDh5ZWE2VjludWlMMllhYm1XOFNMQnF5TFBJcnBibDhMaFUwWFFkbWRzZGl6aW1qZ1FyUTEwQWZsUEk3VXo1UVY4ZnFvTFRweTdGaHM1OGRpS2hWZExPOW8xZW5RQzRBM3dxTy04ZTZhclh2ai1OeVY4Q3E4NENnX0TSAcYBQVVfeXFMTmdEQ2dUeGY4RnZULUJPSzQtQVFLUEVQRHdCLTBJdl9EdkdUZnM3VzRaNXkzbXJYZzFpRzRwM2I3WFNNaDktSGthYVQ2MDdfZGFOU0hYejdIMU1RYVdFRjQwOWZfQ3AtdlJOd3BfWEo5QTJzX0p0UEd5Q0l6WEtibi1tZFZ0dFdKNFRYSjNsb2N2OGNoMGYxd3VzWk9faFZIWWprVTdCTW5qdnNWT203bVBoREI1SHc5bUZ0SExqSDFsM1dGR3R3?oc=5",
-      "source": "Vinetur",
-      "date": "2026-12-15T16:02:32.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "コロンビア：ドローン攻撃と爆発物攻撃が増加。",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMVBzNnM3aUlZd2RsWnk3LXdsR0kxamhnNm8yTE1PV1ZPRkhFNkVrVkwzLVZ1NThDV2lLb3hnZ1RqQU1wdkctclkybGZrWXJKeGdPbzBUMzloZlBEVkNQYVRQQ0hTSHVGdnczZXMzQ1VMWi1Fd3UtRGYwRDZLNnhwZTFuNi1pRHl3?oc=5",
-      "source": "Vietnam.vn",
-      "date": "2026-12-15T15:43:27.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "ザ・ノース・フェイス パープルレーベルとパレス スケートボードが3度目のコラボ。冬の街で機能する、粒揃いのコレクションです。",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSTzJ0SHV6UnBieXNaVS1oaEJhZTVDSFFZM3dCb090MFhIWnZSUEhpSUNIalZtcmRtUkd0YUczNkxPWUJkZzhQczNvYkcxeTg?oc=5",
-      "source": "HOUYHNHNM（フイナム）",
-      "date": "2026-12-15T15:01:42.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "＜画像11 / 20＞初心者も楽しめる！「スノーピーク鹿沼キャンプフィールド ＆ スパ」の魅力",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3MklGN1NzMi1UWEU0YVo5NjV6Y1pQSjBQMkhTMEdYcDA5R3VQVUJBZi1IWHpBcV9tR2ZNem1FT3ZpN3JmY0hKQ3JELXllWFkxalJWb3dUWmFHazgzVER5c2cwMlh2cjZZbGtaUXFB?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-15T14:43:09.000Z",
-      "brands": [
-        "スノーピーク"
-      ]
-    },
-    {
-      "title": "[Gallery]【ザ・ノース・フェイスの新作ダウン】やっぱり欲しい！90年代のストリートを象徴する名作ダウン／ヌプシジャケット",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NMlY2SnQzUGN4UXdJQlRjTS0wNnlDUUdqZWhNR1NVOHdVTUo5OG1Qa0NrSkRSNThpYnpXV0RVRlNsUjZpbnJ2MU5LamlUMHprcm5wVWtGcVdBemlUZUlmMw?oc=5",
-      "source": "MEN'S NON-NO WEB",
-      "date": "2026-12-15T13:50:41.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "[Gallery]【アークテリクスの新作ダウン】都会的なルックスに本格スペック！この冬も手放せなくなりそうな一着／ソリウム フーディ メンズ",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zRmZMM0xFWnpXYWVNejJjR280REpKTUI5Y191UGN6NkpBVHRFVDdTWXJ5c3o4NGVUYnJWREFFWUZyYnhXcmdBbzM5VHNzZ3lreEZuRnA4MTJFV3BPTVlrVA?oc=5",
-      "source": "MEN'S NON-NO WEB",
-      "date": "2026-12-15T13:50:41.000Z",
-      "brands": [
-        "アークテリクス"
-      ]
-    },
-    {
-      "title": "[Gallery]【パタゴニアの新作ダウン】撥水加工で雨や雪にも対応！ハンドウォーマーまで備えた冬の頼れる一着／メンズ・シザー・ダウン・ジャケット",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55TGx5eVZsMDg4YnZyZlBuc09BaVFFY3hPdzB0THJ2MkViRmdYMTF5Q3pUSmJJVXNzWHY2ZW1XUE1LSWJmRV85V0kzSTQzTGpxWkwxUk5JeHFxdzc5R1RLMg?oc=5",
-      "source": "MEN'S NON-NO WEB",
-      "date": "2026-12-15T13:48:57.000Z",
-      "brands": [
-        "パタゴニア"
-      ]
-    },
-    {
-      "title": "ARC'TERYX x BEAMS \"KOYO\" Theta AR Jacket \"Koyo\"の新品/中古服・ブランド古着通販｜スニダン",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQTDlZRzNvemRhbTI5T0s1RF9SQTdPbVZPZUdsekRSZmxCUmRFa2VhQ016dWQwMFJlQmROUW9uSGxXZEVPZUwtNWpILXo?oc=5",
-      "source": "SNKRDUNK",
-      "date": "2026-12-15T13:47:10.000Z",
-      "brands": [
-        "アークテリクス"
-      ]
-    },
-    {
-      "title": "寒いときは蓄えた熱を放出！ワークマン「メディヒールコスモス」の長袖クルーネック2900円はレビュー73件で星平均4.2（LIMO）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tckNJRUF4cG1qdTA0QVhxWDExUTB1azhvWVN0TWYxeS02a1pEUjNGNWV5bGFoZFhDWTZsNVpadnJFbnNHQXRBLWJuLS14RUxRMll0aXF5YnI0YUdQVW5sc19oVGNtVXBDQXBpMzd0bVU0bVZmWTV3Y29GejFrX00?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T13:45:00.000Z",
-      "brands": [
-        "ワークマン"
-      ]
-    },
-    {
-      "title": "寒いときは蓄えた熱を放出！ワークマン「メディヒールコスモス」の長袖クルーネック2900円はレビュー73件で星平均4.2 (LIMO)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFFleDVzajZGVTdvUFZpSkdCOFd4b2tOQTZva0lhY3dsdWMwYlNPdEhRdTRWejNLZ0h0NWt5R0ZadDVoUU1tcUJWNkp4SW0zckJ6cW9TX2k2Q2thWlp2V3BZY1ZOQWlFYmZnV1plYnVuenE1NlYxb01Ta1Fqa0xnQlVoUm10emVaVUtyQVV3?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T13:45:00.000Z",
-      "brands": [
-        "ワークマン"
-      ]
-    },
-    {
-      "title": "「もう一着同色を購入する予定です」 ワークマンの“あったかジャケット”が好評 「この秋～春にかけてヘビーユースしそう」「すべてに『ちょうどよい』感じ」 (ねとらぼ)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTkpMczIwMXBqYTdUWUM3VUYweTU4NE4zNzZsSnNrVnlFZTF2NmgwUlgtdnMxVmlWV0lwN2ozN0RRZWVQNGZ3MUYxelBzUkZ4dHdTVzR4Q1dHYzVsb2JZRnplR1FQYzBrZ01TNXdFNHBjQUNPNDRpNjR3VFlCQnRJeHNyOEhDWnUxYVgxdGJ3?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T13:20:00.000Z",
-      "brands": [
-        "ワークマン"
-      ]
-    },
-    {
-      "title": "「ミドルサイズが気に入って、大きいサイズも購入」 ノースフェイスの“大容量バッグ”が好評 「やっと思い通りのバックを見つけて感激！」「小旅行に最適」「雨の日も重宝してます」（ねとらぼ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jZ0RRdUFQem5EWmU5b001MGN3MG4ydVBQbTA0dFpuQXdGYjdRMkU3LTFzYmUyem9DRncwaWZzbnNIWW1EbjRqQjBlWWp3TnhyM0pFa0lNOGkzVU9aNGM0S3N6Q1U3Z1RRaW1taUplNmxYR1NVbFh4NXVlU1MwdFk?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T12:40:00.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "【モンベル好きスタイリストが選ぶ冬の名品 30】2月の突然の寒さに、３通りに使えるメリノウール製バラクラバを【mont-bell】",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fVldXTnVsT2NMWURidWRhV2h5eDFTSWtqdDJmaE90ZUZIV2Q1SmY5bTZVMzJxVncxb2ZFLXBOLXpmSHFMV1MtY2ptQ05SNDdxWVNrME55ZDE3Nkg0alpsZWlQSWEyMVNjWkg5MVd3?oc=5",
-      "source": "UOMO",
-      "date": "2026-12-15T11:00:00.000Z",
-      "brands": [
-        "モンベル"
-      ]
-    },
-    {
-      "title": "Supreme x The North Face Studded Nuptse Jacket \"Black\"の新品/中古服・ブランド古着通販｜スニダン",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rR1pWSzJudjd1X1liMTczd0ZObXhLVURlY1NCR2gwZkRoUUhweWRMQmNXUUQzemdpY3pVemtycDFwcnRRR1pZODhn?oc=5",
-      "source": "SNKRDUNK",
-      "date": "2026-12-15T10:52:57.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "【我が子に着せたいザ・ノース・フェイス】「ヌプシジャケット」がアートに変身。ベビー・キッズ向けの色鮮やかな「ヘラルボニー」との初コラボ (UOMO)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkdGcFZSLVU4akdxOVhzZXhCVkRNbHVKMExJUmd2NlFNTl9MQ0VNU2pScGVjbXFVRXVvNTJSOWR3eGNCZUZFNGU4MUlENnFWQzBWV2oyMV9CUEtaNm0wdkhpYlpWVnhrUWpNVWh4ZWxic25qVFJtNm1uZDZnLUJiWEdBWGJkUm5yRHVKZUd3?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T10:41:58.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "【コロンビアの中綿ジャケット】がありえないほど軽くて、ちょうどよく暖かい (SPUR)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWJlOF9oRkpWV1dvalFQZTNmNW1hMlFyMVpoNHN5VlRzSkFKaU9KRUZNSm5QNS1NclJac2FaSVlsLUg1Q21YZ3A2NFg2Yk5EVmNZWV95YjZBSWFtei0yeUlCSVMzSS03UUt3bWdYc2RxM2tsWFVsNVJBdW9RR0NoNTNWbFJOMDh0ekZNbWd3?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T10:30:33.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "【ワークマン】新作「レースセットアップ」が上下で3,780円！セットでも単品でも着こなせる優秀な一品",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpcUY5YTB1ZDhjYmRWd0VTMGs0YXlhUEdxX2xMWFBmTTRmSnplMWFaY3hycjJoaW9qbXFTTHRucnA0c3ltcHNtVGJsbnIxUWV3T1BVRWtPTldXbEVxRW1r?oc=5",
-      "source": "ぴあエンタメ情報",
-      "date": "2026-12-15T10:30:00.000Z",
-      "brands": [
-        "ワークマン"
-      ]
-    },
-    {
-      "title": "アメリカ・デ・カリ vs オンセ・カルダス ライブ配信・ネット中継｜コロンビアカップを無料視聴・速報 | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QaXJqLUM0Qnd0ekVVbnZJV216RDhFbkdFZllfSTFlR0NOYzRqU2NyRVVFczkyemp1VVpzcmIxUU5iMjlMeENGNnpwb2oyay0z?oc=5",
-      "source": "懂球帝",
-      "date": "2026-12-15T10:26:57.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "ミレー「落穂拾い」が23年ぶり＆ゴッホ「星月夜」が16年ぶり来日へ オルセー美術館の名画ズラリ 東京都美術館開館100周年の特別展【作品一覧・解説】：山陽新聞デジタル｜さんデジ",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90MmNuRWIzYUNOWDk5eXREcmVZRW9LLVN3amtXcGhna2duM3VBdnNJRWQ4ZmhiclNwZllmNnFxazR3X0JBYnhKczFZY3BObXIyODBMbExWc19ySXJaRzAzWVYzQnAtRDQ?oc=5",
-      "source": "山陽新聞",
-      "date": "2026-12-15T10:05:38.000Z",
-      "brands": [
-        "ミレー"
-      ]
-    },
-    {
-      "title": "「もう1本買い足しました」 ワークマンの“2900円パンツ”に「札幌の雪かきにもバッチリ」「履いた瞬間ホカッと暖かい」の声 (ねとらぼ)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOclZuY3R3TGp4U25hQXRoYXZfZURRNy11NHFvZ21LbEhINWZOR1ZCSHIxdG1WMnBxSmY0dXgzRGZSYTZJZldMNk5ERHRnTTI5UVBaaDdqMlNtU3BNOE10VnBwTzhnQThTRUVIb05BWnpGU0N6LVRXc2QxRWRid1NieEg5MHJTTjMxYUVnVTRB?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T09:50:00.000Z",
-      "brands": [
-        "ワークマン"
-      ]
-    },
-    {
-      "title": "ショット×ナンガのフード付きダウンジャケット、マットなボディに艶めく牛革パネル",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54YUh1RnU4cGZkVVFGcGw0cXJyS2xFVVpvWTNXRUpPbTlIcmhzb05iSUFhM2xLallnQUJEaUt6SmQyME52dGdUcTkwNU8zWUFJLVNJ?oc=5",
-      "source": "ファッションプレス",
-      "date": "2026-12-15T09:39:02.000Z",
-      "brands": [
-        "ナンガ"
-      ]
-    },
-    {
-      "title": "ナンガ×GDC、首元に“八芒星”を配したダウンジャケット＆もこもこボアフリース",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5bDlZY1ZDZWhiVzBqcHVsVlc2cHl2c3dlQVFYUkNTUG1wRXN2VjZFS2dyZmtoeDJ2dXhJV3RMSGswd2laNEM5WXFBRmNZaGNlemZZ?oc=5",
-      "source": "ファッションプレス",
-      "date": "2026-12-15T09:00:00.000Z",
-      "brands": [
-        "ナンガ"
-      ]
-    },
-    {
-      "title": "「メンズはイマイチだったのでレディースが出て嬉しい」 ワークマンの“2990円ダウンジャケット”が好評 「薄手なのに暖かい」「安っぽくもない」（ねとらぼ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NbUxPVk9wS1pycktQaE1TQTBDTlU0LTJkM1hYMVV2RTdlNzRERk43ZDZqcE45NkhYUjYzS184UVhoUEV4RHVTS0dqR2RoLWRVY19QUXl1ZnRJWERGQ3o0bmNXN19HWHdWRDNzRXJ2T3lZQUdqWGxjM2xPYm9Fc2c?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T09:00:00.000Z",
-      "brands": [
-        "ワークマン"
-      ]
-    },
-    {
-      "title": "画像14 / 15＞何でも使える大容量！【ザノースフェイス】のリュックがAmazonセールでお手頃価格に!",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02am9EYVJIMXp2Z3VwYWxuS1N0TWd4WFRRdElvczhfX3kxS2FONmhLTGwtbDdlNmFIbC1INGd6Z3JnRmFPYzdVWDBkbTc4SnAyME9nVVM0MmlvQzNlRy03TEQyLVVmaV9ZT0RHM2JB?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-15T08:25:49.000Z",
-      "brands": [
-        "ザ・ノース・フェイス"
-      ]
-    },
-    {
-      "title": "「はき心地良くてもう2枚買い足し」ワークマンの1900円“ウォームパンツ”が好評。「中にレギンスはけるゆったり感」「買ってよかったー！」（Fav-Log by ITmedia）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PdUhXYlNCOGViT25ZOEhvS09zMS1wNkdXU0x3RzFXYjF4OFR3dEZYR21lNUp4eU1uY0Q1d1RXdThmb0NyUkgyc2xKOFIyUllNclV0UTBJbDZFak8wQ3BQazc1dUI1YTBrT0dhTFNEaFd3OV9BX3g1OGtKWGZoWWM?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T08:15:00.000Z",
-      "brands": [
-        "ワークマン"
-      ]
-    },
-    {
-      "title": "「はき心地良くてもう2枚買い足し」ワークマンの1900円“ウォームパンツ”が好評。「中にレギンスはけるゆったり感」「買ってよかったー！」 (Fav-Log by ITmedia)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQWE3RU1qRWF1d0RTRUFnZHh1SjlLZG1xYW1xcVBrbUw0RXFKVzBVclFSLWwzcWtBY0xWRlFyYktxbmdVSW9MZV82Wk1SX19INkYyOHdWckxQOVdaaVhDQVVOVGNWTmJRc3BDb0NrOWhWMmVFU3h0NC13c0RCS3ZtaXNLSndBcWV6SHRnYzF3?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T08:15:00.000Z",
-      "brands": [
-        "ワークマン"
-      ]
-    },
-    {
-      "title": "なぜ名画ミレーと老舗酒蔵「七賢」は出合ったのか？山梨の風土と記憶を五感で味わう、アート×ペアリングディナーの全貌。",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdU5fbzMxWFNIQkFzSk1rM004Z014N1h4RThrSnkyXzE1aU9tamY5MlY4SmdEcjJ2R0Y3dXB2WGpKeDBOdXhVVDhDcGFwc3JFSTMyeXFyU3FaaXhKeEhlbjVvdlJfZlZaQTlsWXprZndEWlhxeEE2Qkg0bmp0WlFzZjVZelc3dGZmRXdVbDRFV19ad25SM1hucmVhcmRfUQ?oc=5",
-      "source": "Esquire",
-      "date": "2026-12-15T08:14:15.000Z",
-      "brands": [
-        "ミレー"
-      ]
-    },
-    {
-      "title": "チャムスとモンハンがまさかのコラボ。ブービーバードとアイルーが仲良く冒険を。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwYUZ5UXZVMHNzNV83MzZHRWx1Z2NoZ0hJRTVkbU1BV3BPZUV5dG1PT0d0REZyQUNkb0pwazJnY2F4NGVzUy1xSjRxNVFtSGVWSklUTA?oc=5",
-      "source": "ニコニコニュース",
-      "date": "2026-12-15T08:03:26.000Z",
-      "brands": [
-        "チャムス"
-      ]
-    },
-    {
-      "title": "【マムート】Amazonブラックフライデーでお得！最大71％OFFの高機能ジャケット5品を紹介",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvR0RVenlpdEU1SHFIYzU3VU40Z2hqNnBmZzV6ZTIyRkdyVTlUQkFMSWNUTFNrbTV3TlVFVXNteFZRVlUyWm1GZ09SV0J3RGdPUjFWMUZR0gFbQVVfeXFMTS1OREJwX1NfUEtpUExNdk5LMXhSU21sbl9CTldzcU9Zc25Nd2pOTHlLd2l3SVFVRGd5UU81TFNjN1lnRnMzMDAtSkNJTlF1blZBRUxacWlQRVB6WQ?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-15T08:00:00.000Z",
-      "brands": [
-        "マムート"
-      ]
-    },
-    {
-      "title": "洗練されたデザインでフォーマルなシーンでも活躍する!【マムート】のジャケットがAmazonにて登場!",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56WjRueW1kUHA3Ukc1YzJYZ1pkS245YTlETDJmNkNKTUFCQVUzV3ROV05neHpPUjh1N1R6cXVkM0dsU015X24tMkF3VnAzZ28zNzAzNWtn0gFbQVVfeXFMUHNFcjVJbDFTdDNLcUJ4c2hVZHo0WW1FaFFDU3lESDE2d3BoTkdUdldXd3ZVa3E1QnE3Sjc3b05jU2dYNmhuNXVMX0k5UFFMV1U3aE85YWZadC1kMA?oc=5",
-      "source": "ウォーカープラス",
-      "date": "2026-12-15T08:00:00.000Z",
-      "brands": [
-        "マムート"
-      ]
-    },
-    {
-      "title": "コロンビアも「暴政のトロイカ」に背を向ける…キューバ・ニカラグアと断交",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWZCa2V4S1NkdTJiMDVsSTRZcEN4MHYwVzJqZXpiR0hpbkNzcW9UYWx2R3lWQ1pQSXRILUVuTG1tMHJHQkRTZnB3bkV2WUxxSjkwaDB4QkEwUWNQLUozMkdPV0xBUlI1VUR1aVFRa2MyMDZERE9Ja3R6dDB1ZEZ0dktQU293THFX?oc=5",
-      "source": "조선일보",
-      "date": "2026-12-15T07:14:00.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "コロンビアも「暴政のトロイカ」に背を向け、キューバ・ニカラグアと断交",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWZCa2V4S1NkdTJiMDVsSTRZcEN4MHYwVzJqZXpiR0hpbkNzcW9UYWx2R3lWQ1pQSXRILUVuTG1tMHJHQkRTZnB3bkV2WUxxSjkwaDB4QkEwUWNQLUozMkdPV0xBUlI1VUR1aVFRa2MyMDZERE9Ja3R6dDB1ZEZ0dktQU293THFX?oc=5",
-      "source": "조선일보",
-      "date": "2026-12-15T07:14:00.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "プレスリリース：コールマン「マスターシリーズ」に定番「コクーン」の機能性を受け継いだ、ひと回りコンパクトな2ルームテントが新登場（PR TIMES）",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MN3c3bkFESUhtU2JES1VkSGNKYTZDMkFfTlMtMmt4ekRVdFUxS3NUejhGRnMtNUpjRlFrbFQ1MXB4UEdMbFVhYWdIeHNOVHVkSmN5LURCajRLSldEbGhkRHpFNGQ3bDlS?oc=5",
-      "source": "毎日新聞",
-      "date": "2026-12-15T06:23:13.000Z",
-      "brands": [
-        "コールマン"
-      ]
-    },
-    {
-      "title": "【スノーピーク】薪ストーブの新モデル「アルマストーブ」登場！4面ガラスで炎を楽しめる",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNGFLTXZXZTZBXzFaUXZfRGUtLVAxX0ZvSTdPYk12X0Y4SmtFVEdObDl2VEk5OWxwTDBkeV9ORUtwa2MwVEJTOWVYd05Ub1RmdF9kcTd6ZGM3eUF5WkZ1Y2E0VmZfYTItVm0tQmZpeFhCc1YwemxCOGdDTVN3NUFwWDZzRDBNSmRJb2ctS1pTVlZGWk5CODk3VFpFTzM5cTRDUTN6a09XcHlycnVEUHfSAaoBQVVfeXFMTW9IY2dvdGdfNXo1Q1Y1dmpUNEc3LVNreENSWTRodDNqZXdxRXFVdWFuenFBRUY2aExDRm9YdVE5ZWVUNVM5RWFINzYzSFlDZG8zRl9NVi10Unc0X1JuZUN2eENrQUg1SnliT0E3YUtZY3IwYmw5cjJPS2lOM1htQWlYbkdwTkhWdFNDM3lSZlBKNHZEWUNhdjg4WWpnTDFzNG9aald0dEUxQmc?oc=5",
-      "source": "ｄメニューニュース",
-      "date": "2026-12-15T06:22:29.000Z",
-      "brands": [
-        "スノーピーク"
-      ]
-    },
-    {
-      "title": "コロンビアで武装集団住宅乱入 襲撃事件で少なくとも14人が死亡（AP通信）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLQkd4NXRkSVFDQkZIYk1hSVZwTHRmd0xkYjdOTnd1UEVYanZrZmlyYnptRWxEbGp5NjR2dHZBbGJqeWNiNE15bm1Ga2xMZ1dxU2lPc19hMFU4VnZJcTV4dWZpT2xCOENKREcwTW5IMHlTLXA3UnAwSVI1eU5VSm8?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T06:21:43.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "コロンビアで武装集団住宅乱入 襲撃事件で少なくとも14人が死亡 (AP通信)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGY0ZzRhV0ZMWWw2U0hRQjE1dkViN0p5NFU1M3VOX2RMb0FmMUd1MjkzZTdMSUhSQm1PNnY1QUhER1hWSms5QU5rMFMxS2w2QkcxTGZaeGluX2U5N3Q3eXBvSDZvOWdwVUduYXEyckQ0SzYwU2hLdDFSRVh2Q190bXA2ejNGZjRKa0QtSUdn?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-15T06:21:43.000Z",
-      "brands": [
-        "コロンビア"
-      ]
-    },
-    {
-      "title": "コールマン「マスターシリーズ」に定番「コクーン」の機能性を受け継いだ、ひと回りコンパクトな2ルームテントが新登場",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jS2dncTFHRDJ0LWVZOTBsNG9ldko1eFEyb3FibU94eWZUbnFYUXpTUTh4SnF3MHpNVnpNTXVJRW9peU5MSC1ZX1EyZEhOZW01WGc2aHNjQzM5dnpzVmtFWGpUVUdNenllWVE?oc=5",
-      "source": "PR TIMES",
-      "date": "2026-12-15T06:00:02.000Z",
-      "brands": [
-        "コールマン"
-      ]
-    },
-    {
-      "title": "コールマン、2ルームテント「4Sワイド2ルームコンフィー DR」を2027年2月発売",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1pZGYzbWpoX3hvYW9lYWRHaHBkZU1RY2pGTEZzbmxRQ2FDNTFEa2VwckdPT2RqR05uT002ZXlUXzg1QVJMTy0w?oc=5",
-      "source": "Dellows News",
-      "date": "2026-12-15T06:00:02.000Z",
-      "brands": [
-        "コールマン"
       ]
     }
   ]
