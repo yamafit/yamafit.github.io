@@ -1350,5 +1350,20 @@
   "price_min": 28600,
   "price_max": 28600,
   "checked_at": "2026-12-14"
+ },
+ "https://www.mammut.jp/items/2530-03172": {
+  "status": 200,
+  "price_text": [],
+  "availability": [
+   "InStock"
+  ],
+  "image": "https://mammt.store-image.jp/img01/201/2530-03172/o/trim_fce_item66949d9954cbe.jpg",
+  "url": "https://www.mammut.jp/items/2530-03172",
+  "category": "pack",
+  "name": "リチウム 20（Lithium 20）",
+  "title": "リチウム 20（Lithium 20）（2530-03172）",
+  "price_min": 14960,
+  "price_max": 18700,
+  "checked_at": "2026-12-18"
  }
 }

@@ -905,5 +905,52 @@
    "concern_reasons": {}
   },
   "key": "https://www.mammut.jp/items/2530-01300"
+ },
+ {
+  "id": "lithium-20",
+  "name": "リチウム 20",
+  "gender": "unisex",
+  "category": "pack",
+  "price": 18700,
+  "weight_g": 740,
+  "weight_note": null,
+  "capacity_l": 20,
+  "material": "メイン布地 100D Nylon Robic recycled、ベース布地 210D Nylon Dragon recycled（ポリアミド100%）",
+  "waterproof": "PFCフリー耐久撥水（DWR）加工、取り外し可能な一体型レインカバー付き",
+  "waterproof_level": "water_repellent",
+  "warmth": null,
+  "size_note": "20L（幅約22.5×高さ約51.5×マチ約9cm、国内公式）",
+  "eval": {
+   "season": [],
+   "uses": [
+    "low",
+    "town"
+   ],
+   "concerns": [],
+   "fit": "不明（公式に背面長の記載なし）",
+   "summary": "レインカバーを本体と一体にした、日帰り登山と普段使い向けの20Lバックパックです。",
+   "pros": [
+    "取り外し可能なレインカバーが本体と一体",
+    "一体型の金属フレームとEVAパッドの背面",
+    "ヒップベルトに折りたたみ式のスマートフォン用ポケット",
+    "取り外し可能なボトムコンパートメント、ハイドレーション対応",
+    "幅約22.5cm・マチ約9cmの薄い形"
+   ],
+   "cons": [
+    "20Lのため荷物の多い冬の山行や小屋泊には容量が足りない場面がある",
+    "生地は撥水加工で防水ではない",
+    "背面長の記載がない"
+   ],
+   "good_for": [
+    "日帰りの低山と普段使いを1つでこなしたい人",
+    "雨の日の通勤や旅行にも使いたい人"
+   ],
+   "not_for": [
+    "積雪期の高い山や泊まりの山行に行く人",
+    "軽さを最優先する人"
+   ],
+   "concern_reasons": {}
+  },
+  "key": "https://www.mammut.jp/items/2530-03172"
  }
 ]
