@@ -223,6 +223,32 @@
      "image": "https://itemimg.goldwin.co.jp/itemimg/GDW01/A0GDW0001KWC/01_001.jpg"
     }
    ]
+  },
+  {
+   "from": "2026-12-20",
+   "title": "ダウンジャケット特集",
+   "until": "2027-02-28",
+   "page": "tokushu/down.html",
+   "items": [
+    {
+     "id": "tnf-zi-aconcagua-jacket-m",
+     "label": "冬の低山や小屋泊に",
+     "comment": "光電子ダウンを封入したメンズのダウン。20デニールのはっ水リップストップで、擦れやすい袖口と裾を補強。別売りのアウターと連結でき、スタッフサック付き（約410g）。",
+     "image": "https://itemimg.goldwin.co.jp/itemimg/GDW01/A0GDW0001EMF/01_001.jpg"
+    },
+    {
+     "id": "tnf-thunder-jacket-m",
+     "label": "歩きながら着る中間着に",
+     "comment": "はっ水加工したダウンに、ザックでつぶれやすい肩だけ化繊わたを配置したメンズのダウン。PERTEX Quantumの生地で、胸の内ポケットに収納できる（約305g）。",
+     "image": "https://itemimg.goldwin.co.jp/itemimg/GDW01/A0GDW0001L4W/01_001.jpg"
+    },
+    {
+     "id": "tnf-belayer-parka",
+     "label": "休憩や停滞の防寒に",
+     "comment": "GORE-TEX WINDSTOPPERの内側に光電子プロダウンを封入した、止まっているときの保温を重視したパーカ。内側もはっ水素材で、濡れたシェルの上から着られる（約760g）。",
+     "image": "https://itemimg.goldwin.co.jp/itemimg/GDW01/A0GDW00011KO/01_001.jpg"
+    }
+   ]
   }
  ]
 }
