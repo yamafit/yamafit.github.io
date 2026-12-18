@@ -19,7 +19,7 @@
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1829699",
-     "checked_at": "2026-12-17"
+     "checked_at": "2026-12-18"
     }
    ],
    "image": {
@@ -34,8 +34,8 @@
      "shop": "official",
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1829699",
      "affiliate_url": "",
-     "in_stock": true,
-     "checked_at": "2026-12-17"
+     "in_stock": false,
+     "checked_at": "2026-12-18"
     }
    ],
    "evaluation": {
