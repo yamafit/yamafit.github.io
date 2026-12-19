@@ -1,0 +1,52 @@
+name: MUSEのリールをTikTokの下書きへ
+# MUSE が Instagram に出したリールを TikTok 用に作り直し（いいね・フォロー画面を切る、PR表示、つかみの一文、締めの画面）、
+# TikTok アプリの受信箱へ下書きとして送る。公開は作成者がアプリで行う。data/tiktok-settings.json の muse_drafts が true のときだけ動く。
+on:
+  schedule:
+    - cron: "0 9 * * *"   # 日本時間 18:00（21:00 の公開の前に受信箱に届くように）
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 にすると送らずに、作り直すところまで"
+        required: false
+        default: ""
+concurrency:
+  group: tiktok-post
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  muse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+      TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+      DRY_RUN: ${{ github.event.inputs.dry_run }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: 動くかどうかを確認
+        id: on
+        run: |
+          v=$(node -e 'const s=require("./data/tiktok-settings.json");console.log(s.muse_drafts||process.env.DRY_RUN==="1"?"true":"false")')
+          echo "run=$v" >> "$GITHUB_OUTPUT"; echo "muse_drafts → $v"
+      - name: 動画づくりの道具（日本語フォント・ffmpeg）を用意
+        if: steps.on.outputs.run == 'true'
+        run: |
+          sudo rm -f /var/lib/man-db/auto-update; timeout 300 sudo apt-get update -qq
+          timeout 900 sudo env DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a apt-get install -y -qq --no-install-recommends fonts-noto-cjk fonts-noto-cjk-extra ffmpeg python3-pil
+      - name: MUSE のリールを作り直して送る
+        if: steps.on.outputs.run == 'true'
+        run: |
+          git pull --rebase -q || true
+          node tools/muse-tiktok.mjs
+      - name: 記録を保存
+        if: steps.on.outputs.run == 'true' && env.DRY_RUN != '1'
+        run: |
+          git config user.name "yamafit-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data/tiktok-videos.json data/tiktok-posts.json
+          git diff --cached --quiet || (git commit -m "TikTokの下書き：MUSEのリール" && git pull --rebase --autostash && git push)

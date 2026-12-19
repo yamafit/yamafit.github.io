@@ -834,6 +834,7 @@ export function tiktokCaption(a, p, t) {
   ].join("\n").slice(0, 2200);
 }
 async function tiktok() {
+  if (!readJSON("data/tiktok-settings.json", {}).auto_drafts && !DRY) return log("TikTok の自動の下書きは止めています（data/tiktok-settings.json の auto_drafts）");
   if (!article) return log("記事がないので TikTok の下書きは作りません");
   if (!article.image || !fs.existsSync(article.image)) return log("記事の写真がまだないので TikTok の下書きは作りません");
   if (!product) return log("記事の商品がマスターにないので TikTok の下書きは作りません");

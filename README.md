@@ -141,3 +141,5 @@ Instagram のリールと同じ縦動画を TikTok に投稿する（`tools/tikt
 - 動画番号（T〇〇）と投稿文は data/tiktok-videos.json。kind=plan は計画の動画（手元撮影・写真・長め）、auto は毎朝の自動の下書き。
 - tiktok.html：TikTok から来た人向け。番号で探せて、紹介商品と購入先ボタンが出る（日付が今日より先のものは出さない）。GA4 イベント tiktok_landing / tiktok_number_search / tiktok_affiliate_click。
 - tiktok-kit.html：運営用（noindex）。投稿文をスマホでコピーするためのページ。
+- MUSE のリール：.github/workflows/muse-tiktok.yml（毎日18:00）が `node tools/muse-tiktok.mjs` を実行。Instagram の動画のうち自動投稿の記録に無いもの（＝MUSE）を取り、tools/muse-tiktok.py で「いいね・フォロー」画面を切って PR・つかみの一文・締めの画面を付け、受信箱へ送る。商品名が投稿文にあれば T〇〇 を付ける。
+- **止める・動かす**：data/tiktok-settings.json の auto_drafts（毎朝の写真）と muse_drafts（MUSE）。新しい TikTok アカウントで tools/tiktok-auth.mjs をやり直し、Secrets の TIKTOK_REFRESH_TOKEN を新しくしてから true にする（それまでは古いアカウントの受信箱に届くため false）。

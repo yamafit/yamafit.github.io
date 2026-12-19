@@ -5,7 +5,7 @@
   const todayJST = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
   const ga = (name, params) => { try { if (window.gtag) window.gtag("event", name, params); } catch {} };
   const norm = (s) => String(s || "").toUpperCase().replace(/[Ｔｔ]/g, "T").replace(/[０-９]/g, (d) => String.fromCharCode(d.charCodeAt(0) - 0xfee0)).replace(/[^T0-9]/g, "").replace(/^T?0*(\d+)$/, (_, n) => "T" + n.padStart(2, "0"));
-  const loadVideos = () => fetch(SITE_BASE + "data/tiktok-videos.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => (d.videos || []).filter((v) => v.date <= todayJST).sort((a, b) => (b.date + b.t).localeCompare(a.date + a.t)));
+  const loadVideos = () => fetch(SITE_BASE + "data/tiktok-videos.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => (d.videos || []).filter((v) => v.t && v.date <= todayJST).sort((a, b) => (b.date + b.t).localeCompare(a.date + a.t)));
   const feats = (p) => (p.features || []).map((f) => String(f).replace(/（公式記載）/g, "").replace(/と記載(されています)?/g, "").trim()).filter((f) => f && !/^不明/.test(f)).slice(0, 3);
 
   async function landing() {
