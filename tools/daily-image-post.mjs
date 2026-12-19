@@ -399,7 +399,11 @@ async function instagram() {
   fs.writeFileSync(`out/daily/${article.slug}-caption.txt`, caption);
   log(`キャプション（${caption.length}字）を作りました`);
   if (DRY) { const f = makeVideo(article.image, videoFeatures(article, product), `morning-${today}`); return log("DRY_RUN: 投稿しません（動画 " + f + "）\n" + caption); }
-  const r = await publishWithVideo(article.image, imageUrl, caption, product, article, `morning-${today}`);
+  // 【2026-12-19 作成者】朝はリールで投稿する（12/1以降のリーチ中央値：カルーセル47、リール1,842）。解説画像はリールの表紙にする。
+  // MORNING_FORMAT=carousel で従来のカルーセルに戻せる。リールの準備で失敗したら従来のカルーセル（→画像1枚）で投稿する
+  const r = process.env.MORNING_FORMAT === "carousel"
+    ? await publishWithVideo(article.image, imageUrl, caption, product, article, `morning-${today}`)
+    : await publishMorningReel(article.image, imageUrl, caption, product, article, `morning-${today}`);
   r.story = await publishStory(article.image, product, "朝のおすすめ", `${SITE_URL}articles/${article.slug}.html`);
   if (process.env.CAROUSEL_NO_PUBLISH === "1") return log("テスト：" + JSON.stringify(r));
   posts[article.slug] = { ...r, posted_at: new Date().toISOString(), image: article.image, app_id: article.app_id || "" };
@@ -544,6 +548,22 @@ async function publishStory(img, p, label, pageUrl) {
     if (process.env.GITHUB_ACTIONS) console.log(`::warning::ストーリーズに投稿できませんでした: ${String(e.message).replace(/\n/g, " ")}`);
     return { error: e.message };
   }
+}
+// 朝のリール：解説画像を動かした縦動画をリールで投稿し、解説画像を表紙（cover_url）にする
+async function publishMorningReel(img, imageUrl, caption, p, a, name) {
+  let file = "";
+  try { file = makeVideo(img, videoFeatures(a, p), name); } catch (e) { log("動画を作れませんでした（カルーセルの流れで投稿します）:", e.message); }
+  if (file) {
+    try {
+      await waitLive(imageUrl);
+      const r = await publishReel(file, caption, p, { cover_url: imageUrl });
+      return { ...r, reel: true };
+    } catch (e) {
+      if (/media_publish/.test(e.message)) throw e; // 公開の段階のエラーは投稿済みの可能性があるので、別の形で投稿し直さない（重複防止）
+      log("リールで投稿できませんでした（画像1枚で投稿します）:", e.message); if (process.env.GITHUB_ACTIONS) console.log(`::warning::朝のリール投稿に失敗→画像1枚で投稿: ${e.message}`);
+    }
+  }
+  return await publishIG(imageUrl, caption, p);
 }
 // 動画つき（カルーセル）で投稿。動画づくりや動画の処理で失敗したら、画像1枚で投稿する
 async function publishWithVideo(img, imageUrl, caption, p, a, name) {
@@ -747,7 +767,7 @@ async function storyOnly() { // ストーリーズだけ投稿（朝の記事。
   if (process.env.GITHUB_ACTIONS) console.log(`::notice::ストーリーズ ${JSON.stringify(st)}`);
 }
 // 作ってある画像を、そのままカルーセル（複数画像）で投稿する（.github/workflows/carousel-post.yml）。
-// content/carousel/<名前>.json：{ "images": ["img/..jpg", ...], "caption_file": "content/carousel/<名前>.txt", "publish": true,
+// content/carousel/<名前>.json：{ "images": ["img/..jpg", ...], "caption_file": "content/carousel/<名前>.txt", "publish": true, "post_at": "（任意）ISO時刻",
 //   "tags": [{ "image": 3, "username": "...", "x": 0.5, "y": 0.5 }] }。publish が false なら入れ物を作るまで（テスト）。
 async function carouselFiles() {
   const specs = fs.readdirSync("content/carousel").filter((f) => f.endsWith(".json"));
@@ -755,6 +775,8 @@ async function carouselFiles() {
     const name = f.replace(/\.json$/, ""), key = `carousel:${name}`;
     const spec = readJSON(`content/carousel/${f}`, {});
     if (posts[key]) { log("投稿済みです:", name, posts[key].permalink); continue; }
+    // post_at（例 "2026-12-24T12:00:00+09:00"）があれば、その時刻を過ぎるまで投稿しない（毎日12:05の実行で拾う）
+    if (spec.post_at && Date.now() < Date.parse(spec.post_at)) { log("まだ投稿時刻ではありません:", name, spec.post_at); continue; }
     const caption = fs.readFileSync(spec.caption_file, "utf8").trim();
     if (!/#PR/.test(caption)) throw new Error("投稿文に #PR がありません: " + spec.caption_file);
     if (caption.length > 2200 || (caption.match(/#[^\s#]+/g) || []).length > MAX_TAGS + 1) throw new Error(`投稿文が長すぎるか、タグが${MAX_TAGS}個（#PR を除く）を超えています`);

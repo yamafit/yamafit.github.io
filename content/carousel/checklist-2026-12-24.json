@@ -1,0 +1,41 @@
+{
+ "images": [
+  "img/checklist/2026-12-24-1.jpg",
+  "img/checklist/2026-12-24-2.jpg",
+  "img/checklist/2026-12-24-3.jpg",
+  "img/checklist/2026-12-24-4.jpg",
+  "img/checklist/2026-12-24-5.jpg",
+  "img/checklist/2026-12-24-6.jpg",
+  "img/checklist/2026-12-24-7.jpg",
+  "img/checklist/2026-12-24-8.jpg"
+ ],
+ "caption_file": "content/carousel/checklist-2026-12-24.txt",
+ "publish": true,
+ "post_at": "2026-12-24T12:00:00+09:00",
+ "tags": [
+  {
+   "image": 3,
+   "username": "thenorthfacejp",
+   "x": 0.5,
+   "y": 0.83
+  },
+  {
+   "image": 4,
+   "username": "thenorthfacejp",
+   "x": 0.5,
+   "y": 0.83
+  },
+  {
+   "image": 6,
+   "username": "merrell_japan",
+   "x": 0.5,
+   "y": 0.83
+  },
+  {
+   "image": 7,
+   "username": "mammut_japan",
+   "x": 0.5,
+   "y": 0.83
+  }
+ ]
+}
