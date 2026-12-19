@@ -100,7 +100,7 @@ document.addEventListener("click", (e) => {
   const trigger = e.target.closest("[data-product]");
   if (trigger) { e.preventDefault(); openSheet(trigger.dataset.product, trigger); return; }
   const shop = e.target.closest("a[data-shop]");
-  if (shop && shop.getAttribute("href") !== "#") track("affiliate_click", { item_id: shop.dataset.item || "", shop: shop.dataset.shop });
+  if (shop && shop.getAttribute("href") !== "#") track("affiliate_click", { item_id: shop.dataset.item || "", shop: shop.dataset.shop, entry: window.yfEntry ? window.yfEntry() : "other", page: location.pathname });
   if (shop && shop.getAttribute("href") === "#") e.preventDefault();
 });
 

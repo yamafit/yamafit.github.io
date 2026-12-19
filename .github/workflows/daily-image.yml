@@ -71,5 +71,6 @@ jobs:
         run: |
           git config user.name "yamafit-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/ig-posts.json
+          node tools/build-ig-page.mjs || echo "ig.html を作れませんでした（投稿の記録は保存します）"
+          git add data/ig-posts.json ig.html
           git diff --cached --quiet || (git commit -m "Instagramに投稿：${{ steps.plan.outputs.slug }}" && git pull --rebase && git push)

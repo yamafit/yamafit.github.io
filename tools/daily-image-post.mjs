@@ -287,8 +287,14 @@ export function hashtags(a, p) {
   // 街でも着る人に届くタグ（2026-11-12〜）：ウェア・レインウェア・ザックに付ける。15個に収めるため、登山の定番タグは少し減らす
   const town = ["wear", "rain", "pack"].includes(p.category) ? ["#アウトドアファッション", "#アウトドアミックス", "#シティボーイ"] : [];
   const popular = town.length ? POPULAR.filter((t) => !["#山登り", "#山好きな人と繋がりたい", "#登山ギア"].includes(t)) : POPULAR;
-  return [...new Set([brandJa, ...(en ? ["#" + en.replace(/\s+/g, "")] : []), tagify(name), ...feature, ...feature2, "#ヤマフィット", ...town, ...popular, ...(SLOT_POP[slot] || [])])].filter((t) => t.length > 1).slice(0, 15);
+  // 【2026-12-19】Instagram はハッシュタグを1投稿5個までに制限（2025-12 発表）。タグは内容を伝えるだけで、リーチは本文のキーワードで決まる。
+  // 5個＝ブランド・カテゴリ・特集か街向け・登山初心者・ヤマフィット。商品名のタグや同じ意味のタグは付けない
+  const catTag = "#" + catKeyword(p).replace(/\s*\d+L$/, "").replace(/^防水/, "");
+  const extra = feature[0] || feature2[0] || (town.length ? "#アウトドアファッション" : "#登山装備");
+  void en; void name; void popular; void SLOT_POP; void slot;
+  return [...new Set([brandJa, catTag, extra, "#登山初心者", "#ヤマフィット"])].filter((t) => t.length > 1).slice(0, MAX_TAGS);
 }
+export const MAX_TAGS = 5;
 
 // 1行目：検索されやすい言葉（カテゴリー＋ブランド＋商品名）。PR表記も先頭に入れる
 const BRANDS = readJSON("data/brands.json", []);
@@ -333,12 +339,17 @@ export function townLine(p) {
   return L.length ? L[day % L.length] : "";
 }
 
+// ig.html（プロフィールのリンク先）のタイルと同じ「12/19 朝」の形。投稿は当日の7:00／12:00なので、今日（日本時間）の日付
+export function igLabel(slot) {
+  const d = new Date(Date.now() + 9 * 3600e3);
+  return `${d.getUTCMonth() + 1}/${d.getUTCDate()} ${slot}`;
+}
+
 export function buildCaption(a, p) {
   // ポイント：「メリット・特徴」のリスト（デメリットは除く）。無ければ、特徴を書いた見出しを使う
-  const SKIP_H = /スペック|仕様|デメリット|注意|向いて|まとめ|基本|価格|サイズ/;
+  const SKIP_H = /導入|スペック|仕様|デメリット|注意|向いて|向く人|まとめ|基本|価格|サイズ/;
   const merits = ((a.sections || []).find((s) => /メリット|特徴/.test(s.h) && !/デメリット/.test(s.h) && s.ul) || {}).ul
     || (a.sections || []).filter((s) => !SKIP_H.test(s.h)).map((s) => s.h);
-  const articleUrl = `${SITE_URL}articles/${a.slug}.html`;
   const tl = townLine(p);
   return [
     keywordLine(p),
@@ -348,8 +359,9 @@ export function buildCaption(a, p) {
     a.desc,
     ...(merits.length ? ["", "【ポイント】", ...merits.slice(0, 3).map((m) => "・" + cut(m.replace(/\s+/g, " "), 70))] : []),
     "",
-    "▼記事はプロフィールのリンクから",
-    articleUrl,
+    "山に行く前の見直し用に保存してね。一緒に行く人にも送ってみて🏔",
+    "",
+    `▼この商品は、プロフィールのリンク→「${igLabel("朝")}」から`,
     "",
     "※画像はAIで作成したイメージです。実際の商品とは細部が異なる場合があります。",
     "※価格・仕様は記事公開時点のメーカー公式の記載です。",
@@ -664,12 +676,11 @@ function inputForProduct(p, cat) {
 }
 export function productCaption(p) {
   const e = p.evaluation || {};
-  const url = `${SITE_URL}products/${p.id}.html`;
   const slot = kobo(p.category) === "shoes" ? "shoes" : kobo(p.category);
   const tags = hashtags({ slot }, p).filter((t) => t !== "#今週の7選");
   const tl = townLine(p);
   return [keywordLine(p), ...(tl ? [tl] : []), "", e.summary || "", ...((e.pros || []).length ? ["", "【ポイント】", ...e.pros.slice(0, 3).map((m) => "・" + cut(String(m).replace(/\s+/g, " "), 70))] : []),
-    ...(p.price ? ["", `価格：¥${p.price.toLocaleString()}（税込・公式サイトの表示）`] : []), "", "▼くわしくはプロフィールのリンクから", url, "",
+    ...(p.price ? ["", `価格：¥${p.price.toLocaleString()}（税込・公式サイトの表示）`] : []), "", "山に行く前の見直し用に保存してね。一緒に行く人にも送ってみて🏔", "", `▼この商品は、プロフィールのリンク→「${igLabel("昼")}」から`, "",
     "※画像はAIで作成したイメージです。実際の商品とは細部が異なる場合があります。", "※価格・仕様はメーカー公式の記載です。", "", tags.join(" ")].join("\n").slice(0, 2200);
 }
 async function noonPrep() {
@@ -744,7 +755,7 @@ async function carouselFiles() {
     if (posts[key]) { log("投稿済みです:", name, posts[key].permalink); continue; }
     const caption = fs.readFileSync(spec.caption_file, "utf8").trim();
     if (!/#PR/.test(caption)) throw new Error("投稿文に #PR がありません: " + spec.caption_file);
-    if (caption.length > 2200 || (caption.match(/#[^\s#]+/g) || []).length > 30) throw new Error("投稿文が長すぎるか、タグが30個を超えています");
+    if (caption.length > 2200 || (caption.match(/#[^\s#]+/g) || []).length > MAX_TAGS + 1) throw new Error(`投稿文が長すぎるか、タグが${MAX_TAGS}個（#PR を除く）を超えています`);
     const imgs = spec.images || [];
     if (imgs.length < 2 || imgs.length > 10) throw new Error("カルーセルの画像は2〜10枚です");
     for (const im of imgs) if (!fs.existsSync(im)) throw new Error("画像がありません: " + im);

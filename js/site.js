@@ -35,6 +35,19 @@ if (SITE.ga4Id) {
   gtag("config", SITE.ga4Id);
 }
 
+// Instagram から来た人の目印（2026-12-19）。プロフィールのリンク（utm_source=instagram）か、Instagram アプリ内ブラウザから来たら
+// このタブの間だけ覚えて、購入先クリック（affiliate_click）などのイベントに entry=ig を付ける
+try {
+  const q = new URLSearchParams(location.search);
+  if ((q.get("utm_source") || "").toLowerCase() === "instagram" || /instagram/i.test(document.referrer) || / Instagram /.test(navigator.userAgent)) sessionStorage.setItem("yf-entry", "ig");
+} catch {}
+window.yfEntry = () => { try { return sessionStorage.getItem("yf-entry") || "other"; } catch { return "other"; } };
+// ig.html の投稿タイルのクリック
+document.addEventListener("click", (e) => {
+  const t = e.target.closest("[data-ig-key]");
+  if (t && window.gtag) try { gtag("event", "ig_tile_click", { post_key: t.dataset.igKey, position: Number(t.dataset.igPos) || 0, entry: window.yfEntry() }); } catch {}
+});
+
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-site=url]").forEach((el) => {
     if (SITE.url) { el.innerHTML = ""; const a = document.createElement("a"); a.href = SITE.url; a.textContent = SITE.url; el.appendChild(a); }

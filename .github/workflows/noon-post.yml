@@ -43,5 +43,6 @@ jobs:
         if: env.CAROUSEL_NO_PUBLISH != '1'
         run: |
           git config user.name "yamafit-bot"; git config user.email "bot@users.noreply.github.com"
-          git add data/noon-picks.json data/ig-posts.json
+          node tools/build-ig-page.mjs || echo "ig.html を作れませんでした（投稿の記録は保存します）"
+          git add data/noon-picks.json data/ig-posts.json ig.html
           git diff --cached --quiet || (git commit -m "昼のInstagram投稿" && git pull --rebase --autostash && git push)

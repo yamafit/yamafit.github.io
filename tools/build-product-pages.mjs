@@ -50,7 +50,7 @@ ${c.top}
 <main class="doc" style="gap: 24px">
   <div class="stack" style="gap: 12px">
     <div class="crumb"><a href="../index.html">ホーム</a> ／ <a href="../products.html">商品一覧</a> ／ ${esc(CAT_LABEL[p.category] || p.category)}</div>
-    <div class="eyebrow">${esc(p.brand)}</div>
+    <div class="eyebrow">${esc(p.brand)} <span class="pr-badge">PR</span></div>
     <h1 class="article-title">${esc(p.name)}</h1>
     ${IMGS[p.id] && fs.existsSync(IMGS[p.id].image) ? `<figure style="margin: 4px 0 0; display: flex; flex-direction: column; gap: 6px">
       <img src="../${esc(IMGS[p.id].image)}" alt="${esc(p.brand + " " + p.name)}の特徴をまとめたイメージ画像（AI生成）" width="${IMGS[p.id].w}" height="${IMGS[p.id].h}" style="width: 100%; max-width: 640px; height: auto; border-radius: 12px; align-self: center" loading="eager">
