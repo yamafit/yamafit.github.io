@@ -137,6 +137,15 @@ def main():
     t_end = t_intro + per * len(feats) + (slide_out if feats else 0)
     n = int((t_end + t_cta + t_outro) * FPS)
 
+    # 「PR」を右上に最初から最後まで出す（2026-12-19。消費者庁は、動画は途中から見る人がいるので常時表示を勧めている）
+    pr = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    pd = ImageDraw.Draw(pr)
+    f_pr = font("Black", 34)
+    bw_, bh_ = 96, 56
+    x1, y1 = W - 36, 150
+    pd.rounded_rectangle((x1 - bw_, y1, x1, y1 + bh_), radius=10, fill=(0, 0, 0, 150), outline=(255, 255, 255, 230), width=3)
+    pd.text((x1 - bw_ / 2, y1 + bh_ / 2), "PR", font=f_pr, fill=(255, 255, 255, 255), anchor="mm")
+
     tmpdir = os.path.join(os.path.dirname(os.path.abspath(a.out)), "_reel_frames")
     shutil.rmtree(tmpdir, ignore_errors=True)
     os.makedirs(tmpdir)
@@ -161,6 +170,7 @@ def main():
             fr = Image.alpha_composite(fr, cta(ease((t - t_end) / 0.4)))
         if outro and t >= t_end + t_cta:
             fr = Image.blend(fr, outro, ease((t - t_end - t_cta) / t_fade))
+        fr = Image.alpha_composite(fr.convert("RGBA"), pr)
         fr.convert("RGB").save(os.path.join(tmpdir, f"{i:04d}.jpg"), quality=92)
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(tmpdir, "%04d.jpg"),
