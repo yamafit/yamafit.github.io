@@ -1088,5 +1088,18 @@
   "day": 5,
   "slot": "pack",
   "image": "img/articles/2026-12-19-mammut-lithium-20.jpg"
+ },
+ {
+  "slug": "2026-12-20-lasportiva-ultra-raptor-3-mid-women-gtx",
+  "title": "ウルトララプター３ミッド ウーマン GTX：小石を防ぐ女性用防水ミッド",
+  "category": "登山靴",
+  "date": "2026-12-20",
+  "desc": "GORE-TEXの防水透湿メンブレンとゲイター一体型カラーで、雨上がりのぬかるみや砂利道から足を守る女性用ミッドカット。片足355gの軽さとFriXion Whiteのグリップで冬の低山を歩きやすくします。",
+  "cats": [
+   "boots"
+  ],
+  "week": "2026-12-14",
+  "day": 6,
+  "slot": "shoes"
  }
 ]

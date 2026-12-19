@@ -70,6 +70,73 @@
     ],
     "concern_reasons": {}
    }
+  },
+  {
+   "id": "lasportiva-ultra-raptor-3-mid-women-gtx",
+   "brand": "ラ・スポルティバ",
+   "name": "ウルトララプター３ミッド ウーマン GTX",
+   "category": "boots",
+   "gender": "womens",
+   "price": 33000,
+   "weight_g": 355,
+   "weight_note": "355g（1/2ペア。公式記載）",
+   "capacity_l": null,
+   "material": "アッパー/ゲイター：リサイクルメッシュ、ライニング：GORE-TEX Extended Comfort、インソール：Ortholite Hybrid Mountain Hiking 5mm、アウトソール：FriXion White（Impact Brake System）",
+   "waterproof": "GORE-TEX Extended Comfort",
+   "waterproof_level": "waterproof",
+   "warmth": null,
+   "size_note": "EU36〜42",
+   "sources": [
+    {
+     "url": "https://lasportiva.jp/product.html?color_id=2777e7ea-a5f4-4860-b217-3650b94d7b30",
+     "checked_at": "2026-12-19"
+    }
+   ],
+   "image": {
+    "url": "https://www.lasportiva.jp/admin/_uploads/products/20260915_173226_a8c1ce72d0.jpg",
+    "angle": "main",
+    "src_page": "https://lasportiva.jp/product.html?color_id=2777e7ea-a5f4-4860-b217-3650b94d7b30",
+    "checked_at": "2026-12-19",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://lasportiva.jp/product.html?color_id=2777e7ea-a5f4-4860-b217-3650b94d7b30",
+     "affiliate_url": "",
+     "in_stock": null,
+     "checked_at": "2026-12-19"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-12-19",
+    "season": [],
+    "uses": [
+     "low",
+     "mid"
+    ],
+    "concerns": [],
+    "fit": null,
+    "summary": "ゲイター一体型カラーとGORE-TEXライニングを備えた、女性用の軽量なミッドカットハイキングシューズです。",
+    "pros": [
+     "ゲイター一体型カラーで小石や砂利が入りにくい",
+     "GORE-TEX Extended Comfortライニングで防水透湿",
+     "片足355gと軽い",
+     "FriXion WhiteアウトソールとImpact Brake Systemでグリップを高める"
+    ],
+    "cons": [
+     "サイズはEU36〜42のウィメンズのみ",
+     "保温材の記載がなく積雪期向けではない"
+    ],
+    "good_for": [
+     "ぬれた低山や砂利道を日帰りで歩く女性"
+    ],
+    "not_for": [
+     "積雪期の山に行く人"
+    ],
+    "concern_reasons": {}
+   }
   }
  ]
 }

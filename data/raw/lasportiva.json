@@ -11,5 +11,18 @@
   "price_min": 40700,
   "price_max": 40700,
   "checked_at": "2026-10-25"
+ },
+ "https://lasportiva.jp/product.html?color_id=2777e7ea-a5f4-4860-b217-3650b94d7b30": {
+  "status": 200,
+  "price_text": [],
+  "availability": [],
+  "image": "https://www.lasportiva.jp/admin/_uploads/products/20260915_173226_a8c1ce72d0.jpg",
+  "url": "https://lasportiva.jp/product.html?color_id=2777e7ea-a5f4-4860-b217-3650b94d7b30",
+  "category": "boots",
+  "name": "ウルトララプター３ミッド ウーマン GTX",
+  "title": "ウルトララプター３ミッド ウーマン GTX（ZFHS110）",
+  "price_min": 33000,
+  "price_max": 33000,
+  "checked_at": "2026-12-19"
  }
 }
