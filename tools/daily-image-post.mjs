@@ -485,11 +485,11 @@ function videoFeatures(a, p) {
   if (p.warmth) list.push({ h: "保温", b: clip(p.warmth, 75) });
   return uniq(list);
 }
-function makeVideo(img, feats, name) {
+function makeVideo(img, feats, name, cta = "") {
   fs.mkdirSync("out/reel", { recursive: true });
   const file = `out/reel/${name}.mp4`;
   const q = (x) => `'${String(x).replace(/'/g, "'\\''")}'`;
-  execSync(`python3 tools/make-reel.py ${q(img)} ${q(file)} --outro img/outro-follow.png ${feats.map((f) => "--feat " + q(f)).join(" ")}`, { stdio: "inherit" });
+  execSync(`python3 tools/make-reel.py ${q(img)} ${q(file)} --outro img/outro-follow.png ${cta ? "--cta " + q(cta) + " " : ""}${feats.map((f) => "--feat " + q(f)).join(" ")}`, { stdio: "inherit" });
   return file;
 }
 async function hostFile(file) { return hostVideo(file); }
@@ -552,7 +552,7 @@ async function publishStory(img, p, label, pageUrl) {
 // 朝のリール：解説画像を動かした縦動画をリールで投稿し、解説画像を表紙（cover_url）にする
 async function publishMorningReel(img, imageUrl, caption, p, a, name) {
   let file = "";
-  try { file = makeVideo(img, videoFeatures(a, p), name); } catch (e) { log("動画を作れませんでした（カルーセルの流れで投稿します）:", e.message); }
+  try { file = makeVideo(img, videoFeatures(a, p), name, "保存して見直そう ▶ 詳しくはプロフィールのリンクから"); } catch (e) { log("動画を作れませんでした（画像1枚で投稿します）:", e.message); }
   if (file) {
     try {
       await waitLive(imageUrl);
