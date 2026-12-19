@@ -135,3 +135,9 @@ Instagram のリールと同じ縦動画を TikTok に投稿する（`tools/tikt
 - **審査（Audit）が通るまでは、公開の投稿はできない**（`SELF_ONLY`＝自分だけ、のみ）。公開したい場合は審査後に privacy を変える。
 - 投稿文には `#PR` が必須（Instagram と同じ）。広告・タイアップ申告が必要なときは `TIKTOK_BRAND_CONTENT=1`。
 - リフレッシュトークンが新しくなったときは警告が出る。Secrets を更新すること。
+
+### 毎朝の TikTok 下書き（2026-12-19〜）
+- 朝の Instagram 投稿のあと、daily-image.yml が `node tools/daily-image-post.mjs tiktok` を実行。同じ写真から TikTok 用の 9:16 動画（tools/make-tiktok.py。上に「PR」とつかみの一文、AIイメージの注記、最後に「ヤマフィット T〇〇 で検索」）を作り、**受信箱へ下書き**として送る。失敗しても Instagram には影響しない。
+- 動画番号（T〇〇）と投稿文は data/tiktok-videos.json。kind=plan は計画の動画（手元撮影・写真・長め）、auto は毎朝の自動の下書き。
+- tiktok.html：TikTok から来た人向け。番号で探せて、紹介商品と購入先ボタンが出る（日付が今日より先のものは出さない）。GA4 イベント tiktok_landing / tiktok_number_search / tiktok_affiliate_click。
+- tiktok-kit.html：運営用（noindex）。投稿文をスマホでコピーするためのページ。

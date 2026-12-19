@@ -8,6 +8,8 @@
 //   node tools/daily-image-post.mjs noon-instagram  昼の写真（data/product-images.json に登録済み）で Instagram に投稿
 //   node tools/daily-image-post.mjs carousel    content/carousel/*.json の画像をカルーセルで投稿（.github/workflows/carousel-post.yml）
 //   node tools/daily-image-post.mjs reel        今日の朝（無ければ昼）の写真からリール動画を作って投稿（.github/workflows/reel-post.yml、19:00）
+//   node tools/daily-image-post.mjs tiktok      今日の朝の写真から TikTok 用の縦動画（9:16・Instagramとは別の編集）を作り、動画番号（T〇〇）を付けて
+//                                               data/tiktok-videos.json に記録し、TikTok アプリの受信箱へ下書きとして送る（公開は作成者がアプリで行う）
 //
 // 写真の作り方（プロンプト工房と同じ）:
 //   1. 記事の商品の公式画像を使う。記事を書いたAIが公式ページで調べた ref_images（main＝商品全体、detail＝細部3枚まで）を優先し、
@@ -786,8 +788,60 @@ async function carouselFiles() {
     if (process.env.GITHUB_ACTIONS) console.log(`::notice::カルーセル投稿 ${permalink}`);
   }
 }
+// ---------- TikTok（2026-12-19〜）----------
+// 朝の記事の写真から TikTok 用の動画を作り、受信箱へ下書きとして送る。公開・音源・AIラベル・広告の開示は作成者がアプリで行う。
+const TT = "data/tiktok-videos.json";
+export function nextTNumber(list) {
+  const n = Math.max(0, ...list.map((v) => parseInt(String(v.t).replace(/\D/g, ""), 10) || 0));
+  return "T" + String(n + 1).padStart(2, "0");
+}
+export function tiktokCaption(a, p, t) {
+  const sub = String(a.title || "").split(/[：:]/).slice(1).join("：").trim() || a.title;
+  const tl = townLine(p);
+  const brandTag = tagify(p.brand);
+  const tags = [...new Set(["#PR", "#ヤマフィット", "#" + catKeyword(p).replace(/\s.*$/, ""), "#登山初心者", "#冬の低山", brandTag])].filter((x) => x.length > 1);
+  return [
+    keywordLine(p),
+    sub,
+    ...(tl ? [tl] : []),
+    "",
+    `詳しい仕様は「ヤマフィット ${t}」で検索。プロフィールからも見られます。`,
+    "※画像はAIで作成したイメージです。実物と細部が異なる場合があります。",
+    "",
+    tags.join(" "),
+  ].join("\n").slice(0, 2200);
+}
+async function tiktok() {
+  if (!article) return log("記事がないので TikTok の下書きは作りません");
+  if (!article.image || !fs.existsSync(article.image)) return log("記事の写真がまだないので TikTok の下書きは作りません");
+  if (!product) return log("記事の商品がマスターにないので TikTok の下書きは作りません");
+  const db = readJSON(TT, { videos: [] });
+  let v = db.videos.find((x) => x.article === article.slug);
+  if (v && v.sent_at && process.env.TIKTOK_FORCE !== "1") return log(`この記事の TikTok 下書きは送信済みです（${v.t}）`);
+  if (!v) {
+    v = { t: nextTNumber(db.videos), date: today, kind: "auto", article: article.slug, products: [product.id] };
+    db.videos.push(v);
+  }
+  const sub = String(article.title || "").split(/[：:]/).slice(1).join("：").trim();
+  v.title = `${product.brand} ${product.name}`;
+  v.hook = sub || article.title;
+  v.caption = tiktokCaption(article, product, v.t);
+  const feats = videoFeatures(article, product).slice(0, 3);
+  fs.mkdirSync("out/tiktok", { recursive: true });
+  const file = `out/tiktok/tiktok-${article.slug}.mp4`, cap = `out/tiktok/${v.t}.txt`;
+  const q = (x) => `'${String(x).replace(/'/g, "'\\''")}'`;
+  execSync(`python3 tools/make-tiktok.py ${q(article.image)} ${q(file)} --hook ${q(v.hook)} --num ${q(v.t)} ${feats.map((f) => "--feat " + q(f)).join(" ")}`, { stdio: "inherit" });
+  fs.writeFileSync(cap, v.caption + "\n");
+  fs.writeFileSync(TT, JSON.stringify(db, null, 1) + "\n"); // 番号と投稿文はサイト（tiktok.html・tiktok-kit.html）に出す
+  if (DRY) return log(`DRY_RUN: 送りません（${v.t} ${file}）\n` + v.caption);
+  execSync("node tools/tiktok.mjs", { stdio: "inherit", env: { ...process.env, TIKTOK_FILE: file, TIKTOK_CAPTION_FILE: cap, TIKTOK_MODE: "inbox" } });
+  v.sent_at = new Date().toISOString();
+  fs.writeFileSync(TT, JSON.stringify(db, null, 1) + "\n");
+  log(`TikTok の受信箱へ下書きを送りました（${v.t}）`);
+}
+
 const cmd = process.argv[2];
-const run = { plan, prep, image, instagram, "noon-prep": noonPrep, "noon-instagram": noonInstagram, reel, "reel-file": reelFile, carousel: carouselFiles, video: videoOnly, story: storyOnly }[cmd];
+const run = { tiktok, plan, prep, image, instagram, "noon-prep": noonPrep, "noon-instagram": noonInstagram, reel, "reel-file": reelFile, carousel: carouselFiles, video: videoOnly, story: storyOnly }[cmd];
 if (!run) { console.error("使い方: node tools/daily-image-post.mjs plan|prep|image|instagram|noon-prep|noon-instagram|reel"); process.exit(1); }
 if (import.meta.url === `file://${path.resolve(process.argv[1])}`) {
   Promise.resolve().then(run).catch((e) => { console.error("失敗:", e.message); if (process.env.GITHUB_ACTIONS) console.log(`::error::失敗: ${String(e.message).replace(/\n/g, " ")}`); process.exit(1); });

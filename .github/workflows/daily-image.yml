@@ -74,3 +74,23 @@ jobs:
           node tools/build-ig-page.mjs || echo "ig.html を作れませんでした（投稿の記録は保存します）"
           git add data/ig-posts.json ig.html
           git diff --cached --quiet || (git commit -m "Instagramに投稿：${{ steps.plan.outputs.slug }}" && git pull --rebase && git push)
+      # TikTok：同じ写真から TikTok 用の縦動画（9:16・Instagramとは別の編集）を作り、アプリの受信箱へ下書きとして送る（2026-12-19〜）。
+      # 公開は作成者がアプリで行う（音源・AIラベル・広告の開示をそこで付ける）。失敗しても Instagram の投稿には影響させない。
+      - name: TikTok の受信箱へ下書きを送る
+        id: tiktok
+        if: steps.plan.outputs.need_ig == 'true'
+        continue-on-error: true
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: |
+          git pull --rebase -q || true
+          node tools/daily-image-post.mjs tiktok
+      - name: TikTok の記録を保存
+        if: steps.tiktok.outcome == 'success'
+        run: |
+          git config user.name "yamafit-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/tiktok-videos.json data/tiktok-posts.json
+          git diff --cached --quiet || (git commit -m "TikTokの下書き：${{ steps.plan.outputs.slug }}" && git pull --rebase && git push)
