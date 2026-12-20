@@ -1,4 +1,25 @@
 {
  "_note": "TikTokの動画番号（T〇〇）。tiktok.html と tiktok-kit.html が読む。auto＝毎朝の写真から作った下書き（tools/daily-image-post.mjs tiktok）、muse＝MUSEのリールを作り直した下書き（tools/muse-tiktok.mjs）。番号は下書きを作ったときに付く。t が空のもの（商品なし）はサイトに出さない。",
- "videos": []
+ "videos": [
+  {
+   "t": "T01",
+   "date": "2026-12-20",
+   "post_date": "2026-12-21",
+   "kind": "muse",
+   "title": "ゴアテックス、始まりは引っ張りすぎた実験",
+   "hook": "ゴアテックスは失敗作から生まれた",
+   "items": [
+    "1969年：素材を急に伸ばして、小さな孔のある膜が生まれた",
+    "1976年：生地として発売",
+    "2022年：新しい膜ePEの製品も"
+   ],
+   "products": [
+    "marmot-gtx-frey-jacket-m",
+    "marmot-gtx-nika-jacket-2-w",
+    "arcteryx-beta-jacket-m",
+    "merrell-moab-speed-2-mid-gore-tex-m"
+   ],
+   "caption": "【PR】ゴアテックス、始まりは引っ張りすぎた実験\n1969年に素材を急に伸ばして生まれた小さな孔のある膜が、雨は入りにくく汗の湿気は逃がす生地につながりました。\n1976年に生地として発売され、2022年には新しい膜ePEの製品も。街の雨の日にも使える素材の歴史です。\n\n紹介した素材の製品の仕様は「ヤマフィット T01」で検索。\n※AIで作成した映像を含みます。\n\n#PR #ヤマフィット #ゴアテックス #登山初心者 #レインウェア"
+  }
+ ]
 }
