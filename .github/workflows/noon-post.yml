@@ -36,7 +36,7 @@ jobs:
         run: |
           if command -v ffmpeg >/dev/null && fc-list :lang=ja | grep -q .; then echo "道具は入っています"; exit 0; fi
           sudo rm -f /var/lib/man-db/auto-update; timeout 120 sudo apt-get update -qq || true
-          timeout 240 sudo env DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a apt-get install -y -qq --no-install-recommends fonts-noto-cjk ffmpeg python3-pil || echo "apt失敗。入っている道具で進めます"
+          timeout 240 sudo env DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a apt-get install -y -qq --no-install-recommends fonts-noto-cjk fonts-noto-cjk-extra ffmpeg python3-pil || echo "apt失敗。入っている道具で進めます"
       - name: Instagram に投稿（1枚目に動画、2枚目に解説画像）
         run: node tools/daily-image-post.mjs noon-instagram
       - name: 投稿の記録を保存

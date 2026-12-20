@@ -20,7 +20,13 @@ for cand in [FONT_DIR, "/usr/share/fonts/opentype/noto-cjk/", "/usr/share/fonts/
 
 
 def font(weight, size):
-    return ImageFont.truetype(FONT_DIR + f"NotoSansCJK-{weight}.ttc", size, index=0)  # index 0 = 日本語
+    # Black・Medium は fonts-noto-cjk-extra にしか無いので、無ければ Bold／Regular で代用する
+    fallback = {"Black": ["Black", "Bold"], "Medium": ["Medium", "Regular"]}.get(weight, [weight])
+    for w in fallback + ["Bold", "Regular"]:
+        f = FONT_DIR + f"NotoSansCJK-{w}.ttc"
+        if os.path.exists(f):
+            return ImageFont.truetype(f, size, index=0)  # index 0 = 日本語
+    return ImageFont.truetype(FONT_DIR + f"NotoSansCJK-{weight}.ttc", size, index=0)
 
 
 def ease(t):
