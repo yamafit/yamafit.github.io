@@ -1,0 +1,188 @@
+{
+ "week": {
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "report_date": "2026-12-21"
+ },
+ "prev_week": {
+  "start": "2026-12-07",
+  "end": "2026-12-13"
+ },
+ "instagram": {
+  "week": {
+   "n": 19,
+   "reach": 21500,
+   "views": 24117,
+   "likes": 169,
+   "saved": 40,
+   "shares": 3,
+   "total_interactions": 216,
+   "avg_reach": 1131.6,
+   "by_type": {
+    "VIDEO": {
+     "n": 6,
+     "reach": 20446,
+     "views": 22585,
+     "likes": 135,
+     "saved": 40,
+     "shares": 3,
+     "total_interactions": 182,
+     "avg_reach": 3407.7
+    },
+    "CAROUSEL_ALBUM": {
+     "n": 6,
+     "reach": 331,
+     "views": 531,
+     "likes": 17,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 17,
+     "avg_reach": 55.2
+    },
+    "IMAGE": {
+     "n": 7,
+     "reach": 723,
+     "views": 1001,
+     "likes": 17,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 17,
+     "avg_reach": 103.3
+    }
+   }
+  },
+  "prev": {
+   "reach": 6787,
+   "views": 8399,
+   "likes": 80,
+   "saved": 10,
+   "shares": 2,
+   "total_interactions": 97,
+   "n": 19,
+   "avg_reach": 357.2
+  },
+  "morning": {
+   "carousel": {
+    "n": 6,
+    "reach": 331,
+    "views": 531,
+    "likes": 17,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 17,
+    "avg_reach": 55.2
+   },
+   "reel": {
+    "n": 1,
+    "reach": 526,
+    "views": 577,
+    "likes": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "avg_reach": 526.0
+   }
+  },
+  "noon_image": {
+   "n": 7,
+   "reach": 723,
+   "views": 1001,
+   "likes": 17,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 17,
+   "avg_reach": 103.3
+  },
+  "knowledge_video": {
+   "n": 5,
+   "reach": 19920,
+   "views": 22008,
+   "likes": 134,
+   "saved": 40,
+   "shares": 3,
+   "total_interactions": 181,
+   "avg_reach": 3984.0
+  },
+  "followers": {
+   "2026-12-13": 112,
+   "2026-12-20": 150
+  }
+ },
+ "site_ga4": {
+  "week": {
+   "views": 320,
+   "sessions": 187,
+   "users": 180
+  },
+  "prev": {
+   "views": 56,
+   "sessions": 50,
+   "users": 44
+  },
+  "sources_sessions": {
+   "Instagram": 117,
+   "Facebook": 49,
+   "直接": 19,
+   "検索": 2
+  },
+  "affiliate_click": 16,
+  "affiliate_click_prev": 4,
+  "ig_html_views": 2,
+  "top_pages": [
+   [
+    "/",
+    112
+   ],
+   [
+    "/articles/gore-tex-types.html",
+    41
+   ],
+   [
+    "/index.html",
+    19
+   ],
+   [
+    "/category.html",
+    17
+   ],
+   [
+    "/articles.html",
+    11
+   ]
+  ]
+ },
+ "search_console": {
+  "total_week": {
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 0.25,
+   "position": 7
+  },
+  "total_28d": {
+   "clicks": 4,
+   "impressions": 21,
+   "ctr": 0.1905,
+   "position": 4.8
+  },
+  "queries_28d": [
+   {
+    "query": "yamafit",
+    "clicks": 1,
+    "impressions": 1,
+    "ctr": 1,
+    "position": 1
+   }
+  ],
+  "sitemap": {
+   "pending": true,
+   "lastSubmitted": "2026-12-01",
+   "indexed": 0
+  }
+ },
+ "articles_published": 7,
+ "proposals": [
+  "【昼もリールに】朝をリールにした初日のリーチは526（カルーセルの平均55の約10倍）。昼の画像投稿（平均103）も、同じ作りのリールに変える（承認待ち）。",
+  "【知識リールから記事へ】ゴアテックスのリール（リーチ15,696）のあと、ゴアテックスの記事が41回・ゴアテックスのカテゴリから購入ボタンが11回押された。ヴィブラムなど、知識リールのテーマごとに対応する記事を用意して、投稿文で案内する（承認待ち）。",
+  "【検索】サイトマップが12/1から「処理待ち」のまま。Search Console でサイトマップを送り直す（作成者の操作。承認待ち）。"
+ ]
+}
