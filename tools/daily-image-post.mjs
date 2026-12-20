@@ -65,6 +65,9 @@ async function fetchBuf(url, referer) {
 }
 async function findReferenceImage(a, p) {
   if (process.env.REF_IMAGE_FILE) return { buf: fs.readFileSync(process.env.REF_IMAGE_FILE), from: process.env.REF_IMAGE_FILE };
+  // 公式サイトに GitHub から届かないとき（モンベルなど）は、Chrome で取った公式画像を img/ref/<商品id>.jpg に置く
+  const local = p && p.id ? `img/ref/${p.id}.jpg` : "";
+  if (local && fs.existsSync(local)) return { buf: fs.readFileSync(local), from: local };
   const refs = a.ref_images || [];
   const page = (refs[0] && refs[0].page) || (p.image && p.image.src_page) || ((p.sources || [])[0] || {}).url || ((p.offers || []).find((o) => o.shop === "official") || {}).url;
   const tries = [];
