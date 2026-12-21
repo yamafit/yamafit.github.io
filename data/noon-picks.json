@@ -1131,6 +1131,18 @@
  "2026-12-21": {
   "id": "millet-mis01330",
   "cat": "pack",
-  "image": "img/products/millet-mis01330.jpg"
+  "image": "img/products/millet-mis01330.jpg",
+  "posted": {
+   "media_id": "18104478509099960",
+   "permalink": "https://www.instagram.com/p/DhMdvsTjz6_/",
+   "account": "yama_fit2026",
+   "tagged": "millet.japan.store",
+   "carousel": true,
+   "story": {
+    "skipped": true
+   },
+   "posted_at": "2026-12-21T03:01:41.034Z",
+   "image": "img/products/millet-mis01330.jpg"
+  }
  }
 }
