@@ -1,5 +1,5 @@
 {
  "_note": "TikTok の自動の下書き（受信箱へ送る）を動かすかどうか。新しいTikTokアカウントを作って、そのアカウントでアプリを認可し直し（tools/tiktok-auth.mjs）、Secrets の TIKTOK_REFRESH_TOKEN を新しくしてから true にする。false の間は何も送らず、番号（T〇〇）も増やさない。",
- "auto_drafts": false,
- "muse_drafts": false
+ "auto_drafts": true,
+ "muse_drafts": true
 }
