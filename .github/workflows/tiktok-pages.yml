@@ -1,0 +1,28 @@
+name: TikTokの番号ページ（t/t01.html など）を作る
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [data/tiktok-videos.json, tools/build-tiktok-pages.mjs]
+  schedule:
+    - cron: "5 15 * * *"    # 日本時間 0:05（その日に投稿する番号のページを出す）
+    - cron: "30 11 * * *"   # 日本時間 20:30（21時の投稿の前に念のため）
+permissions:
+  contents: write
+concurrency: { group: tiktok-pages, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: 番号ページを作る
+        run: node tools/build-tiktok-pages.mjs
+      - name: 変更があれば保存
+        run: |
+          git config user.name "yamafit-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A t tiktok.html index.html sitemap.xml
+          git diff --cached --quiet && exit 0
+          git commit -m "TikTokの番号ページを更新"
+          for i in 1 2 3; do git pull --rebase --autostash -q && git push -q && exit 0; sleep 5; done; exit 1
