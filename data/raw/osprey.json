@@ -24,5 +24,18 @@
   "price_min": 28000,
   "price_max": 30800,
   "checked_at": "2026-12-07"
+ },
+ "https://www.bluesheep.co.jp/store/g/gOS52466001001": {
+  "status": 200,
+  "price_text": [],
+  "availability": [],
+  "image": "https://www.bluesheep.co.jp/img/goods/L/OS52466001_L.webp",
+  "url": "https://www.bluesheep.co.jp/store/g/gOS52466001001",
+  "category": "pack",
+  "name": "タロン22",
+  "title": "タロン22",
+  "price_min": 27500,
+  "price_max": 27500,
+  "checked_at": "2026-12-21"
  }
 }
