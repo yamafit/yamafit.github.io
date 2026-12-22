@@ -6,11 +6,13 @@ on:
   workflow_dispatch:
     inputs:
       file:
-        description: "動画のパス（例 img/reels/arcteryx-history.mp4）"
-        required: true
+        description: "動画のパス（例 img/reels/arcteryx-history.mp4）。鍵の確認だけなら空でよい"
+        required: false
+        default: ""
       caption_file:
-        description: "投稿文のファイル（例 content/reel/arcteryx-history.txt。#PR を含めること）"
-        required: true
+        description: "投稿文のファイル（例 content/reel/arcteryx-history.txt。#PR を含めること）。鍵の確認だけなら空でよい"
+        required: false
+        default: ""
       mode:
         description: "direct＝そのまま投稿 / inbox＝下書きとして受信箱へ送る"
         required: false
@@ -25,6 +27,10 @@ on:
         default: ""
       dry_run:
         description: "1 にすると投稿せず、内容の確認だけ"
+        required: false
+        default: ""
+      check:
+        description: "1 にすると、鍵が使えるかとつながっているアカウントを確かめるだけ（何も送らない）"
         required: false
         default: ""
       force:
@@ -51,6 +57,7 @@ jobs:
       TIKTOK_COVER_MS: ${{ github.event.inputs.cover_ms }}
       DRY_RUN: ${{ github.event.inputs.dry_run }}
       TIKTOK_FORCE: ${{ github.event.inputs.force }}
+      TIKTOK_CHECK: ${{ github.event.inputs.check }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -60,7 +67,7 @@ jobs:
           git pull --rebase -q || true
           node tools/tiktok.mjs
       - name: 投稿の記録を保存
-        if: env.DRY_RUN != '1'
+        if: env.DRY_RUN != '1' && env.TIKTOK_CHECK != '1'
         run: |
           git config user.name "yamafit-bot"; git config user.email "bot@users.noreply.github.com"
           git add data/tiktok-posts.json

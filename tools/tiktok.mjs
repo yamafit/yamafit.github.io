@@ -22,22 +22,24 @@ const DRY = env.DRY_RUN === "1";
 const log = (...a) => console.log(...a);
 
 const file = env.TIKTOK_FILE, capFile = env.TIKTOK_CAPTION_FILE;
-if (!file || !fs.existsSync(file)) throw new Error("TIKTOK_FILE の動画がありません: " + file);
-if (!capFile || !fs.existsSync(capFile)) throw new Error("TIKTOK_CAPTION_FILE の投稿文がありません: " + capFile);
-const caption = fs.readFileSync(capFile, "utf8").trim();
-if (!/#PR/.test(caption)) throw new Error("投稿文に #PR がありません（Instagramと同じく広告表記を必須にしています）");
-if ([...caption].length > 2200) throw new Error("投稿文が2200文字を超えています: " + [...caption].length);
-
+const CHECK = env.TIKTOK_CHECK === "1"; // 1 のときは鍵の確認だけ（動画も投稿文も要らない。何も送らない）
+let caption = "", size = 0, key = "";
 const mode = env.TIKTOK_MODE || "direct";
 const privacy = env.TIKTOK_PRIVACY || "SELF_ONLY";
-const size = fs.statSync(file).size;
-const key = `tiktok:${path.basename(file)}`;
 const posts = fs.existsSync(POSTS) ? JSON.parse(fs.readFileSync(POSTS, "utf8")) : {};
-
-if (posts[key] && !DRY && env.TIKTOK_FORCE !== "1") { log("この動画はもう投稿済みです:", posts[key].publish_id); process.exit(0); }
-if (DRY) {
-  log(`DRY_RUN: ${file}（${(size / 1e6).toFixed(1)}MB） mode=${mode} privacy=${privacy}\n${caption}`);
-  process.exit(0);
+if (!CHECK) {
+  if (!file || !fs.existsSync(file)) throw new Error("TIKTOK_FILE の動画がありません: " + file);
+  if (!capFile || !fs.existsSync(capFile)) throw new Error("TIKTOK_CAPTION_FILE の投稿文がありません: " + capFile);
+  caption = fs.readFileSync(capFile, "utf8").trim();
+  if (!/#PR/.test(caption)) throw new Error("投稿文に #PR がありません（Instagramと同じく広告表記を必須にしています）");
+  if ([...caption].length > 2200) throw new Error("投稿文が2200文字を超えています: " + [...caption].length);
+  size = fs.statSync(file).size;
+  key = `tiktok:${path.basename(file)}`;
+  if (posts[key] && !DRY && env.TIKTOK_FORCE !== "1") { log("この動画はもう投稿済みです:", posts[key].publish_id); process.exit(0); }
+  if (DRY) {
+    log(`DRY_RUN: ${file}（${(size / 1e6).toFixed(1)}MB） mode=${mode} privacy=${privacy}\n${caption}`);
+    process.exit(0);
+  }
 }
 for (const k of ["TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN"]) if (!env[k]) throw new Error(`${k} が未設定です`);
 
@@ -56,7 +58,19 @@ const tok = await call(`${API}/v2/oauth/token/`, {
   headers: { "Content-Type": "application/x-www-form-urlencoded" },
   body: new URLSearchParams({ client_key: env.TIKTOK_CLIENT_KEY, client_secret: env.TIKTOK_CLIENT_SECRET, grant_type: "refresh_token", refresh_token: env.TIKTOK_REFRESH_TOKEN }),
 }, "トークンの更新");
-if (!tok.access_token) throw new Error("アクセストークンが返りませんでした");
+if (!tok.access_token) { // TikTok はエラーでも HTTP 200 で {error, error_description} を返すことがある
+  const why = [tok.error, tok.error_description, tok.log_id].filter((x) => typeof x === "string" && x).join(" / ") || JSON.stringify(tok).slice(0, 300);
+  const hint = /invalid_client|client_key/i.test(why) ? "（Secrets の TIKTOK_CLIENT_KEY / TIKTOK_CLIENT_SECRET が、認可に使ったアプリ（Sandbox なら Sandbox の値）と同じか確認）"
+    : /invalid_grant|refresh_token|expired|revoked/i.test(why) ? "（TIKTOK_REFRESH_TOKEN が古いか、別のアプリの鍵。tools/tiktok-auth.mjs で取り直して登録し直す）" : "";
+  throw new Error("アクセストークンが返りませんでした: " + why + hint);
+}
+if (env.TIKTOK_CHECK === "1") { // 鍵の確認だけ（投稿も下書きも送らない）
+  const r = await fetch(`${API}/v2/user/info/?fields=display_name,username`, { headers: { Authorization: `Bearer ${tok.access_token}` } }).then((x) => x.json()).catch(() => ({}));
+  const u = (r.data && r.data.user) || {};
+  const m = `TikTok の鍵は有効です。つながっているアカウント: ${u.username || u.display_name || "（名前を取得できず）"}`;
+  log(m); if (env.GITHUB_ACTIONS) console.log("::notice::" + m);
+  process.exit(0);
+}
 if (tok.refresh_token && tok.refresh_token !== env.TIKTOK_REFRESH_TOKEN) {
   const m = "TikTok のリフレッシュトークンが新しくなりました。Secrets の TIKTOK_REFRESH_TOKEN を更新してください（古いほうは近いうちに使えなくなります）";
   log(m); if (env.GITHUB_ACTIONS) console.log("::warning::" + m);
