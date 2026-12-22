@@ -146,7 +146,7 @@ async function renderResult() {
     const meta = [p.weight_g ? `重量 ${p.weight_g.toLocaleString()}g` : "", p.capacity_l ? `容量 ${p.capacity_l}L` : ""].filter(Boolean).join("・");
     return `<article class="product">
       <div class="product-head">
-        ${p.ai_image ? `<img class="thumb" src="${BASE}${esc(p.ai_image)}" alt="${esc(p.brand + " " + p.name)}" loading="lazy">` : ""}
+        ${p.ai_image ? `<img class="thumb" src="${BASE}${esc(typeof thumbOf === "function" ? thumbOf(p.ai_image, true) : p.ai_image)}" alt="${esc(p.brand + " " + p.name)}" loading="lazy">` : ""}
         <div class="product-body">
           <div class="product-no"><span class="mono">0${i + 1}</span><span>${CATEGORY[p.category]}</span></div>
           <h3>${esc(p.brand)} ${esc(p.name)}</h3>

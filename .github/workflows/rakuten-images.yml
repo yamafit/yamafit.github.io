@@ -36,5 +36,5 @@ jobs:
         run: |
           git config user.name "yamafit-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add -A data/rakuten-images.json data/products.json data/product-images.json data/product-pages.json products
+          git add -A data/rakuten-images.json data/products.json data/item data/product-images.json data/product-pages.json products
           git diff --cached --quiet || (git commit -m "楽天の商品画像を追加（$(node -e 'console.log(Object.values(require("./data/rakuten-images.json")).filter(r=>r.image).length)')件）" && git pull --rebase --autostash && git push)

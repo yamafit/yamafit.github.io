@@ -6,6 +6,7 @@
 // data/tiktok-videos.json が変わったとき（tiktok-pages.yml）と、毎日の更新のときに実行される。
 // 投稿日（post_date、なければ date）が今日（日本時間）より先の動画は出さない。
 import fs from "node:fs";
+import { header, footer, thumb, V } from "./shell.mjs";
 
 const SITE_URL = "https://yamafit.github.io/";
 const readJSON = (f, d) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
@@ -29,7 +30,7 @@ const head = (title, desc, canonical, robots = "") => `<!doctype html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${robots}<meta property="og:title" content="${esc(title)}">
@@ -40,37 +41,26 @@ ${robots}<meta property="og:title" content="${esc(title)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="canonical" href="${esc(canonical)}">
-<link rel="stylesheet" href="/css/style.css?v=1797300000">
+<link rel="stylesheet" href="/css/style.css?v=${V}">
 <style>
-.tt-num{flex:none;background:#f0781e;color:#fff;font-weight:800;border-radius:10px;padding:4px 10px;font-size:15px}
-.tt-head{display:flex;align-items:center;gap:10px}
-.tt-items{margin:0;padding-left:1.2em;line-height:1.8;font-size:14px}
-.tt-prod{display:grid;grid-template-columns:96px 1fr;gap:12px;border:1px solid var(--line,#ddd);border-radius:14px;padding:10px;background:var(--surface,#fff)}
-.tt-prod img{width:96px;aspect-ratio:4/5;object-fit:cover;border-radius:8px;background:#f3f3f3;display:block}
-.tt-prod-body{display:flex;flex-direction:column;gap:6px;min-width:0}
-.tt-prod-body b{font-size:15px;line-height:1.5}
-.tt-prod-body ul{margin:0;padding-left:1.1em;font-size:13px;line-height:1.7;color:var(--ink-sub)}
-.tt-links{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
-.tt-other{display:flex;flex-direction:column;gap:6px}
+.tt-num{flex:none;font-family:var(--disp);font-size:40px;line-height:1;background:var(--paint);padding:6px 12px 3px}
+.tt-head{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.tt-items{list-style:disc;padding-left:1.3em}
+.tt-prod{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;padding:20px 0;border-top:1.5px solid var(--ink)}
+.tt-prod img{width:132px;aspect-ratio:4/5;object-fit:cover;display:block}
+.tt-prod-body{display:flex;flex-direction:column;gap:8px;min-width:0}.tt-prod-body b{font-size:17px;line-height:1.5}.tt-prod-body ul{list-style:disc;padding-left:1.2em;font-size:14px}
+.tt-links{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:14px}.tt-other{display:flex;flex-direction:column;gap:12px}
 </style>
 </head>
 <body>
 <div class="page">
-<header class="header header--line" id="top">
-  <a class="logo" href="/"><b>ヤマフィット</b><span>YAMAFIT</span></a>
-  <button class="icon-btn" type="button" aria-label="メニューを開く"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-</header>
+${header("/")}
 `;
-const foot = `<footer class="footer">
-  <div class="footer-inner">
-    <nav aria-label="フッター"><a href="/products.html">商品一覧</a><a href="/articles.html">記事</a><a href="/tiktok.html">TikTokで紹介した商品</a><a href="/about.html">運営者情報</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a><a href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">Instagram</a></nav>
-    <div class="mono">YAMAFIT</div>
-  </div>
-</footer>
-<script src="/js/site.js?v=1797300000"></script>
-<script src="/js/app.js?v=1797300000"></script>
-<script src="/js/menu.js?v=1797300000"></script>
-<script src="/js/shop.js?v=1797300000"></script>
+const foot = `${footer("/")}
+<script src="/js/site.js?v=${V}"></script>
+<script src="/js/app.js?v=${V}"></script>
+<script src="/js/menu.js?v=${V}"></script>
+<script src="/js/shop.js?v=${V}"></script>
 <script>
 (() => { // 計測（どの番号のページから購入先を見たか）
   const t = document.body.dataset.t || "";
@@ -94,7 +84,7 @@ for (const v of videos) {
   const items = (v.items || []).length ? `<ul class="tt-items">${v.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
   const prods = ps.map((p) => {
     const f = feats(p);
-    const img = p.ai_image ? `<img src="/${esc(p.ai_image)}" alt="${esc(p.brand + " " + p.name)}（AIで作成したイメージ）" loading="lazy">` : "<span></span>";
+    const img = p.ai_image ? `<img src="/${esc(thumb(p.ai_image))}" alt="${esc(p.brand + " " + p.name)}（AIで作成したイメージ）" loading="lazy">` : "<span></span>";
     return `
     <article class="tt-prod">
       ${img}
@@ -103,16 +93,16 @@ for (const v of videos) {
         ${p.spec ? `<span class="sub">${esc(p.spec)}</span>` : ""}
         ${f.length ? `<ul>${f.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
         <button class="btn" type="button" data-product="${esc(p.id)}">購入先を見る</button>
-        <div class="tt-links">${p.ai_article && fs.existsSync(`articles/${p.ai_article}.html`) ? `<a href="/articles/${esc(p.ai_article)}.html">紹介記事を読む →</a>` : ""}${fs.existsSync(`products/${p.id}.html`) ? `<a href="/products/${esc(p.id)}.html">詳しい情報を見る →</a>` : ""}</div>
+        <div class="tt-links">${p.ai_article && fs.existsSync(`articles/${p.ai_article}.html`) ? `<a href="/articles/${esc(p.ai_article)}.html">紹介記事を読む</a>` : ""}${fs.existsSync(`products/${p.id}.html`) ? `<a href="/products/${esc(p.id)}.html">詳しい情報を見る</a>` : ""}</div>
       </div>
     </article>`;
   }).join("");
   const others = videos.filter((x) => x.t !== v.t).slice(0, 8).map((x) => `<a class="news-item" href="/t/${slug(x.t)}.html"><span class="news-meta"><span class="news-brand">${esc(x.t)}</span><span>${esc(x.post_date || x.date)}</span></span><span class="news-title">${esc(x.title || x.hook || "")}</span></a>`).join("");
   const html = head(title, desc, canonical).replace("<body>", `<body data-t="${esc(v.t)}">`) + `
-<main class="doc" style="gap: 20px">
+<main class="doc">
   <div class="stack" style="gap: 8px">
     <div class="crumb"><a href="/">ホーム</a> ／ <a href="/tiktok.html">TikTokで紹介した商品</a> ／ ${esc(v.t)}</div>
-    <div class="tt-head"><span class="tt-num">${esc(v.t)}</span><h1 style="margin:0">ヤマフィット ${esc(v.t)}：${esc(v.title || v.hook || "")}</h1></div>
+    <div class="tt-head"><span class="tt-num">${esc(v.t)}</span><h1>${esc(v.title || v.hook || "")}</h1></div>
     <p class="doc-lead">TikTok（@yamafit_jp）の動画 ${esc(v.t)}（${esc(v.post_date || v.date)}）で紹介した${ps.length ? "商品です" : "内容です"}。</p>
     <p class="news-note"><span class="pr-badge">PR</span> このページはアフィリエイトリンクを含みます。動画と商品の画像はAIで作成したイメージで、実物と細部が異なる場合があります。仕様は各メーカー公式の記載にもとづきます。</p>
   </div>
@@ -121,7 +111,7 @@ for (const v of videos) {
   </section>` : ""}
   <section class="tt-other">
     <h2 class="h-section">ほかの動画の番号</h2>
-    <a class="link-more" href="/tiktok.html"><span>番号から探す（すべての動画）</span></a>
+    <a class="link-more" href="/tiktok.html"><span>番号から探す</span></a>
     ${others ? `<div class="news">${others}</div>` : ""}
   </section>
 </main>

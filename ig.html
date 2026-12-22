@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Instagramで紹介した商品｜ヤマフィット</title>
 <meta name="description" content="ヤマフィットのInstagramで紹介した登山用品を、投稿の日付と「朝・昼」から探せます。">
 <meta name="robots" content="noindex">
@@ -10,32 +10,34 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="canonical" href="https://yamafit.github.io/ig.html">
-<link rel="stylesheet" href="css/style.css?v=1797300000">
+<link rel="stylesheet" href="css/style.css?v=1797938629">
 <style>
-.ig-pr { background: #fff7e6; border-bottom: 1px solid var(--line); font-size: 12px; padding: 6px 16px; color: var(--ink-sub); }
-.ig-cards { display: flex; flex-direction: column; gap: 14px; }
-.ig-card { display: grid; grid-template-columns: 42% 1fr; gap: 12px; border: 1px solid var(--line); border-radius: 12px; padding: 10px; background: var(--surface); }
-.ig-card-img img, .ig-tile img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; display: block; background: #f3f3f3; }
-.ig-card-body { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
-.ig-card-body b { font-size: 15px; line-height: 1.5; }
-.ig-actions { display: flex; flex-direction: column; gap: 8px; margin-top: auto; }
-.ig-actions .btn { width: 100%; }
-.ig-sub { font-size: 14px; }
-.ig-when { font-size: 12px; font-weight: 700; color: var(--green); letter-spacing: .04em; }
-.ig-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.ig-tile { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--ink); min-width: 0; }
-.ig-name { font-size: 12px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.ig-pr { background: var(--paint-tint); font-size: 12.5px; padding: 7px 20px; text-align: center; }
+.ig-cards { display: grid; gap: 36px 24px; } @media (min-width: 760px) { .ig-cards { grid-template-columns: 1fr 1fr; } }
+.ig-card { display: grid; grid-template-columns: 46% minmax(0, 1fr); gap: 18px; }
+.ig-card-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; background: var(--mist); }
+.ig-card-body { overflow-wrap: anywhere; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ig-card-body > b { font-size: 17px; line-height: 1.5; } .ig-card-body .news-brand { display: block; font-size: 14px; color: var(--ink-sub); }
+.ig-actions { display: flex; flex-direction: column; gap: 6px; margin-top: auto; } .ig-actions .btn { padding: 0 10px; }
+.ig-card .ig-when { font-family: var(--disp); font-size: 28px; line-height: 1; }
+.ig-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 10px; } @media (min-width: 760px) { .ig-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 32px 18px; } }
+.ig-tile { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--ink); min-width: 0; } .ig-tile img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; background: var(--mist); }
+.ig-tile .ig-when { font-family: var(--disp); font-size: 22px; line-height: 1.1; } .ig-name { font-size: 12.5px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 </style>
 </head>
 <body>
 <div class="ig-pr">【PR】このページはアフィリエイト広告を含みます。画像はAIで作成したイメージです。</div>
 <div class="page">
-<header class="header header--line" id="top">
-  <a class="logo" href="index.html"><b>ヤマフィット</b><span>YAMAFIT</span></a>
-  <button class="icon-btn" type="button" aria-label="メニューを開く"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<header class="header" id="top">
+  <a class="logo" href="./index.html" aria-label="ヤマフィット ホーム"><svg viewBox="0 0 34 24" aria-hidden="true"><path d="M0 24 12.5 5l6 8.5L22.5 8.5 34 24z" fill="currentColor"/><path d="M11.7 7V0h8l-2.300 2.300 2.300 2.300h-6.400V7z" fill="#FFC61A"/></svg><b>ヤマフィット</b></a>
+  <nav class="gnav" aria-label="サイト"><a href="categories.html">種類・ブランド</a><a href="products.html">商品一覧</a><a href="articles.html">記事</a><a href="osusume.html">今週のおすすめ</a><a href="question.html">装備診断</a></nav>
+  <div class="header-actions">
+    <a class="icon-btn" href="products.html#pf" aria-label="商品を検索"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></a>
+    <button class="icon-btn" type="button" aria-label="メニューを開く"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg></button>
+  </div>
 </header>
 
-<main class="doc" style="gap: 22px">
+<main class="doc doc--wide">
   <div class="stack" style="gap: 6px">
     <h1>Instagramで紹介した商品</h1>
     <p class="doc-lead">投稿の日付と「朝・昼」から探せます。新しい投稿が上です。</p>
@@ -43,24 +45,24 @@
 
   <section class="ig-cards" aria-label="最新の投稿">
     <article class="ig-card">
-      <a class="ig-card-img" href="articles/2026-12-22-osprey-talon-22.html" data-ig-key="2026-12-22-osprey-talon-22" data-ig-pos="1"><img src="img/articles/2026-12-22-osprey-talon-22.jpg" alt="オスプレー タロン22（AIで作成したイメージ）" loading="eager"></a>
+      <a class="ig-card-img" href="articles/2026-12-22-osprey-talon-22.html" data-ig-key="2026-12-22-osprey-talon-22" data-ig-pos="1"><img src="img/thumb/articles-2026-12-22-osprey-talon-22.webp" alt="オスプレー タロン22（AIで作成したイメージ）" loading="eager"></a>
       <div class="ig-card-body">
         <span class="ig-when">12/22 昼の投稿</span>
         <b><span class="news-brand">オスプレー</span> タロン22</b>
         <div class="ig-actions">
           <button class="btn" type="button" data-product="osprey-talon-22">購入先を見る</button>
-          <a class="ig-sub" href="articles/2026-12-22-osprey-talon-22.html" data-ig-key="2026-12-22-osprey-talon-22" data-ig-pos="1">記事を読む →</a>
+          <a class="ig-sub link-more" href="articles/2026-12-22-osprey-talon-22.html" data-ig-key="2026-12-22-osprey-talon-22" data-ig-pos="1">記事を読む</a>
         </div>
       </div>
     </article>
     <article class="ig-card">
-      <a class="ig-card-img" href="products/mammut-nova-4-mid-gtx-w.html" data-ig-key="noon:2026-12-22:mammut-nova-4-mid-gtx-w" data-ig-pos="2"><img src="img/products/mammut-nova-4-mid-gtx-w.jpg" alt="マムート ノヴァ 4 ミッド ゴアテックス（AIで作成したイメージ）" loading="eager"></a>
+      <a class="ig-card-img" href="products/mammut-nova-4-mid-gtx-w.html" data-ig-key="noon:2026-12-22:mammut-nova-4-mid-gtx-w" data-ig-pos="2"><img src="img/thumb/products-mammut-nova-4-mid-gtx-w.webp" alt="マムート ノヴァ 4 ミッド ゴアテックス（AIで作成したイメージ）" loading="eager"></a>
       <div class="ig-card-body">
         <span class="ig-when">12/22 昼の投稿</span>
         <b><span class="news-brand">マムート</span> ノヴァ 4 ミッド ゴアテックス</b>
         <div class="ig-actions">
           <button class="btn" type="button" data-product="mammut-nova-4-mid-gtx-w">購入先を見る</button>
-          <a class="ig-sub" href="products/mammut-nova-4-mid-gtx-w.html" data-ig-key="noon:2026-12-22:mammut-nova-4-mid-gtx-w" data-ig-pos="2">商品を見る →</a>
+          <a class="ig-sub link-more" href="products/mammut-nova-4-mid-gtx-w.html" data-ig-key="noon:2026-12-22:mammut-nova-4-mid-gtx-w" data-ig-pos="2">商品を見る</a>
         </div>
       </div>
     </article>
@@ -69,32 +71,32 @@
   <section style="display:flex; flex-direction:column; gap:10px">
     <h2 class="h-section">これまでの投稿（14日分）</h2>
     <div class="ig-grid">
-      <a class="ig-tile" href="products/millet-mis01330.html" data-ig-key="noon:2026-12-21:millet-mis01330" data-ig-pos="3"><img src="img/products/millet-mis01330.jpg" alt="ミレー GRX 30（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/21 昼</span><span class="ig-name">ミレー GRX 30</span></a>
-      <a class="ig-tile" href="articles/2026-12-21-montbell-1101709.html" data-ig-key="2026-12-21-montbell-1101709" data-ig-pos="4"><img src="img/articles/2026-12-21-montbell-1101709.jpg" alt="モンベル アルパインダウン パーカ Women's（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/21 朝</span><span class="ig-name">モンベル アルパインダウン パーカ Women's</span></a>
-      <a class="ig-tile" href="products/marmot-atlas-down-sweater-1000fp-m.html" data-ig-key="noon:2026-12-20:marmot-atlas-down-sweater-1000fp-m" data-ig-pos="5"><img src="img/products/marmot-atlas-down-sweater-1000fp-m.jpg" alt="マーモット 1000FP Atlas Down Sweater（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/20 昼</span><span class="ig-name">マーモット 1000FP Atlas Down Sweater</span></a>
-      <a class="ig-tile" href="articles/2026-12-20-lasportiva-ultra-raptor-3-mid-women-gtx.html" data-ig-key="2026-12-20-lasportiva-ultra-raptor-3-mid-women-gtx" data-ig-pos="6"><img src="img/articles/2026-12-20-lasportiva-ultra-raptor-3-mid-women-gtx.jpg" alt="ラ・スポルティバ ウルトララプター３ミッド ウーマン GTX（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/20 朝</span><span class="ig-name">ラ・スポルティバ ウルトララプター３ミッド ウーマン GTX</span></a>
-      <a class="ig-tile" href="products/tnf-gar-light-rain-jacket.html" data-ig-key="noon:2026-12-19:tnf-gar-light-rain-jacket" data-ig-pos="7"><img src="img/products/tnf-gar-light-rain-jacket.jpg" alt="ザ・ノース・フェイス GAR ライトレインジャケット（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/19 昼</span><span class="ig-name">ザ・ノース・フェイス GAR ライトレインジャケット</span></a>
-      <a class="ig-tile" href="articles/2026-12-19-mammut-lithium-20.html" data-ig-key="2026-12-19-mammut-lithium-20" data-ig-pos="8"><img src="img/articles/2026-12-19-mammut-lithium-20.jpg" alt="マムート リチウム 20（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/19 朝</span><span class="ig-name">マムート リチウム 20</span></a>
-      <a class="ig-tile" href="products/mammut-sertig-3-low-gtx-m.html" data-ig-key="noon:2026-12-18:mammut-sertig-3-low-gtx-m" data-ig-pos="9"><img src="img/products/mammut-sertig-3-low-gtx-m.jpg" alt="マムート サーティグ 3 ロー ゴアテックス（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/18 昼</span><span class="ig-name">マムート サーティグ 3 ロー ゴアテックス</span></a>
-      <a class="ig-tile" href="articles/2026-12-18-patagonia-r1-air-full-zip-hoody-w.html" data-ig-key="2026-12-18-patagonia-r1-air-full-zip-hoody-w" data-ig-pos="10"><img src="img/articles/2026-12-18-patagonia-r1-air-full-zip-hoody-w.jpg" alt="パタゴニア ウィメンズ・R1エア・フルジップ・フーディ（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/18 朝</span><span class="ig-name">パタゴニア ウィメンズ・R1エア・フルジップ・フーディ</span></a>
-      <a class="ig-tile" href="products/millet-mis0748.html" data-ig-key="noon:2026-12-17:millet-mis0748" data-ig-pos="11"><img src="img/products/millet-mis0748.jpg" alt="ミレー ウェルキン30（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/17 昼</span><span class="ig-name">ミレー ウェルキン30</span></a>
-      <a class="ig-tile" href="articles/2026-12-17-merrell-moab-speed-2-mid-gore-tex-m.html" data-ig-key="2026-12-17-merrell-moab-speed-2-mid-gore-tex-m" data-ig-pos="12"><img src="img/articles/2026-12-17-merrell-moab-speed-2-mid-gore-tex-m.jpg" alt="メレル モアブ スピード 2 ミッド ゴアテックス メンズ（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/17 朝</span><span class="ig-name">メレル モアブ スピード 2 ミッド ゴアテックス メンズ</span></a>
-      <a class="ig-tile" href="products/coleman-2000038978.html" data-ig-key="noon:2026-12-16:coleman-2000038978" data-ig-pos="13"><img src="img/products/coleman-2000038978.jpg" alt="コールマン ウォーカー25（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/16 昼</span><span class="ig-name">コールマン ウォーカー25</span></a>
-      <a class="ig-tile" href="articles/2026-12-16-marmot-gtx-frey-jacket-m.html" data-ig-key="2026-12-16-marmot-gtx-frey-jacket-m" data-ig-pos="14"><img src="img/articles/2026-12-16-marmot-gtx-frey-jacket-m.jpg" alt="マーモット GTX Frey Jacket（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/16 朝</span><span class="ig-name">マーモット GTX Frey Jacket</span></a>
-      <a class="ig-tile" href="products/columbia-wildwood-heights-33l-5l.html" data-ig-key="noon:2026-12-15:columbia-wildwood-heights-33l-5l" data-ig-pos="15"><img src="img/products/columbia-wildwood-heights-33l-5l.jpg" alt="コロンビア ワイルドウッドハイツ33L + 5Lバックパック（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/15 昼</span><span class="ig-name">コロンビア ワイルドウッドハイツ33L + 5Lバックパック</span></a>
-      <a class="ig-tile" href="articles/2026-12-15-mammut-ducan-32.html" data-ig-key="2026-12-15-mammut-ducan-32" data-ig-pos="16"><img src="img/articles/2026-12-15-mammut-ducan-32.jpg" alt="マムート デュカン 32（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/15 朝</span><span class="ig-name">マムート デュカン 32</span></a>
-      <a class="ig-tile" href="products/arcteryx-quintic-16-backpack.html" data-ig-key="noon:2026-12-14:arcteryx-quintic-16-backpack" data-ig-pos="17"><img src="img/products/arcteryx-quintic-16-backpack.jpg" alt="アークテリクス クインティック 16 バックパック（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/14 昼</span><span class="ig-name">アークテリクス クインティック 16 バックパック</span></a>
-      <a class="ig-tile" href="articles/2026-12-14-mhw-ghost-whisperer-hoody.html" data-ig-key="2026-12-14-mhw-ghost-whisperer-hoody" data-ig-pos="18"><img src="img/articles/2026-12-14-mhw-ghost-whisperer-hoody.jpg" alt="マウンテンハードウェア ゴーストウィスパラーフーディ（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/14 朝</span><span class="ig-name">マウンテンハードウェア ゴーストウィスパラーフーディ</span></a>
-      <a class="ig-tile" href="products/millet-miv10209.html" data-ig-key="noon:2026-12-13:millet-miv10209" data-ig-pos="19"><img src="img/products/millet-miv10209.jpg" alt="ミレー セネカ ゴアテックス 2L ジャケット（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/13 昼</span><span class="ig-name">ミレー セネカ ゴアテックス 2L ジャケット</span></a>
-      <a class="ig-tile" href="articles/2026-12-13-columbia-peakfreak-titanium-mid-outdry-w.html" data-ig-key="2026-12-13-columbia-peakfreak-titanium-mid-outdry-w" data-ig-pos="20"><img src="img/articles/2026-12-13-columbia-peakfreak-titanium-mid-outdry-w.jpg" alt="コロンビア ピークフリーク タイタニアム ミッド アウトドライ（ウィメンズ）（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/13 朝</span><span class="ig-name">コロンビア ピークフリーク タイタニアム ミッド アウトドライ（ウィメンズ）</span></a>
-      <a class="ig-tile" href="products/tnf-summit-verte-sa-gtx.html" data-ig-key="noon:2026-12-12:tnf-summit-verte-sa-gtx" data-ig-pos="21"><img src="img/products/tnf-summit-verte-sa-gtx.jpg" alt="ザ・ノース・フェイス サミット ヴェルト SA ゴアテックス（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/12 昼</span><span class="ig-name">ザ・ノース・フェイス サミット ヴェルト SA ゴアテックス</span></a>
-      <a class="ig-tile" href="articles/2026-12-12-patagonia-terravia-pack-22l.html" data-ig-key="2026-12-12-patagonia-terravia-pack-22l" data-ig-pos="22"><img src="img/articles/2026-12-12-patagonia-terravia-pack-22l.jpg" alt="パタゴニア テラヴィア・パック 22L（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/12 朝</span><span class="ig-name">パタゴニア テラヴィア・パック 22L</span></a>
-      <a class="ig-tile" href="products/coleman-2205756.html" data-ig-key="noon:2026-12-11:coleman-2205756" data-ig-pos="23"><img src="img/products/coleman-2205756.jpg" alt="コールマン ウォーカー33（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/11 昼</span><span class="ig-name">コールマン ウォーカー33</span></a>
-      <a class="ig-tile" href="articles/2026-12-11-arcteryx-cerium-jacket-w.html" data-ig-key="2026-12-11-arcteryx-cerium-jacket-w" data-ig-pos="24"><img src="img/articles/2026-12-11-arcteryx-cerium-jacket-w.jpg" alt="アークテリクス セリウム ジャケット ウィメンズ（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/11 朝</span><span class="ig-name">アークテリクス セリウム ジャケット ウィメンズ</span></a>
-      <a class="ig-tile" href="products/arcteryx-euler-insulated-jacket-m.html" data-ig-key="noon:2026-12-10:arcteryx-euler-insulated-jacket-m" data-ig-pos="25"><img src="img/products/arcteryx-euler-insulated-jacket-m.jpg" alt="アークテリクス オイラー インサレーテッド ジャケット メンズ（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/10 昼</span><span class="ig-name">アークテリクス オイラー インサレーテッド ジャケット メンズ</span></a>
-      <a class="ig-tile" href="articles/2026-12-10-salomon-x-ultra-360-mid-gore-tex-m.html" data-ig-key="2026-12-10-salomon-x-ultra-360-mid-gore-tex-m" data-ig-pos="26"><img src="img/articles/2026-12-10-salomon-x-ultra-360-mid-gore-tex-m.jpg" alt="サロモン X ULTRA 360 MID GORE-TEX（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/10 朝</span><span class="ig-name">サロモン X ULTRA 360 MID GORE-TEX</span></a>
-      <a class="ig-tile" href="products/millet-mis0777.html" data-ig-key="noon:2026-12-09:millet-mis0777" data-ig-pos="27"><img src="img/products/millet-mis0777.jpg" alt="ミレー サースフェー NX ジップ 30（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/9 昼</span><span class="ig-name">ミレー サースフェー NX ジップ 30</span></a>
-      <a class="ig-tile" href="articles/2026-12-09-finetrack-polygon-ul-jacket-m.html" data-ig-key="2026-12-09-finetrack-polygon-ul-jacket-m" data-ig-pos="28"><img src="img/articles/2026-12-09-finetrack-polygon-ul-jacket-m.jpg" alt="ファイントラック ポリゴンULジャケット MEN'S（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/9 朝</span><span class="ig-name">ファイントラック ポリゴンULジャケット MEN'S</span></a>
+      <a class="ig-tile" href="products/millet-mis01330.html" data-ig-key="noon:2026-12-21:millet-mis01330" data-ig-pos="3"><img src="img/thumb/products-millet-mis01330.webp" alt="ミレー GRX 30（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/21 昼</span><span class="ig-name">ミレー GRX 30</span></a>
+      <a class="ig-tile" href="articles/2026-12-21-montbell-1101709.html" data-ig-key="2026-12-21-montbell-1101709" data-ig-pos="4"><img src="img/thumb/articles-2026-12-21-montbell-1101709.webp" alt="モンベル アルパインダウン パーカ Women's（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/21 朝</span><span class="ig-name">モンベル アルパインダウン パーカ Women's</span></a>
+      <a class="ig-tile" href="products/marmot-atlas-down-sweater-1000fp-m.html" data-ig-key="noon:2026-12-20:marmot-atlas-down-sweater-1000fp-m" data-ig-pos="5"><img src="img/thumb/products-marmot-atlas-down-sweater-1000fp-m.webp" alt="マーモット 1000FP Atlas Down Sweater（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/20 昼</span><span class="ig-name">マーモット 1000FP Atlas Down Sweater</span></a>
+      <a class="ig-tile" href="articles/2026-12-20-lasportiva-ultra-raptor-3-mid-women-gtx.html" data-ig-key="2026-12-20-lasportiva-ultra-raptor-3-mid-women-gtx" data-ig-pos="6"><img src="img/thumb/articles-2026-12-20-lasportiva-ultra-raptor-3-mid-women-gtx.webp" alt="ラ・スポルティバ ウルトララプター３ミッド ウーマン GTX（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/20 朝</span><span class="ig-name">ラ・スポルティバ ウルトララプター３ミッド ウーマン GTX</span></a>
+      <a class="ig-tile" href="products/tnf-gar-light-rain-jacket.html" data-ig-key="noon:2026-12-19:tnf-gar-light-rain-jacket" data-ig-pos="7"><img src="img/thumb/products-tnf-gar-light-rain-jacket.webp" alt="ザ・ノース・フェイス GAR ライトレインジャケット（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/19 昼</span><span class="ig-name">ザ・ノース・フェイス GAR ライトレインジャケット</span></a>
+      <a class="ig-tile" href="articles/2026-12-19-mammut-lithium-20.html" data-ig-key="2026-12-19-mammut-lithium-20" data-ig-pos="8"><img src="img/thumb/articles-2026-12-19-mammut-lithium-20.webp" alt="マムート リチウム 20（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/19 朝</span><span class="ig-name">マムート リチウム 20</span></a>
+      <a class="ig-tile" href="products/mammut-sertig-3-low-gtx-m.html" data-ig-key="noon:2026-12-18:mammut-sertig-3-low-gtx-m" data-ig-pos="9"><img src="img/thumb/products-mammut-sertig-3-low-gtx-m.webp" alt="マムート サーティグ 3 ロー ゴアテックス（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/18 昼</span><span class="ig-name">マムート サーティグ 3 ロー ゴアテックス</span></a>
+      <a class="ig-tile" href="articles/2026-12-18-patagonia-r1-air-full-zip-hoody-w.html" data-ig-key="2026-12-18-patagonia-r1-air-full-zip-hoody-w" data-ig-pos="10"><img src="img/thumb/articles-2026-12-18-patagonia-r1-air-full-zip-hoody-w.webp" alt="パタゴニア ウィメンズ・R1エア・フルジップ・フーディ（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/18 朝</span><span class="ig-name">パタゴニア ウィメンズ・R1エア・フルジップ・フーディ</span></a>
+      <a class="ig-tile" href="products/millet-mis0748.html" data-ig-key="noon:2026-12-17:millet-mis0748" data-ig-pos="11"><img src="img/thumb/products-millet-mis0748.webp" alt="ミレー ウェルキン30（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/17 昼</span><span class="ig-name">ミレー ウェルキン30</span></a>
+      <a class="ig-tile" href="articles/2026-12-17-merrell-moab-speed-2-mid-gore-tex-m.html" data-ig-key="2026-12-17-merrell-moab-speed-2-mid-gore-tex-m" data-ig-pos="12"><img src="img/thumb/articles-2026-12-17-merrell-moab-speed-2-mid-gore-tex-m.webp" alt="メレル モアブ スピード 2 ミッド ゴアテックス メンズ（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/17 朝</span><span class="ig-name">メレル モアブ スピード 2 ミッド ゴアテックス メンズ</span></a>
+      <a class="ig-tile" href="products/coleman-2000038978.html" data-ig-key="noon:2026-12-16:coleman-2000038978" data-ig-pos="13"><img src="img/thumb/products-coleman-2000038978.webp" alt="コールマン ウォーカー25（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/16 昼</span><span class="ig-name">コールマン ウォーカー25</span></a>
+      <a class="ig-tile" href="articles/2026-12-16-marmot-gtx-frey-jacket-m.html" data-ig-key="2026-12-16-marmot-gtx-frey-jacket-m" data-ig-pos="14"><img src="img/thumb/articles-2026-12-16-marmot-gtx-frey-jacket-m.webp" alt="マーモット GTX Frey Jacket（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/16 朝</span><span class="ig-name">マーモット GTX Frey Jacket</span></a>
+      <a class="ig-tile" href="products/columbia-wildwood-heights-33l-5l.html" data-ig-key="noon:2026-12-15:columbia-wildwood-heights-33l-5l" data-ig-pos="15"><img src="img/thumb/products-columbia-wildwood-heights-33l-5l.webp" alt="コロンビア ワイルドウッドハイツ33L + 5Lバックパック（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/15 昼</span><span class="ig-name">コロンビア ワイルドウッドハイツ33L + 5Lバックパック</span></a>
+      <a class="ig-tile" href="articles/2026-12-15-mammut-ducan-32.html" data-ig-key="2026-12-15-mammut-ducan-32" data-ig-pos="16"><img src="img/thumb/articles-2026-12-15-mammut-ducan-32.webp" alt="マムート デュカン 32（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/15 朝</span><span class="ig-name">マムート デュカン 32</span></a>
+      <a class="ig-tile" href="products/arcteryx-quintic-16-backpack.html" data-ig-key="noon:2026-12-14:arcteryx-quintic-16-backpack" data-ig-pos="17"><img src="img/thumb/products-arcteryx-quintic-16-backpack.webp" alt="アークテリクス クインティック 16 バックパック（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/14 昼</span><span class="ig-name">アークテリクス クインティック 16 バックパック</span></a>
+      <a class="ig-tile" href="articles/2026-12-14-mhw-ghost-whisperer-hoody.html" data-ig-key="2026-12-14-mhw-ghost-whisperer-hoody" data-ig-pos="18"><img src="img/thumb/articles-2026-12-14-mhw-ghost-whisperer-hoody.webp" alt="マウンテンハードウェア ゴーストウィスパラーフーディ（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/14 朝</span><span class="ig-name">マウンテンハードウェア ゴーストウィスパラーフーディ</span></a>
+      <a class="ig-tile" href="products/millet-miv10209.html" data-ig-key="noon:2026-12-13:millet-miv10209" data-ig-pos="19"><img src="img/thumb/products-millet-miv10209.webp" alt="ミレー セネカ ゴアテックス 2L ジャケット（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/13 昼</span><span class="ig-name">ミレー セネカ ゴアテックス 2L ジャケット</span></a>
+      <a class="ig-tile" href="articles/2026-12-13-columbia-peakfreak-titanium-mid-outdry-w.html" data-ig-key="2026-12-13-columbia-peakfreak-titanium-mid-outdry-w" data-ig-pos="20"><img src="img/thumb/articles-2026-12-13-columbia-peakfreak-titanium-mid-outdry-w.webp" alt="コロンビア ピークフリーク タイタニアム ミッド アウトドライ（ウィメンズ）（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/13 朝</span><span class="ig-name">コロンビア ピークフリーク タイタニアム ミッド アウトドライ（ウィメンズ）</span></a>
+      <a class="ig-tile" href="products/tnf-summit-verte-sa-gtx.html" data-ig-key="noon:2026-12-12:tnf-summit-verte-sa-gtx" data-ig-pos="21"><img src="img/thumb/products-tnf-summit-verte-sa-gtx.webp" alt="ザ・ノース・フェイス サミット ヴェルト SA ゴアテックス（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/12 昼</span><span class="ig-name">ザ・ノース・フェイス サミット ヴェルト SA ゴアテックス</span></a>
+      <a class="ig-tile" href="articles/2026-12-12-patagonia-terravia-pack-22l.html" data-ig-key="2026-12-12-patagonia-terravia-pack-22l" data-ig-pos="22"><img src="img/thumb/articles-2026-12-12-patagonia-terravia-pack-22l.webp" alt="パタゴニア テラヴィア・パック 22L（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/12 朝</span><span class="ig-name">パタゴニア テラヴィア・パック 22L</span></a>
+      <a class="ig-tile" href="products/coleman-2205756.html" data-ig-key="noon:2026-12-11:coleman-2205756" data-ig-pos="23"><img src="img/thumb/products-coleman-2205756.webp" alt="コールマン ウォーカー33（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/11 昼</span><span class="ig-name">コールマン ウォーカー33</span></a>
+      <a class="ig-tile" href="articles/2026-12-11-arcteryx-cerium-jacket-w.html" data-ig-key="2026-12-11-arcteryx-cerium-jacket-w" data-ig-pos="24"><img src="img/thumb/articles-2026-12-11-arcteryx-cerium-jacket-w.webp" alt="アークテリクス セリウム ジャケット ウィメンズ（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/11 朝</span><span class="ig-name">アークテリクス セリウム ジャケット ウィメンズ</span></a>
+      <a class="ig-tile" href="products/arcteryx-euler-insulated-jacket-m.html" data-ig-key="noon:2026-12-10:arcteryx-euler-insulated-jacket-m" data-ig-pos="25"><img src="img/thumb/products-arcteryx-euler-insulated-jacket-m.webp" alt="アークテリクス オイラー インサレーテッド ジャケット メンズ（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/10 昼</span><span class="ig-name">アークテリクス オイラー インサレーテッド ジャケット メンズ</span></a>
+      <a class="ig-tile" href="articles/2026-12-10-salomon-x-ultra-360-mid-gore-tex-m.html" data-ig-key="2026-12-10-salomon-x-ultra-360-mid-gore-tex-m" data-ig-pos="26"><img src="img/thumb/articles-2026-12-10-salomon-x-ultra-360-mid-gore-tex-m.webp" alt="サロモン X ULTRA 360 MID GORE-TEX（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/10 朝</span><span class="ig-name">サロモン X ULTRA 360 MID GORE-TEX</span></a>
+      <a class="ig-tile" href="products/millet-mis0777.html" data-ig-key="noon:2026-12-09:millet-mis0777" data-ig-pos="27"><img src="img/thumb/products-millet-mis0777.webp" alt="ミレー サースフェー NX ジップ 30（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/9 昼</span><span class="ig-name">ミレー サースフェー NX ジップ 30</span></a>
+      <a class="ig-tile" href="articles/2026-12-09-finetrack-polygon-ul-jacket-m.html" data-ig-key="2026-12-09-finetrack-polygon-ul-jacket-m" data-ig-pos="28"><img src="img/thumb/articles-2026-12-09-finetrack-polygon-ul-jacket-m.webp" alt="ファイントラック ポリゴンULジャケット MEN'S（AIで作成したイメージ）" loading="lazy"><span class="ig-when">12/9 朝</span><span class="ig-name">ファイントラック ポリゴンULジャケット MEN'S</span></a>
     </div>
   </section>
 
@@ -105,15 +107,17 @@
   </section>
 </main>
 </div>
+<svg class="foot-yama" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 150V135L0 137L8 135L16 131L24 127L32 123L40 117L48 112L56 106L64 99L72 94L81 87L89 82L97 72L105 70L113 67L121 69L129 68L137 69L145 72L153 74L161 73L169 70L177 66L185 64L193 59L201 52L209 43L217 35L226 32L234 34L242 33L250 33L258 35L266 37L274 39L282 39L290 34L298 23L306 14L314 10L322 9L330 9L338 12L346 10L354 8L362 22L370 33L379 39L387 45L395 50L403 53L411 57L419 61L427 64L435 67L443 69L451 71L459 72L467 73L475 73L483 73L491 68L499 58L507 40L515 35L523 41L532 43L540 45L548 46L556 46L564 45L572 44L580 41L588 36L596 26L604 25L612 32L620 35L628 34L636 29L644 29L652 32L660 36L668 41L677 43L685 41L693 43L701 38L709 37L717 41L725 35L733 39L741 41L749 42L757 42L765 45L773 44L781 44L789 42L797 45L805 44L813 41L821 37L830 34L838 29L846 23L854 16L862 23L870 28L878 35L886 39L894 41L902 41L910 42L918 38L926 39L934 51L942 57L950 58L958 57L966 64L974 66L983 67L991 66L999 69L1007 75L1015 77L1023 84L1031 85L1039 89L1047 90L1055 94L1063 97L1071 102L1079 99L1087 101L1095 105L1103 108L1111 113L1119 115L1128 119L1136 123L1144 127L1152 131L1160 133L1168 135L1176 136L1184 137L1192 139L1200 140V150Z"/></svg>
 <footer class="footer">
   <div class="footer-inner">
-    <nav aria-label="フッター"><a href="products.html">商品一覧</a><a href="articles.html">記事</a><a href="about.html">運営者情報</a><a href="privacy.html">プライバシーポリシー</a><a href="contact.html">お問い合わせ</a></nav>
-    <div class="mono">YAMAFIT</div>
+    <div class="mono">ヤマフィット</div>
+    <nav aria-label="フッター"><a href="categories.html">種類・ブランド</a><a href="products.html">商品一覧</a><a href="articles.html">記事</a><a href="weekly.html">今週の7選</a><a href="osusume.html">今週のおすすめ</a><a href="question.html">装備診断</a><a href="news.html">ブランドのニュース</a><a href="tiktok.html">TikTokで紹介した商品</a><a href="about.html">運営者情報</a><a href="privacy.html">プライバシーポリシー</a><a href="contact.html">お問い合わせ</a><a href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">Instagram</a></nav>
+    <p class="foot-pr">このサイトはアフィリエイト広告を利用しています。</p>
   </div>
 </footer>
-<script src="js/site.js?v=1797300000"></script>
-<script src="js/app.js?v=1797300000"></script>
-<script src="js/menu.js?v=1797300000"></script>
-<script src="js/shop.js?v=1797300000"></script>
+<script src="js/site.js?v=1797938629"></script>
+<script src="js/app.js?v=1797938629"></script>
+<script src="js/menu.js?v=1797938629"></script>
+<script src="js/shop.js?v=1797938629"></script>
 </body>
 </html>

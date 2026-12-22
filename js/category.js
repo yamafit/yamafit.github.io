@@ -60,7 +60,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const p = byId[x.id]; if (!p) return "";
       return `<a class="res-item" href="#" data-product="${esc(p.id)}"><div class="res-row">${imgTag(p)}<span class="res-text">
         <span class="eyebrow">おすすめ ${i + 1}</span><b>${esc(p.brand)} ${esc(p.name)}</b>
-        <span class="spec">${esc(p.spec)}</span><span class="reco-reason">${esc(x.reason)}</span></span></div></a>`;
+        <span class="spec">${esc(tidySpec(p.spec))}</span><span class="reco-reason">${esc(x.reason)}</span></span></div></a>`;
     }).join("") : '<div class="empty">このカテゴリのおすすめは準備中です。</div>';
     if (picks.length) document.getElementById("cat-reco-note").textContent =
       `${SEASON[rec.season] || ""}の時期に合わせ、閲覧・クリックの傾向をもとに選んでいます（${(rec.updated || "").slice(0, 10)} 更新）`;
@@ -133,7 +133,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   sortSel.addEventListener("change", () => { st.sort = sortSel.value; shownN = PAGE; draw(); save(); });
   VIEW.attach(itemsEl, document.getElementById("cat-view"));
   const row = (p) => `<a class="res-item" href="#" data-product="${esc(p.id)}"><div class="res-row">${imgOrNone(p)}<span class="res-text">
-      <span class="eyebrow">${esc(p.brand)}</span><b>${esc(p.name)}</b><span class="spec">${esc(p.spec)}</span>${p.price ? `<span class="price-tag" style="font-size:18px">¥${p.price.toLocaleString()}<small>（税込）</small></span>` : '<span class="sub">価格：不明</span>'}</span></div></a>`;
+      <span class="eyebrow">${esc(p.brand)}</span><b>${esc(p.name)}</b><span class="spec">${esc(tidySpec(p.spec))}</span>${p.price ? `<span class="price-tag" style="font-size:18px">¥${p.price.toLocaleString()}<small>（税込）</small></span>` : '<span class="sub">価格：不明</span>'}</span></div></a>`;
   const draw = () => {
     const list = mine.filter((p) => (!st.brand || p.brand === st.brand) && inRange(p, st.price)).sort(sorter[st.sort] || sorter.reco);
     document.getElementById("cat-items-title").textContent = st.brand ? `${st.brand}の${cat.label}` : `${cat.label}の商品`;

@@ -2,10 +2,15 @@
 // content/articles.mjs（原稿）から、articles/<slug>.html・articles.html・data/articles.json・sitemap.xml を作る。
 import fs from "node:fs";
 import { ARTICLES, AUTHOR } from "../content/articles.mjs";
-import { SITE_URL, esc, V, head, chrome } from "./shell.mjs";
+import { SITE_URL, esc, V, head, chrome, thumb } from "./shell.mjs";
 fs.mkdirSync("articles", { recursive: true });
 const bySlug = Object.fromEntries(ARTICLES.map((a) => [a.slug, a]));
-for (const a of ARTICLES) {
+// 一覧のカード（写真は軽い版）。rel は記事フォルダまでの道
+const card = (a, rel = "articles/", note = "") => `<a class="a-card" href="${rel}${a.slug}.html">${a.image ? `<span class="a-card-img"><img src="${rel ? "" : "../"}${esc(thumb(a.image, true))}" alt="" width="400" height="300" loading="lazy"></span>` : `<span class="a-card-img a-card-img--none">${esc(a.category)}</span>`}<span class="news-meta">${note || `<span class="news-brand">${esc(a.category)}</span><span>${a.date.slice(5).replace("-", "/").replace(/^0/, "").replace("/0", "/")}</span>`}</span><b>${esc(a.title)}</b></a>`;
+// 扱いが終わって商品ページが無くなった商品は、記事の購入先に出さない（リンク切れを防ぐ）
+const HAVE = new Set(JSON.parse(fs.readFileSync("data/product-pages.json", "utf8")));
+for (const src of ARTICLES) {
+  const a = { ...src, products: (src.products || []).filter((id) => HAVE.has(id)) };
   const c = chrome("../");
   // 見出しで見た目を変える：メリット＝✓、デメリット・注意＝！、まとめ＝囲み
   const listCls = (h) => /デメリット|注意|弱点/.test(h) ? "article-list article-list--con" : /メリット|特徴|ポイント|良い/.test(h) ? "article-list article-list--pro" : "article-list";
@@ -28,59 +33,69 @@ for (const a of ARTICLES) {
   </div>`;
   // 表のセルは文字か {t, href}（記事内の見出しや商品ページへのリンク）
   const cell = (d) => d && typeof d === "object" ? (d.href ? `<a href="${esc(d.href)}">${esc(d.t)}</a>` : esc(d.t)) : esc(d);
-  const body = a.sections.map((s) => /向いて/.test(s.h) && fitSplit(s) ? `<section>
+  const sections = a.sections.map((s) => (s.h === "導入" ? { ...s, p: (s.p || []).filter((t) => t !== a.lead), lead: true } : s)).filter((s) => !s.lead || (s.p || []).length || s.ul || s.table);
+  const body = sections.map((s) => /向いて/.test(s.h) && fitSplit(s) ? `<section>
   <h2 class="article-h2">${esc(s.h)}</h2>
   ${fitBox(fitSplit(s))}
-</section>` : `<section${s.id ? ` id="${esc(s.id)}" style="scroll-margin-top: 72px"` : ""}${/まとめ/.test(s.h) ? ' class="sec-summary"' : ""}>
-  <h2 class="article-h2">${esc(s.h)}</h2>
+</section>` : `<section${s.id ? ` id="${esc(s.id)}" style="scroll-margin-top: 120px"` : ""}${/まとめ/.test(s.h) ? ' class="sec-summary"' : ""}>
+  ${s.lead ? "" : `<h2 class="article-h2">${esc(s.h)}</h2>`}
   ${(s.p || []).map((t) => { const m = /特徴|メリット/.test(s.h) && !/デメリット/.test(s.h) && String(t).match(/^([^。]{2,30})。(.+)$/); return m ? `<p class="body-text"><b class="pt-h">${esc(m[1])}</b>${esc(m[2])}</p>` : `<p class="body-text">${esc(t)}</p>`; }).join("\n  ")}
   ${s.ul ? `<ul class="${listCls(s.h)}">${s.ul.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
   ${s.table ? `<div class="table-wrap"><table class="table"><thead><tr>${s.table.head.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${s.table.rows.map((r) => `<tr>${r.map((d) => `<td>${cell(d)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
   ${s.note ? `<p class="sub">${esc(s.note)}</p>` : ""}
-  ${s.products && s.products.length ? `<div class="prod-list" data-products="${s.products.join(",")}">${s.products.map((id) => `<a href="../products/${esc(id)}.html">商品ページを見る</a>`).join(" ")}</div>` : ""}
+  ${s.products && s.products.some((id) => HAVE.has(id)) ? `<div class="prod-list" data-products="${s.products.filter((id) => HAVE.has(id)).join(",")}">${s.products.filter((id) => HAVE.has(id)).map((id) => `<a href="../products/${esc(id)}.html">商品ページを見る</a>`).join(" ")}</div>` : ""}
 </section>`).join("\n");
   const ld = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: a.title, datePublished: a.date, dateModified: a.date, author: { "@type": "Organization", name: AUTHOR }, publisher: { "@type": "Organization", name: "YAMAFIT" } })}</script>\n`;
   const related = (a.related || []).map((s) => bySlug[s]).filter(Boolean);
   // 記事の写真（毎朝の画像生成で入る。AIで作ったイメージであることを必ず添える）
-  const hero = a.image ? `<figure style="margin: 0; display: flex; flex-direction: column; gap: 6px">
-    <img src="../${esc(a.image)}" alt="${esc(a.image_alt || a.title)}" width="${a.image_w || 1280}" height="${a.image_h || 1600}" style="width: 100%; max-width: ${(a.image_h || 1600) > (a.image_w || 1280) * 1.5 ? 400 : 640}px; height: auto; border-radius: 8px; align-self: center" loading="eager">
-    <figcaption class="sub" style="text-align: center">${esc(a.image_caption || "画像はAIで作成したイメージです。実際の商品とは細部が異なる場合があります。")}</figcaption>
+  const hero = a.image ? `<figure class="a-fig">
+    <img src="../${esc(a.image)}" alt="${esc(a.image_alt || a.title)}" width="${a.image_w || 1280}" height="${a.image_h || 1600}"${(a.image_h || 1600) > (a.image_w || 1280) * 1.5 ? ' style="max-width: 400px"' : ""} loading="eager" fetchpriority="high" data-vt>
+    <figcaption>${esc(a.image_caption || "画像はAIで作成したイメージです。実際の商品とは細部が異なる場合があります。")}</figcaption>
   </figure>` : "";
   // 記事の動画（縦長。押すまで読み込まない）
-  const video = a.video ? `<figure style="margin: 0; display: flex; flex-direction: column; gap: 6px">
-    <video src="../${esc(a.video)}" ${a.video_poster ? `poster="../${esc(a.video_poster)}" ` : ""}controls playsinline preload="none" width="1080" height="1920" style="width: 100%; max-width: 360px; height: auto; border-radius: 8px; align-self: center; background: #000"></video>
-    <figcaption class="sub" style="text-align: center">${esc(a.video_caption || "映像はAIで作成したイメージです。")}</figcaption>
+  const video = a.video ? `<figure class="a-fig">
+    <video src="../${esc(a.video)}" ${a.video_poster ? `poster="../${esc(a.video_poster)}" ` : ""}controls playsinline preload="none" width="1080" height="1920" style="max-width: 360px; background: #000"></video>
+    <figcaption>${esc(a.video_caption || "映像はAIで作成したイメージです。")}</figcaption>
   </figure>` : "";
   const og = a.image && SITE_URL ? `<meta property="og:image" content="${SITE_URL}${esc(a.image)}">\n<meta name="twitter:card" content="summary_large_image">\n` : "";
   fs.writeFileSync(`articles/${a.slug}.html`, `${head(a.title, a.desc, `/articles/${a.slug}.html`, og + ld)}
 ${c.top}
-<main class="doc" style="gap: 24px">
-  <div class="stack" style="gap: 12px">
+<main class="doc doc--wide doc--article">
+  <div class="a-head">
     <div class="crumb"><a href="../index.html">ホーム</a> ／ <a href="../articles.html">記事</a> ／ ${esc(a.category)}</div>
-    <h1 class="article-title">${esc(a.title)}</h1>
-    <div class="meta"><strong>${AUTHOR}</strong><span class="mono">${a.date} 公開</span><span class="pr-badge">PR</span></div>
+    <h1 class="article-title">${a.title.includes("：") ? `<span class="t1">${esc(a.title.split("：")[0])}</span>${esc(a.title.split("：").slice(1).join("："))}` : esc(a.title)}</h1>
+    <div class="meta"><span>${AUTHOR}</span><span>${a.date} 公開</span><span class="pr-badge">PR</span></div>
   </div>
+  <div class="a-grid">
+  <div class="a-intro">
   ${hero}
   ${video}
   <p class="body-text">${esc(a.lead)}</p>
-  ${a.products && a.products.length ? `<div class="top-pick"><span class="eyebrow">この記事で紹介する商品</span><div class="prod-list" data-products="${a.products[0]}"${a.image ? " data-noimg" : ""}><a href="../products/${esc(a.products[0])}.html">商品ページを見る</a></div><div class="buy-inline" data-pid="${esc(a.products[0])}"></div></div>` : ""}
+  </div>
+  ${a.products && a.products.length ? `<aside class="a-side" aria-label="この記事で紹介する商品"><div class="a-side-in top-pick"><div class="prod-list" data-products="${a.products[0]}" data-noimg><a href="../products/${esc(a.products[0])}.html">商品ページを見る</a></div><div class="buy-inline" data-pid="${esc(a.products[0])}"></div></div></aside>` : ""}
+  <div class="a-body">
   ${body}
-  <section>
+  ${a.products && a.products.length > 1 ? `<section>
     <h2 class="article-h2">この記事で紹介した商品</h2>
-    <p class="sub" style="margin-bottom: 8px">価格・重量・在庫は各ブランド公式サイトの記載（確認日つき）にもとづきます。商品を押すと、購入先を選べます。</p>
-    <div class="prod-list" data-products="${a.products.join(",")}"${a.image ? " data-noimg" : ""}>${a.products.map((id) => `<a href="../products/${esc(id)}.html">商品ページを見る</a>`).join(" ")}</div>
-    ${a.products.length ? `<div class="buy-inline" data-pid="${esc(a.products[0])}"></div>` : ""}
-  </section>
-  <a class="ig-banner" href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">
-    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-    <span class="ig-banner-text"><b>Instagramでも毎朝7時に紹介しています</b><small>@yama_fit2026 をフォロー</small></span>
-    <span class="ig-banner-btn">フォロー</span>
-  </a>
-  <div class="notice" style="margin: 0">
+    <p class="sub" style="margin-bottom: 12px">価格・重量・在庫は各ブランド公式サイトの記載（確認日つき）にもとづきます。商品を押すと、購入先を選べます。</p>
+    <div class="prod-list" data-products="${a.products.join(",")}">${a.products.map((id) => `<a href="../products/${esc(id)}.html">商品ページを見る</a>`).join(" ")}</div>
+  </section>` : a.products && a.products.length ? `<section>
+    <h2 class="article-h2">購入先</h2>
+    <div class="buy-inline" data-pid="${esc(a.products[0])}"></div>
+    <p style="margin-top: 14px"><a class="link-more" href="../products/${esc(a.products[0])}.html"><span>商品の仕様をくわしく見る</span></a></p>
+  </section>` : ""}
+  <div class="notice">
     <div class="notice-head"><span class="pr-badge">PR</span><span>広告・免責について</span></div>
     <p>この記事にはアフィリエイト広告が含まれます。リンク先での購入により、当サイトが報酬を受け取る場合があります。山行の前には、最新の気象とルートの状況を必ずご確認ください。</p>
   </div>
-  ${related.length ? `<section><h2 class="h-section" style="margin-bottom: 8px">あわせて読みたい</h2>${related.map((r) => `<a class="news-item" href="${r.slug}.html"><span class="news-meta"><span class="news-brand">${esc(r.category)}</span><span>${r.date}</span></span><span class="news-title">${esc(r.title)}</span></a>`).join("")}</section>` : ""}
+  </div>
+  </div>
+  ${related.length ? `<section><h2 class="h-section">あわせて読みたい</h2><div class="a-cards">${related.slice(0, 4).map((r) => card(r, "")).join("")}</div></section>` : ""}
+  <a class="ig-banner" href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+    <span class="ig-banner-text"><b>毎朝7時、Instagramでも紹介しています</b><small>@yama_fit2026</small></span>
+    <span class="ig-banner-btn">フォローする</span>
+  </a>
 </main>
 ${c.bottom}`);
 }
@@ -90,14 +105,14 @@ ${c.bottom}`);
   const c = chrome("");
   fs.writeFileSync("articles.html", `${head("記事一覧", "登山靴・レインウェア・ザック・ポールなど、登山装備の選び方をまとめた記事の一覧です。", "/articles.html")}
 ${c.top}
-<main class="doc" style="gap: 20px">
-  <div class="stack" style="gap: 8px">
+<main class="doc doc--wide">
+  <div class="stack" style="gap: 10px">
     <div class="crumb"><a href="index.html">ホーム</a> ／ 記事</div>
-    <h1>記事一覧</h1>
+    <h1>記事</h1>
     <p class="doc-lead">登山装備の選び方を、初心者の目線でまとめています。</p>
-    <p><a class="link-more" href="weekly.html"><span>今週の7選を見る</span></a></p>
   </div>
-  <div class="news">${[...ARTICLES].sort((a, b) => b.date.localeCompare(a.date)).map((a) => `<a class="news-item" href="articles/${a.slug}.html"><span class="news-meta"><span class="news-brand">${esc(a.category)}</span><span>${a.date}</span></span><span class="news-title">${esc(a.title)}</span><span class="sub">${esc(a.desc)}</span></a>`).join("")}</div>
+  <div class="cats" id="a-filter" role="group" aria-label="種類でしぼる">${["すべて", ...new Set(ARTICLES.map((a) => a.category))].map((x, i) => `<button type="button" class="cat" data-cat="${i ? esc(x) : ""}"${i ? "" : ' aria-current="page"'}>${esc(x)}</button>`).join("")}</div>
+  <div class="a-cards" id="a-all">${[...ARTICLES].sort((a, b) => b.date.localeCompare(a.date)).map((a) => card(a).replace('class="a-card"', `class="a-card" data-cat="${esc(a.category)}"`)).join("")}</div>
 </main>
 ${c.bottom}`);
 }
@@ -118,13 +133,13 @@ fs.writeFileSync("data/articles.json", JSON.stringify(ARTICLES.map((a) => ({ slu
   for (const a of ARTICLES.filter((x) => x.week)) (weeks[a.week] ||= []).push(a);
   const keys = Object.keys(weeks).sort().reverse();
   const block = (w, i) => `<section>
-    <h2 class="h-section" style="margin-bottom: 4px">${i === 0 ? "最新の週" : "過去の週"}　<span class="mono">${md(w)}〜${md(addDays(w, 6))}</span></h2>
-    <div class="news">${weeks[w].sort((a, b) => (a.day ?? 0) - (b.day ?? 0)).map((a) => `<a class="news-item" href="articles/${a.slug}.html"><span class="news-meta"><span class="news-brand">${a.day != null ? DAYS[a.day] + "曜" : ""} ${esc(SLOT[a.slot] || a.category)}</span><span>${a.date}</span></span><span class="news-title">${esc(a.title)}</span></a>`).join("")}</div>
+    <h2 class="h-section">${md(w)}〜${md(addDays(w, 6))}${i === 0 ? "　いまの週" : ""}</h2>
+    <div class="a-cards">${weeks[w].sort((a, b) => (a.day ?? 0) - (b.day ?? 0)).map((a) => card(a, "articles/", `<span class="news-brand">${a.day != null ? DAYS[a.day] + "曜" : ""}</span><span>${md(a.date)}</span><span>${esc(SLOT[a.slot] || a.category)}</span>`)).join("")}</div>
   </section>`;
   fs.writeFileSync("weekly.html", `${head("今週の7選", "季節と天気に合わせて選んだ登山装備を、アウター3・ザック2・シューズ2の7つ、1日1つずつ紹介します。", "/weekly.html")}
 ${c.top}
-<main class="doc" style="gap: 24px">
-  <div class="stack" style="gap: 8px">
+<main class="doc doc--wide">
+  <div class="stack" style="gap: 10px">
     <div class="crumb"><a href="index.html">ホーム</a> ／ 今週の7選</div>
     <h1>今週の7選</h1>
     <p class="doc-lead">季節と天気に合わせて選んだ登山装備を、アウター3・ザック2・シューズ2の7つ、1日1つずつ紹介します。</p>
@@ -135,10 +150,10 @@ ${c.top}
 ${c.bottom}`);
 }
 
-// ホーム（index.html）の「記事」に、最新の記事5本へのリンクをHTMLで直接書く（検索エンジンがたどれるように。表示は js/articles.js が同じ形で上書きする。2026-12-06）
+// ホーム（index.html）の「記事」に、最新の記事8本を写真つきで直接書く（検索エンジンもたどれる）
 {
-  const latest = [...ARTICLES].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
-  const inner = `<div class="news">${latest.map((a) => `<a class="news-item" href="articles/${a.slug}.html"><span class="news-meta"><span class="news-brand">${esc(a.category)}</span><span>${esc(a.date)}</span></span><span class="news-title">${esc(a.title)}</span></a>`).join("")}</div>`;
+  const latest = [...ARTICLES].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8);
+  const inner = `<div class="a-cards">${latest.map((a) => card(a)).join("")}</div>`;
   let h = fs.readFileSync("index.html", "utf8");
   h = h.replace(/<div id="articles-latest">[\s\S]*?<\/div><!--\/articles-latest-->|<div id="articles-latest"><\/div>/, `<div id="articles-latest">${inner}</div><!--/articles-latest-->`);
   fs.writeFileSync("index.html", h);

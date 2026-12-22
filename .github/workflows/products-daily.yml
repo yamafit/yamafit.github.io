@@ -39,6 +39,7 @@ jobs:
           node tools/build-products.mjs
           node tools/build-product-pages.mjs
           node tools/build-articles.mjs
+          node tools/build-map.mjs
           now=$(node -e 'console.log(require("./data/products.json").products.length)')
           echo "ADDED=$((now-prev))" >> "$GITHUB_ENV"
           echo "サイトの商品: ${prev}件 → ${now}件"
@@ -46,5 +47,5 @@ jobs:
         run: |
           git config user.name "yamafit-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add -A data products articles articles.html weekly.html sitemap.xml
+          git add -A data products articles articles.html weekly.html index.html sitemap.xml
           git diff --cached --quiet || (git commit -m "商品を追加（${ADDED}件）" && git pull --rebase --autostash && git push)

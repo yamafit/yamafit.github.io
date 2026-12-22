@@ -44,4 +44,12 @@ for (const f of fs.readdirSync("data/master").filter((x) => x.endsWith(".json"))
   }
 }
 fs.writeFileSync("data/products.json", JSON.stringify({ _note: "tools/build-products.mjs が data/master から作る。直接編集しない。", products: out }, null, 1));
+// 1商品ずつの小さいデータ（data/item/<id>.json）。記事・商品ページは全部入りの products.json を読まずに、これだけを読む（2026-12-22）
+fs.mkdirSync("data/item", { recursive: true });
+const items = new Set(out.map((p) => `${p.id}.json`));
+for (const f of fs.readdirSync("data/item")) if (!items.has(f)) fs.unlinkSync(`data/item/${f}`);
+for (const p of out) {
+  const f = `data/item/${p.id}.json`, t = JSON.stringify(p) + "\n";
+  if (!fs.existsSync(f) || fs.readFileSync(f, "utf8") !== t) fs.writeFileSync(f, t);
+}
 console.log(`products.json: ${out.length}件`);

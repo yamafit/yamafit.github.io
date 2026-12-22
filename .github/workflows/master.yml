@@ -20,5 +20,5 @@ jobs:
         run: |
           git config user.name "yamafit-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/master data/products.json
+          git add -A data/master data/products.json data/item
           git diff --cached --quiet || (git commit -m "商品の価格・在庫を更新" && git pull --rebase && git push)

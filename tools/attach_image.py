@@ -58,6 +58,6 @@ elif mode == "noon":
     print("昼の写真を入れました:", p["id"], rel)
 else:
     sys.exit("morning か noon を指定してください")
-for c in ["node tools/build-articles.mjs", "node tools/build-products.mjs", "node tools/build-product-pages.mjs"]:
+for c in ["python3 tools/make_thumbs.py", "node tools/build-articles.mjs", "node tools/build-products.mjs", "node tools/build-product-pages.mjs", "node tools/build-map.mjs"]:
     subprocess.run(c, shell=True, check=True, stdout=subprocess.DEVNULL)
 print("サイトを作り直しました。git add -A → commit → push してください。")

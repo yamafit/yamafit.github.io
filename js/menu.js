@@ -5,9 +5,13 @@ document.addEventListener("DOMContentLoaded", async () => {
   const openers = [...document.querySelectorAll('button[aria-label="メニューを開く"]')];
   if (!openers.length) return;
 
-  let brands = [], products = [];
-  try { brands = (await (await fetch(SITE_BASE + "data/brands.json", { cache: "no-cache" })).json()).brands; } catch {}
-  try { products = (await (await fetch(SITE_BASE + "data/products.json", { cache: "no-cache" })).json()).products; } catch {}
+  // 商品データ（大きい）は、メニューを開いたときに初めて読む
+  let brands = [], products = [], loaded = null;
+  const loadAll = () => (loaded ||= (async () => {
+    try { brands = (await (await fetch(SITE_BASE + "data/brands.json", { cache: "no-cache" })).json()).brands; } catch {}
+    try { products = (await (await fetch(SITE_BASE + "data/products.json", { cache: "no-cache" })).json()).products; } catch {}
+    show("list");
+  })());
   const CAT_LABEL = { boots: "靴", pack: "ザック", wear: "ウェア", rain: "レインウェア", pants: "パンツ", poles: "ポール", tent: "テント" };
   const CAT_ORDER = ["boots", "pack", "wear", "rain", "pants", "poles", "tent"];
 
@@ -19,9 +23,9 @@ document.addEventListener("DOMContentLoaded", async () => {
       <button class="icon-btn" type="button" aria-label="メニューを閉じる"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
     <nav class="menu-body" aria-label="メニュー">
-      <form class="search" action="${SITE_BASE}news.html" role="search" style="margin-top: 16px">
+      <form class="search" action="${SITE_BASE}products.html" role="search" style="margin-top: 16px">
         <label for="menu-q" style="position:absolute; left:-9999px">キーワードで検索</label>
-        <input class="input" id="menu-q" name="q" type="search" placeholder="キーワードで検索" autocomplete="off">
+        <input class="input" id="menu-q" name="q" type="search" placeholder="商品名・ブランドで検索" autocomplete="off">
         <button type="submit" aria-label="検索"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
       </form>
       <a class="ig-follow" href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>Instagramをフォロー<small>@yama_fit2026</small></span></a>
@@ -29,7 +33,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       <h2>カテゴリから探す</h2>
       <a href="${SITE_BASE}category.html?c=boots">登山靴</a><a href="${SITE_BASE}category.html?c=pack">ザック</a><a href="${SITE_BASE}category.html?c=poles">ポール</a><a href="${SITE_BASE}category.html?c=gtx">ゴアテックス</a><a href="${SITE_BASE}category.html?c=rain">レインウェア</a><a href="${SITE_BASE}category.html?c=down">ダウン</a><a href="${SITE_BASE}category.html?c=wear">ウェア</a><a href="${SITE_BASE}category.html?c=pants">パンツ</a><a href="${SITE_BASE}category.html?c=tent">テント泊</a>
       <h2>サイト</h2>
-      <a href="${SITE_BASE}question.html">装備診断</a><a href="${SITE_BASE}categories.html">ブランド・カテゴリから探す</a><a href="${SITE_BASE}products.html">商品一覧</a><a href="${SITE_BASE}osusume.html">今週のおすすめ</a><a href="${SITE_BASE}articles.html">記事</a><a href="${SITE_BASE}weekly.html">今週の7選</a><a href="${SITE_BASE}news.html">最新記事</a><a href="${SITE_BASE}about.html">運営者情報</a><a href="${SITE_BASE}privacy.html">プライバシーポリシー</a><a href="${SITE_BASE}contact.html">お問い合わせ</a>
+      <a href="${SITE_BASE}question.html">装備診断</a><a href="${SITE_BASE}categories.html">ブランド・カテゴリから探す</a><a href="${SITE_BASE}products.html">商品一覧</a><a href="${SITE_BASE}osusume.html">今週のおすすめ</a><a href="${SITE_BASE}articles.html">記事</a><a href="${SITE_BASE}weekly.html">今週の7選</a><a href="${SITE_BASE}news.html">ブランドのニュース</a><a href="${SITE_BASE}tiktok.html">TikTokで紹介した商品</a><a href="${SITE_BASE}about.html">運営者情報</a><a href="${SITE_BASE}privacy.html">プライバシーポリシー</a><a href="${SITE_BASE}contact.html">お問い合わせ</a>
     </nav></div>`;
   document.body.appendChild(overlay);
 
@@ -78,12 +82,11 @@ document.addEventListener("DOMContentLoaded", async () => {
   });
   // 商品をえらんだらメニューを閉じて、購入先のシートを出す（shop.js が処理する）
   box.addEventListener("click", (e) => { if (e.target.closest("[data-product]")) setTimeout(() => close(), 0); });
-  show("list");
 
   let opener = null;
   const close = () => { overlay.hidden = true; document.body.style.overflow = ""; if (opener) opener.focus(); };
   openers.forEach((b) => b.addEventListener("click", () => {
-    opener = b; overlay.hidden = false; document.body.style.overflow = "hidden";
+    opener = b; overlay.hidden = false; document.body.style.overflow = "hidden"; loadAll();
     overlay.querySelector("#menu-q").focus();
   }));
   overlay.querySelector(".icon-btn").addEventListener("click", close);

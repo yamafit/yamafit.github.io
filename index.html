@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -14,134 +14,100 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"YAMAFIT","alternateName":["ヤマフィット","yamafit"],"url":"https://yamafit.github.io/"}
 </script>
-<link rel="stylesheet" href="css/style.css?v=1797300000">
+<link rel="stylesheet" href="css/style.css?v=1797938138">
+<link rel="preload" href="img/map/kinds.png?v=1" as="image">
+<noscript><style>.yama{height:auto;min-height:0;padding:60px 0 90px}.fudas{position:static;opacity:1;pointer-events:auto;display:flex;gap:8px;overflow-x:auto;padding:0 20px 12px}.fuda{position:static;pointer-events:auto}.fuda::after{display:none}</style></noscript>
 </head>
-<body>
+<body class="is-home">
 <div class="page">
-
 <header class="header" id="top">
-  <a class="logo" href="index.html"><b>ヤマフィット</b><span>YAMAFIT</span></a>
+  <a class="logo" href="./index.html" aria-label="ヤマフィット ホーム"><svg viewBox="0 0 34 24" aria-hidden="true"><path d="M0 24 12.5 5l6 8.5L22.5 8.5 34 24z" fill="currentColor"/><path d="M11.7 7V0h8l-2.300 2.300 2.300 2.300h-6.400V7z" fill="#FFC61A"/></svg><b>ヤマフィット</b></a>
+  <nav class="gnav" aria-label="サイト"><a href="categories.html">種類・ブランド</a><a href="products.html">商品一覧</a><a href="articles.html">記事</a><a href="osusume.html">今週のおすすめ</a><a href="question.html">装備診断</a></nav>
   <div class="header-actions">
-    <a class="icon-btn" href="#item-q" aria-label="アイテムを検索">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-    </a>
-    <button class="icon-btn" type="button" aria-label="メニューを開く">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
+    <a class="icon-btn" href="products.html#pf" aria-label="商品を検索"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></a>
+    <button class="icon-btn" type="button" aria-label="メニューを開く"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg></button>
   </div>
 </header>
 
-<form class="item-search" id="item-search" role="search">
-  <label for="item-q" style="position:absolute; left:-9999px">探したいアイテムを検索</label>
-  <input class="input" id="item-q" type="search" placeholder="探したいアイテム（例：登山靴、ザック）" autocomplete="off">
-  <button type="submit" aria-label="検索">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-  </button>
-</form>
-<div id="item-results" class="item-results" hidden aria-live="polite"></div>
-
-<nav class="cats" aria-label="カテゴリ">
-  <a class="cat" href="question.html">装備診断</a>
-  <a class="cat cat--primary" href="products.html">商品一覧</a>
-  <a class="cat" href="category.html?c=boots">登山靴</a>
-  <a class="cat" href="category.html?c=pack">ザック</a>
-  <a class="cat" href="category.html?c=poles">ポール</a>
-  <a class="cat" href="category.html?c=gtx">ゴアテックス</a>
-  <a class="cat" href="category.html?c=rain">レインウェア</a>
-  <a class="cat" href="category.html?c=down">ダウン</a>
-  <a class="cat" href="category.html?c=wear">ウェア</a>
-  <a class="cat" href="category.html?c=pants">パンツ</a>
-  <a class="cat" href="category.html?c=tent">テント泊</a>
-</nav>
-
-<section style="padding: 20px 20px 0">
-  <div class="feature">
-    <img class="photo photo--hero" src="img/hero.jpg" alt="山の稜線を歩く2人と、街を歩く3人が並ぶ、ヤマフィットのメインビジュアル" width="1376" height="768">
+<main>
+<section class="hero" aria-labelledby="hero-h">
+  <div class="yama" id="yama">
+    <canvas aria-hidden="true"></canvas>
+    <nav class="fudas" data-set="kinds" aria-label="種類から選ぶ"><!--map-kinds--><a class="fuda" data-key="boots" href="category.html?c=boots"><b>登山靴</b><i>62</i></a><a class="fuda" data-key="pack" href="category.html?c=pack"><b>ザック</b><i>138</i></a><a class="fuda" data-key="wear" href="category.html?c=wear"><b>ウェア</b><i>239</i></a><a class="fuda" data-key="down" href="category.html?c=down"><b>ダウン</b><i>39</i></a><a class="fuda" data-key="rain" href="category.html?c=rain"><b>レインウェア</b><i>170</i></a><a class="fuda" data-key="gtx" href="category.html?c=gtx"><b>ゴアテックス</b><i>159</i></a><a class="fuda" data-key="pants" href="category.html?c=pants"><b>パンツ</b><i>146</i></a><a class="fuda" data-key="tent" href="category.html?c=tent"><b>テント泊</b><i>41</i></a><a class="fuda" data-key="poles" href="category.html?c=poles"><b>ポール</b><i>10</i></a><!--/map-kinds--></nav>
+    <nav class="fudas" data-set="brands" aria-label="ブランドから選ぶ"><!--map-brands--><a class="fuda" data-key="コールマン" href="categories.html?b=%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%9E%E3%83%B3"><b>コールマン</b><i>19</i></a><a class="fuda" data-key="KAVU" href="categories.html?b=KAVU"><b>KAVU</b><i>21</i></a><a class="fuda" data-key="ナンガ" href="categories.html?b=%E3%83%8A%E3%83%B3%E3%82%AC"><b>ナンガ</b><i>25</i></a><a class="fuda" data-key="モンベル" href="categories.html?b=%E3%83%A2%E3%83%B3%E3%83%99%E3%83%AB"><b>モンベル</b><i>125</i></a><a class="fuda" data-key="ミレー" href="categories.html?b=%E3%83%9F%E3%83%AC%E3%83%BC"><b>ミレー</b><i>203</i></a><a class="fuda" data-key="アークテリクス" href="categories.html?b=%E3%82%A2%E3%83%BC%E3%82%AF%E3%83%86%E3%83%AA%E3%82%AF%E3%82%B9"><b>アークテリクス</b><i>176</i></a><a class="fuda" data-key="ザ・ノース・フェイス" href="categories.html?b=%E3%82%B6%E3%83%BB%E3%83%8E%E3%83%BC%E3%82%B9%E3%83%BB%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9"><b>ザ・ノース・フェイス</b><i>30</i></a><a class="fuda" data-key="マーモット" href="categories.html?b=%E3%83%9E%E3%83%BC%E3%83%A2%E3%83%83%E3%83%88"><b>マーモット</b><i>23</i></a><a class="fuda" data-key="マムート" href="categories.html?b=%E3%83%9E%E3%83%A0%E3%83%BC%E3%83%88"><b>マムート</b><i>21</i></a><a class="fuda" data-key="コロンビア" href="categories.html?b=%E3%82%B3%E3%83%AD%E3%83%B3%E3%83%93%E3%82%A2"><b>コロンビア</b><i>18</i></a><!--/map-brands--></nav>
   </div>
-</section>
-
-<section class="section" style="padding-top: 20px" id="tk-banner" hidden>
-  <a class="tk-banner" href="tokushu/montbell-snow.html">
-    <img src="img/feature/montbell-snow/1102582.jpg" alt="" width="64" height="64">
-    <span class="tk-banner-text"><small>特集｜〜1/31</small><b>モンベルのスノーボードウエア特集</b><span>ジャケット・パンツ・小物14点を比べて選ぶ</span></span>
-    <span class="tk-banner-go">見る</span>
-  </a>
-</section>
-<script>(function(){var t=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);if(t>="2026-10-25"&&t<="2027-01-31"||location.search.indexOf("tk=1")>=0)document.getElementById("tk-banner").hidden=false;})();</script>
-
-<section class="section" style="padding-top: 12px" id="tk-banner-down" hidden>
-  <a class="tk-banner tk-banner--down" href="tokushu/down.html">
-    <span class="tk-banner-ic"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l1 3-4 2-4-2z"/><path d="M8 6L4 9v11h4M16 6l4 3v11h-4"/><path d="M8 6v15h8V6"/><path d="M8 11h8M8 15h8"/></svg></span>
-    <span class="tk-banner-text"><small>特集｜〜2/28</small><b>ダウンジャケット特集</b><span>山小屋・テント泊・雪山・街の用途別に13着を比較</span></span>
-    <span class="tk-banner-go">見る</span>
-  </a>
-</section>
-<script>(function(){var t=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);if(t>="2026-11-02"&&t<="2027-02-28"||location.search.indexOf("tk=1")>=0)document.getElementById("tk-banner-down").hidden=false;})();</script>
-
-<section class="section" style="padding-top: 12px" id="tk-banner-fleece" hidden>
-  <a class="tk-banner tk-banner--fleece" href="tokushu/fleece.html">
-    <span class="tk-banner-ic"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 3h5v2.5L12 7 9.5 5.5z"/><path d="M9.5 4L4 8l1.5 4L8 10.5V21h8V10.5l2.5 1.5L20 8l-5.5-4"/><path d="M12 7v14"/></svg></span>
-    <span class="tk-banner-text"><small>特集｜〜2/28</small><b>フリース特集</b><span>山でも街でも。厚手・薄手・ベストなど14着を比較</span></span>
-    <span class="tk-banner-go">見る</span>
-  </a>
-</section>
-<script>(function(){var t=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);if(t>="2026-11-11"&&t<="2027-02-28"||location.search.indexOf("tk=1")>=0)document.getElementById("tk-banner-fleece").hidden=false;})();</script>
-
-<section class="section" style="padding-top: 12px" id="tk-banner-inner" hidden>
-  <a class="tk-banner tk-banner--inner" href="tokushu/inner.html">
-    <span class="tk-banner-ic"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4c.7 1.3 1.7 2 3 2s2.3-.7 3-2l5.5 2.5-1 9.5-2.5-.5V20H7v-4.5L4.5 16l-1-9.5z"/></svg></span>
-    <span class="tk-banner-text"><small>特集｜〜2/28</small><b>山のインナー特集</b><span>汗冷えしにくい登山ブランドの肌着10点を比較</span></span>
-    <span class="tk-banner-go">見る</span>
-  </a>
-</section>
-<script>(function(){var t=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);if(t>="2026-11-11"&&t<="2027-02-28"||location.search.indexOf("tk=1")>=0)document.getElementById("tk-banner-inner").hidden=false;})();</script>
-
-<section class="section" style="padding-top: 20px">
-  <a class="ig-banner" href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">
-    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-    <span class="ig-banner-text"><b>Instagramでヤマフィットをフォロー</b><small>@yama_fit2026｜新しい記事と写真を毎朝お届け</small></span>
-    <span class="ig-banner-btn">フォロー</span>
-  </a>
-</section>
-
-<section class="section" style="gap: 10px" id="weekly-home" hidden>
-  <div class="row-between"><h2 class="h-section">今週の7選</h2><a class="link-more" href="weekly.html"><span>すべて見る</span></a></div>
-  <div class="sub" id="weekly-home-note"></div>
-  <div id="weekly-home-today"></div>
-  <div class="news" id="weekly-home-list"></div>
-</section>
-
-<section class="section" style="padding-top: 20px">
-  <a class="ig-banner" href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">
-    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-    <span class="ig-banner-text"><b>毎朝7時、Instagramで「今週の7選」を投稿中</b><small>@yama_fit2026 をフォローして、通勤中にチェック</small></span>
-    <span class="ig-banner-btn">フォロー</span>
-  </a>
-</section>
-
-<section class="section" style="gap: 10px" id="featured" hidden>
-  <h2 class="h-section">今週のおすすめ</h2>
-  <div class="sub" id="featured-note"></div>
-  <div id="featured-list" style="display:flex; flex-direction:column; gap:10px"></div>
-</section>
-
-<section class="promo">
-  <svg width="260" height="250" viewBox="0 0 260 250" fill="none" aria-hidden="true">
-    <path d="M210 80C230 76 248 92 244 112C240 132 218 140 200 132C182 124 178 100 190 88C196 82 202 81 210 80Z" stroke="#2F5B47"/>
-    <path d="M210 56C244 48 276 76 270 114C264 150 226 166 192 154C160 142 148 104 166 76C176 62 192 58 210 56Z" stroke="#2F5B47" stroke-width="1.6"/>
-    <path d="M208 30C258 18 306 62 298 118C290 170 236 196 184 180C136 164 114 108 140 64C156 40 180 34 208 30Z" stroke="#2F5B47"/>
-  </svg>
-  <div class="promo-inner">
-    <div>
-      <div class="eyebrow eyebrow--dark">装備診断</div>
-      <h2 style="margin-top: 8px">どれを選ぶか迷ったら、<br>条件から選ぶ。</h2>
-      <p>行き先と気になることに答えるだけで、登山靴・ザック・レインウェアから合うものを選びます。</p>
+  <div class="hero-txt">
+    <h1 id="hero-h">山道具<!--total-->806<!--/total-->点を、<br>地図から選ぶ。</h1>
+    <p class="hero-lead">山の高さは、載せている商品の数です。<br>札を押すと、一覧へ進みます。</p>
+    <div class="hero-tools">
+      <div class="seg" role="group" aria-label="地図の切り替え"><button type="button" data-yama-mode="kinds" aria-pressed="true">種類で見る</button><button type="button" data-yama-mode="brands" aria-pressed="false">ブランドで見る</button></div>
+      <form class="item-search" id="item-search" role="search">
+        <label class="sr" for="item-q">商品を検索</label>
+        <input class="input" id="item-q" type="search" placeholder="商品名・ブランドで検索" autocomplete="off">
+        <button type="submit" aria-label="検索"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+      </form>
     </div>
-    <a class="btn" href="question.html"><span>診断をはじめる</span></a>
+    <div id="item-results" class="item-results" hidden aria-live="polite"></div>
   </div>
 </section>
 
-<!--tt-home-->
+<section class="section" id="kyo-sec" hidden>
+  <h2 class="h-section">きょうの2点</h2>
+  <div class="kyo" id="kyo"></div>
+</section>
+
+<section class="section" id="week-sec" hidden>
+  <div class="row-between"><h2 class="h-section">今週の7選</h2><a class="link-more" href="weekly.html"><span>前の週も見る</span></a></div>
+  <div class="week" id="week"></div>
+</section>
+
+<div class="band" id="kura-sec" hidden>
+  <section class="section">
+    <h2 class="h-section">軽さと値段で見くらべる</h2>
+    <p class="doc-lead">点の1つ1つが商品です。左へ行くほど軽く、上へ行くほど高くなります。気になる点を押すか、なぞってください。</p>
+    <div class="cats" id="kura-cats" role="group" aria-label="種類"></div>
+    <div class="kura"><div class="kura-plot" id="kura-plot"></div><div class="kura-card" id="kura-card" aria-live="polite"></div></div>
+  </section>
+</div>
+
+<section class="section">
+  <div class="michi">
+    <div class="stack" style="gap: 28px">
+      <h2 class="h-section">いまの特集</h2>
+      <nav class="shirube" aria-label="特集">
+        <a class="ita" href="tokushu/down.html" data-from="2026-11-02" data-to="2027-02-28"><b>ダウンジャケット</b><span>13着をくらべる</span></a>
+        <a class="ita" href="tokushu/fleece.html" data-from="2026-11-11" data-to="2027-02-28"><b>フリース</b><span>20着をくらべる</span></a>
+        <a class="ita" href="tokushu/montbell-snow.html" data-from="2026-10-25" data-to="2027-01-31"><b>モンベルのスノーボードウエア</b><span>14点</span></a>
+        <a class="ita" href="tokushu/inner.html" data-from="2026-11-11" data-to="2027-02-28"><b>山のインナー</b><span>10点をくらべる</span></a>
+      </nav>
+    </div>
+    <div class="stack" id="featured" hidden style="gap: 20px">
+      <h2 class="h-section">今週のおすすめ</h2>
+      <p class="sub" id="featured-note"></p>
+      <div id="featured-list"></div>
+    </div>
+  </div>
+</section>
+
+<div class="shindan">
+  <section class="section">
+    <div><h2 class="h-section">どんな山に行きますか？</h2><p>行き先と気になることに答えると、登山靴・ザック・レインウェアから合うものを3つ選びます。</p></div>
+    <nav class="shindan-q" aria-label="装備診断">
+      <a href="freetext.html" data-terrain="low"><b>日帰りの低山</b><span>整備された道を数時間</span></a>
+      <a href="freetext.html" data-terrain="mid"><b>日帰りの中級山岳</b><span>岩場や急登もある</span></a>
+      <a href="freetext.html" data-terrain="hut"><b>山小屋泊の縦走</b><span>1泊以上、稜線を歩く</span></a>
+      <a href="freetext.html" data-terrain="tent"><b>テント泊</b><span>寝具と食事を背負う</span></a>
+    </nav>
+  </section>
+</div>
+
+<section class="section">
+  <div class="row-between"><h2 class="h-section">記事</h2><a class="link-more" href="articles.html"><span>すべての記事</span></a></div>
+  <div id="articles-latest"><div class="a-cards"><a class="a-card" href="articles/2026-12-22-osprey-talon-22.html"><span class="a-card-img"><img src="img/thumb/articles-2026-12-22-osprey-talon-22-c.webp" alt="" width="400" height="300" loading="lazy"></span><span class="news-meta"><span class="news-brand">ザック</span><span>12/22</span></span><b>オスプレー タロン22：冬晴れの低山日帰りに、背面長を合わせる22L</b></a><a class="a-card" href="articles/2026-12-21-montbell-1101709.html"><span class="a-card-img"><img src="img/thumb/articles-2026-12-21-montbell-1101709-c.webp" alt="" width="400" height="300" loading="lazy"></span><span class="news-meta"><span class="news-brand">ウェア</span><span>12/21</span></span><b>アルパインダウン パーカ Women's：雪山の休憩に備える406g</b></a><a class="a-card" href="articles/2026-12-20-lasportiva-ultra-raptor-3-mid-women-gtx.html"><span class="a-card-img"><img src="img/thumb/articles-2026-12-20-lasportiva-ultra-raptor-3-mid-women-gtx-c.webp" alt="" width="400" height="300" loading="lazy"></span><span class="news-meta"><span class="news-brand">登山靴</span><span>12/20</span></span><b>ウルトララプター３ミッド ウーマン GTX：小石を防ぐ女性用防水ミッド</b></a><a class="a-card" href="articles/2026-12-19-mammut-lithium-20.html"><span class="a-card-img"><img src="img/thumb/articles-2026-12-19-mammut-lithium-20-c.webp" alt="" width="400" height="300" loading="lazy"></span><span class="news-meta"><span class="news-brand">ザック</span><span>12/19</span></span><b>マムート リチウム 20：雨の日も山も街も、カバー一体型の20L</b></a><a class="a-card" href="articles/2026-12-18-patagonia-r1-air-full-zip-hoody-w.html"><span class="a-card-img"><img src="img/thumb/articles-2026-12-18-patagonia-r1-air-full-zip-hoody-w-c.webp" alt="" width="400" height="300" loading="lazy"></span><span class="news-meta"><span class="news-brand">ウェア</span><span>12/18</span></span><b>ウィメンズ・R1エア・フルジップ・フーディ：309gの行動用フリース</b></a><a class="a-card" href="articles/2026-12-17-merrell-moab-speed-2-mid-gore-tex-m.html"><span class="a-card-img"><img src="img/thumb/articles-2026-12-17-merrell-moab-speed-2-mid-gore-tex-m-c.webp" alt="" width="400" height="300" loading="lazy"></span><span class="news-meta"><span class="news-brand">登山靴</span><span>12/17</span></span><b>モアブ スピード 2 ミッド ゴアテックス：雨の低山を軽く歩く</b></a><a class="a-card" href="articles/2026-12-16-marmot-gtx-frey-jacket-m.html"><span class="a-card-img"><img src="img/thumb/articles-2026-12-16-marmot-gtx-frey-jacket-m-c.webp" alt="" width="400" height="300" loading="lazy"></span><span class="news-meta"><span class="news-brand">レインウェア</span><span>12/16</span></span><b>マーモット GTXフレイジャケット：冷たい雨に備える323gの防水シェル</b></a><a class="a-card" href="articles/2026-12-15-mammut-ducan-32.html"><span class="a-card-img"><img src="img/thumb/articles-2026-12-15-mammut-ducan-32-c.webp" alt="" width="400" height="300" loading="lazy"></span><span class="news-meta"><span class="news-brand">ザック</span><span>12/15</span></span><b>マムート デュカン 32：雨と寒さが交互の冬山行にカバー付き32L</b></a></div></div><!--/articles-latest-->
+</section>
+
+<div class="section"><div class="twocol">
+<div><!--tt-home-->
 <section class="section" style="gap: 10px">
   <div class="row-between">
     <h2 class="h-section">TikTokで紹介した商品</h2>
@@ -149,30 +115,15 @@
   </div>
   <div class="news"><a class="news-item" href="/t/t01.html"><span class="news-meta"><span class="news-brand">T01</span><span>2026-12-21</span></span><span class="news-title">ヤマフィット T01：ゴアテックス、始まりは引っ張りすぎた実験</span></a></div>
 </section>
-<!--/tt-home-->
-
-<section class="section" style="gap: 12px">
-  <div class="row-between">
-    <h2 class="h-section">記事</h2>
-    <a class="link-more" href="articles.html"><span>すべて見る</span>
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-    </a>
-  </div>
-  <div id="articles-latest"><div class="news"><a class="news-item" href="articles/2026-12-22-osprey-talon-22.html"><span class="news-meta"><span class="news-brand">ザック</span><span>2026-12-22</span></span><span class="news-title">オスプレー タロン22：冬晴れの低山日帰りに、背面長を合わせる22L</span></a><a class="news-item" href="articles/2026-12-21-montbell-1101709.html"><span class="news-meta"><span class="news-brand">ウェア</span><span>2026-12-21</span></span><span class="news-title">アルパインダウン パーカ Women's：雪山の休憩に備える406g</span></a><a class="news-item" href="articles/2026-12-20-lasportiva-ultra-raptor-3-mid-women-gtx.html"><span class="news-meta"><span class="news-brand">登山靴</span><span>2026-12-20</span></span><span class="news-title">ウルトララプター３ミッド ウーマン GTX：小石を防ぐ女性用防水ミッド</span></a><a class="news-item" href="articles/2026-12-19-mammut-lithium-20.html"><span class="news-meta"><span class="news-brand">ザック</span><span>2026-12-19</span></span><span class="news-title">マムート リチウム 20：雨の日も山も街も、カバー一体型の20L</span></a><a class="news-item" href="articles/2026-12-18-patagonia-r1-air-full-zip-hoody-w.html"><span class="news-meta"><span class="news-brand">ウェア</span><span>2026-12-18</span></span><span class="news-title">ウィメンズ・R1エア・フルジップ・フーディ：309gの行動用フリース</span></a></div></div><!--/articles-latest-->
+<!--/tt-home--></div>
+<section class="section" style="gap: 10px">
+  <div class="row-between"><h2 class="h-section">ブランドのニュース</h2><a class="link-more" href="news.html"><span>すべて見る</span></a></div>
+  <div id="news-latest"></div>
+  <p class="news-note">アウトドアブランドの名前が入った記事を、1時間ごとに集めています。押すと各媒体の記事が開きます。</p>
 </section>
+</div></div>
 
-<section class="section" style="gap: 12px">
-  <div class="row-between">
-    <h2 class="h-section">ブランドの最新ニュース</h2>
-    <a class="link-more" href="news.html"><span>すべて見る</span>
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-    </a>
-  </div>
-  <p class="sub">アウトドアブランドの名前が入った記事を、1時間ごとに集めています（各媒体の記事へのリンクです）。</p>
-  <div id="news-latest" class="stack" style="gap: 12px"></div>
-</section>
-
-<section class="section" style="gap: 10px" id="ranking" hidden>
+<section class="section" id="ranking" hidden>
   <h2 class="h-section">ランキング</h2>
   <div class="tabs" role="tablist" aria-label="ランキングの種類">
     <button class="tab" type="button" role="tab" id="tab-access" aria-selected="true" aria-controls="rank-list">アクセス</button>
@@ -183,27 +134,37 @@
   <ol id="rank-list" role="tabpanel"></ol>
 </section>
 
-<div class="notice">
-  <div class="notice-head"><span class="pr-badge">PR</span><span>広告について</span></div>
-  <p>当サイトはアフィリエイト広告を利用しています。記事はすべて運営編集部が執筆し、掲載する装備を選んでいます。リンク先での購入により当サイトが報酬を受け取る場合があります。</p>
+<section class="section">
+  <a class="ig-banner" href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+    <span class="ig-banner-text"><b>毎朝7時、Instagramで1点ずつ紹介しています</b><small>@yama_fit2026</small></span>
+    <span class="ig-banner-btn">フォローする</span>
+  </a>
+  <div class="notice" style="width: 100%; margin: 0">
+    <div class="notice-head"><span class="pr-badge">PR</span><span>広告について</span></div>
+    <p>当サイトはアフィリエイト広告を利用しています。記事はすべて運営編集部が執筆し、掲載する装備を選んでいます。リンク先での購入により当サイトが報酬を受け取る場合があります。商品の写真はAIで作成したイメージで、実際の商品とは細部が異なる場合があります。</p>
+  </div>
+</section>
+</main>
 </div>
 
-</div>
-
+<svg class="foot-yama" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 150V135L0 137L8 135L16 131L24 127L32 123L40 117L48 112L56 106L64 99L72 94L81 87L89 82L97 72L105 70L113 67L121 69L129 68L137 69L145 72L153 74L161 73L169 70L177 66L185 64L193 59L201 52L209 43L217 35L226 32L234 34L242 33L250 33L258 35L266 37L274 39L282 39L290 34L298 23L306 14L314 10L322 9L330 9L338 12L346 10L354 8L362 22L370 33L379 39L387 45L395 50L403 53L411 57L419 61L427 64L435 67L443 69L451 71L459 72L467 73L475 73L483 73L491 68L499 58L507 40L515 35L523 41L532 43L540 45L548 46L556 46L564 45L572 44L580 41L588 36L596 26L604 25L612 32L620 35L628 34L636 29L644 29L652 32L660 36L668 41L677 43L685 41L693 43L701 38L709 37L717 41L725 35L733 39L741 41L749 42L757 42L765 45L773 44L781 44L789 42L797 45L805 44L813 41L821 37L830 34L838 29L846 23L854 16L862 23L870 28L878 35L886 39L894 41L902 41L910 42L918 38L926 39L934 51L942 57L950 58L958 57L966 64L974 66L983 67L991 66L999 69L1007 75L1015 77L1023 84L1031 85L1039 89L1047 90L1055 94L1063 97L1071 102L1079 99L1087 101L1095 105L1103 108L1111 113L1119 115L1128 119L1136 123L1144 127L1152 131L1160 133L1168 135L1176 136L1184 137L1192 139L1200 140V150Z"/></svg>
 <footer class="footer">
   <div class="footer-inner">
-    <nav aria-label="フッター"><a href="articles.html">記事</a><a href="weekly.html">今週の7選</a><a href="news.html">最新記事</a><a href="tiktok.html">TikTokで紹介した商品</a><a href="about.html">運営者情報</a><a href="privacy.html">プライバシーポリシー</a><a href="contact.html">お問い合わせ</a><a href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">Instagram</a></nav>
-    <div class="mono">YAMAFIT</div>
+    <div class="mono">ヤマフィット</div>
+    <nav aria-label="フッター"><a href="categories.html">種類・ブランド</a><a href="products.html">商品一覧</a><a href="articles.html">記事</a><a href="weekly.html">今週の7選</a><a href="osusume.html">今週のおすすめ</a><a href="question.html">装備診断</a><a href="news.html">ブランドのニュース</a><a href="tiktok.html">TikTokで紹介した商品</a><a href="about.html">運営者情報</a><a href="privacy.html">プライバシーポリシー</a><a href="contact.html">お問い合わせ</a><a href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">Instagram</a></nav>
+    <p class="foot-pr">このサイトはアフィリエイト広告を利用しています。</p>
   </div>
 </footer>
-<script src="js/site.js?v=1797300000"></script>
-<script src="js/app.js?v=202610140800"></script>
-<script src="js/menu.js?v=1797300000"></script>
-<script src="js/articles.js?v=202610140800"></script>
-<script src="js/featured.js?v=1797300000"></script>
-<script src="js/ranking.js?v=202610140800"></script>
-<script src="js/news.js?v=202610140800"></script>
-<script src="js/items.js?v=202610140800"></script>
-<script src="js/shop.js?v=1797300000"></script>
+<script src="js/site.js?v=1797938138"></script>
+<script src="js/yamanami.js?v=1797938138"></script>
+<script src="js/app.js?v=1797938138"></script>
+<script src="js/menu.js?v=1797938138"></script>
+<script src="js/home.js?v=1797938138"></script>
+<script src="js/featured.js?v=1797938138"></script>
+<script src="js/ranking.js?v=1797938138"></script>
+<script src="js/news.js?v=1797938138"></script>
+<script src="js/items.js?v=1797938138"></script>
+<script src="js/shop.js?v=1797938138"></script>
 </body>
 </html>

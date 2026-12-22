@@ -52,9 +52,11 @@ document.addEventListener("DOMContentLoaded", async () => {
   if (st.b && !byBrand[st.b]) st.b = "";
 
   // ── ブランドを選ぶ前：カテゴリのタイル＋ブランドの一覧 ──
+  const used = new Set();
+  const tileImg = (id, fn) => { const p = products.find((x) => fn(x) && x.ai_image && !used.has(x.id) && !(id === "wear" && /ダウン/.test(x.name)) && !/sperro/.test(x.id) && !(id === "boots" && /ラバー/.test(x.name))); if (!p) return `<span class="noimg">${catIcon({ down: "wear", gtx: "rain" }[id] || id)}</span>`; used.add(p.id); return `<img src="${SITE_BASE}${escF2(thumbOf(p.ai_image, true))}" alt="" width="400" height="300" loading="lazy">`; };
   const drawHub = () => {
     document.title = "カテゴリ｜ヤマフィット";
-    const tiles = TILES.map(([id, label, fn]) => `<a class="ftile" href="${SITE_BASE}category.html?c=${id}"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TILE_ICON[id]}</svg><b>${label}</b><small>${products.filter(fn).length}件</small></a>`).join("");
+    const tiles = TILES.map(([id, label, fn]) => `<a class="ftile" href="${SITE_BASE}category.html?c=${id}">${tileImg(id, fn)}<b>${label}</b><small>${products.filter(fn).length}</small></a>`).join("");
     const brandRow = (b) => {
       const mine = byBrand[b];
       const cats = FCATS.filter(([c]) => mine.some((p) => p.category === c)).map(([c, l]) => `${l} ${mine.filter((p) => p.category === c).length}`).join("・");
@@ -146,7 +148,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const PAGE = 30;
     let shown = PAGE;
     const row = (p) => `<a class="res-item" href="#" data-product="${escF2(p.id)}"><div class="res-row">${imgOrNone(p)}<span class="res-text">
-      <span class="eyebrow">${escF2((FCATS.find(([c]) => c === p.category) || [, ""])[1])}</span><b>${escF2(p.name)}</b><span class="spec">${escF2(p.spec)}</span>${p.price ? `<span class="price-tag" style="font-size:18px">¥${p.price.toLocaleString()}<small>（税込）</small></span>` : '<span class="sub">価格：不明</span>'}</span></div></a>`;
+      <span class="eyebrow">${escF2((FCATS.find(([c]) => c === p.category) || [, ""])[1])}</span><b>${escF2(p.name)}</b><span class="spec">${escF2(tidySpec(p.spec))}</span>${p.price ? `<span class="price-tag" style="font-size:18px">¥${p.price.toLocaleString()}<small>（税込）</small></span>` : '<span class="sub">価格：不明</span>'}</span></div></a>`;
     const save = () => {
       const u = new URLSearchParams({ b });
       if (st.c) u.set("c", st.c); if (st.t) u.set("t", st.t); if (st.g) u.set("g", st.g); if (st.s !== "reco") u.set("s", st.s);
