@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         return `<a class="prod-card" href="#" data-product="${escA(p.id)}">
           ${el.dataset.noimg !== undefined ? "" : p.ai_image ? `<span class="prod-img"><img src="${SITE_BASE}${escA(thumbOf(p.ai_image, true))}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${SITE_BASE}${escA(p.ai_image)}'"></span>` : `<span class="prod-img"><span class="noimg">${catIcon(p)}</span></span>`}
           <span class="eyebrow">${escA(p.brand)}</span><b>${escA(p.name)}</b>
-          <span class="spec">${escA(tidySpec(p.spec))}</span>
+          ${/^[\d,.]+g$/.test(tidySpec(p.spec)) ? "" : `<span class="spec">${escA(tidySpec(p.spec))}</span>`}
           <span class="price-row">${p.price ? `<span class="price-tag">¥${p.price.toLocaleString()}<small>（税込）</small></span>` : '<span class="sub">価格：不明</span>'}${meta ? `<span class="spec-mini">${escA(meta)}</span>` : ""}</span>
           <span class="cta-pill">購入先を見る</span>${checked ? `<span class="prod-cta"><small>価格は公式の記載（${escA(checked)} 確認）</small></span>` : ""}</a>`;
       }).join("") || '<p class="sub">商品情報を読み込めませんでした。</p>';
