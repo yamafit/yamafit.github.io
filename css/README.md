@@ -6,4 +6,7 @@
 - ホームの種類の台：tools/build-map.mjs（点数。毎日更新）、写真は img/top/<種類>.webp。
 - 背景の雪山：img/top/day.webp（昼）・dusk.webp（朝夕と夜）。tools/terrain/ の pano.c → go.sh → grade.py で描いたもの。ふだんは触らない。
 - 商品の切り抜き：img/cut/<商品id>.webp。tools/cutout/run.py が作り、tools/make_thumbs.py が一覧用の正方形の写真（img/thumb/*-c.webp）にする。
+- 押せるものは白い面＋線（--tap）か、藍・黄の塗り。読むだけの面は --mist で、線を付けない。
+- 「重さと値段で探す」：data/plot.json（tools/build-map.mjs）と js/home.js。
+- 引き出し線：tools/cutout/find_lines.py が見つけて lines.json に書き、isolate.py が生地の色で塗り直す。
 - 確認用：トップに ?h=11（昼）?h=18（夕方）を付けると、空の色を変えて見られる。

@@ -1,4 +1,4 @@
-// ホーム：横に送る道具の台／きょうの2点（朝7時・昼12時）／今週の7選／軽さと値段で見くらべる図／特集／診断の入口
+// ホーム：横に送る道具の台／きょうの2点（朝7時・昼12時）／今週の7選／重さと値段で探す／特集／診断の入口
 (() => {
   const escH = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const J = (u) => fetch(SITE_BASE + u, { cache: "no-cache" }).then((r) => r.json());
@@ -61,43 +61,31 @@
     const cur = $("week").querySelector(".is-today"); if (cur && innerWidth < 1040) requestAnimationFrame(() => { $("week").scrollLeft = Math.max(0, cur.offsetLeft - 20); });
   }).catch(() => {});
 
-  // 軽さと値段の図（data/plot.json：[id, ブランド, 商品名, 重さ, 価格, 写真]）
-  const KN = { pack: "ザック", boots: "登山靴", wear: "ウェア", rain: "レインウェア", pants: "パンツ", tent: "テント" };
+  // 重さと値段で探す（data/plot.json：[id, ブランド, 商品名, 重さ, 価格, 写真]）。つまみで範囲を決めると、合う商品が並ぶ
+  const KN = { boots: "登山靴", pack: "ザック", rain: "レインウェア", wear: "ウェア", pants: "パンツ", tent: "テント" };
   J("data/plot.json").then((D) => {
-    const plot = $("kura-plot"), card = $("kura-card"), cats = $("kura-cats"); if (!plot) return;
-    const keys = Object.keys(KN).filter((k) => (D[k] || []).length > 9);
-    cats.innerHTML = keys.map((k, i) => `<button class="cat" type="button" data-k="${k}"${i ? "" : ' aria-current="page"'}>${KN[k]}</button>`).join("");
-    const NS = "http://www.w3.org/2000/svg", small = innerWidth < 700, W = small ? 360 : 760, H = small ? 330 : 440, L = small ? 44 : 58, B = 34, T = 16, R = 12;
-    const svg = document.createElementNS(NS, "svg"); svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("role", "img"); svg.setAttribute("aria-label", "重さと価格の図。横が重さ、縦が価格"); plot.appendChild(svg);
-    const ax = document.createElementNS(NS, "g"), dots = document.createElementNS(NS, "g"), pin = document.createElementNS(NS, "g"); pin.setAttribute("class", "pin"); svg.append(ax, dots, pin);
-    pin.innerHTML = `<line x1="0" x2="0" y1="0" y2="${H}"/><circle r="11"/>`;
-    const N = Math.max(...keys.map((k) => D[k].length)), C = Array.from({ length: N }, () => { const c = document.createElementNS(NS, "circle"); c.setAttribute("class", "dot off"); c.setAttribute("r", small ? 5 : 6.5); c.style.transform = `translate(${W / 2}px,${H - B}px)`; dots.appendChild(c); return c; });
-    const nice = (v) => { const p = 10 ** Math.floor(Math.log10(v)), n = v / p; return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 2.5 ? 2.5 : n <= 5 ? 5 : 10) * p; };
-    let pts = [], sel = -1, key = "";
-    const show = (k) => {
-      key = k; const all = D[k], q = (i, f) => all.map((x) => x[i]).sort((a, b) => a - b)[Math.floor((all.length - 1) * f)];
-      const sx = nice(q(3, .96) / 4), mx = Math.ceil(q(3, .96) / sx) * sx, sy = nice(q(4, .96) / 4), my = Math.ceil(q(4, .96) / sy) * sy;
-      const X = (g) => L + (W - L - R) * g / mx, Y = (y) => H - B - (H - B - T) * y / my;
-      pts = all.filter((x) => x[3] <= mx && x[4] <= my).map((x) => ({ x: X(x[3]), y: Y(x[4]), d: x }));
-      let g = ""; for (let v = 0; v <= mx + 1; v += sx) g += `<text x="${X(v)}" y="${H - 10}" text-anchor="${v === 0 ? "start" : v + sx > mx ? "end" : "middle"}">${v >= 1000 ? v / 1000 + "kg" : v + "g"}</text>`;
-      for (let v = 0; v <= my + 1; v += sy) g += `<line class="ax" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/>${v ? `<text x="${L - 7}" y="${Y(v) + 4}" text-anchor="end">${v / 10000}万</text>` : ""}`;
-      ax.innerHTML = g;
-      C.forEach((c, i) => { const p = pts[i]; c.classList.toggle("off", !p); if (p) c.style.transform = `translate(${p.x.toFixed(1)}px,${p.y.toFixed(1)}px)`; });
-      // 最初に選んでおくのは、写真のある軽めの商品
-      const withImg = pts.map((p, i) => [p, i]).filter(([p]) => p.d[5]).sort((a, b) => a[0].x - b[0].x); pick(withImg.length ? withImg[Math.floor(withImg.length * .3)][1] : 0);
+    const cats = $("kura-cats"), list = $("hani-list"), more = $("hani-more"); if (!cats) return;
+    const keys = Object.keys(KN).filter((k) => (D[k] || []).length > 9), PAGE = 6;
+    const g = (v) => (v >= 1000 ? `${+(v / 1000).toFixed(2)}kg` : `${v}g`), R = [...document.querySelectorAll(".hani-one")].map((el) => ({ el, i: el.dataset.r === "w" ? 3 : 4, fmt: el.dataset.r === "w" ? g : yen, out: el.querySelector("output"), bar: el.querySelector("i"), in: [...el.querySelectorAll("input")], stops: [] }));
+    let key = "", sort = "w", shown = PAGE;
+    cats.innerHTML = keys.map((k) => `<button class="cat" type="button" data-k="${k}">${KN[k]}</button>`).join("");
+    // 目盛り：商品の多いところほど細かく（どこを動かしても一覧が変わるように）
+    const stops = (vals, unit) => { const a = [...vals].sort((x, y) => x - y), n = Math.min(24, a.length), s = new Set([Math.floor(a[0] / unit) * unit]); for (let i = 1; i < n; i++) s.add(Math.round(a[Math.round((a.length - 1) * i / n)] / unit) * unit); s.add(Math.ceil(a[a.length - 1] / unit) * unit); return [...s].sort((x, y) => x - y); };
+    const range = (r) => { const [a, b] = r.in.map((x) => +x.value); return [r.stops[Math.min(a, b)], r.stops[Math.max(a, b)]]; };
+    const draw = () => {
+      const lim = R.map((r) => { const v = range(r), [a, b] = r.in.map((x) => +x.value), m = r.stops.length - 1; r.out.textContent = `${r.fmt(v[0])} 〜 ${r.fmt(v[1])}`; r.bar.style.left = `${Math.min(a, b) / m * 100}%`; r.bar.style.right = `${100 - Math.max(a, b) / m * 100}%`; r.in.forEach((x) => x.setAttribute("aria-valuetext", r.fmt(r.stops[+x.value]))); return v; });
+      const hit = D[key].filter((x) => R.every((r, j) => x[r.i] >= lim[j][0] && x[r.i] <= lim[j][1])).sort((a, b) => (sort === "w" ? a[3] - b[3] || a[4] - b[4] : a[4] - b[4] || a[3] - b[3]));
+      $("hani-n").textContent = hit.length;
+      list.innerHTML = hit.slice(0, shown).map((x) => `<a class="hani-item" href="${SITE_BASE}products/${escH(x[0])}.html">${x[5] ? photo(x[5], true) : `<span class="noimg">${catIcon(key)}</span>`}<span class="hani-t"><small>${escH(x[1])}</small><b>${escH(x[2])}</b><span class="hani-v"><span>${g(x[3])}</span><span>${yen(x[4])}</span></span></span></a>`).join("") || '<p class="empty">この範囲の商品はありません。つまみを広げてください。</p>';
+      more.hidden = hit.length <= shown; more.textContent = `もっと見る（残り${hit.length - shown}点）`;
     };
-    const pick = (i) => {
-      if (i < 0 || !pts[i]) return; sel = i; const { d, x, y } = pts[i]; pin.style.transform = `translate(${x}px,${y}px)`; pin.querySelector("line").setAttribute("y2", H - B - y);
-      const all = D[key], rank = all.filter((q) => q[3] < d[3]).length + 1;
-      card.innerHTML = `${d[5] ? photo(d[5], true, `${d[1]} ${d[2]}`) : ""}<div><span class="eyebrow">${escH(d[1])}</span><br><b>${escH(d[2])}</b></div><div class="kura-num"><div><small>重さ</small><span>${d[3].toLocaleString()}g</span></div><div><small>価格（税込）</small><span>${yen(d[4])}</span></div></div><p class="sub">重さがわかる${KN[key]}${all.length}点のうち、軽いほうから${rank}番目。</p><div class="kura-acts"><button class="btn" type="button" data-product="${escH(d[0])}">購入先を見る</button><a class="shop-btn" style="justify-content:center" href="${SITE_BASE}products/${escH(d[0])}.html">くわしく見る</a></div>`;
-    };
-    const near = (e) => { const r = svg.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * W, y = (e.clientY - r.top) / r.height * H; let b = -1, m = 1e9; pts.forEach((p, i) => { const q = (p.x - x) ** 2 + (p.y - y) ** 2; if (q < m) { m = q; b = i; } }); if (b !== sel && m < 3600) pick(b); };
-    let down = false;
-    plot.addEventListener("pointerdown", (e) => { down = true; near(e); }); addEventListener("pointerup", () => { down = false; }); addEventListener("pointercancel", () => { down = false; });
-    plot.addEventListener("pointermove", (e) => { if (down) near(e); });
-    cats.addEventListener("click", (e) => { const b = e.target.closest("[data-k]"); if (!b) return; cats.querySelectorAll("[data-k]").forEach((x) => (x === b ? x.setAttribute("aria-current", "page") : x.removeAttribute("aria-current"))); show(b.dataset.k); });
-    $("kura-sec").hidden = false;
-    // 見えたときに、点が下から散らばる
-    const io = new IntersectionObserver((e) => { if (e[0].isIntersecting) { io.disconnect(); show(keys[0]); } }, { rootMargin: "0px 0px -15% 0px" }); io.observe(plot);
+    const pick = (k) => { key = k; shown = PAGE; cats.querySelectorAll("[data-k]").forEach((x) => (x.dataset.k === k ? x.setAttribute("aria-current", "page") : x.removeAttribute("aria-current")));
+      R.forEach((r) => { r.stops = stops(D[k].map((x) => x[r.i]), r.i === 3 ? 10 : 1000); r.in.forEach((x, j) => { x.max = r.stops.length - 1; x.value = j ? r.stops.length - 1 : 0; }); }); draw(); };
+    let on = false; const later = () => { shown = PAGE; if (!on) { on = true; requestAnimationFrame(() => { on = false; draw(); }); } };
+    R.forEach((r) => r.in.forEach((x) => x.addEventListener("input", later)));
+    cats.addEventListener("click", (e) => { const b = e.target.closest("[data-k]"); if (b) pick(b.dataset.k); });
+    $("hani-sort").addEventListener("click", (e) => { const b = e.target.closest("[data-s]"); if (!b) return; sort = b.dataset.s; shown = PAGE; $("hani-sort").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); draw(); });
+    more.addEventListener("click", () => { shown += 12; draw(); });
+    $("kura-sec").hidden = false; pick(keys[0]);
   }).catch(() => {});
 })();

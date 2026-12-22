@@ -25,7 +25,7 @@ const GO = '<span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="n
 const cnt = {};
 for (const p of P) cnt[p.brand] = (cnt[p.brand] || 0) + 1;
 const brands = Object.entries(cnt).sort((a, b) => b[1] - a[1]).map(([b, n]) => ({ key: b, label: b, n, href: `categories.html?b=${encodeURIComponent(b)}` }));
-// 「軽さと値段で見くらべる」の図：重さと価格の両方がわかる商品だけ
+// 「重さと値段で探す」：重さと価格の両方がわかる商品だけ
 const plot = {};
 for (const p of P) if (p.weight_g && p.price && p.category !== "poles") (plot[p.category] ||= []).push([p.id, p.brand, p.name, p.weight_g, p.price, p.ai_image || ""]);
 fs.writeFileSync("data/plot.json", JSON.stringify(plot) + "\n");
@@ -37,8 +37,8 @@ const pickF = (p) => ({ id: p.id, brand: p.brand, name: p.name, spec: p.spec, pr
 fs.writeFileSync("data/home.json", JSON.stringify({ products: Object.fromEntries(P.filter((p) => want.has(p.id)).map((p) => [p.id, pickF(p)])) }) + "\n");
 if (fs.existsSync("index.html")) {
   let h = fs.readFileSync("index.html", "utf8");
-  h = h.replace(/<!--map-stage-->[\s\S]*?<!--\/map-stage-->/, `<!--map-stage-->${STAGE.map(([key, w, hh, alt], i) => { const k = kinds.find((x) => x.key === key); return `<a class="gear" data-key="${key}" href="${k.href}"><span class="gear-img"><img src="img/top/${key}.webp" alt="${esc(alt)}" width="${w}" height="${hh}"${i > 1 ? ' loading="lazy"' : ""}></span><span class="gear-t"><b>${esc(k.label)}</b><i>${k.n}点</i>${GO}</span></a>`; }).join("")}<!--/map-stage-->`)
-    .replace(/<!--map-kinds-->[\s\S]*?<!--\/map-kinds-->/, `<!--map-kinds-->${kinds.map((k) => `<a class="kind" href="${k.href}">${esc(k.label)}<i>${k.n}</i></a>`).join("")}<!--/map-kinds-->`)
+  h = h.replace(/<!--map-stage-->[\s\S]*?<!--\/map-stage-->/, `<!--map-stage-->${STAGE.map(([key, w, hh, alt], i) => { const k = kinds.find((x) => x.key === key); return `<a class="gear" data-key="${key}" href="${k.href}"><span class="gear-img"><img src="img/top/${key}.webp" alt="${esc(alt)}" width="${w}" height="${hh}"${i > 1 ? ' loading="lazy"' : ""}></span><span class="gear-t"><b>${esc(k.label)}を見る</b>${GO}</span></a>`; }).join("")}<!--/map-stage-->`)
+    .replace(/<!--map-kinds-->[\s\S]*?<!--\/map-kinds-->/, `<!--map-kinds-->${kinds.map((k) => `<a class="kind" href="${k.href}">${esc(k.label)}</a>`).join("")}<!--/map-kinds-->`)
     .replace(/<!--total-->[\s\S]*?<!--\/total-->/g, `<!--total-->${P.length}<!--/total-->`)
     .replace(/<!--brand-total-->[\s\S]*?<!--\/brand-total-->/g, `<!--brand-total-->${Object.keys(cnt).length}<!--/brand-total-->`);
   fs.writeFileSync("index.html", h);
