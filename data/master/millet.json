@@ -14437,6 +14437,86 @@
      "light": "重量 128g と公式に記載されています。"
     }
    }
+  },
+  {
+   "id": "millet-miv03168",
+   "brand": "ミレー",
+   "name": "ティフォン ストレッチ ジャケット（メンズ）",
+   "category": "rain",
+   "gender": "mens",
+   "price": 36300,
+   "weight_g": 300,
+   "weight_note": "公式記載",
+   "capacity_l": null,
+   "material": "ティフォン 3L ニットバック（ナイロン100%）、15デニールのニット裏地",
+   "waterproof": "3層防水透湿素材（耐水圧30,000mm・透湿性50,000g/m²/24h）",
+   "waterproof_level": "waterproof",
+   "warmth": null,
+   "size_note": "XS〜XL（EUROサイズ表記。Sが日本のM相当）",
+   "sources": [
+    {
+     "url": "https://www.millet.jp/collections/mens-waterproof/products/miv03168",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0948/6444/1628/files/MIV03168_N5439_01.jpg?v=1787807365",
+    "angle": "main",
+    "src_page": "https://www.millet.jp/collections/mens-waterproof/products/miv03168",
+    "checked_at": "2026-12-22",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.millet.jp/collections/mens-waterproof/products/miv03168",
+     "affiliate_url": "",
+     "in_stock": true,
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-12-22",
+    "season": [
+     "spring",
+     "summer",
+     "autumn",
+     "winter"
+    ],
+    "uses": [
+     "low",
+     "mid",
+     "hut"
+    ],
+    "concerns": [
+     "sweat"
+    ],
+    "fit": "EUROサイズ表記で、Sが日本のM相当。人間工学に基づいたフィット（公式記載）",
+    "summary": "耐水圧30,000mm・透湿性50,000g/m²/24hの3層ストレッチ素材を使った、重量300gの防水透湿レインジャケット。",
+    "pros": [
+     "耐水圧30,000mm・透湿性50,000g/m²/24h（公式記載）",
+     "ストレッチ性のある3層素材",
+     "重量300g（公式記載）",
+     "ヘルメット対応の調整式バイザー付きフード",
+     "メッシュ裏地のハンドポケットが通気を兼ねる"
+    ],
+    "cons": [
+     "サイズはEURO表記で、ひとつ小さめを選ぶ必要がある",
+     "保温材の記載がない",
+     "脇下ベンチレーションの記載がない"
+    ],
+    "good_for": [
+     "雨の日も着たまま歩き続けたい人",
+     "岩場などでヘルメットをかぶる人"
+    ],
+    "not_for": [
+     "保温着としての1枚を探す人"
+    ],
+    "concern_reasons": {
+     "sweat": "透湿性50,000g/m²/24hの記載と、通気機能付きハンドポケットがあります。"
+    }
+   }
   }
  ]
 }
