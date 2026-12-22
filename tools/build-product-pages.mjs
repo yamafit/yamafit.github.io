@@ -11,7 +11,7 @@ const USES = { low: "低山", mid: "中級山岳", hut: "山小屋泊", tent: "�
 const GENDER = { mens: "メンズ", womens: "ウィメンズ", unisex: "ユニセックス" };
 const CONCERN = { knee: "膝への負担", cold: "寒さ", sweat: "蒸れ", light: "軽さ", budget: "価格" };
 
-const masters = fs.readdirSync("data/master").filter((f) => f.endsWith(".json")).flatMap((f) => JSON.parse(fs.readFileSync(`data/master/${f}`, "utf8")).products);
+const masters = fs.readdirSync("data/master").filter((f) => f.endsWith(".json")).flatMap((f) => JSON.parse(fs.readFileSync(`data/master/${f}`, "utf8").replace(/\uFFFDu/g, "㎡")).products);
 const dateOf = (p) => ((p.offers || []).find((o) => o.checked_at) || {}).checked_at || (p.sources && p.sources[0] && p.sources[0].checked_at) || "不明";
 const host = (u) => { try { return new URL(u).hostname; } catch { return u; } };
 const li = (a, v) => (a && a.length ? `<ul class="article-list${v ? " article-list--" + v : ""}">${a.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : "");

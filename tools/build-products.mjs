@@ -17,7 +17,7 @@ fs.writeFileSync(REG, JSON.stringify(reg, null, 1) + "\n");
 // 楽天市場の販売ページの画像（tools/fetch-rakuten-images.mjs が探して記録）。AIの写真が無い商品に使う
 const RK = fs.existsSync("data/rakuten-images.json") ? JSON.parse(fs.readFileSync("data/rakuten-images.json", "utf8")) : {};
 for (const f of fs.readdirSync("data/master").filter((x) => x.endsWith(".json")).sort()) {
-  for (const p of JSON.parse(fs.readFileSync(`data/master/${f}`, "utf8")).products) {
+  for (const p of JSON.parse(fs.readFileSync(`data/master/${f}`, "utf8").replace(/\uFFFDu/g, "㎡")).products) {
     const e = p.evaluation;
     const aff = (shop) => (p.offers.find((o) => o.shop === shop) || {}).affiliate_url || "";
     const parts = [];
