@@ -597,7 +597,7 @@ a:hover > .go, a:hover .gear-t .go { transform: translateX(4px); }
 
 .gcard small em, .lrow small em { margin-left: 6px; padding-left: 6px; border-left: 1px solid var(--line-strong); font-style: normal; } .all-btn small { display: block; font-size: 12.5px; font-weight: 500; color: var(--ink-sub); } .prod-img img { height: auto; }
 
-.article-title, .doc h1, .h-section, .article-h2, .pick-t b, .rcard b, .gcard b, .p-lead { word-break: auto-phrase; }
+.article-title, .doc h1, .h-section, .article-h2, .pick-t b, .rcard b, .gcard b, .p-lead { word-break: auto-phrase; overflow-wrap: anywhere; }
 
 /* 購入先の画面 */
 .sheet-top { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 16px; align-items: center; color: var(--ink); text-decoration: none; } .sheet-top .thumb, .sheet-top .noimg { width: 124px; height: 124px; } .sheet-item small { font-size: 12.5px; color: var(--ink-sub); } .sheet-item b { line-height: 1.45; } .sheet-item .price-tag { font-size: 25px; margin-top: 2px; }
