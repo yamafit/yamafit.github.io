@@ -72,7 +72,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         ${(p.features || []).length ? `<span class="sub">${escP(tidySpec(p.features[0]))}</span>` : ""}
         <span class="mono" style="font-size:13px">${escP(meta)}</span>
         <span class="acts"><a href="${SITE_BASE}products/${escP(p.id)}.html">詳しく見る</a><button type="button" data-product="${escP(p.id)}">購入先を見る</button></span></div>`;
-    }).join("") + (r.length > shown ? `<button class="btn" type="button" id="pf-more" style="margin-top: 12px; width: 100%; background: var(--surface); color: var(--ink); border: 1.5px solid var(--ink)">もっと見る（残り${r.length - shown}件）</button>` : "") || '<div class="empty">条件に合う商品がありません。条件をゆるめてみてください。</div>';
+    }).join("") + (r.length > shown ? `<button class="btn" type="button" id="pf-more" style="margin-top: 12px; width: 100%; background: var(--mist-2); color: var(--ink)">もっと見る（残り${r.length - shown}件）</button>` : "") || '<div class="empty">条件に合う商品がありません。条件をゆるめてみてください。</div>';
     const m = document.getElementById("pf-more"); if (m) m.addEventListener("click", () => { shown += 20; draw(); });
     const u = new URLSearchParams();
     if (state.q) u.set("q", state.q); if (state.g !== "all") u.set("g", state.g); if (state.brands.size) u.set("brand", [...state.brands].join(","));

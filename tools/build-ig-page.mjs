@@ -70,17 +70,17 @@ const html = `<!doctype html>
 <link rel="canonical" href="https://yamafit.github.io/ig.html">
 <link rel="stylesheet" href="css/style.css?v=${V}">
 <style>
-.ig-pr { background: var(--paint-tint); font-size: 12.5px; padding: 7px 20px; text-align: center; }
+.ig-pr { background: var(--mist); font-size: 12.5px; padding: 7px 20px; text-align: center; }
 .ig-cards { display: grid; gap: 36px 24px; } @media (min-width: 760px) { .ig-cards { grid-template-columns: 1fr 1fr; } }
 .ig-card { display: grid; grid-template-columns: 46% minmax(0, 1fr); gap: 18px; }
-.ig-card-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; background: var(--mist); }
+.ig-card-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 22px; background: var(--mist); }
 .ig-card-body { overflow-wrap: anywhere; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .ig-card-body > b { font-size: 17px; line-height: 1.5; } .ig-card-body .news-brand { display: block; font-size: 14px; color: var(--ink-sub); }
 .ig-actions { display: flex; flex-direction: column; gap: 6px; margin-top: auto; } .ig-actions .btn { padding: 0 10px; }
-.ig-card .ig-when { font-family: var(--disp); font-size: 28px; line-height: 1; }
+.ig-card .ig-when { font-family: var(--disp); font-weight: 700; font-size: 20px; line-height: 1.2; }
 .ig-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 10px; } @media (min-width: 760px) { .ig-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 32px 18px; } }
-.ig-tile { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--ink); min-width: 0; } .ig-tile img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; background: var(--mist); }
-.ig-tile .ig-when { font-family: var(--disp); font-size: 22px; line-height: 1.1; } .ig-name { font-size: 12.5px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.ig-tile { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--ink); min-width: 0; } .ig-tile img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 16px; background: var(--mist); }
+.ig-tile .ig-when { font-family: var(--disp); font-weight: 700; font-size: 14px; line-height: 1.4; margin-top: 2px; } .ig-name { font-size: 12.5px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 </style>
 </head>
 <body>

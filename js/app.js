@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
   check();
 });
 
-// ── 記事：いま読んでいる場所を、尾根の進み具合で見せる。押すとその見出しへ ──
+// ── 記事：いま読んでいる見出しと、進み具合を上に出す ──
 document.addEventListener("DOMContentLoaded", () => {
   const body = document.querySelector(".a-body"), head = document.querySelector(".doc--article .a-head");
   if (!body || !head) return;
@@ -66,26 +66,19 @@ document.addEventListener("DOMContentLoaded", () => {
   if (hs.length < 4) return;
   const el = document.createElement("div");
   el.className = "route"; el.setAttribute("aria-hidden", "true");
-  // 記事ごとに形の変わる尾根（題名の文字から作る）
-  let seed = [...document.title].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
-  const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
-  const amp = [rnd(), rnd(), rnd(), rnd(), rnd()], N = 160;
-  const y = (t) => { let v = 0; amp.forEach((a, i) => { v += (1 - Math.abs(Math.sin((t * (1.3 + i * 1.9) + a) * Math.PI))) / (i + 1.4); }); return 38 - Math.min(1, v / 1.35 * (.35 + .75 * Math.sin(Math.PI * Math.min(1, t * .9 + .1)))) * 32; };
-  const d = Array.from({ length: N + 1 }, (_, i) => `${i ? "L" : "M"}${(i / N * 1000).toFixed(0)} ${y(i / N).toFixed(1)}`).join("") + "L1000 40L0 40Z";
-  el.innerHTML = `<svg viewBox="0 0 1000 40" preserveAspectRatio="none"><path class="r0" d="${d}"/><path class="r1" d="${d}" style="clip-path: inset(0 100% 0 0)"/></svg><span class="route-now"></span>`;
+  el.innerHTML = '<span class="route-now"></span><i></i>';
   head.after(el);
-  const fg = el.querySelector(".r1"), now = el.querySelector(".route-now");
+  const fg = el.querySelector("i"), now = el.querySelector(".route-now");
   let tick = false;
   const up = () => {
     tick = false;
     const r = body.getBoundingClientRect(), p = Math.max(0, Math.min(1, (innerHeight * .5 - r.top) / r.height));
-    fg.style.clipPath = `inset(0 ${(100 - p * 100).toFixed(2)}% 0 0)`;
+    fg.style.transform = `scaleX(${p.toFixed(4)})`;
     const cur = [...hs].reverse().find((h) => h.getBoundingClientRect().top < innerHeight * .4);
-    now.textContent = cur ? cur.textContent : ""; now.style.display = cur ? "" : "none";
+    const t = cur ? cur.textContent : hs[0].textContent; if (now.textContent !== t) now.textContent = t;
   };
   addEventListener("scroll", () => { if (!tick) { tick = true; requestAnimationFrame(up); } }, { passive: true });
   up();
-  el.addEventListener("click", (e) => { const t = e.offsetX / el.clientWidth, r = body.getBoundingClientRect(); const want = scrollY + r.top + r.height * t - innerHeight * .4; const h = hs.reduce((a, b) => (Math.abs(b.getBoundingClientRect().top + scrollY - want) < Math.abs(a.getBoundingClientRect().top + scrollY - want) ? b : a)); h.scrollIntoView({ behavior: "smooth", block: "start" }); });
 });
 
 // ── 記事一覧：種類でしぼる ──
@@ -106,7 +99,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const a = e.target.closest("a[href]"); if (!a || a.target === "_blank" || a.dataset.product) return;
     const img = a.querySelector("img"); if (!img) return;
     document.querySelectorAll("[data-vt-now]").forEach((x) => { x.style.viewTransitionName = ""; x.removeAttribute("data-vt-now"); });
-    img.style.viewTransitionName = "yf-photo"; img.dataset.vtNow = "1";
+    img.style.viewTransitionName = a.classList.contains("gear") ? "yf-gear" : "yf-photo"; img.dataset.vtNow = "1"; // ホームの道具は、カテゴリの見出しの道具へつながる
     try { sessionStorage.setItem(KEY, a.pathname); } catch {}
   }, true);
   addEventListener("pagereveal", (e) => {

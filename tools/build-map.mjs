@@ -1,4 +1,4 @@
-// ホームの鳥瞰図の札（カテゴリとブランドの点数）を data/map.json に書き、index.html の札と点数も書きかえる。
+// ホームの「種類」の台と一覧の点数を index.html に書き、見くらべる図などのデータ（data/plot.json・home.json）を作る。
 //   node tools/build-map.mjs   ← products-daily.yml が毎日実行する
 import fs from "node:fs";
 const P = JSON.parse(fs.readFileSync("data/products.json", "utf8")).products;
@@ -16,19 +16,15 @@ const KINDS = [
   ["poles", "ポール", (p) => p.category === "poles"],
 ];
 const kinds = KINDS.map(([key, label, f]) => ({ key, label, n: P.filter(f).length, href: `category.html?c=${key}` }));
+// ホームで横に送れる種類（img/top/<key>.webp：運営者の商品画像から切り抜いたもの。幅・高さ・写っている商品）
+const STAGE = [
+  ["boots", 706, 490, "キャラバン グランドキング GK85"], ["pack", 339, 744, "マウンテンハードウェア スクランブラー35"], ["rain", 494, 571, "モンベル ストームクルーザー ジャケット"],
+  ["down", 563, 672, "モンベル ライトアルパイン ダウンパーカ"], ["wear", 444, 579, "アークテリクス アトム フーディ"], ["gtx", 612, 801, "アークテリクス スペーロ SV ジャケット"],
+];
+const GO = '<span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg></span>';
 const cnt = {};
 for (const p of P) cnt[p.brand] = (cnt[p.brand] || 0) + 1;
-// ブランドは地形を作ったときの並び（data/map-peaks.json）を守る。初回は点数の多い10社を、高い山が真ん中に来るように並べる
-const peaks = fs.existsSync("data/map-peaks.json") ? JSON.parse(fs.readFileSync("data/map-peaks.json", "utf8")) : null;
-let names = peaks ? peaks.brands.map((b) => b.key) : null;
-if (!names) {
-  const top = Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([b]) => b);
-  names = [];
-  top.forEach((b, i) => (i % 2 ? names.push(b) : names.unshift(b)));
-}
-const brands = names.filter((b) => cnt[b]).map((b) => ({ key: b, label: b, n: cnt[b], href: `categories.html?b=${encodeURIComponent(b)}` }));
-const map = { total: P.length, brandTotal: Object.keys(cnt).length, kinds, brands };
-fs.writeFileSync("data/map.json", JSON.stringify(map, null, 1) + "\n");
+const brands = Object.entries(cnt).sort((a, b) => b[1] - a[1]).map(([b, n]) => ({ key: b, label: b, n, href: `categories.html?b=${encodeURIComponent(b)}` }));
 // 「軽さと値段で見くらべる」の図：重さと価格の両方がわかる商品だけ
 const plot = {};
 for (const p of P) if (p.weight_g && p.price && p.category !== "poles") (plot[p.category] ||= []).push([p.id, p.brand, p.name, p.weight_g, p.price, p.ai_image || ""]);
@@ -41,10 +37,10 @@ const pickF = (p) => ({ id: p.id, brand: p.brand, name: p.name, spec: p.spec, pr
 fs.writeFileSync("data/home.json", JSON.stringify({ products: Object.fromEntries(P.filter((p) => want.has(p.id)).map((p) => [p.id, pickF(p)])) }) + "\n");
 if (fs.existsSync("index.html")) {
   let h = fs.readFileSync("index.html", "utf8");
-  h = h.replace(/<!--map-kinds-->[\s\S]*?<!--\/map-kinds-->/, `<!--map-kinds-->${kinds.map((k) => `<a class="fuda" data-key="${k.key}" href="${k.href}"><b>${esc(k.label)}</b><i>${k.n}</i></a>`).join("")}<!--/map-kinds-->`)
-    .replace(/<!--map-brands-->[\s\S]*?<!--\/map-brands-->/, `<!--map-brands-->${brands.map((k) => `<a class="fuda" data-key="${esc(k.key)}" href="${esc(k.href)}"><b>${esc(k.label)}</b><i>${k.n}</i></a>`).join("")}<!--/map-brands-->`)
+  h = h.replace(/<!--map-stage-->[\s\S]*?<!--\/map-stage-->/, `<!--map-stage-->${STAGE.map(([key, w, hh, alt], i) => { const k = kinds.find((x) => x.key === key); return `<a class="gear" data-key="${key}" href="${k.href}"><span class="gear-img"><img src="img/top/${key}.webp" alt="${esc(alt)}" width="${w}" height="${hh}"${i > 1 ? ' loading="lazy"' : ""}></span><span class="gear-t"><b>${esc(k.label)}</b><i>${k.n}点</i>${GO}</span></a>`; }).join("")}<!--/map-stage-->`)
+    .replace(/<!--map-kinds-->[\s\S]*?<!--\/map-kinds-->/, `<!--map-kinds-->${kinds.map((k) => `<a class="kind" href="${k.href}">${esc(k.label)}<i>${k.n}</i></a>`).join("")}<!--/map-kinds-->`)
     .replace(/<!--total-->[\s\S]*?<!--\/total-->/g, `<!--total-->${P.length}<!--/total-->`)
     .replace(/<!--brand-total-->[\s\S]*?<!--\/brand-total-->/g, `<!--brand-total-->${Object.keys(cnt).length}<!--/brand-total-->`);
   fs.writeFileSync("index.html", h);
 }
-console.log(kinds.map((k) => k.label + k.n).join(" "), "/", brands.map((k) => k.label + k.n).join(" "));
+console.log(kinds.map((k) => k.label + k.n).join(" "), "/ ブランド", brands.length);

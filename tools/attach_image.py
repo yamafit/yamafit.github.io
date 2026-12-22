@@ -58,6 +58,8 @@ elif mode == "noon":
     print("昼の写真を入れました:", p["id"], rel)
 else:
     sys.exit("morning か noon を指定してください")
+# 商品の切り抜き（道具が入っている環境だけ。無ければ元の画像の真ん中を使う）
+if os.path.isdir("tools/cutout/node_modules"): subprocess.run(["python3", "tools/cutout/run.py"], check=False)
 for c in ["python3 tools/make_thumbs.py", "node tools/build-articles.mjs", "node tools/build-products.mjs", "node tools/build-product-pages.mjs", "node tools/build-map.mjs"]:
     subprocess.run(c, shell=True, check=True, stdout=subprocess.DEVNULL)
 print("サイトを作り直しました。git add -A → commit → push してください。")

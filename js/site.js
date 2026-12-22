@@ -54,7 +54,8 @@ const CAT_ICON = {
   tent: '<path d="M12 4.5L2.5 20h19z"/><path d="M12 4.5V20M8.5 20l3.5-7 3.5 7"/>',
 };
 const catIcon = (c) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${CAT_ICON[c] || CAT_ICON.wear}</svg>`;
-const tidySpec = (s) => String(s || "").replace(/[（(]公式記載[）)]/g, "").replace(/（公式の記載）/g, "");
+// 一覧に出す仕様の文：同じ重さの繰り返しや「公式記載」を省いて短くする
+const tidySpec = (s) => String(s || "").replace(/(\d[\d,.]*g)（約?\1（([^（）]*)）*）/g, "$1（$2）").replace(/。?公式記載(（サイズの記載なし）)?/g, "").replace(/。?片足かペアかの記載なし/g, "").replace(/（公式の記載）|（）|[（(]平均重量[）)]|（本体重量）/g, "").replace(/重量\s*（/g, "（").replace(/片足標準/g, "片足").replace(/（（([^（）]*)））/g, "（$1）");
 window.yfEntry = () => { try { return sessionStorage.getItem("yf-entry") || "other"; } catch { return "other"; } };
 // ig.html の投稿タイルのクリック
 document.addEventListener("click", (e) => {

@@ -43,11 +43,11 @@ ${robots}<meta property="og:title" content="${esc(title)}">
 <link rel="canonical" href="${esc(canonical)}">
 <link rel="stylesheet" href="/css/style.css?v=${V}">
 <style>
-.tt-num{flex:none;font-family:var(--disp);font-size:40px;line-height:1;background:var(--paint);padding:6px 12px 3px}
+.tt-num{flex:none;font-family:var(--disp);font-weight:700;font-size:26px;line-height:1;background:var(--ink);color:#fff;border-radius:999px;padding:10px 20px}
 .tt-head{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .tt-items{list-style:disc;padding-left:1.3em}
-.tt-prod{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;padding:20px 0;border-top:1.5px solid var(--ink)}
-.tt-prod img{width:132px;aspect-ratio:4/5;object-fit:cover;display:block}
+.tt-prod{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+.tt-prod img{width:132px;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:18px}
 .tt-prod-body{display:flex;flex-direction:column;gap:8px;min-width:0}.tt-prod-body b{font-size:17px;line-height:1.5}.tt-prod-body ul{list-style:disc;padding-left:1.2em;font-size:14px}
 .tt-links{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:14px}.tt-other{display:flex;flex-direction:column;gap:12px}
 </style>

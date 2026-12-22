@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   document.getElementById("crumb").textContent = cat.label;
   document.getElementById("cat-nav").innerHTML =
     '<a class="cat" href="question.html">装備診断</a>' +
-    Object.entries(CATS).map(([id, c]) => `<a class="cat" href="category.html?c=${id}"${id === k ? ' aria-current="page" style="border-color: var(--green); background: var(--green-tint); font-weight: 700"' : ""}>${c.label}</a>`).join("");
+    Object.entries(CATS).map(([id, c]) => `<a class="cat" href="category.html?c=${id}"${id === k ? ' aria-current="page"' : ""}>${c.label}</a>`).join("");
 
   // おすすめ（季節・クリック・購入の傾向から、最大3つ）
   const recoEl = document.getElementById("cat-reco");
@@ -147,7 +147,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       : [{ label: "", items: list }];
     let left = shownN;
     itemsEl.innerHTML = list.length ? groups.map((g) => { const take = g.items.slice(0, Math.max(0, left)); left -= take.length; return (g.label && take.length ? `<h3 class="grp-title">${g.label}（${g.items.length}件）</h3>` : "") + take.map(row).join(""); }).join("") +
-      (list.length > shownN ? `<button class="btn more-items" type="button" style="margin-top: 12px; width: 100%; background: var(--surface); color: var(--ink); border: 1.5px solid var(--ink)">もっと見る（残り${list.length - shownN}件）</button>` : "")
+      (list.length > shownN ? `<button class="btn more-items" type="button" style="margin-top: 12px; width: 100%; background: var(--mist-2); color: var(--ink)">もっと見る（残り${list.length - shownN}件）</button>` : "")
       : '<div class="empty">条件に合う商品がありません。価格を「すべての価格」に戻してください。</div>';
     const more = itemsEl.querySelector(".more-items");
     if (more) more.addEventListener("click", () => { shownN += PAGE; draw(); });

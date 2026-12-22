@@ -159,7 +159,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const label = st.t ? [...WEAR_TYPES, ["other", "その他"]].find(([id]) => id === st.t)[1] : st.c ? FCATS.find(([c]) => c === st.c)[1] : "すべて";
       root.querySelector("#f-count").textContent = `${label}：${list.length}件`;
       listEl.innerHTML = list.length ? list.slice(0, shown).map(row).join("") +
-        (list.length > shown ? `<button class="btn" type="button" id="f-more" style="margin-top: 12px; width: 100%; background: var(--surface); color: var(--ink); border: 1.5px solid var(--ink)">もっと見る（残り${list.length - shown}件）</button>` : "")
+        (list.length > shown ? `<button class="btn" type="button" id="f-more" style="margin-top: 12px; width: 100%; background: var(--mist-2); color: var(--ink)">もっと見る（残り${list.length - shown}件）</button>` : "")
         : '<div class="empty">条件に合う商品がありません。性別を「すべて」に戻してください。</div>';
       const more = listEl.querySelector("#f-more");
       if (more) more.addEventListener("click", () => { shown += PAGE; draw(); });

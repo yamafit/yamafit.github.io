@@ -5,3 +5,4 @@ node_modules/
 
 # macOSの複製ファイル
 * [0-9].*
+tools/cutout/node_modules/

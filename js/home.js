@@ -1,4 +1,4 @@
-// ホーム：きょうの2点（朝7時・昼12時）／今週の7選／軽さと値段で見くらべる図／特集の道標／診断の入口
+// ホーム：横に送る道具の台／きょうの2点（朝7時・昼12時）／今週の7選／軽さと値段で見くらべる図／特集／診断の入口
 (() => {
   const escH = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const J = (u) => fetch(SITE_BASE + u, { cache: "no-cache" }).then((r) => r.json());
@@ -9,9 +9,30 @@
   const md = (s) => { const [, m, d] = s.split("-").map(Number); return `${m}/${d}`; };
   const addDays = (s, n) => { const d = new Date(s + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 
-  // ヘッダー：山並みの上では透明、スクロールしたら白
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // ヘッダー：空の上では透明、下へ送ったら白
   const head = document.querySelector(".is-home .header"), hero = document.querySelector(".hero");
-  if (head && hero) { const f = () => head.classList.toggle("is-solid", scrollY > hero.offsetHeight * .45); f(); addEventListener("scroll", f, { passive: true }); }
+  if (head && hero) new IntersectionObserver(([e]) => head.classList.toggle("is-solid", !e.isIntersecting), { rootMargin: "-60px 0px 0px 0px" }).observe(document.getElementById("hero-h"));
+
+  // 道具の台：横に送る動きはブラウザのスクロールそのもの。大きさや背景の動きは CSS（animation-timeline）が受け持つ
+  const stage = $("stage");
+  if (stage) {
+    const bg = $("hero-img"), gears = [...stage.children], gw = () => gears[0].offsetWidth, now = () => Math.round(stage.scrollLeft / gw());
+    const size = () => { hero.style.setProperty("--pan", `${Math.min(0, hero.clientWidth - bg.offsetWidth)}px`); }; size(); bg.addEventListener("load", size); addEventListener("resize", size);
+    const [prev, next] = document.querySelectorAll(".stage-btn");
+    const go = (n) => stage.scrollTo({ left: n * gw(), behavior: calm ? "auto" : "smooth" });
+    prev.addEventListener("click", () => go(now() - 1)); next.addEventListener("click", () => go(now() + 1));
+    const ends = () => { prev.disabled = now() <= 0; next.disabled = now() >= gears.length - 1; }; ends();
+    stage.addEventListener("scroll", ends, { passive: true });
+    // animation-timeline が使えないブラウザだけ、同じ動きをここで付ける
+    if (!calm && !CSS.supports("animation-timeline: view()")) {
+      const im = gears.map((g) => g.querySelector(".gear-img")), tx = gears.map((g) => g.querySelector(".gear-t")); let on = false;
+      const draw = () => { on = false; const w = gw(), W = stage.clientWidth, x = stage.scrollLeft, half = (W + w) / 2;
+        gears.forEach((_, i) => { const t = Math.max(-1, Math.min(1, (i * w - x) / half)), k = Math.abs(t); im[i].style.transform = `translate3d(${(-34 * t).toFixed(2)}%,0,0) scale(${(1 - .5 * k).toFixed(3)})`; tx[i].style.opacity = Math.max(0, Math.min(1, 1 - (k - .08) / .44)).toFixed(2); });
+        const pan = parseFloat(hero.style.getPropertyValue("--pan")) || 0; bg.style.transform = `translate3d(${(pan * x / Math.max(1, stage.scrollWidth - W)).toFixed(1)}px,0,0)`; };
+      stage.addEventListener("scroll", () => { if (!on) { on = true; requestAnimationFrame(draw); } }, { passive: true }); addEventListener("resize", draw); bg.addEventListener("load", draw); draw();
+    }
+  }
 
   // 特集：期間が過ぎたものは外す
   document.querySelectorAll(".ita[data-to]").forEach((a) => { a.hidden = today < a.dataset.from || today > a.dataset.to; });
@@ -23,10 +44,10 @@
     const auto = all.filter((a) => a.week); if (!auto.length) return;
     const t = auto.find((a) => a.date === today) || [...auto].filter((a) => a.date <= today).sort((a, b) => b.date.localeCompare(a.date))[0];
     const cards = [];
-    if (t) cards.push(`<a class="kyo-one" href="${SITE_BASE}articles/${escH(t.slug)}.html"><span class="kyo-time">${t.date === today ? "7:00" : md(t.date)}</span><span class="kyo-img" ${t.image ? "" : 'hidden'}>${t.image ? photo(t.image, false, "") : ""}</span><b>${escH(t.title)}</b><span class="link-more">記事を読む</span></a>`);
+    if (t) cards.push(`<a class="kyo-one" href="${SITE_BASE}articles/${escH(t.slug)}.html"><span class="kyo-time">${t.date === today ? "7:00" : md(t.date)}</span><span class="kyo-img" ${t.image ? "" : 'hidden'}>${t.image ? photo(t.image, true, "") : ""}</span><b>${escH(t.title)}</b><span class="link-more">記事を読む</span></a>`);
     const n = noon[today]; let p = n && n.image && (home.products || {})[n.id];
     if (n && n.image && !p) p = ((await J("data/products.json").catch(() => ({ products: [] }))).products || []).find((x) => x.id === n.id);
-    if (p) cards.push(`<a class="kyo-one" href="${SITE_BASE}products/${escH(n.id)}.html"><span class="kyo-time">12:00</span><span class="kyo-img">${photo(n.image, false, "")}</span><b>${escH(p.brand)}<br>${escH(p.name)}</b>${p.price ? `<span class="price-tag">${yen(p.price)}<small>税込</small></span>` : ""}<span class="link-more">商品を見る</span></a>`);
+    if (p) cards.push(`<a class="kyo-one" href="${SITE_BASE}products/${escH(n.id)}.html"><span class="kyo-time">12:00</span><span class="kyo-img">${photo(n.image, true, "")}</span><b>${escH(p.brand)}<br>${escH(p.name)}</b>${p.price ? `<span class="price-tag">${yen(p.price)}<small>税込</small></span>` : ""}<span class="link-more">商品を見る</span></a>`);
     else cards.push(`<div class="kyo-one"><span class="kyo-time">12:00</span><span class="kyo-img kyo-wait">${hour < 12 ? "昼の1点は、正午に出します。" : "今日の昼の1点は、準備ができしだい出します。"}</span></div>`);
     $("kyo").innerHTML = cards.join(""); $("kyo-sec").hidden = false;
     if (p && hour >= 12 && innerWidth < 760) requestAnimationFrame(() => { const k = $("kyo"); k.scrollLeft = k.scrollWidth; });
@@ -49,7 +70,7 @@
     const NS = "http://www.w3.org/2000/svg", small = innerWidth < 700, W = small ? 360 : 760, H = small ? 330 : 440, L = small ? 44 : 58, B = 34, T = 16, R = 12;
     const svg = document.createElementNS(NS, "svg"); svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("role", "img"); svg.setAttribute("aria-label", "重さと価格の図。横が重さ、縦が価格"); plot.appendChild(svg);
     const ax = document.createElementNS(NS, "g"), dots = document.createElementNS(NS, "g"), pin = document.createElementNS(NS, "g"); pin.setAttribute("class", "pin"); svg.append(ax, dots, pin);
-    pin.innerHTML = `<line x1="0" x2="0" y1="0" y2="${H}"/><circle r="9"/>`;
+    pin.innerHTML = `<line x1="0" x2="0" y1="0" y2="${H}"/><circle r="11"/>`;
     const N = Math.max(...keys.map((k) => D[k].length)), C = Array.from({ length: N }, () => { const c = document.createElementNS(NS, "circle"); c.setAttribute("class", "dot off"); c.setAttribute("r", small ? 5 : 6.5); c.style.transform = `translate(${W / 2}px,${H - B}px)`; dots.appendChild(c); return c; });
     const nice = (v) => { const p = 10 ** Math.floor(Math.log10(v)), n = v / p; return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 2.5 ? 2.5 : n <= 5 ? 5 : 10) * p; };
     let pts = [], sel = -1, key = "";
