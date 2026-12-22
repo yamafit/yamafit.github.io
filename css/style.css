@@ -307,6 +307,7 @@ a.news-item:hover .news-title { text-decoration: underline; text-decoration-colo
 .ichi-ax { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--ink-sub); }
 
 /* 読んでいる場所（尾根をたどる） */
+main { overflow-x: clip; } /* パソコンの縦スクロールバーの幅だけ、全幅の帯がはみ出すのを防ぐ */
 .route { position: sticky; top: var(--head); z-index: 20; background: #fff; border-bottom: 1px solid var(--line); height: 40px; margin: 0 calc(50% - 50vw); width: 100vw; overflow: hidden; }
 .route svg { position: absolute; inset: 0; width: 100%; height: 100%; } .route .r0 { fill: var(--mist); } .route .r1 { fill: var(--ink); }
 .route-now { position: absolute; left: max(var(--pad), calc(50vw - var(--w) / 2)); top: 0; line-height: 40px; font-size: 12.5px; font-weight: 700; max-width: 72vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #fff; mix-blend-mode: difference; pointer-events: none; }
