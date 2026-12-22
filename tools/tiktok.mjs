@@ -17,7 +17,18 @@ import path from "node:path";
 
 const API = "https://open.tiktokapis.com";
 const POSTS = "data/tiktok-posts.json";
-const env = process.env;
+const env = { ...process.env };
+// 貼り付けで入りやすい前後の空白・改行・引用符を取り除く（GitHub Secrets はそのまま保存するため）
+const raw = {};
+for (const k of ["TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN"]) {
+  raw[k] = env[k] || "";
+  if (env[k]) env[k] = env[k].trim().replace(/^["'「]+|["'」]+$/g, "").trim();
+}
+// 鍵の様子（中身は出さない）：key は先頭4文字と長さ、secret と token は長さと、空白が入っていたかだけ
+const shape = () => ["TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN"].map((k) => {
+  const v = env[k] || "", r = raw[k];
+  return `${k}: 長さ${v.length}${k === "TIKTOK_CLIENT_KEY" && v ? `・先頭「${v.slice(0, 4)}」` : ""}${r !== v ? "・前後の空白や引用符を取り除いた" : ""}${/\s/.test(v) ? "・途中に空白あり" : ""}`;
+}).join(" / ");
 const DRY = env.DRY_RUN === "1";
 const log = (...a) => console.log(...a);
 
@@ -62,12 +73,12 @@ if (!tok.access_token) { // TikTok はエラーでも HTTP 200 で {error, error
   const why = [tok.error, tok.error_description, tok.log_id].filter((x) => typeof x === "string" && x).join(" / ") || JSON.stringify(tok).slice(0, 300);
   const hint = /invalid_client|client_key/i.test(why) ? "（Secrets の TIKTOK_CLIENT_KEY / TIKTOK_CLIENT_SECRET が、認可に使ったアプリ（Sandbox なら Sandbox の値）と同じか確認）"
     : /invalid_grant|refresh_token|expired|revoked/i.test(why) ? "（TIKTOK_REFRESH_TOKEN が古いか、別のアプリの鍵。tools/tiktok-auth.mjs で取り直して登録し直す）" : "";
-  throw new Error("アクセストークンが返りませんでした: " + why + hint);
+  throw new Error("アクセストークンが返りませんでした: " + why + hint + "\n鍵の様子: " + shape());
 }
 if (env.TIKTOK_CHECK === "1") { // 鍵の確認だけ（投稿も下書きも送らない）
   const r = await fetch(`${API}/v2/user/info/?fields=display_name,username`, { headers: { Authorization: `Bearer ${tok.access_token}` } }).then((x) => x.json()).catch(() => ({}));
   const u = (r.data && r.data.user) || {};
-  const m = `TikTok の鍵は有効です。つながっているアカウント: ${u.username || u.display_name || "（名前を取得できず）"}`;
+  const m = `TikTok の鍵は有効です。つながっているアカウント: ${u.username || u.display_name || "（名前を取得できず）"}（${shape()}）`;
   log(m); if (env.GITHUB_ACTIONS) console.log("::notice::" + m);
   process.exit(0);
 }
