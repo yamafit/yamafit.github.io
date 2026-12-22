@@ -57,7 +57,7 @@ jobs:
           target=$(TZ=Asia/Tokyo date -d "07:00" +%s); now=$(date +%s)
           if [ "$now" -lt "$target" ]; then echo "$((target-now))秒待ちます"; sleep $((target-now)); fi
       - name: 動画づくりの道具（日本語フォント・ffmpeg）を用意
-        if: steps.plan.outputs.need_ig == 'true'
+        if: steps.plan.outputs.need_ig == 'true' || steps.plan.outputs.need_tt == 'true'
         run: |
           sudo rm -f /var/lib/man-db/auto-update; timeout 300 sudo apt-get update -qq
           timeout 900 sudo env DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a apt-get install -y -qq --no-install-recommends fonts-noto-cjk fonts-noto-cjk-extra ffmpeg python3-pil
@@ -78,7 +78,7 @@ jobs:
       # 公開は作成者がアプリで行う（音源・AIラベル・広告の開示をそこで付ける）。失敗しても Instagram の投稿には影響させない。
       - name: TikTok の受信箱へ下書きを送る
         id: tiktok
-        if: steps.plan.outputs.need_ig == 'true'
+        if: steps.plan.outputs.need_tt == 'true'
         continue-on-error: true
         env:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}

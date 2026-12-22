@@ -55,6 +55,9 @@ function plan() {
   if (!posts[article.slug] && !hasToken) console.log("::warning::INSTAGRAM_ACCESS_TOKEN が未登録のため、Instagram に投稿できません（Settings → Secrets and variables → Actions）");
   out("need_image", String(!article.image && hasKey));
   out("need_ig", String(!posts[article.slug] && hasToken && (!!article.image || hasKey)));
+  // TikTok の下書き：設定がオンで、まだ送っていない記事なら（Instagram が済んだあとでも、あとから送れるように）
+  const tt = readJSON("data/tiktok-settings.json", {}).auto_drafts && !readJSON("data/tiktok-videos.json", { videos: [] }).videos.some((v) => v.article === article.slug && v.sent_at);
+  out("need_tt", String(!!tt && (!!article.image || hasKey)));
 }
 
 // ---------- 公式画像を調べる ----------
