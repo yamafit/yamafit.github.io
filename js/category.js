@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     } else picks = ((rec.categories || {})[cat.product] || []).slice(0, 3);
     recoEl.innerHTML = picks.length ? picks.map((x, i) => {
       const p = byId[x.id]; if (!p) return "";
-      return `<a class="res-item" href="#" data-product="${esc(p.id)}"><div class="res-row">${imgTag(p)}<span class="res-text">
+      return `<a class="res-item" href="#" data-product="${esc(p.id)}"><div class="res-row">${imgOrNone(p)}<span class="res-text">
         <span class="eyebrow">おすすめ ${i + 1}</span><b>${esc(p.brand)} ${esc(p.name)}</b>
         <span class="spec">${esc(tidySpec(p.spec))}</span><span class="reco-reason">${esc(x.reason)}</span></span></div></a>`;
     }).join("") : '<div class="empty">このカテゴリのおすすめは準備中です。</div>';

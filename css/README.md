@@ -8,5 +8,6 @@
 - 商品の切り抜き：img/cut/<商品id>.webp。tools/cutout/run.py が作り、tools/make_thumbs.py が一覧用の正方形の写真（img/thumb/*-c.webp）にする。
 - 押せるものは白い面＋線（--tap）か、藍・黄の塗り。読むだけの面は --mist で、線を付けない。
 - 「重さと値段で探す」：data/plot.json（tools/build-map.mjs）と js/home.js。
+- 写真が無い商品のイラスト：img/icon（tools/icons.py が描く）。どれを出すかは tools/icon-of.mjs。
 - 引き出し線：tools/cutout/find_lines.py が見つけて lines.json に書き、isolate.py が生地の色で塗り直す。
 - 確認用：トップに ?h=11（昼）?h=18（夕方）を付けると、空の色を変えて見られる。

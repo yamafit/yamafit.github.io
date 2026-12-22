@@ -1,4 +1,5 @@
 // 使い方: node tools/build-products.mjs（画像も含めるなら PRODUCT_IMAGES=1 node tools/build-products.mjs）   data/master/*.json → data/products.json（サイトが読む形）
+import { iconOf } from "./icon-of.mjs";
 import fs from "node:fs";
 const out = [];
 // ヒマラヤ・アルペンの商品ページ直リンク（作成者がA8.netで作ったリンク）。data/offers-override.json: { "<商品id>": { "himaraya": {"url":"商品ページ","affiliate_url":"A8のリンク"}, "alpen": {…} } }
@@ -23,6 +24,7 @@ for (const f of fs.readdirSync("data/master").filter((x) => x.endsWith(".json"))
     const parts = [];
     if (p.waterproof) parts.push(p.waterproof);
     if (p.weight_g) parts.push(`${p.weight_g}g${p.weight_note ? "（" + p.weight_note + "）" : ""}`);
+    const icon = iconOf({ ...p, spec: parts.join("／") });
     out.push({
       id: p.id, category: p.category, brand: p.brand, name: p.name, gender: p.gender,
       spec: parts.join("／") || e.summary,
@@ -35,6 +37,7 @@ for (const f of fs.readdirSync("data/master").filter((x) => x.endsWith(".json"))
       image_src: !(process.env.PRODUCT_IMAGES === "1" && p.image && p.image.ok !== false) && RK[p.id] && RK[p.id].image ? "rakuten" : "",
       rakuten_url: (RK[p.id] && RK[p.id].image && RK[p.id].url) || "",
       ai_image: reg[p.id] && fs.existsSync(reg[p.id].image) ? reg[p.id].image : "", ai_article: reg[p.id] ? reg[p.id].article : "",
+      icon, // 写真が無いときのイラスト（img/icon/<icon>.svg）
       sources: p.sources,
       offers: [...p.offers.filter((o) => !(ovr[p.id] && ovr[p.id][o.shop])).map((o) => ({ shop: o.shop, url: o.url, affiliate_url: o.affiliate_url || "", in_stock: o.in_stock, checked_at: o.checked_at })),
         ...Object.entries(ovr[p.id] || {}).map(([shop, o]) => ({ shop, url: o.url, affiliate_url: o.affiliate_url || "", in_stock: null, checked_at: o.checked_at || "" }))],

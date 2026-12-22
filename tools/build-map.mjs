@@ -27,13 +27,13 @@ for (const p of P) cnt[p.brand] = (cnt[p.brand] || 0) + 1;
 const brands = Object.entries(cnt).sort((a, b) => b[1] - a[1]).map(([b, n]) => ({ key: b, label: b, n, href: `categories.html?b=${encodeURIComponent(b)}` }));
 // 「重さと値段で探す」：重さと価格の両方がわかる商品だけ
 const plot = {};
-for (const p of P) if (p.weight_g && p.price && p.category !== "poles") (plot[p.category] ||= []).push([p.id, p.brand, p.name, p.weight_g, p.price, p.ai_image || ""]);
+for (const p of P) if (p.weight_g && p.price && p.category !== "poles") (plot[p.category] ||= []).push([p.id, p.brand, p.name, p.weight_g, p.price, p.ai_image || "", p.icon]);
 fs.writeFileSync("data/plot.json", JSON.stringify(plot) + "\n");
 // ホームの「今週のおすすめ」「きょうの2点」で使う商品だけ（products.json 全部を読まなくて済むように）
 const want = new Set();
 const feat = JSON.parse(fs.readFileSync("data/featured.json", "utf8")); (feat.weeks || []).slice(-4).forEach((w) => w.items.forEach((x) => want.add(x.id)));
 const noon = JSON.parse(fs.readFileSync("data/noon-picks.json", "utf8")); Object.keys(noon).sort().slice(-5).forEach((d) => want.add(noon[d].id));
-const pickF = (p) => ({ id: p.id, brand: p.brand, name: p.name, spec: p.spec, price: p.price, category: p.category, ai_image: p.ai_image, image: p.image, default_reason: p.default_reason });
+const pickF = (p) => ({ id: p.id, brand: p.brand, name: p.name, spec: p.spec, price: p.price, category: p.category, icon: p.icon, ai_image: p.ai_image, image: p.image, default_reason: p.default_reason });
 fs.writeFileSync("data/home.json", JSON.stringify({ products: Object.fromEntries(P.filter((p) => want.has(p.id)).map((p) => [p.id, pickF(p)])) }) + "\n");
 if (fs.existsSync("index.html")) {
   let h = fs.readFileSync("index.html", "utf8");

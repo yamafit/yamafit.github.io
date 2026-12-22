@@ -65,8 +65,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       const tags = [(p.season || []).map((s) => SEASONP[s]).filter(Boolean).join("・"), GTX(p) ? "ゴアテックス" : "", p.capacity_l ? `${p.capacity_l}L` : ""].filter(Boolean);
       const meta = [p.price ? `¥${p.price.toLocaleString()}（税込）` : "価格：不明", p.weight_g ? `重量 ${p.weight_g.toLocaleString()}g` : ""].filter(Boolean).join("　");
       return `<div class="pcard">${p.ai_image ? `<a class="pcard-img" href="${SITE_BASE}products/${escP(p.id)}.html"><img src="${SITE_BASE}${escP(thumbOf(p.ai_image, true))}" alt="${escP(p.brand + " " + p.name)}の特徴をまとめたイメージ（AI生成）" loading="lazy"></a>`
-        : p.image ? `<a class="pcard-img pcard-img--shop" href="${SITE_BASE}products/${escP(p.id)}.html"><img src="${escP(p.image)}" alt="${escP(p.brand + " " + p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>`
-        : `<a class="pcard-img pcard-img--none" href="${SITE_BASE}products/${escP(p.id)}.html"><span class="noimg">${catIcon(p.category)}</span></a>`}<span class="eyebrow">${escP(p.brand)}</span><b>${escP(p.name)}</b>
+        : p.image ? `<a class="pcard-img pcard-img--shop" href="${SITE_BASE}products/${escP(p.id)}.html"><img src="${escP(p.image)}" alt="${escP(p.brand + " " + p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="noPhoto(this,'${escP(p.icon || "")}')"></a>`
+        : `<a class="pcard-img pcard-img--none" href="${SITE_BASE}products/${escP(p.id)}.html"><span class="noimg">${catIcon(p)}</span></a>`}<span class="eyebrow">${escP(p.brand)}</span><b>${escP(p.name)}</b>
         <span class="spec">${escP(tidySpec(p.spec))}</span>
         ${tags.length ? `<span class="tags">${tags.map((t) => `<span class="tag">${escP(t)}</span>`).join("")}</span>` : ""}
         ${(p.features || []).length ? `<span class="sub">${escP(tidySpec(p.features[0]))}</span>` : ""}

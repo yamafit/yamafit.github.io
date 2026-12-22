@@ -6,7 +6,8 @@ import { SITE_URL, esc, V, head, chrome, thumb } from "./shell.mjs";
 fs.mkdirSync("articles", { recursive: true });
 const bySlug = Object.fromEntries(ARTICLES.map((a) => [a.slug, a]));
 // 一覧のカード（写真は軽い版）。rel は記事フォルダまでの道
-const card = (a, rel = "articles/", note = "") => `<a class="a-card" href="${rel}${a.slug}.html">${a.image ? `<span class="a-card-img"><img src="${rel ? "" : "../"}${esc(thumb(a.image, true))}" alt="" width="400" height="300" loading="lazy"></span>` : `<span class="a-card-img a-card-img--none">${esc(a.category)}</span>`}<span class="news-meta">${note || `<span class="news-brand">${esc(a.category)}</span><span>${a.date.slice(5).replace("-", "/").replace(/^0/, "").replace("/0", "/")}</span>`}</span><b>${esc(a.title)}</b></a>`;
+const CARD_IC = (a) => { const t = `${a.category || ""} ${a.title}`; return /靴|シューズ|サイズ選び/.test(t) ? "boot" : /ポール/.test(t) ? "poles" : /ザック|持ち物|装備/.test(t) ? "pack-l" : /テント/.test(t) ? "tent" : /レイン|雨|ゴアテックス/.test(t) ? "shell" : /パンツ/.test(t) ? "pants" : /ダウン/.test(t) ? "down-hood" : /フリース/.test(t) ? "fleece" : "jacket"; };
+const card = (a, rel = "articles/", note = "") => `<a class="a-card" href="${rel}${a.slug}.html">${a.image ? `<span class="a-card-img"><img src="${rel ? "" : "../"}${esc(thumb(a.image, true))}" alt="" width="400" height="300" loading="lazy"></span>` : `<span class="a-card-img a-card-img--none"><img class="ic" src="${rel ? "" : "../"}img/icon/${CARD_IC(a)}.svg" alt="" width="120" height="120" loading="lazy"></span>`}<span class="news-meta">${note || `<span class="news-brand">${esc(a.category)}</span><span>${a.date.slice(5).replace("-", "/").replace(/^0/, "").replace("/0", "/")}</span>`}</span><b>${esc(a.title)}</b></a>`;
 // 扱いが終わって商品ページが無くなった商品は、記事の購入先に出さない（リンク切れを防ぐ）
 const HAVE = new Set(JSON.parse(fs.readFileSync("data/product-pages.json", "utf8")));
 for (const src of ARTICLES) {

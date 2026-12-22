@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const items = src.map((x) => ({ p: byId[x.id], c: x.comment, a: x.article, l: x.label, im: x.image })).filter((x) => x.p);
     if (!items.length) return;
     document.getElementById("featured-list").innerHTML = items.map(({ p, c, a, l, im }) => `<a class="feat" href="${SITE_BASE}${a ? "articles/" + escF(a) : "products/" + escF(p.id)}.html">
-      ${p.ai_image || im || p.image ? `<span class="prod-img"><img src="${p.ai_image ? SITE_BASE + escF(thumbOf(p.ai_image, true)) : escF(im || p.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>` : ""}
+      ${p.ai_image || im || p.image ? `<span class="prod-img"><img src="${p.ai_image ? SITE_BASE + escF(thumbOf(p.ai_image, true)) : escF(im || p.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="noPhoto(this,'${escF(p.icon || "")}')"></span>` : `<span class="prod-img"><span class="noimg">${catIcon(p)}</span></span>`}
       <span class="feat-top"><span class="badge-slot">${escF(l || { pack: "ザック", boots: "シューズ" }[p.category] || "ウェア")}</span><span class="eyebrow">${escF(p.brand)}</span></span><b>${escF(p.name)}</b>
       <p>${escF(c || p.default_reason || p.spec)}</p>
       <span class="price-row">${p.price ? `<span class="price-tag">¥${p.price.toLocaleString()}<small>（税込）</small></span>` : '<span class="sub">価格：不明</span>'}</span>

@@ -48,15 +48,15 @@
     const n = noon[today]; let p = n && n.image && (home.products || {})[n.id];
     if (n && n.image && !p) p = ((await J("data/products.json").catch(() => ({ products: [] }))).products || []).find((x) => x.id === n.id);
     if (p) cards.push(`<a class="kyo-one" href="${SITE_BASE}products/${escH(n.id)}.html"><span class="kyo-time">12:00</span><span class="kyo-img">${photo(n.image, true, "")}</span><b>${escH(p.brand)}<br>${escH(p.name)}</b>${p.price ? `<span class="price-tag">${yen(p.price)}<small>税込</small></span>` : ""}<span class="link-more">商品を見る</span></a>`);
-    else cards.push(`<div class="kyo-one"><span class="kyo-time">12:00</span><span class="kyo-img kyo-wait">${hour < 12 ? "昼の1点は、正午に出します。" : "今日の昼の1点は、準備ができしだい出します。"}</span></div>`);
+    else cards.push(`<div class="kyo-one"><span class="kyo-time">12:00</span><span class="kyo-img kyo-wait">${iconImg("pack-l")}<br>${hour < 12 ? "昼の1点は、正午に出します。" : "今日の昼の1点は、準備ができしだい出します。"}</span></div>`);
     $("kyo").innerHTML = cards.join(""); $("kyo-sec").hidden = false;
     if (p && hour >= 12 && innerWidth < 760) requestAnimationFrame(() => { const k = $("kyo"); k.scrollLeft = k.scrollWidth; });
 
-    const DAYS = ["月", "火", "水", "木", "金", "土", "日"], SLOT = ["アウター", "ザック", "アウター", "シューズ", "アウター", "ザック", "シューズ"];
+    const DAYS = ["月", "火", "水", "木", "金", "土", "日"], SLOT = ["アウター", "ザック", "アウター", "シューズ", "アウター", "ザック", "シューズ"], SLOT_IC = ["shell", "pack-s", "down-hood", "boot", "fleece", "pack-l", "shoe"];
     const week = auto.map((a) => a.week).sort().pop(), by = Object.fromEntries(auto.filter((a) => a.week === week).map((a) => [a.day, a]));
     $("week").innerHTML = DAYS.map((d, i) => { const a = by[i], date = addDays(week, i), cls = `day${date === today ? " is-today" : ""}`; const h = `<span class="day-h"><b>${d}</b><span>${md(date)}</span></span>`;
-      return a ? `<a class="${cls}" href="${SITE_BASE}articles/${escH(a.slug)}.html">${h}<span class="day-img">${a.image ? photo(a.image, true, "") : escH(SLOT[i])}</span><span class="day-t">${escH(a.title.split("：")[0])}</span></a>`
-        : `<div class="${cls} is-yet">${h}<span class="day-img">${SLOT[i]}</span><span class="day-t" style="font-weight:400;color:var(--ink-sub)">${date < today ? "準備中" : "この日の朝7時に出します"}</span></div>`; }).join("");
+      return a ? `<a class="${cls}" href="${SITE_BASE}articles/${escH(a.slug)}.html">${h}<span class="day-img">${a.image ? photo(a.image, true, "") : iconImg(SLOT_IC[i])}</span><span class="day-t">${escH(a.title.split("：")[0])}</span></a>`
+        : `<div class="${cls} is-yet">${h}<span class="day-img">${iconImg(SLOT_IC[i])}</span><span class="day-t" style="font-weight:400;color:var(--ink-sub)">${SLOT[i]}<br>${date < today ? "準備中" : "朝7時に出します"}</span></div>`; }).join("");
     $("week-sec").hidden = false;
     const cur = $("week").querySelector(".is-today"); if (cur && innerWidth < 1040) requestAnimationFrame(() => { $("week").scrollLeft = Math.max(0, cur.offsetLeft - 20); });
   }).catch(() => {});
@@ -76,7 +76,7 @@
       const lim = R.map((r) => { const v = range(r), [a, b] = r.in.map((x) => +x.value), m = r.stops.length - 1; r.out.textContent = `${r.fmt(v[0])} 〜 ${r.fmt(v[1])}`; r.bar.style.left = `${Math.min(a, b) / m * 100}%`; r.bar.style.right = `${100 - Math.max(a, b) / m * 100}%`; r.in.forEach((x) => x.setAttribute("aria-valuetext", r.fmt(r.stops[+x.value]))); return v; });
       const hit = D[key].filter((x) => R.every((r, j) => x[r.i] >= lim[j][0] && x[r.i] <= lim[j][1])).sort((a, b) => (sort === "w" ? a[3] - b[3] || a[4] - b[4] : a[4] - b[4] || a[3] - b[3]));
       $("hani-n").textContent = hit.length;
-      list.innerHTML = hit.slice(0, shown).map((x) => `<a class="hani-item" href="${SITE_BASE}products/${escH(x[0])}.html">${x[5] ? photo(x[5], true) : `<span class="noimg">${catIcon(key)}</span>`}<span class="hani-t"><small>${escH(x[1])}</small><b>${escH(x[2])}</b><span class="hani-v"><span>${g(x[3])}</span><span>${yen(x[4])}</span></span></span></a>`).join("") || '<p class="empty">この範囲の商品はありません。つまみを広げてください。</p>';
+      list.innerHTML = hit.slice(0, shown).map((x) => `<a class="hani-item" href="${SITE_BASE}products/${escH(x[0])}.html">${x[5] ? photo(x[5], true) : `<span class="noimg">${iconImg(x[6])}</span>`}<span class="hani-t"><small>${escH(x[1])}</small><b>${escH(x[2])}</b><span class="hani-v"><span>${g(x[3])}</span><span>${yen(x[4])}</span></span></span></a>`).join("") || '<p class="empty">この範囲の商品はありません。つまみを広げてください。</p>';
       more.hidden = hit.length <= shown; more.textContent = `もっと見る（残り${hit.length - shown}点）`;
     };
     const pick = (k) => { key = k; shown = PAGE; cats.querySelectorAll("[data-k]").forEach((x) => (x.dataset.k === k ? x.setAttribute("aria-current", "page") : x.removeAttribute("aria-current")));

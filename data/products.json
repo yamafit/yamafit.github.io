@@ -54,6 +54,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.aigle.co.jp//products/ZBHBZ26/001",
@@ -127,6 +128,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/aigle-zbhbj99.jpg",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.aigle.co.jp//products/ZBHBJ99/005",
@@ -198,6 +200,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.aigle.co.jp//products/ZBHBY20/004",
@@ -272,6 +275,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest-down",
    "sources": [
     {
      "url": "https://www.aigle.co.jp//products/ZBHBY27/004",
@@ -347,6 +351,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.aigle.co.jp//products/ZBHBW00/006",
@@ -417,6 +422,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.aigle.co.jp//products/ZBHBK05/005",
@@ -488,6 +494,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.aigle.co.jp//products/ZSHBV37/004",
@@ -561,6 +568,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://www.aigle.co.jp//products/ZSHBK76/004",
@@ -634,6 +642,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/aigle-znhbr92.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.aigle.co.jp//products/ZNHBR92/001",
@@ -707,6 +716,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/aigle-znhbr93.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.aigle.co.jp//products/ZNHBR93/001",
@@ -774,6 +784,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "clog",
    "sources": [
     {
      "url": "https://www.aigle.co.jp//products/ZZHNB57/003",
@@ -841,6 +852,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/aigle-zzhnd76.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.aigle.co.jp//products/ZZHND76/002",
@@ -914,6 +926,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sidewinder-jacket-m",
@@ -983,6 +996,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/arcteryx-sperro-sv-jacket-m-0.jpg",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sperro-sv-jacket-m-0",
@@ -1052,6 +1066,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/beta-sv-jacket-m",
@@ -1121,6 +1136,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/centra-jacket-w",
@@ -1190,6 +1206,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/arcteryx-beta-sv-jacket-w.jpg",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/beta-sv-jacket-w",
@@ -1259,6 +1276,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sperro-sv-jacket-w-0",
@@ -1333,6 +1351,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/arcteryx-norvan-jacket-m.jpg",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/norvan-jacket-m",
@@ -1406,6 +1425,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/alpha-sl-anorak-w",
@@ -1476,6 +1496,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/arcteryx-sabre-jacket-m.jpg",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sabre-jacket-m",
@@ -1549,6 +1570,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/alpha-sl-jacket-m",
@@ -1623,6 +1645,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/alpha-sv-jacket-m",
@@ -1692,6 +1715,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sentinel-jacket-w",
@@ -1765,6 +1789,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/rhoam-hybrid-jacket-m",
@@ -1838,6 +1863,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/norvan-jacket-w",
@@ -1907,6 +1933,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-09-arcteryx-beta-ar-jacket-m.jpg",
    "ai_article": "2026-11-09-arcteryx-beta-ar-jacket-m",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/beta-ar-jacket-m",
@@ -1981,6 +2008,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/alpha-jacket-m",
@@ -2055,6 +2083,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/alpha-sv-jacket-w",
@@ -2124,6 +2153,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/beta-ar-jacket-w",
@@ -2197,6 +2227,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-27-arcteryx-beta-jacket-m.jpg",
    "ai_article": "2026-11-27-arcteryx-beta-jacket-m",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/beta-jacket-m",
@@ -2272,6 +2303,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/beta-sl-jacket-m",
@@ -2347,6 +2379,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/beta-sl-jacket-w",
@@ -2421,6 +2454,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/emaris-relaxed-jacket-w",
@@ -2495,6 +2529,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/alpha-jacket-w",
@@ -2564,6 +2599,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/altira-cropped-jacket-w",
@@ -2633,6 +2669,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/coelle-jacket-w",
@@ -2702,6 +2739,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sidewinder-jacket-w",
@@ -2775,6 +2813,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/beta-jacket-w",
@@ -2848,6 +2887,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/beta-pant-m",
@@ -2917,6 +2957,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "bib",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sabre-bib-m",
@@ -2990,6 +3031,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/beta-pant-w",
@@ -3063,6 +3105,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/beta-sv-pant-m",
@@ -3136,6 +3179,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sabre-pant-m",
@@ -3209,6 +3253,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/alpha-sl-pant-m",
@@ -3283,6 +3328,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "bib",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sentinel-bib-w",
@@ -3352,6 +3398,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/beta-sv-pant-w",
@@ -3426,6 +3473,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-21-arcteryx-atom-hoody-m.jpg",
    "ai_article": "2026-10-21-arcteryx-atom-hoody-m",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-hoody-m",
@@ -3500,6 +3548,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-jacket-m",
@@ -3573,6 +3622,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-hoody-w",
@@ -3649,6 +3699,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-jacket-w",
@@ -3724,6 +3775,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-sv-hoody-m",
@@ -3800,6 +3852,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-sv-jacket-m",
@@ -3875,6 +3928,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-sv-hoody-w",
@@ -3951,6 +4005,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-sv-jacket-w",
@@ -4026,6 +4081,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest-down",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-vest-m",
@@ -4099,6 +4155,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest-down",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-vest-w",
@@ -4176,6 +4233,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-sl-hoody-m",
@@ -4251,6 +4309,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-sl-jacket-w",
@@ -4328,6 +4387,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-sl-hoody-w",
@@ -4403,6 +4463,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/atom-sl-jacket-m",
@@ -4472,6 +4533,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/isogon-mx-hoody-m",
@@ -4545,6 +4607,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/aestas-pullover-hoody-w",
@@ -4606,6 +4669,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/anodic-backpack",
@@ -4679,6 +4743,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/align-mx-pant-m",
@@ -4752,6 +4817,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/arris-jacket-m",
@@ -4813,6 +4879,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/alpha-fl-20-backpack",
@@ -4874,6 +4941,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/alpha-fl-30-backpack",
@@ -4935,6 +5003,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/arcteryx-arro-22-backpack.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/arro-22-backpack",
@@ -5008,6 +5077,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tee",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/ionia-merino-wool-arcword-logo-ss-m",
@@ -5069,6 +5139,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "chalk",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/ion-sl-chalkbag",
@@ -5142,6 +5213,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/ifora-jacket-w",
@@ -5216,6 +5288,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/incendo-airshell-hoody-m",
@@ -5289,6 +5362,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/incendo-short-9-m",
@@ -5363,6 +5437,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/incendo-hybrid-hoody-w",
@@ -5437,6 +5512,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/incendo-hybrid-hoody-m",
@@ -5510,6 +5586,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/indisce-mx-blazer-m",
@@ -5572,6 +5649,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "roll",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/index-40-bouldering-bag",
@@ -5633,6 +5711,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/aerios-35-backpack",
@@ -5707,6 +5786,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/arcteryx-euler-insulated-jacket-m.jpg",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/euler-insulated-jacket-m",
@@ -5776,6 +5856,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shirt",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/ossa-overshirt-m",
@@ -5850,6 +5931,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/omineca-short-jacket-w",
@@ -5924,6 +6006,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-down",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/omineca-down-pant-w",
@@ -5997,6 +6080,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shirt-short",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/olia-shirt-ss-w",
@@ -6070,6 +6154,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shirt",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/olia-shirt-ls-w",
@@ -6145,6 +6230,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sweat",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/olera-crew-w",
@@ -6220,6 +6306,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "half",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/olera-zip-neck-w",
@@ -6296,6 +6383,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece-hood",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/kyanite-lt-hoody-w",
@@ -6370,6 +6458,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-mx-jacket-m",
@@ -6443,6 +6532,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-sl-pant-m",
@@ -6517,6 +6607,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-quick-dry-pant-m",
@@ -6590,6 +6681,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-jacket-w",
@@ -6663,6 +6755,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-jacket-m",
@@ -6732,6 +6825,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jogger",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-jogger-m",
@@ -6805,6 +6899,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-pant-w",
@@ -6874,6 +6969,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-pant-m",
@@ -6948,6 +7044,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-hoody-w",
@@ -7022,6 +7119,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-hoody-m",
@@ -7095,6 +7193,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-lightweight-jacket-m",
@@ -7169,6 +7268,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-lightweight-hoody-w",
@@ -7242,6 +7342,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-lightweight-hoody-m",
@@ -7310,6 +7411,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/arcteryx-quintic-16-backpack.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/quintic-16-backpack",
@@ -7371,6 +7473,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/quintic-28-backpack",
@@ -7440,6 +7543,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/clarkia-ar-insulated-hoody-w",
@@ -7513,6 +7617,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/clarkia-ar-pant-w",
@@ -7586,6 +7691,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/cronin-ar-pant-m",
@@ -7659,6 +7765,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/cronin-ar-hoody-m",
@@ -7733,6 +7840,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shirt",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/cronin-insulated-overshirt-m",
@@ -7794,6 +7902,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/granville-16-backpack",
@@ -7855,6 +7964,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/granville-25-backpack",
@@ -7916,6 +8026,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoulder",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/granville-crossbody-bag",
@@ -7989,6 +8100,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "half",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/conic-wool-half-zip-m",
@@ -8062,6 +8174,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/conic-wool-halter-w",
@@ -8135,6 +8248,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "base",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/conic-wool-midlayer-w",
@@ -8208,6 +8322,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "base",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/conic-wool-midlayer-m",
@@ -8281,6 +8396,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "half",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/covert-1-2-zip-w",
@@ -8358,6 +8474,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/arcteryx-covert-1-2-zip-m.jpg",
    "ai_article": "",
+   "icon": "half",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/covert-1-2-zip-m",
@@ -8431,6 +8548,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece-hood",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/covert-pullover-hoody-m",
@@ -8504,6 +8622,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/covert-vest-m",
@@ -8573,6 +8692,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/kopec-gtx-w",
@@ -8642,6 +8762,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/kopec-gtx-m",
@@ -8716,6 +8837,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/corva-insulated-jacket-w",
@@ -8789,6 +8911,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/konseal-gtx-w",
@@ -8858,6 +8981,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tee",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/konseal-pocket-ss-m",
@@ -8931,6 +9055,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/arcteryx-consola-fleece-midlayer-m.jpg",
    "ai_article": "",
+   "icon": "base",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/consola-fleece-midlayer-m",
@@ -9000,6 +9125,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/corbel-pant-m",
@@ -9069,6 +9195,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/cormac-hoody-m",
@@ -9142,6 +9269,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/saic-pant-m",
@@ -9215,6 +9343,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/psiphon-hoody-w",
@@ -9288,6 +9417,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sunna-speed-bird-crop-w",
@@ -9361,6 +9491,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sunna-hoody-w",
@@ -9431,6 +9562,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/therme-jacket-m",
@@ -9505,6 +9637,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sarya-wool-insulated-jacket-m",
@@ -9578,6 +9711,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sinsola-jacket-w",
@@ -9647,6 +9781,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shirt-short",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sima-shirt-ss-w",
@@ -9722,6 +9857,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sima-jacket-w",
@@ -9791,6 +9927,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sima-hoody-m",
@@ -9865,6 +10002,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sweat",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sima-pullover-w",
@@ -9934,6 +10072,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shirt",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sima-shirt-ls-w",
@@ -10007,6 +10146,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shirt-short",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/skyline-ss-shirt-m",
@@ -10083,6 +10223,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shirt",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/skyline-ls-shirt-m",
@@ -10156,6 +10297,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/squamish-jacket-w",
@@ -10229,6 +10371,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/squamish-jacket-m",
@@ -10299,6 +10442,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/squamish-hoody-w",
@@ -10369,6 +10513,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/squamish-hoody-m",
@@ -10438,6 +10583,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/stellant-jacket-w",
@@ -10514,6 +10660,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/spere-pant-m",
@@ -10583,6 +10730,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/cementis-wool-insulated-jacket-w",
@@ -10656,6 +10804,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/serratus-pant-m",
@@ -10731,6 +10880,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/serratus-hoody-m",
@@ -10805,6 +10955,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/cerium-sl-hoody-m",
@@ -10879,6 +11030,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-11-arcteryx-cerium-jacket-w.jpg",
    "ai_article": "2026-12-11-arcteryx-cerium-jacket-w",
+   "icon": "down",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/cerium-jacket-w",
@@ -10952,6 +11104,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sonii-utility-jacket-w",
@@ -11025,6 +11178,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sonii-utility-vest-w",
@@ -11099,6 +11253,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/solano-jacket-w",
@@ -11173,6 +11328,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/solano-jacket-m",
@@ -11247,6 +11403,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/solano-hoody-w",
@@ -11321,6 +11478,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/solano-hoody-m",
@@ -11395,6 +11553,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/diode-mx-pant-m",
@@ -11468,6 +11627,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/disomy-wool-pant-m",
@@ -11541,6 +11701,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/tecta-pant-w",
@@ -11614,6 +11775,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/naya-cropped-stowhood-w",
@@ -11683,6 +11845,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/norvan-ld-4-gtx-w",
@@ -11752,6 +11915,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/norvan-ld-4-gtx-m",
@@ -11825,6 +11989,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/norvan-windshell-hoody-m",
@@ -11894,6 +12059,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/vertex-alpine-gtx-w",
@@ -11963,6 +12129,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/vertex-alpine-gtx-m",
@@ -12025,6 +12192,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/heliad-15-backpack",
@@ -12086,6 +12254,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoulder",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/heliad-crossbody",
@@ -12160,6 +12329,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/field-jacket-m",
@@ -12229,6 +12399,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/focal-hoody-w",
@@ -12303,6 +12474,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/voronoi-wool-jacket-m",
@@ -12378,6 +12550,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shirt",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/mionn-softshell-overshirt-m",
@@ -12446,6 +12619,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/micon-37-backpack",
@@ -12507,6 +12681,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/mantis-16-backpack",
@@ -12568,6 +12743,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-21-arcteryx-mantis-26-backpack.jpg",
    "ai_article": "2026-11-21-arcteryx-mantis-26-backpack",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/mantis-26-backpack",
@@ -12641,6 +12817,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/leutia-pant-w",
@@ -12714,6 +12891,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/reane-wool-pant-w",
@@ -12775,6 +12953,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/verro-20-backpack",
@@ -12836,6 +13015,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/verro-50-backpack",
@@ -12912,6 +13092,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/norvan-softshell-jacket-m",
@@ -12986,6 +13167,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/norvan-softshell-pant-m",
@@ -13062,6 +13244,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/norvan-softshell-jacket-w",
@@ -13136,6 +13319,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/norvan-softshell-pant-w",
@@ -13209,6 +13393,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/adze-pant-walk-gently",
@@ -13283,6 +13468,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sidewinder-jacket-w-archive",
@@ -13357,6 +13543,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/sidewinder-jacket-m-archive",
@@ -13430,6 +13617,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://arcteryx.jp/products/gamma-mx-pant-w",
@@ -13503,6 +13691,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-19-asolo-tahoe-winter-gtx-m.jpg",
    "ai_article": "2026-11-19-asolo-tahoe-winter-gtx-m",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1829699",
@@ -13574,6 +13763,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-15-caravan-grandking-gk85.jpg",
    "ai_article": "2026-10-15-caravan-grandking-gk85",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.caravan-web.com/c/category/shoes/shoes-trekking/0011850",
@@ -13636,6 +13826,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-29-caravan-grandking-gk-alt-hi.jpg",
    "ai_article": "2026-10-29-caravan-grandking-gk-alt-hi",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.caravan-web.com/c/category/shoes/shoes-trekking/0011900",
@@ -13698,6 +13889,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-05-caravan-c1-02s.jpg",
    "ai_article": "2026-11-05-caravan-c1-02s",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.caravan-web.com/c/category/shoes/shoes-trekking/0010106",
@@ -13766,6 +13958,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-29-caravan-c1-dl-low.jpg",
    "ai_article": "2026-11-29-caravan-c1-dl-low",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://www.caravan-web.com/c/category/shoes/shoes-trekking/0010121",
@@ -13828,6 +14021,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/234/2253788.html",
@@ -13890,6 +14084,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/234/2157660.html",
@@ -13951,6 +14146,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent-l",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/234/2287657.html",
@@ -14013,6 +14209,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent-l",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/234/2260387.html",
@@ -14074,6 +14271,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sheet",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/234/2000038774.html",
@@ -14136,6 +14334,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent-l",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/234/2207040.html",
@@ -14198,6 +14397,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/234/2243185.html",
@@ -14260,6 +14460,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/234/2243845.html",
@@ -14321,6 +14522,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/234/2249251.html",
@@ -14382,6 +14584,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "mat",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/206/2000036153.html",
@@ -14443,6 +14646,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "mat",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/206/2000036154.html",
@@ -14505,6 +14709,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/206/2000034777.html",
@@ -14566,6 +14771,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/206/2000034774.html",
@@ -14627,6 +14833,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "mat",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/206/2000032353.html",
@@ -14688,6 +14895,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/206/2000034772.html",
@@ -14758,6 +14966,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/coleman-2205756.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/258_32/2205756.html",
@@ -14830,6 +15039,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/coleman-2000038978.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/258_32/2000038978.html",
@@ -14912,6 +15122,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/258_33/2234492.html",
@@ -14980,6 +15191,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/coleman-2000032974.jpg",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://ec.coleman.co.jp/category/258_33/2000032974.html",
@@ -15053,6 +15265,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/columbia-peakfreak-titanium-mid-outdry-m.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gBM4910442----7000/",
@@ -15129,6 +15342,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/columbia-conos-trs-outdry-m.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gBM6246010----7000/",
@@ -15207,6 +15421,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/columbia-conos-trs-outdry-w.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gBL6246342--5-5000/",
@@ -15280,6 +15495,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/columbia-steens-peak-2-outdry-m.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gYM8575231----7000/",
@@ -15353,6 +15569,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/columbia-steens-peak-2-outdry-w.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gYL8515286--5-5000/",
@@ -15427,6 +15644,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gYU7030500----5000/",
@@ -15500,6 +15718,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-06-columbia-peakfreak-3-mid-outdry-wide.jpg",
    "ai_article": "2026-12-06-columbia-peakfreak-3-mid-outdry-wide",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gBI1051383----7000/",
@@ -15578,6 +15797,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gWE3548464----S000/",
@@ -15652,6 +15872,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gXE9920462---XS000/",
@@ -15723,6 +15944,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gWE7462278----S000/",
@@ -15796,6 +16018,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gWE5225397----S000/",
@@ -15868,6 +16091,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gPL7212272----S000/",
@@ -15943,6 +16167,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gPU8663536--OZS000/",
@@ -16023,6 +16248,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/columbia-castle-rock-25l-2.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gPU8662536--OZS000/",
@@ -16098,6 +16324,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/columbia-pepper-rock-30l.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gPU7254340--OZS000/",
@@ -16167,6 +16394,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/columbia-wildwood-heights-30l.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gPU7252464--OZS000/",
@@ -16238,6 +16466,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/columbia-wildwood-heights-33l-5l.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gPU7251464----M000/",
@@ -16323,6 +16552,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-13-columbia-peakfreak-titanium-mid-outdry-w.jpg",
    "ai_article": "2026-12-13-columbia-peakfreak-titanium-mid-outdry-w",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.columbiasports.co.jp/shop/g/gBL4910012--5-5000/",
@@ -16408,6 +16638,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-26-finetrack-everbreath-photon-jacket-w.jpg",
    "ai_article": "2026-10-26-finetrack-everbreath-photon-jacket-w",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.finetrack.com/c/wear-outershell/wear-everbreath-photon/wear-everbreath-photon-women/FAW0331",
@@ -16491,6 +16722,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-09-finetrack-polygon-ul-jacket-m.jpg",
    "ai_article": "2026-12-09-finetrack-polygon-ul-jacket-m",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.finetrack.com/c/wear-midlayer/wear-polygonul/wear-polygonul-men/FIM0311",
@@ -16572,6 +16804,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-13-gregory-zulu-30.jpg",
    "ai_article": "2026-10-13-gregory-zulu-30",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.gregory.jp/float/zulu-30-sm-md/gr-145664-0527.html",
@@ -16663,6 +16896,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/gregory-citro-24.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.gregory.jp/vaporspan/citro-24/gr-126879-1129.html",
@@ -16746,6 +16980,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-03-gregory-maya-20.jpg",
    "ai_article": "2026-11-03-gregory-maya-20",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.gregory.jp/outdoor/type/hiking/gr-145279-9975.html",
@@ -16818,6 +17053,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-24-gregory-stout-35.jpg",
    "ai_article": "2026-11-24-gregory-stout-35",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.gregory.jp/trailflex/stout-35/gr-149374-2038.html",
@@ -16906,6 +17142,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-01-gregory-zulu-24-lt.jpg",
    "ai_article": "2026-12-01-gregory-zulu-24-lt",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.gregory.jp/vaporspan/zulu-24-lt/gr-149316-0662.html",
@@ -16983,6 +17220,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HO12554",
@@ -17056,6 +17294,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HH12602",
@@ -17129,6 +17368,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HH12555",
@@ -17203,6 +17443,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "suit",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HH12510",
@@ -17277,6 +17518,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HH12511",
@@ -17353,6 +17595,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HH12540",
@@ -17422,6 +17665,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HH22494?outlet",
@@ -17491,6 +17735,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HH22514",
@@ -17560,6 +17805,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HH22520?outlet",
@@ -17629,6 +17875,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HOE22634",
@@ -17699,6 +17946,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HO22550",
@@ -17768,6 +18016,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HH22591",
@@ -17840,6 +18089,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/hellyhansen-hy92331.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HY92331",
@@ -17916,6 +18166,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/hellyhansen-hy92330.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HY92330",
@@ -17987,6 +18238,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HY92324",
@@ -18048,6 +18300,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "roll",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HY92471",
@@ -18122,6 +18375,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HH52473",
@@ -18195,6 +18449,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/HM12580",
@@ -18264,6 +18519,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/101520.html",
@@ -18335,6 +18591,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/101500.html",
@@ -18410,6 +18667,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/101565.html",
@@ -18480,6 +18738,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/101511.html",
@@ -18550,6 +18809,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/101512.html",
@@ -18620,6 +18880,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/101516.html",
@@ -18691,6 +18952,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/101632.html",
@@ -18761,6 +19023,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/101529.html",
@@ -18834,6 +19097,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/101603.html",
@@ -18908,6 +19172,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/101549.html",
@@ -18980,6 +19245,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/501287.html",
@@ -19051,6 +19317,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/501292.html",
@@ -19122,6 +19389,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/501296.html",
@@ -19196,6 +19464,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/101656.html",
@@ -19267,6 +19536,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/101647.html",
@@ -19328,6 +19598,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-17-karrimor-501205.jpg",
    "ai_article": "2026-10-17-karrimor-501205",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/501205.html",
@@ -19396,6 +19667,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-27-karrimor-501206.jpg",
    "ai_article": "2026-10-27-karrimor-501206",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/501206.html",
@@ -19470,6 +19742,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-17-karrimor-501208.jpg",
    "ai_article": "2026-11-17-karrimor-501208",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.karrimor.jp/item/501208.html",
@@ -19546,6 +19819,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822508",
@@ -19615,6 +19889,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822509",
@@ -19684,6 +19959,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822529",
@@ -19753,6 +20029,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822524",
@@ -19826,6 +20103,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822516",
@@ -19899,6 +20177,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822540",
@@ -19972,6 +20251,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece-hood",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822505",
@@ -20045,6 +20325,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822506",
@@ -20114,6 +20395,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822504",
@@ -20183,6 +20465,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822507",
@@ -20252,6 +20535,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822449",
@@ -20321,6 +20605,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19811307",
@@ -20390,6 +20675,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19811307117",
@@ -20459,6 +20745,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19821107",
@@ -20528,6 +20815,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822306",
@@ -20597,6 +20885,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19822405",
@@ -20666,6 +20955,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "half",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19811305069",
@@ -20739,6 +21029,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19821106",
@@ -20812,6 +21103,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19821336",
@@ -20887,6 +21179,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19823001",
@@ -20962,6 +21255,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest",
    "sources": [
     {
      "url": "https://aandfstore.com/products/19823002",
@@ -21031,6 +21325,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-25-lasportiva-tx5-evo-mid-gtx.jpg",
    "ai_article": "2026-10-25-lasportiva-tx5-evo-mid-gtx",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://lasportiva.jp/product.html?color_id=b0291299-9893-4ebf-bf7b-726fd20dcb7a",
@@ -21098,6 +21393,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-20-lasportiva-ultra-raptor-3-mid-women-gtx.jpg",
    "ai_article": "2026-12-20-lasportiva-ultra-raptor-3-mid-women-gtx",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://lasportiva.jp/product.html?color_id=2777e7ea-a5f4-4860-b217-3650b94d7b30",
@@ -21169,6 +21465,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.llbean.co.jp/mens/outer/rainwear/g/P78985.html",
@@ -21240,6 +21537,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.llbean.co.jp/mens/outer/rainwear/g/P124308.html",
@@ -21315,6 +21613,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.llbean.co.jp/mens/outer/rainwear/g/P124317.html",
@@ -21385,6 +21684,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.llbean.co.jp/mens/outer/rainwear/g/P123742.html",
@@ -21458,6 +21758,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://www.llbean.co.jp/mens/outer/fleece/g/P113304.html",
@@ -21531,6 +21832,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://www.llbean.co.jp/mens/tops/fleece/g/P5828071.html",
@@ -21604,6 +21906,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://www.llbean.co.jp/mens/outer/fleece/g/P120883.html",
@@ -21677,6 +21980,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sweat",
    "sources": [
     {
      "url": "https://www.llbean.co.jp/mens/outer/down/g/P117864.html",
@@ -21749,6 +22053,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.llbean.co.jp/tote-travel/backpack/bookpacks/g/0TXT908000.html",
@@ -21818,6 +22123,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.llbean.co.jp/tote-travel/backpack/bookpacks/g/P83531.html",
@@ -21883,6 +22189,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.llbean.co.jp/outdoor/camp-hiking/backpack/g/P124494.html",
@@ -21951,6 +22258,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.llbean.co.jp/womens/shoes/hiking-shoes/g/P91622.html",
@@ -22025,6 +22333,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/mammut-ducan-3-high-gtx-m.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-05560",
@@ -22101,6 +22410,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/mammut-ducan-3-low-gtx-m.jpg",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-05550",
@@ -22176,6 +22486,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-03-mammut-ducan-3-low-gtx-w.jpg",
    "ai_article": "2026-12-03-mammut-ducan-3-low-gtx-w",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-05540",
@@ -22253,6 +22564,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/mammut-ducan-3-high-leather-gtx-w.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-05640",
@@ -22328,6 +22640,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-05650",
@@ -22402,6 +22715,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/mammut-sertig-3-low-gtx-m.jpg",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-05590",
@@ -22485,6 +22799,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/mammut-sertig-3-mid-gtx-m.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-05570",
@@ -22555,6 +22870,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-05620",
@@ -22623,6 +22939,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-04671",
@@ -22695,6 +23012,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-05311",
@@ -22768,6 +23086,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-05231",
@@ -22840,6 +23159,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/mammut-nova-4-mid-gtx-w.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-04731",
@@ -22925,6 +23245,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-04711",
@@ -22993,6 +23314,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-05750",
@@ -23064,6 +23386,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-05770",
@@ -23131,6 +23454,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/3030-04810",
@@ -23210,6 +23534,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-18-mammut-aenergy-ml-air-jacket-af-m.jpg",
    "ai_article": "2026-11-18-mammut-aenergy-ml-air-jacket-af-m",
+   "icon": "base",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/1014-08140",
@@ -23297,6 +23622,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-23-mammut-microlayer-3-hs-hooded-jacket-af-m.jpg",
    "ai_article": "2026-11-23-mammut-microlayer-3-hs-hooded-jacket-af-m",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/1010-28652",
@@ -23377,6 +23703,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-28-mammut-alto-22.jpg",
    "ai_article": "2026-11-28-mammut-alto-22",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/2570-00300",
@@ -23452,6 +23779,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-15-mammut-ducan-32.jpg",
    "ai_article": "2026-12-15-mammut-ducan-32",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/2530-01300",
@@ -23534,6 +23862,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-19-mammut-lithium-20.jpg",
    "ai_article": "2026-12-19-mammut-lithium-20",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.mammut.jp/items/2530-03172",
@@ -23630,6 +23959,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-16-marmot-gtx-frey-jacket-m.jpg",
    "ai_article": "2026-12-16-marmot-gtx-frey-jacket-m",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtss26mrn001",
@@ -23714,6 +24044,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/marmot-gtx-frey-jacket-w.jpg",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtss26wrn002",
@@ -23792,6 +24123,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://marmot.jp/products/tssmr407-07",
@@ -23871,6 +24203,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-07-marmot-gtx-nika-jacket-2-w.jpg",
    "ai_article": "2026-12-07-marmot-gtx-nika-jacket-2-w",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://marmot.jp/products/tsswr407",
@@ -23950,6 +24283,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtss25mrn001",
@@ -24022,6 +24356,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://marmot.jp/products/tsamr001",
@@ -24094,6 +24429,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://marmot.jp/products/tssmr401",
@@ -24173,6 +24509,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtss26mrn005",
@@ -24253,6 +24590,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/marmot-chimera-ultimate-jacket-m.jpg",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtfw26mrn007",
@@ -24332,6 +24670,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtfw26wrn008",
@@ -24405,6 +24744,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://marmot.jp/products/tsamo036-07",
@@ -24479,6 +24819,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/marmot-all-weather-parka.jpg",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://marmot.jp/products/tssmr402",
@@ -24556,6 +24897,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://marmot.jp/products/tssmr406",
@@ -24633,6 +24975,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtfw26mrn003",
@@ -24709,6 +25052,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtss26mrn003",
@@ -24788,6 +25132,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/marmot-atlas-down-sweater-1000fp-m.jpg",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtfw26mdw023",
@@ -24862,6 +25207,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtfw26mdw009",
@@ -24938,6 +25284,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-23-marmot-able-down-jacket-750fp-m.jpg",
    "ai_article": "2026-10-23-marmot-able-down-jacket-750fp-m",
+   "icon": "down",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtfw25mdw011",
@@ -25029,6 +25376,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest-down",
    "sources": [
     {
      "url": "https://marmot.jp/products/tsauo034",
@@ -25106,6 +25454,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtfw26mfl038",
@@ -25178,6 +25527,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sweat",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtfw25mfl032",
@@ -25252,6 +25602,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtss25mjk014",
@@ -25325,6 +25676,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://marmot.jp/products/mtfw25ufl041",
@@ -25389,6 +25741,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-22-merrell-moab-3-mid-gore-tex-w.jpg",
    "ai_article": "2026-10-22-merrell-moab-3-mid-gore-tex-w",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://merrell.jp/products/womens_moab-3-mid-gore-tex",
@@ -25459,6 +25812,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-17-merrell-moab-speed-2-mid-gore-tex-m.jpg",
    "ai_article": "2026-12-17-merrell-moab-speed-2-mid-gore-tex-m",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://merrell.jp/products/mens_moab-speed-2-mid-gore-tex",
@@ -25534,6 +25888,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/goods/goods.aspx?goods=OM0700444----S000",
@@ -25608,6 +25963,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/goods/goods.aspx?goods=OM1625344----S000",
@@ -25683,6 +26039,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/goods/goods.aspx?goods=OM0704314----S000",
@@ -25754,6 +26111,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/goods/goods.aspx?goods=OE0876004----S00R",
@@ -25826,6 +26184,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/goods/goods.aspx?goods=OM1024010----S030",
@@ -25894,6 +26253,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/goods/goods.aspx?goods=OM0609204----S00R",
@@ -25964,6 +26324,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/goods/goods.aspx?goods=OU7958339--SZM000",
@@ -26031,6 +26392,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/mhw-scrambler-35.jpg",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/goods/goods.aspx?goods=OU7622842--SZM000",
@@ -26101,6 +26463,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/mhw-mountain-light-25l-5l.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/goods/goods.aspx?goods=OE7812010--OZS000",
@@ -26168,6 +26531,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/goods/goods.aspx?goods=OU7227056--SZM000",
@@ -26244,6 +26608,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-02-mhw-kor-airshell-warm-hoody.jpg",
    "ai_article": "2026-11-02-mhw-kor-airshell-warm-hoody",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/g/gOM0676405----S000/",
@@ -26326,6 +26691,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-30-mhw-polartec-power-grid-fz-hoody.jpg",
    "ai_article": "2026-11-30-mhw-polartec-power-grid-fz-hoody",
+   "icon": "fleece-hood",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/goods/goods.aspx?goods=OM0793219----S000",
@@ -26414,6 +26780,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-14-mhw-ghost-whisperer-hoody.jpg",
    "ai_article": "2026-12-14-mhw-ghost-whisperer-hoody",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.mountainhardwear.jp/shop/g/gOM0785405----M000/",
@@ -26484,6 +26851,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis0545.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0545",
@@ -26554,6 +26922,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-14-millet-mis0756.jpg",
    "ai_article": "2026-11-14-millet-mis0756",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0756",
@@ -26624,6 +26993,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis0757.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0757",
@@ -26693,6 +27063,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis2418.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2418",
@@ -26762,6 +27133,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01308",
@@ -26831,6 +27203,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2424",
@@ -26901,6 +27274,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis01345.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01345",
@@ -26970,6 +27344,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2421",
@@ -27042,6 +27417,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis01301.jpg",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01301",
@@ -27114,6 +27490,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis0777.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0777",
@@ -27190,6 +27567,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2340",
@@ -27265,6 +27643,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis0748.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0748",
@@ -27347,6 +27726,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis01330.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01330",
@@ -27415,6 +27795,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2271",
@@ -27483,6 +27864,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2272",
@@ -27551,6 +27933,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2273",
@@ -27625,6 +28008,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2387",
@@ -27695,6 +28079,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2427",
@@ -27766,6 +28151,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis2440.jpg",
    "ai_article": "",
+   "icon": "roll",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2440",
@@ -27836,6 +28222,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2428",
@@ -27909,6 +28296,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0623",
@@ -27978,6 +28366,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0702",
@@ -28046,6 +28435,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01310",
@@ -28116,6 +28506,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01346",
@@ -28189,6 +28580,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2433",
@@ -28258,6 +28650,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2422",
@@ -28331,6 +28724,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0761",
@@ -28403,6 +28797,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0789",
@@ -28476,6 +28871,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0765",
@@ -28545,6 +28941,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01347",
@@ -28615,6 +29012,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01303",
@@ -28685,6 +29083,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0792",
@@ -28758,6 +29157,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2230",
@@ -28828,6 +29228,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01302",
@@ -28901,6 +29302,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0708",
@@ -28970,6 +29372,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01307",
@@ -29043,6 +29446,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01309",
@@ -29113,6 +29517,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0758",
@@ -29186,6 +29591,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2333",
@@ -29260,6 +29666,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01334",
@@ -29330,6 +29737,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01305",
@@ -29400,6 +29808,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01337",
@@ -29470,6 +29879,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2483",
@@ -29543,6 +29953,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis2363.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2363",
@@ -29616,6 +30027,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2502",
@@ -29689,6 +30101,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis2441.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2441",
@@ -29763,6 +30176,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2379",
@@ -29833,6 +30247,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "roll",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2439",
@@ -29905,6 +30320,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "roll",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2364",
@@ -29977,6 +30393,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis10019",
@@ -30046,6 +30463,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis10021",
@@ -30114,6 +30532,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis10042.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis10042",
@@ -30184,6 +30603,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2199",
@@ -30254,6 +30674,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0754",
@@ -30323,6 +30744,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2420",
@@ -30393,6 +30815,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0629",
@@ -30462,6 +30885,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2423",
@@ -30532,6 +30956,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-mis01329.jpg",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01329",
@@ -30602,6 +31027,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2426",
@@ -30677,6 +31103,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10538",
@@ -30755,6 +31182,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10555",
@@ -30833,6 +31261,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02119",
@@ -30911,6 +31340,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03176",
@@ -30989,6 +31419,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02152",
@@ -31065,6 +31496,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02168",
@@ -31140,6 +31572,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv11012",
@@ -31217,6 +31650,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10539",
@@ -31295,6 +31729,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02120",
@@ -31373,6 +31808,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10359",
@@ -31447,6 +31883,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02170",
@@ -31522,6 +31959,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10926",
@@ -31602,6 +32040,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03126",
@@ -31680,6 +32119,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03262",
@@ -31755,6 +32195,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02121",
@@ -31834,6 +32275,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02122",
@@ -31913,6 +32355,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest-down",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02123",
@@ -31990,6 +32433,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03453",
@@ -32067,6 +32511,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03452",
@@ -32145,6 +32590,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv9882",
@@ -32222,6 +32668,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10915",
@@ -32296,6 +32743,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02109",
@@ -32372,6 +32820,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv9619",
@@ -32444,6 +32893,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/24fw-miv9872",
@@ -32520,6 +32970,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03138",
@@ -32595,6 +33046,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv9725",
@@ -32671,6 +33123,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10925",
@@ -32746,6 +33199,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://www.millet.jp/products/25ss-miv03179",
@@ -32817,6 +33271,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "crop",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10729",
@@ -32888,6 +33343,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "crop",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv11076",
@@ -32957,6 +33413,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sweat",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10529",
@@ -33026,6 +33483,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece-hood",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10530",
@@ -33096,6 +33554,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03302",
@@ -33169,6 +33628,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis0725",
@@ -33239,6 +33699,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tights",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv01961",
@@ -33315,6 +33776,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv9896",
@@ -33387,6 +33849,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jogger",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02194",
@@ -33466,6 +33929,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sweat",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv01913",
@@ -33536,6 +34000,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02117",
@@ -33611,6 +34076,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02171",
@@ -33689,6 +34155,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10358",
@@ -33763,6 +34230,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jogger",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10813",
@@ -33841,6 +34309,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10357",
@@ -33917,6 +34386,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10369",
@@ -33992,6 +34462,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10372",
@@ -34067,6 +34538,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10389",
@@ -34145,6 +34617,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10956",
@@ -34225,6 +34698,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv11100",
@@ -34303,6 +34777,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv11104",
@@ -34381,6 +34856,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest-down",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv11105",
@@ -34457,6 +34933,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10221",
@@ -34535,6 +35012,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest-down",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10222",
@@ -34607,6 +35085,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03150",
@@ -34682,6 +35161,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "base",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02173",
@@ -34757,6 +35237,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10931",
@@ -34832,6 +35313,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10932",
@@ -34903,6 +35385,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10431",
@@ -34974,6 +35457,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10430",
@@ -35045,6 +35529,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "crop",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10434",
@@ -35116,6 +35601,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10429",
@@ -35195,6 +35681,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10448",
@@ -35270,6 +35757,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03181",
@@ -35346,6 +35834,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03180",
@@ -35420,6 +35909,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv9772",
@@ -35494,6 +35984,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv9771",
@@ -35565,6 +36056,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv9873",
@@ -35640,6 +36132,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10776",
@@ -35715,6 +36208,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10778",
@@ -35793,6 +36287,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10964",
@@ -35871,6 +36366,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece-hood",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10965",
@@ -35946,6 +36442,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv9332",
@@ -36021,6 +36518,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10558",
@@ -36096,6 +36594,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10562",
@@ -36167,6 +36666,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10720",
@@ -36242,6 +36742,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10979",
@@ -36312,6 +36813,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv11010",
@@ -36387,6 +36889,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10229",
@@ -36457,6 +36960,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02231",
@@ -36531,6 +37035,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02230",
@@ -36602,6 +37107,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02135",
@@ -36678,6 +37184,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv11042",
@@ -36754,6 +37261,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10598",
@@ -36832,6 +37340,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10597",
@@ -36910,6 +37419,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10595",
@@ -36986,6 +37496,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10596j",
@@ -37062,6 +37573,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10202",
@@ -37138,6 +37650,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10204",
@@ -37214,6 +37727,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10200",
@@ -37290,6 +37804,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10201",
@@ -37366,6 +37881,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv9894",
@@ -37441,6 +37957,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv9895",
@@ -37512,6 +38029,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "crop",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03133",
@@ -37583,6 +38101,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03132",
@@ -37652,6 +38171,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sweat",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10758",
@@ -37722,6 +38242,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10425",
@@ -37799,6 +38320,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10259",
@@ -37876,6 +38398,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece-hood",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10258",
@@ -37947,6 +38470,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10828",
@@ -38018,6 +38542,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10103",
@@ -38095,6 +38620,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10449",
@@ -38173,6 +38699,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10620",
@@ -38249,6 +38776,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv11028",
@@ -38318,6 +38846,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jogger",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv11033",
@@ -38394,6 +38923,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sweat",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10599",
@@ -38467,6 +38997,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece-hood",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10315",
@@ -38542,6 +39073,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10846",
@@ -38617,6 +39149,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece-hood",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10847",
@@ -38693,6 +39226,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10618",
@@ -38768,6 +39302,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10693",
@@ -38843,6 +39378,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10621",
@@ -38917,6 +39453,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "cover",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01319",
@@ -38991,6 +39528,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "cover",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01318",
@@ -39066,6 +39604,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/millet-miv10209.jpg",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10209",
@@ -39141,6 +39680,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10210",
@@ -39216,6 +39756,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10331",
@@ -39292,6 +39833,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10648",
@@ -39367,6 +39909,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02167",
@@ -39442,6 +39985,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02228",
@@ -39513,6 +40057,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03304",
@@ -39584,6 +40129,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02217",
@@ -39660,6 +40206,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv01512",
@@ -39736,6 +40283,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv01509",
@@ -39812,6 +40360,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03154",
@@ -39888,6 +40437,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03121",
@@ -39964,6 +40514,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03120",
@@ -40040,6 +40591,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03257",
@@ -40116,6 +40668,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03170",
@@ -40192,6 +40745,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv03169",
@@ -40267,6 +40821,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02164",
@@ -40343,6 +40898,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02216",
@@ -40415,6 +40971,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv02195",
@@ -40487,6 +41044,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv01878",
@@ -40563,6 +41121,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv7830",
@@ -40638,6 +41197,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10440",
@@ -40714,6 +41274,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10563",
@@ -40789,6 +41350,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10691",
@@ -40865,6 +41427,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "suit",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10690",
@@ -40941,6 +41504,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "suit",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10031",
@@ -41016,6 +41580,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.millet.jp/products/miv10032",
@@ -41090,6 +41655,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "cover",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01327",
@@ -41164,6 +41730,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "cover",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis01326",
@@ -41232,6 +41799,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mic1111",
@@ -41306,6 +41874,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "cover",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2244",
@@ -41380,6 +41949,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "cover",
    "sources": [
     {
      "url": "https://www.millet.jp/products/mis2247",
@@ -41452,6 +42022,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101312",
@@ -41521,6 +42092,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101403",
@@ -41603,6 +42175,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101493",
@@ -41683,6 +42256,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101528",
@@ -41765,6 +42339,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-02-montbell-1101529.jpg",
    "ai_article": "2026-12-02-montbell-1101529",
+   "icon": "down",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101529",
@@ -41841,6 +42416,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101545",
@@ -41921,6 +42497,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101578",
@@ -41998,6 +42575,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101606",
@@ -42075,6 +42653,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101608",
@@ -42156,6 +42735,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101659",
@@ -42237,6 +42817,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-13-montbell-1101660.jpg",
    "ai_article": "2026-11-13-montbell-1101660",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101660",
@@ -42327,6 +42908,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101661",
@@ -42410,6 +42992,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101662",
@@ -42485,6 +43068,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101673",
@@ -42560,6 +43144,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101674",
@@ -42637,6 +43222,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-25-montbell-1101675.jpg",
    "ai_article": "2026-11-25-montbell-1101675",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101675",
@@ -42714,6 +43300,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101676",
@@ -42793,6 +43380,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-06-montbell-1101706.jpg",
    "ai_article": "2026-11-06-montbell-1101706",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101706",
@@ -42879,6 +43467,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101707",
@@ -42955,6 +43544,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101708",
@@ -43031,6 +43621,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-21-montbell-1101709.jpg",
    "ai_article": "2026-12-21-montbell-1101709",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101709",
@@ -43105,6 +43696,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101712",
@@ -43182,6 +43774,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101713",
@@ -43259,6 +43852,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101714",
@@ -43336,6 +43930,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1101715",
@@ -43412,6 +44007,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105661",
@@ -43488,6 +44084,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105662",
@@ -43559,6 +44156,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105672",
@@ -43632,6 +44230,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105673",
@@ -43705,6 +44304,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105674",
@@ -43776,6 +44376,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105736",
@@ -43847,6 +44448,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105737",
@@ -43918,6 +44520,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105739",
@@ -43989,6 +44592,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105740",
@@ -44065,6 +44669,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105753",
@@ -44140,6 +44745,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105755",
@@ -44215,6 +44821,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shorts",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105756",
@@ -44291,6 +44898,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105785",
@@ -44367,6 +44975,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105786",
@@ -44443,6 +45052,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105787",
@@ -44506,6 +45116,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1122763",
@@ -44569,6 +45180,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1122764",
@@ -44635,6 +45247,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1122814",
@@ -44701,6 +45314,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1122815",
@@ -44768,6 +45382,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1122827",
@@ -44835,6 +45450,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1122828",
@@ -44912,6 +45528,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128721",
@@ -44996,6 +45613,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128723",
@@ -45069,6 +45687,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128724",
@@ -45142,6 +45761,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128726",
@@ -45215,6 +45835,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128727",
@@ -45288,6 +45909,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128728",
@@ -45361,6 +45983,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128729",
@@ -45434,6 +46057,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128730",
@@ -45513,6 +46137,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128731",
@@ -45592,6 +46217,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128732",
@@ -45669,6 +46295,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-30-montbell-1128733.jpg",
    "ai_article": "2026-10-30-montbell-1128733",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128733",
@@ -45753,6 +46380,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128735",
@@ -45830,6 +46458,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128736",
@@ -45907,6 +46536,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128738",
@@ -45984,6 +46614,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128739",
@@ -46061,6 +46692,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128740",
@@ -46140,6 +46772,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128782",
@@ -46219,6 +46852,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-16-montbell-1128783.jpg",
    "ai_article": "2026-11-16-montbell-1128783",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1128783",
@@ -46294,6 +46928,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/montbell-1129690.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129690",
@@ -46362,6 +46997,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "gaiter",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129717",
@@ -46430,6 +47066,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-08-montbell-1129718.jpg",
    "ai_article": "2026-11-08-montbell-1129718",
+   "icon": "gaiter",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129718",
@@ -46507,6 +47144,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129741",
@@ -46584,6 +47222,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/montbell-1129743.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129743",
@@ -46669,6 +47308,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129745",
@@ -46747,6 +47387,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129747",
@@ -46821,6 +47462,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129765",
@@ -46895,6 +47537,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-01-montbell-1129766.jpg",
    "ai_article": "2026-11-01-montbell-1129766",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129766",
@@ -46969,6 +47612,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "gaiter",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129792",
@@ -47043,6 +47687,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-22-montbell-1129793.jpg",
    "ai_article": "2026-11-22-montbell-1129793",
+   "icon": "gaiter",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129793",
@@ -47117,6 +47762,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "gaiter",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129794",
@@ -47185,6 +47831,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129822",
@@ -47253,6 +47900,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129823",
@@ -47321,6 +47969,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1129824",
@@ -47393,6 +48042,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/montbell-1133469.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133469",
@@ -47465,6 +48115,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133470",
@@ -47537,6 +48188,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133471",
@@ -47609,6 +48261,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/montbell-1133522.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133522",
@@ -47679,6 +48332,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-20-montbell-1133523.jpg",
    "ai_article": "2026-10-20-montbell-1133523",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133523",
@@ -47749,6 +48403,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-10-montbell-1133524.jpg",
    "ai_article": "2026-11-10-montbell-1133524",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133524",
@@ -47826,6 +48481,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133525",
@@ -47896,6 +48552,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133526",
@@ -47966,6 +48623,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133528",
@@ -48040,6 +48698,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/montbell-1133529.jpg",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133529",
@@ -48110,6 +48769,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/montbell-1133530.jpg",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133530",
@@ -48184,6 +48844,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/montbell-1133531.jpg",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133531",
@@ -48254,6 +48915,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133532",
@@ -48327,6 +48989,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133543",
@@ -48400,6 +49063,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1133544",
@@ -48478,6 +49142,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "poles",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1140189",
@@ -48558,6 +49223,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "poles",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1140191",
@@ -48643,6 +49309,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "poles",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1140250",
@@ -48723,6 +49390,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "poles",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1140251",
@@ -48801,6 +49469,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "poles",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1140252",
@@ -48879,6 +49548,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "poles-fold",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1140265",
@@ -48957,6 +49627,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "poles-fold",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1140266",
@@ -49035,6 +49706,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "poles-fold",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1140267",
@@ -49113,6 +49785,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "poles-fold",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1140271",
@@ -49191,6 +49864,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "poles-fold",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1140272",
@@ -49269,6 +49943,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=2328313",
@@ -49347,6 +50022,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=2328314",
@@ -49420,6 +50096,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=2328315",
@@ -49493,6 +50170,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=2328316",
@@ -49567,6 +50245,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=2328317",
@@ -49641,6 +50320,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=2328318",
@@ -49721,6 +50401,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=2328319",
@@ -49801,6 +50482,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=2328320",
@@ -49878,6 +50560,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=2328321",
@@ -49955,6 +50638,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=2328322",
@@ -50032,6 +50716,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=2328323",
@@ -50109,6 +50794,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=2328324",
@@ -50180,6 +50866,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1102575",
@@ -50249,6 +50936,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1102576",
@@ -50318,6 +51006,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1102582",
@@ -50387,6 +51076,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1106790",
@@ -50456,6 +51146,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1102551",
@@ -50525,6 +51216,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1106723",
@@ -50594,6 +51286,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1102560",
@@ -50662,6 +51355,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1102585",
@@ -50731,6 +51425,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "bib",
    "sources": [
     {
      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1102591",
@@ -50799,6 +51494,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/aurora-tex-light-380dx",
@@ -50866,6 +51562,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/aurora-tex-light-480dx",
@@ -50933,6 +51630,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/aurora-tex-light-630dx",
@@ -51000,6 +51698,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/aurora-tex-light-780dx",
@@ -51067,6 +51766,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/aurora-tex-light-900dx",
@@ -51134,6 +51834,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/aurora-tex-light-1100dx",
@@ -51201,6 +51902,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/drydrate-bag-310dx",
@@ -51268,6 +51970,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/drydrate-bag-430dx",
@@ -51335,6 +52038,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/drydrate-bag-470dx",
@@ -51402,6 +52106,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/drydrate-bag-630dx",
@@ -51469,6 +52174,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/drydrate-bag-900dx",
@@ -51536,6 +52242,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/revibe-bag-0",
@@ -51603,6 +52310,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/revibe-bag-8",
@@ -51669,6 +52377,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/web-aurora-light-600-dx",
@@ -51735,6 +52444,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/minimarhythm-zero",
@@ -51800,6 +52510,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sleep",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/sonae-bag-350dx",
@@ -51875,6 +52586,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/windrex-shell-jacket",
@@ -51950,6 +52662,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/windrex-shell-pants",
@@ -52024,6 +52737,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/hinoc-mountain-parka-unisex",
@@ -52098,6 +52812,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/at-3l-weather-shield-jk",
@@ -52172,6 +52887,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/at-3l-weather-shield-pt",
@@ -52248,6 +52964,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-down",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/aurora-down-pants-1",
@@ -52324,6 +53041,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-down",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/minimarythm-down-pants",
@@ -52398,6 +53116,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest-down",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/aurora-tex-stand-collar-down-vest",
@@ -52474,6 +53193,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest-down",
    "sources": [
     {
      "url": "https://store.nanga.jp/products/liteforce-down-vt",
@@ -52544,6 +53264,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-24-osprey-kestrel-38.jpg",
    "ai_article": "2026-10-24-osprey-kestrel-38",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.bluesheep.co.jp/store/g/gOS50383003006/",
@@ -52617,6 +53338,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-08-osprey-stratos-24.jpg",
    "ai_article": "2026-12-08-osprey-stratos-24",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.bluesheep.co.jp/store/g/gOS50370001/",
@@ -52682,6 +53404,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-22-osprey-talon-22.jpg",
    "ai_article": "2026-12-22-osprey-talon-22",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.bluesheep.co.jp/store/g/gOS52466001001",
@@ -52761,6 +53484,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-04-patagonia-torrentshell-3l-jacket-m.jpg",
    "ai_article": "2026-12-04-patagonia-torrentshell-3l-jacket-m",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/mens-torrentshell-3-layer-rain-jacket/85241.html",
@@ -52838,6 +53562,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/womens-torrentshell-3-layer-rain-jacket/85246.html",
@@ -52910,6 +53635,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/mens-boulder-fork-waterproof-rain-jacket/85140.html",
@@ -52988,6 +53714,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/mens-granite-crest-waterproof-rain-jacket/85415.html",
@@ -53065,6 +53792,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-04-patagonia-granite-crest-jacket-w.jpg",
    "ai_article": "2026-11-04-patagonia-granite-crest-jacket-w",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/womens-granite-crest-waterproof-rain-jacket/85420.html",
@@ -53138,6 +53866,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/mens-torrentshell-3-layer-rain-pants-regular/85266.html",
@@ -53217,6 +53946,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/mens-houdini-windbreaker-jacket/24142.html",
@@ -53298,6 +54028,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-16-patagonia-nano-puff-jacket-m.jpg",
    "ai_article": "2026-10-16-patagonia-nano-puff-jacket-m",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/mens-nano-puff-insulated-jacket/84213.html",
@@ -53375,6 +54106,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/mens-r1-fleece-midlayer-jacket/40129.html",
@@ -53455,6 +54187,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-20-patagonia-down-sweater-m.jpg",
    "ai_article": "2026-11-20-patagonia-down-sweater-m",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/mens-down-sweater/84675.html",
@@ -53526,6 +54259,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-12-patagonia-terravia-pack-22l.jpg",
    "ai_article": "2026-12-12-patagonia-terravia-pack-22l",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/terravia-pack-22-liters/48906.html",
@@ -53606,6 +54340,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-18-patagonia-r1-air-full-zip-hoody-w.jpg",
    "ai_article": "2026-12-18-patagonia-r1-air-full-zip-hoody-w",
+   "icon": "fleece-hood",
    "sources": [
     {
      "url": "https://www.patagonia.jp/product/womens-r1-air-full-zip-technical-fleece-hoody/40260.html",
@@ -53670,6 +54405,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-12-salomon-x-ultra-5-mid-gore-tex-m.jpg",
    "ai_article": "2026-11-12-salomon-x-ultra-5-mid-gore-tex-m",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://salomon.jp/collections/x-ultra-5/products/x-ultra-5-mid-gore-tex-l477542",
@@ -53755,6 +54491,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-05-salomon-trailblazer-20.jpg",
    "ai_article": "2026-12-05-salomon-trailblazer-20",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://salomon.jp/products/trailblazer-20-lc24628",
@@ -53828,6 +54565,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-12-10-salomon-x-ultra-360-mid-gore-tex-m.jpg",
    "ai_article": "2026-12-10-salomon-x-ultra-360-mid-gore-tex-m",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://salomon.jp/products/x-ultra-360-mid-gore-tex-l474476",
@@ -53899,6 +54637,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-15-scarpa-zodiac-tech-gtx-wmn.jpg",
    "ai_article": "2026-11-15-scarpa-zodiac-tech-gtx-wmn",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.bluesheep.co.jp/store/g/gSC22118001370",
@@ -53972,6 +54711,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-18-sirio-pf46-4.jpg",
    "ai_article": "2026-10-18-sirio-pf46-4",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.sirio.co.jp/catalog.pdf",
@@ -54040,6 +54780,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent-l",
    "sources": [
     {
      "url": "https://ec.snowpeak.co.jp/item/SNP0126A0029",
@@ -54101,6 +54842,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent-l",
    "sources": [
     {
      "url": "https://ec.snowpeak.co.jp/item/SNP0117A0604",
@@ -54163,6 +54905,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "tent-l",
    "sources": [
     {
      "url": "https://ec.snowpeak.co.jp/item/SNP0116A0768",
@@ -54237,6 +54980,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://ec.snowpeak.co.jp/item/SNP0126A3876",
@@ -54311,6 +55055,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://ec.snowpeak.co.jp/item/SNP0126A3855",
@@ -54384,6 +55129,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://ec.snowpeak.co.jp/item/SNP0126A3854",
@@ -54457,6 +55203,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://ec.snowpeak.co.jp/item/SNP0126A3875",
@@ -54532,6 +55279,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://ec.snowpeak.co.jp/item/SNP0126A1878",
@@ -54606,6 +55354,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://ec.snowpeak.co.jp/item/SNP0126A1838",
@@ -54680,6 +55429,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://ec.snowpeak.co.jp/item/SNP0126A1837",
@@ -54755,6 +55505,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece-hood",
    "sources": [
     {
      "url": "https://ec.snowpeak.co.jp/item/SNP0126A1833",
@@ -54829,6 +55580,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NF02512",
@@ -54910,6 +55662,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NF02511",
@@ -54985,6 +55738,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NF52612",
@@ -55060,6 +55814,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NF02519",
@@ -55133,6 +55888,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shoe",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NF02517",
@@ -55201,6 +55957,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/tnf-summit-verte-sa-gtx.jpg",
    "ai_article": "",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NF02515",
@@ -55271,6 +56028,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-07-tnf-tellus-35.jpg",
    "ai_article": "2026-11-07-tnf-tellus-35",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NM62368",
@@ -55355,6 +56113,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/tnf-tellus-45.jpg",
    "ai_article": "",
+   "icon": "pack-l",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NM62367",
@@ -55428,6 +56187,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/tnf-tellus-25.jpg",
    "ai_article": "",
+   "icon": "pack-s",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NM62369",
@@ -55508,6 +56268,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-10-12-tnf-climb-light-jacket-m.jpg",
    "ai_article": "2026-10-12-tnf-climb-light-jacket-m",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NP12501",
@@ -55601,6 +56362,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NPW12501",
@@ -55677,6 +56439,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/tnf-gar-light-rain-jacket.jpg",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NP12665",
@@ -55746,6 +56509,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NP62510",
@@ -55817,6 +56581,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NP12503",
@@ -55886,6 +56651,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/ND92555",
@@ -55961,6 +56727,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "sweat",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NL22621",
@@ -56033,6 +56800,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NB82501",
@@ -56102,6 +56870,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NB32510",
@@ -56174,6 +56943,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NDW92555",
@@ -56245,6 +57015,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest-down",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NDW92557",
@@ -56319,6 +57090,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/ND92553?outlet",
@@ -56393,6 +57165,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/ND92652",
@@ -56468,6 +57241,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/ND92215?outlet",
@@ -56544,6 +57318,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/ND92451",
@@ -56620,6 +57395,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NDW92451",
@@ -56698,6 +57474,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/ND92550?outlet",
@@ -56776,6 +57553,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NDW92550?outlet",
@@ -56848,6 +57626,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/ND92520",
@@ -56929,6 +57708,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NY82510?outlet",
@@ -57002,6 +57782,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/tnf-denali-jacket-m-2026.jpg",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://www.goldwin.co.jp/ap/item/i/m/NA62650",
@@ -57085,6 +57866,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26131ad",
@@ -57155,6 +57937,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26823sk",
@@ -57230,6 +58013,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down-hood",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt262-18-q4",
@@ -57304,6 +58088,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26129ad",
@@ -57378,6 +58163,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26130ad",
@@ -57447,6 +58233,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26126ad",
@@ -57520,6 +58307,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26125ad",
@@ -57593,6 +58381,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "fleece",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26124ad",
@@ -57667,6 +58456,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26805sk",
@@ -57736,6 +58526,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "wind",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt262-04-q3",
@@ -57811,6 +58602,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "jacket",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26317sk-ec",
@@ -57885,6 +58677,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt25010sk",
@@ -57954,6 +58747,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://wildthings.jp/products/fsp03261u0002",
@@ -58028,6 +58822,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26806sk",
@@ -58097,6 +58892,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt262-05-q3",
@@ -58172,6 +58968,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26318sk-ec",
@@ -58246,6 +59043,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "vest-down",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26140sk",
@@ -58321,6 +59119,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "down",
    "sources": [
     {
      "url": "https://wildthings.jp/products/wt26458sk-sd",
@@ -58393,6 +59192,7 @@
    "rakuten_url": "",
    "ai_image": "img/products/workman-g2300068499029.jpg",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://workman.jp/shop/g/g2300068499029/",
@@ -58462,6 +59262,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "pants-rain",
    "sources": [
     {
      "url": "https://workman.jp/shop/g/g2300068523021/",
@@ -58531,6 +59332,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://workman.jp/shop/g/g2300068542039/",
@@ -58601,6 +59403,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://workman.jp/shop/g/g2300068244032/",
@@ -58675,6 +59478,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "suit",
    "sources": [
     {
      "url": "https://workman.jp/shop/g/g2300068245039/",
@@ -58745,6 +59549,7 @@
    "rakuten_url": "",
    "ai_image": "",
    "ai_article": "",
+   "icon": "shell",
    "sources": [
     {
      "url": "https://workman.jp/shop/g/g2300068247026/",
@@ -58820,6 +59625,7 @@
    "rakuten_url": "",
    "ai_image": "img/articles/2026-11-26-zamberlan-fujiyama-nw-gt.jpg",
    "ai_article": "2026-11-26-zamberlan-fujiyama-nw-gt",
+   "icon": "boot",
    "sources": [
     {
      "url": "https://www.caravan-web.com/c/category/shoes/shoes-trekking/1120146",

@@ -43,17 +43,12 @@ try {
 } catch {}
 // 一覧用の軽い写真（tools/make_thumbs.py）。crop=true は商品のところだけの 4:3。無いときは onerror で元の写真に戻す
 const thumbOf = (path, crop) => { const m = String(path || "").match(/^img\/(articles|products)\/(.+)\.jpg$/); return m ? `img/thumb/${m[1]}-${m[2]}${crop ? "-c" : ""}.webp` : path || ""; };
-// 写真が無い商品には、種類の絵を出す
-const CAT_ICON = {
-  boots: '<path d="M6 3.5h6v7l6.5 3.2c1.6.8 2.5 2 2.5 3.6v1.2H4.5V9z"/><path d="M4.5 18.5V21H21v-2.5M12 6h-2.5M12 8.5h-2.5"/>',
-  pack: '<path d="M6 21V9.5C6 6.5 8.5 5 12 5s6 1.5 6 4.5V21z"/><path d="M9.5 5V3h5v2M9 21v-6.5h6V21M6 11.5h12"/>',
-  wear: '<path d="M9 3l3 2 3-2 5 3.5-2 5-1.5-.8V21h-9V10.7L6 11.5l-2-5z"/><path d="M12 5v16"/>',
-  rain: '<path d="M9 3.5C9 2.7 10 2 12 2s3 .7 3 1.5L20 7l-2 5-1.5-.8V21h-9v-9.8L6 12 4 7z"/><path d="M12 6v15M9 3.5c0 1.5 1.2 2.5 3 2.5s3-1 3-2.5"/>',
-  pants: '<path d="M7.5 3h9l1.5 18h-4.5L12 10l-1.5 11H6z"/><path d="M7.2 6h9.6"/>',
-  poles: '<path d="M8 3l2 15.5M16 3l-2 15.5M6.5 3h3M14.5 3h3M8.8 17h2.6M12.6 17h2.6"/><path d="M10 18.5l.3 2.5M14 18.5l-.3 2.5"/>',
-  tent: '<path d="M12 4.5L2.5 20h19z"/><path d="M12 4.5V20M8.5 20l3.5-7 3.5 7"/>',
-};
-const catIcon = (c) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${CAT_ICON[c] || CAT_ICON.wear}</svg>`;
+// 写真が無い商品には、形に合ったイラストを出す（img/icon。どれを出すかは tools/icon-of.mjs が決めて products.json の icon に入れる）
+const CAT_ICON = { boots: "boot", pack: "pack-s", wear: "jacket", rain: "shell", pants: "pants", tent: "tent", poles: "poles", down: "down-hood", gtx: "shell" };
+const iconImg = (name) => `<img class="ic" src="${SITE_BASE}img/icon/${name}.svg" alt="" width="120" height="120" loading="lazy">`;
+const catIcon = (x) => iconImg((x && x.icon) || CAT_ICON[(x && x.category) || x] || "jacket");
+// 写真を読めなかったときも、イラストに替える
+const noPhoto = (img, name) => { const s = document.createElement("span"); s.className = "noimg"; s.innerHTML = iconImg(name || "jacket"); img.replaceWith(s); };
 // 一覧に出す仕様の文：同じ重さの繰り返しや「公式記載」を省いて短くする
 const tidySpec = (s) => String(s || "").replace(/(\d[\d,.]*g)（約?\1（([^（）]*)）*）/g, "$1（$2）").replace(/。?公式記載(（サイズの記載なし）)?/g, "").replace(/。?片足かペアかの記載なし/g, "").replace(/（公式の記載）|（）|[（(]平均重量[）)]|（本体重量）/g, "").replace(/重量\s*（/g, "（").replace(/片足標準/g, "片足").replace(/（（([^（）]*)））/g, "（$1）");
 window.yfEntry = () => { try { return sessionStorage.getItem("yf-entry") || "other"; } catch { return "other"; } };

@@ -1,6 +1,7 @@
 // 使い方: node tools/build-product-pages.mjs   data/master/*.json → products/<id>.html（商品詳細ページ）
 // 構成：基本情報／主な特徴／メーカー公表の仕様／ヤマフィットの評価（メリット・デメリット・向いている人・向いていない人・購入前の注意点）／参考情報源／購入先
 // 購入リンク（楽天など）は js/shop.js が表示時に作る。URLが未確認のものは作らない。
+import { iconOf } from "./icon-of.mjs";
 import fs from "node:fs";
 import { SITE_URL, esc, head, chrome, thumb } from "./shell.mjs";
 import { ARTICLES } from "../content/articles.mjs";
@@ -66,21 +67,21 @@ for (const p of masters) {
     "山行の前には、最新の気象とルートの状況を必ずご確認ください。",
   ].filter(Boolean);
   const cs = (e.concerns || []).map((c) => CONCERN[c]).filter(Boolean);
-  const rel = (list) => list.map((q) => `<a class="prod-card" href="${q.id}.html">${IMGS[q.id] && fs.existsSync(IMGS[q.id].image) ? `<span class="prod-img"><img src="../${esc(thumb(IMGS[q.id].image, true))}" alt="" width="400" height="300" loading="lazy"></span>` : ""}<span class="eyebrow">${esc(q.brand)}</span><b>${esc(q.name)}</b><span class="prod-meta">${q.price ? `¥${q.price.toLocaleString()}（税込）` : "価格：不明"}</span></a>`).join("");
+  const rel = (list) => list.map((q) => `<a class="prod-card" href="${q.id}.html">${IMGS[q.id] && fs.existsSync(IMGS[q.id].image) ? `<span class="prod-img"><img src="../${esc(thumb(IMGS[q.id].image, true))}" alt="" width="400" height="300" loading="lazy"></span>` : `<span class="prod-img"><span class="noimg"><img class="ic" src="../img/icon/${iconOf(q)}.svg" alt="" width="120" height="120" loading="lazy"></span></span>`}<span class="eyebrow">${esc(q.brand)}</span><b>${esc(q.name)}</b><span class="prod-meta">${q.price ? `¥${q.price.toLocaleString()}（税込）` : "価格：不明"}</span></a>`).join("");
   const ld = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Product", name: title, brand: { "@type": "Brand", name: p.brand }, description: e.summary || desc })}</script>\n`;
   const c = chrome("../");
   fs.writeFileSync(`products/${p.id}.html`, `${head(title, desc, `/products/${p.id}.html`, ld)}
 ${c.top}
 <main class="doc doc--wide doc--product">
   <div class="crumb"><a href="../index.html">ホーム</a> ／ <a href="../category.html?c=${p.category}">${esc(KIND[p.category] || p.category)}</a> ／ <a href="../categories.html?b=${encodeURIComponent(p.brand)}">${esc(p.brand)}</a></div>
-  <div class="p-top${IMGS[p.id] && fs.existsSync(IMGS[p.id].image) || RKI[p.id] && RKI[p.id].image ? "" : " p-top--noimg"}">
+  <div class="p-top${IMGS[p.id] && fs.existsSync(IMGS[p.id].image) || RKI[p.id] && RKI[p.id].image ? "" : " p-top--ic"}">
     ${IMGS[p.id] && fs.existsSync(IMGS[p.id].image) ? `<figure class="a-fig">
       <img src="../${esc(IMGS[p.id].image)}" alt="${esc(p.brand + " " + p.name)}の特徴をまとめたイメージ画像（AI生成）" width="${IMGS[p.id].w}" height="${IMGS[p.id].h}" loading="eager" fetchpriority="high" data-vt>
       <figcaption>画像はAIで作成したイメージです。実際の商品とは細部が異なる場合があります。${IMGS[p.id].article ? `<br><a href="../articles/${esc(IMGS[p.id].article)}.html">この商品の紹介記事を読む</a>` : ""}</figcaption>
     </figure>` : RKI[p.id] && RKI[p.id].image ? `<figure class="a-fig">
       <img src="${esc(RKI[p.id].image)}" alt="${esc(p.brand + " " + p.name)}" width="400" height="400" loading="eager" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">
       <figcaption>画像：楽天市場の販売ページ（${esc(RKI[p.id].shop || "")}）より。色・仕様は販売ページでご確認ください。</figcaption>
-    </figure>` : ""}
+    </figure>` : `<figure class="a-fig p-ic"><span class="noimg"><img class="ic" src="../img/icon/${iconOf(p)}.svg" alt="" width="120" height="120"></span><figcaption>種類を表すイラストです。実際の色や形は、購入先の写真でご確認ください。</figcaption></figure>`}
     <div class="p-info">
       <span class="p-brand">${esc(p.brand)}</span>
       <h1 class="article-title">${esc(p.name)}</h1>

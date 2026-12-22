@@ -53,7 +53,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   // ── ブランドを選ぶ前：カテゴリのタイル＋ブランドの一覧 ──
   const used = new Set();
-  const tileImg = (id, fn) => { const p = products.find((x) => fn(x) && x.ai_image && !used.has(x.id) && !(id === "wear" && /ダウン/.test(x.name)) && !/sperro/.test(x.id) && !(id === "boots" && /ラバー/.test(x.name))); if (!p) return `<span class="noimg">${catIcon({ down: "wear", gtx: "rain" }[id] || id)}</span>`; used.add(p.id); return `<img src="${SITE_BASE}${escF2(thumbOf(p.ai_image, true))}" alt="" width="400" height="300" loading="lazy">`; };
+  const tileImg = (id, fn) => { const p = products.find((x) => fn(x) && x.ai_image && !used.has(x.id) && !(id === "wear" && /ダウン/.test(x.name)) && !/sperro/.test(x.id) && !(id === "boots" && /ラバー/.test(x.name))); if (!p) return `<span class="noimg">${catIcon(id)}</span>`; used.add(p.id); return `<img src="${SITE_BASE}${escF2(thumbOf(p.ai_image, true))}" alt="" width="400" height="300" loading="lazy">`; };
   const drawHub = () => {
     document.title = "カテゴリ｜ヤマフィット";
     const tiles = TILES.map(([id, label, fn]) => `<a class="ftile" href="${SITE_BASE}category.html?c=${id}">${tileImg(id, fn)}<b>${label}</b><small>${products.filter(fn).length}</small></a>`).join("");
