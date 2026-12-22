@@ -7,7 +7,12 @@
 - 背景の雪山：img/top/day.webp（昼）・dusk.webp（朝夕と夜）。tools/terrain/ の pano.c → go.sh → grade.py で描いたもの。ふだんは触らない。
 - 商品の切り抜き：img/cut/<商品id>.webp。tools/cutout/run.py が作り、tools/make_thumbs.py が一覧用の正方形の写真（img/thumb/*-c.webp）にする。
 - 押せるものは白い面＋線（--tap）か、藍・黄の塗り。読むだけの面は --mist で、線を付けない。
-- 「重さと値段で探す」：data/plot.json（tools/build-map.mjs）と js/home.js。
+- 「迷ったら、この3つ」：data/picks.json（手で書く。公式に書かれた事実だけ。在庫なしなら次の候補に自動で替わる）→ tools/build-map.mjs → data/home.json・data/list/<種類>.json。カードは js/shop.js の pickCard。
+- 種類のページ（category.html）は data/list/<種類>.json だけを読む。写真のある商品が先、無い商品は下に細い行で出す。値段と重さのつまみは「しぼる」ボタンの中（js/category.js）。
+- ホームの検索は data/find.json。products.json（1.6MB）は読まない。
+- 防水の短い表示（wp）は tools/build-products.mjs の wpOf。公式に「防水ではない」とあれば出さない。
+- 購入ボタン（js/shop.js の offerButtons）：いちばん上に大きいボタン1つ、残りの店は小さく横に並べる。
 - 写真が無い商品のイラスト：img/icon（tools/icons.py が描く）。どれを出すかは tools/icon-of.mjs。
+- 切り抜きの欠け：tools/cutout/mend.json に直し方を書く（mend.py。上着は反対側の袖で補う）。
 - 引き出し線：tools/cutout/find_lines.py が見つけて lines.json に書き、isolate.py が生地の色で塗り直す。
 - 確認用：トップに ?h=11（昼）?h=18（夕方）を付けると、空の色を変えて見られる。

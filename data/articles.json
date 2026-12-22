@@ -134,6 +134,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "tnf-climb-light-jacket-m",
   "week": "2026-10-12",
   "day": 0,
   "slot": "outer",
@@ -148,6 +149,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "gregory-zulu-30",
   "week": "2026-10-12",
   "day": 1,
   "slot": "pack",
@@ -162,6 +164,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "millet-miv03255",
   "week": "2026-10-12",
   "day": 2,
   "slot": "outer",
@@ -176,6 +179,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "caravan-grandking-gk85",
   "week": "2026-10-12",
   "day": 3,
   "slot": "shoes",
@@ -190,6 +194,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "patagonia-nano-puff-jacket-m",
   "week": "2026-10-12",
   "day": 4,
   "slot": "outer",
@@ -204,6 +209,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "karrimor-501205",
   "week": "2026-10-12",
   "day": 5,
   "slot": "pack",
@@ -218,6 +224,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "sirio-pf46-4",
   "week": "2026-10-12",
   "day": 6,
   "slot": "shoes",
@@ -232,6 +239,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "patagonia-torrentshell-3l-jacket-w",
   "week": "2026-10-19",
   "day": 0,
   "slot": "outer"
@@ -245,6 +253,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "montbell-1133523",
   "week": "2026-10-19",
   "day": 1,
   "slot": "pack",
@@ -259,6 +268,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "arcteryx-atom-hoody-m",
   "week": "2026-10-19",
   "day": 2,
   "slot": "outer",
@@ -273,6 +283,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "merrell-moab-3-mid-gore-tex-w",
   "week": "2026-10-19",
   "day": 3,
   "slot": "shoes",
@@ -287,6 +298,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "marmot-able-down-jacket-750fp-m",
   "week": "2026-10-19",
   "day": 4,
   "slot": "outer",
@@ -301,6 +313,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "osprey-kestrel-38",
   "week": "2026-10-19",
   "day": 5,
   "slot": "pack",
@@ -315,6 +328,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "lasportiva-tx5-evo-mid-gtx",
   "week": "2026-10-19",
   "day": 6,
   "slot": "shoes",
@@ -329,6 +343,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "finetrack-everbreath-photon-jacket-w",
   "week": "2026-10-26",
   "day": 0,
   "slot": "outer",
@@ -343,6 +358,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "karrimor-501206",
   "week": "2026-10-26",
   "day": 1,
   "slot": "pack",
@@ -357,6 +373,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "millet-miv03261",
   "week": "2026-10-26",
   "day": 2,
   "slot": "outer",
@@ -371,6 +388,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "caravan-grandking-gk-alt-hi",
   "week": "2026-10-26",
   "day": 3,
   "slot": "shoes",
@@ -385,6 +403,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "montbell-1128733",
   "week": "2026-10-26",
   "day": 4,
   "slot": "outer",
@@ -399,6 +418,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "gregory-citro-24",
   "week": "2026-10-26",
   "day": 5,
   "slot": "pack"
@@ -412,6 +432,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "montbell-1129766",
   "week": "2026-10-26",
   "day": 6,
   "slot": "shoes",
@@ -426,6 +447,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "mhw-kor-airshell-warm-hoody",
   "week": "2026-11-02",
   "day": 0,
   "slot": "outer",
@@ -440,6 +462,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "gregory-maya-20",
   "week": "2026-11-02",
   "day": 1,
   "slot": "pack",
@@ -454,6 +477,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "patagonia-granite-crest-jacket-w",
   "week": "2026-11-02",
   "day": 2,
   "slot": "outer",
@@ -468,6 +492,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "caravan-c1-02s",
   "week": "2026-11-02",
   "day": 3,
   "slot": "shoes",
@@ -482,6 +507,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "montbell-1101706",
   "week": "2026-11-02",
   "day": 4,
   "slot": "outer",
@@ -496,6 +522,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "tnf-tellus-35",
   "week": "2026-11-02",
   "day": 5,
   "slot": "pack",
@@ -510,6 +537,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "montbell-1129718",
   "week": "2026-11-02",
   "day": 6,
   "slot": "shoes",
@@ -524,6 +552,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "arcteryx-beta-ar-jacket-m",
   "week": "2026-11-09",
   "day": 0,
   "slot": "outer",
@@ -538,6 +567,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "montbell-1133524",
   "week": "2026-11-09",
   "day": 1,
   "slot": "pack",
@@ -552,6 +582,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "millet-miv10730",
   "week": "2026-11-09",
   "day": 2,
   "slot": "outer",
@@ -566,6 +597,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "salomon-x-ultra-5-mid-gore-tex-m",
   "week": "2026-11-09",
   "day": 3,
   "slot": "shoes",
@@ -580,6 +612,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "montbell-1101660",
   "week": "2026-11-09",
   "day": 4,
   "slot": "outer",
@@ -594,6 +627,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "millet-mis0756",
   "week": "2026-11-09",
   "day": 5,
   "slot": "pack",
@@ -608,6 +642,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "scarpa-zodiac-tech-gtx-wmn",
   "week": "2026-11-09",
   "day": 6,
   "slot": "shoes",
@@ -622,6 +657,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "montbell-1128783",
   "week": "2026-11-16",
   "day": 0,
   "slot": "outer",
@@ -636,6 +672,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "karrimor-501208",
   "week": "2026-11-16",
   "day": 1,
   "slot": "pack",
@@ -650,6 +687,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "mammut-aenergy-ml-air-jacket-af-m",
   "week": "2026-11-16",
   "day": 2,
   "slot": "outer",
@@ -664,6 +702,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "asolo-tahoe-winter-gtx-m",
   "week": "2026-11-16",
   "day": 3,
   "slot": "shoes",
@@ -678,6 +717,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "patagonia-down-sweater-m",
   "week": "2026-11-16",
   "day": 4,
   "slot": "outer",
@@ -692,6 +732,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "arcteryx-mantis-26-backpack",
   "week": "2026-11-16",
   "day": 5,
   "slot": "pack",
@@ -706,6 +747,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "montbell-1129793",
   "week": "2026-11-16",
   "day": 6,
   "slot": "shoes",
@@ -720,6 +762,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "mammut-microlayer-3-hs-hooded-jacket-af-m",
   "week": "2026-11-23",
   "day": 0,
   "slot": "outer",
@@ -734,6 +777,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "gregory-stout-35",
   "week": "2026-11-23",
   "day": 1,
   "slot": "pack",
@@ -748,6 +792,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "montbell-1101675",
   "week": "2026-11-23",
   "day": 2,
   "slot": "outer",
@@ -762,6 +807,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "zamberlan-fujiyama-nw-gt",
   "week": "2026-11-23",
   "day": 3,
   "slot": "shoes",
@@ -776,6 +822,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "arcteryx-beta-jacket-m",
   "week": "2026-11-23",
   "day": 4,
   "slot": "outer",
@@ -790,6 +837,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "mammut-alto-22",
   "week": "2026-11-23",
   "day": 5,
   "slot": "pack",
@@ -804,6 +852,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "caravan-c1-dl-low",
   "week": "2026-11-23",
   "day": 6,
   "slot": "shoes",
@@ -818,6 +867,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "mhw-polartec-power-grid-fz-hoody",
   "week": "2026-11-30",
   "day": 0,
   "slot": "outer",
@@ -832,6 +882,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "gregory-zulu-24-lt",
   "week": "2026-11-30",
   "day": 1,
   "slot": "pack",
@@ -846,6 +897,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "montbell-1101529",
   "week": "2026-11-30",
   "day": 2,
   "slot": "outer",
@@ -860,6 +912,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "mammut-ducan-3-low-gtx-w",
   "week": "2026-11-30",
   "day": 3,
   "slot": "shoes",
@@ -874,6 +927,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "patagonia-torrentshell-3l-jacket-m",
   "week": "2026-11-30",
   "day": 4,
   "slot": "outer",
@@ -888,6 +942,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "salomon-trailblazer-20",
   "week": "2026-11-30",
   "day": 5,
   "slot": "pack",
@@ -902,6 +957,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "columbia-peakfreak-3-mid-outdry-wide",
   "week": "2026-11-30",
   "day": 6,
   "slot": "shoes",
@@ -916,6 +972,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "marmot-gtx-nika-jacket-2-w",
   "week": "2026-12-07",
   "day": 0,
   "slot": "outer",
@@ -930,6 +987,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "osprey-stratos-24",
   "week": "2026-12-07",
   "day": 1,
   "slot": "pack",
@@ -944,6 +1002,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "finetrack-polygon-ul-jacket-m",
   "week": "2026-12-07",
   "day": 2,
   "slot": "outer",
@@ -958,6 +1017,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "salomon-x-ultra-360-mid-gore-tex-m",
   "week": "2026-12-07",
   "day": 3,
   "slot": "shoes",
@@ -972,6 +1032,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "arcteryx-cerium-jacket-w",
   "week": "2026-12-07",
   "day": 4,
   "slot": "outer",
@@ -986,6 +1047,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "patagonia-terravia-pack-22l",
   "week": "2026-12-07",
   "day": 5,
   "slot": "pack",
@@ -1000,6 +1062,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "columbia-peakfreak-titanium-mid-outdry-w",
   "week": "2026-12-07",
   "day": 6,
   "slot": "shoes",
@@ -1014,6 +1077,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "mhw-ghost-whisperer-hoody",
   "week": "2026-12-14",
   "day": 0,
   "slot": "outer",
@@ -1028,6 +1092,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "mammut-ducan-32",
   "week": "2026-12-14",
   "day": 1,
   "slot": "pack",
@@ -1042,6 +1107,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "marmot-gtx-frey-jacket-m",
   "week": "2026-12-14",
   "day": 2,
   "slot": "outer",
@@ -1056,6 +1122,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "merrell-moab-speed-2-mid-gore-tex-m",
   "week": "2026-12-14",
   "day": 3,
   "slot": "shoes",
@@ -1070,6 +1137,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "patagonia-r1-air-full-zip-hoody-w",
   "week": "2026-12-14",
   "day": 4,
   "slot": "outer",
@@ -1084,6 +1152,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "mammut-lithium-20",
   "week": "2026-12-14",
   "day": 5,
   "slot": "pack",
@@ -1098,6 +1167,7 @@
   "cats": [
    "boots"
   ],
+  "pid": "lasportiva-ultra-raptor-3-mid-women-gtx",
   "week": "2026-12-14",
   "day": 6,
   "slot": "shoes",
@@ -1112,6 +1182,7 @@
   "cats": [
    "wear"
   ],
+  "pid": "montbell-1101709",
   "week": "2026-12-21",
   "day": 0,
   "slot": "outer",
@@ -1126,6 +1197,7 @@
   "cats": [
    "pack"
   ],
+  "pid": "osprey-talon-22",
   "week": "2026-12-21",
   "day": 1,
   "slot": "pack",
@@ -1140,6 +1212,7 @@
   "cats": [
    "rain"
   ],
+  "pid": "millet-miv03168",
   "week": "2026-12-21",
   "day": 2,
   "slot": "outer",

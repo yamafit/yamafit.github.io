@@ -18,12 +18,12 @@ document.addEventListener("DOMContentLoaded", async () => {
   const input = document.getElementById("item-q");
   const box = document.getElementById("item-results");
   let products = [], loaded = null;
-  const loadItems = () => (loaded ||= fetch("data/products.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => { products = d.products; }).catch(() => {}));
+  const loadItems = () => (loaded ||= fetch("data/find.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => { products = d; }).catch(() => {}));
   input.addEventListener("focus", loadItems, { once: true });
   // スマホでは、結果が見えるように検索の箱を上へ寄せる
   input.addEventListener("focus", () => { if (innerWidth < 900) setTimeout(() => form.scrollIntoView({ behavior: "smooth", block: "start" }), 250); });
 
-  const haystack = (p) => norm([LABEL[p.category], ...(KEYWORDS[p.category] || []), p.brand, p.name, p.spec, p.for_whom, ...(p.features || [])].join(" "));
+  const haystack = (p) => norm([LABEL[p.category], ...(KEYWORDS[p.category] || []), p.brand, p.name, p.t].join(" "));
 
   async function render() {
     if (input.value.trim()) await loadItems();
@@ -32,10 +32,10 @@ document.addEventListener("DOMContentLoaded", async () => {
     const words = norm(raw).split(/\s+/).filter(Boolean);
     const hit = products.filter((p) => words.every((w) => haystack(p).includes(w))).slice(0, 30);
     const rows = hit.map((p) => {
-      return `<a class="res-item" href="#" data-product="${esc(p.id)}"><div class="res-row">${imgOrNone(p)}<span class="res-text">
+      return `<a class="res-item" href="products/${esc(p.id)}.html" data-product="${esc(p.id)}"><div class="res-row">${imgOrNone(p)}<span class="res-text">
         <span class="eyebrow">${LABEL[p.category]}</span>
         <b>${esc(p.brand)} ${esc(p.name)}</b>
-        <span class="spec">${esc(tidySpec(p.spec))}</span></span></div></a>`;
+        <span class="spec">${keyFacts(p).map(esc).join("　")}</span>${p.price ? `<span class="price-tag" style="font-size:17px">¥${p.price.toLocaleString()}</span>` : ""}</span></div></a>`;
     }).join("");
     box.innerHTML = `<div class="res-head"><span>「${esc(raw)}」のアイテム ${hit.length}件</span><button type="button" id="res-close">閉じる</button></div>
       ${rows || '<div class="empty" style="padding: 12px 0">見つかりませんでした。「登山靴」「ザック」「ポール」などで探してみてください。</div>'}

@@ -51,6 +51,8 @@ const catIcon = (x) => iconImg((x && x.icon) || CAT_ICON[(x && x.category) || x]
 const noPhoto = (img, name) => { const s = document.createElement("span"); s.className = "noimg"; s.innerHTML = iconImg(name || "jacket"); img.replaceWith(s); };
 // 一覧に出す仕様の文：同じ重さの繰り返しや「公式記載」を省いて短くする
 const tidySpec = (s) => String(s || "").replace(/(\d[\d,.]*g)（約?\1（([^（）]*)）*）/g, "$1（$2）").replace(/。?公式記載(（サイズの記載なし）)?/g, "").replace(/。?片足かペアかの記載なし/g, "").replace(/（公式の記載）|（）|[（(]平均重量[）)]|（本体重量）/g, "").replace(/重量\s*（/g, "（").replace(/片足標準/g, "片足").replace(/（（([^（）]*)））/g, "（$1）");
+// 商品の「決め手」を短く：容量・重さ・防水
+const keyFacts = (p) => [p.capacity_l ? `${p.capacity_l}L` : "", p.weight_g ? `${p.weight_g.toLocaleString()}g` : "", p.wp || ""].filter(Boolean);
 window.yfEntry = () => { try { return sessionStorage.getItem("yf-entry") || "other"; } catch { return "other"; } };
 // ig.html の投稿タイルのクリック
 document.addEventListener("click", (e) => {

@@ -14,6 +14,7 @@
    "weight_note": null,
    "material": "レザーシューズ・その他",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "ダウン/中綿",
    "size_note": null,
    "season": [
@@ -90,6 +91,7 @@
    "weight_note": null,
    "material": "GORE-TEX 2レイヤー",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -164,6 +166,7 @@
    "weight_note": null,
    "material": "レザーシューズ・その他",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "ダウン/中綿",
    "size_note": null,
    "season": [
@@ -236,6 +239,7 @@
    "weight_note": null,
    "material": "レザーシューズ・その他",
    "waterproof": null,
+   "wp": "",
    "warmth": "ダウン/中綿",
    "size_note": null,
    "season": [
@@ -311,6 +315,7 @@
    "weight_note": null,
    "material": "レザーシューズ・その他",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・素材：本体：ポリエステル 89％、ポリウレタン 11％ 裏地：ポリエステル 100％ 中わた①：ポリエステル 100％ 中わた②：ダウン 90％、フェザー 10％",
    "size_note": null,
    "season": [
@@ -387,6 +392,7 @@
    "weight_note": null,
    "material": "レザーシューズ・その他",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": "ダウン/中綿",
    "size_note": null,
    "season": [
@@ -458,6 +464,7 @@
    "weight_note": null,
    "material": "レザーシューズ・その他",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "ダウン/中綿",
    "size_note": null,
    "season": [
@@ -530,6 +537,7 @@
    "weight_note": null,
    "material": "レザーシューズ・その他",
    "waterproof": null,
+   "wp": "",
    "warmth": "ダウン/中綿",
    "size_note": null,
    "season": [
@@ -604,6 +612,7 @@
    "weight_note": "公式記載",
    "material": "レザーシューズ・その他",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -678,6 +687,7 @@
    "weight_note": "公式記載",
    "material": "レザーシューズ・その他",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -752,6 +762,7 @@
    "weight_note": null,
    "material": "レザーシューズ・その他",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -820,6 +831,7 @@
    "weight_note": null,
    "material": "レザーシューズ・その他",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -888,6 +900,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -962,6 +975,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1032,6 +1046,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1102,6 +1117,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1172,6 +1188,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1242,6 +1259,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1312,6 +1330,7 @@
    "weight_note": null,
    "material": "完全防水素材",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1387,6 +1406,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1461,6 +1481,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "Arc’teryxで最もダウンヒルに特化したセイバーシリーズは、数世代にわたる改良を経て、オフピステの過酷な環境にも耐えうる高い性能を実現した防水シェルです",
    "size_note": null,
    "season": [
@@ -1532,6 +1553,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1606,6 +1628,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1681,6 +1704,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1751,6 +1775,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1825,6 +1850,7 @@
    "weight_note": null,
    "material": "抜群の通気性を備え、ドライな状態をキープするノーバン ジャケットは、雨の中でのランニングに適した超軽量なソリューション。完全防水素材で湿気が中に入るのを防いで汗を逃してくれるから、目の前のトレイルだけに集中できます。脇の下のベントなどランニングに適したディテールで、汗を感じずにペースを保てます。",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1899,6 +1925,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -1969,6 +1996,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2044,6 +2072,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2119,6 +2148,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2189,6 +2219,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2263,6 +2294,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2339,6 +2371,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2415,6 +2448,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2490,6 +2524,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2565,6 +2600,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2635,6 +2671,7 @@
    "weight_note": null,
    "material": "雨を気にせずに過ごせて、手軽なハイキングや普段使いに適した、携行性に優れた軽量シェル。3層構造の防水素材が水分を寄せ付けず、身体の熱を逃します。裏地付きの柔らかな着心地で、お店に駆け込んでも、ルートのゴールで急な雨に見舞われても、大変なトレイルの後で友人と食事に行くときも、快適に過ごせます。",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2705,6 +2742,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2775,6 +2813,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2849,6 +2888,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2923,6 +2963,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -2993,6 +3034,7 @@
    "weight_note": null,
    "material": "変更点：PFASフリーのゴアテックスePEラミネートでアップデートし、二酸化炭素の排出量を削減しています。全周ベルト付きでシンプルにした新しいフライ開閉システム、片腿ポケット、3/4丈サイドジップで快適さと動きやすさを向上。アップデートした薄手のヘムで補強し、耐久性を高めています。",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -3067,6 +3109,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -3141,6 +3184,7 @@
    "weight_note": null,
    "material": "変更点：表地を80デニールから100デニールに変更して強度と耐久性を向上。インステップパッチにはHadron®素材を使用し、耐久性と軽量性を高めながら、しなやかさを持たせることでパッチの偏りを防止。パンツのシルエットを改良し、完全なレギュラーフィットにアップデートしました。",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -3215,6 +3259,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -3289,6 +3334,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -3364,6 +3410,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -3434,6 +3481,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "Coreloft合成素材で小雨にあっても暖かさを保ち、一年を通して高負荷アクティビティ向けダウンの代わりに着用できる一枚です",
    "size_note": null,
    "season": [
@@ -3509,6 +3557,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "Coreloft合成素材で小雨にあっても暖かさを保ち、一年を通して高負荷アクティビティ向けダウンの代わりに着用できる一枚です",
    "size_note": null,
    "season": [
@@ -3584,6 +3633,7 @@
    "weight_note": null,
    "material": "変更点：新しいFC0素材でアップデートし、サイドパネルとライニングにはリサイクル素材を使用しました。わずかにワイドな襟とゆとりのある袖口でフィット感をアップデートし、動きやすさとレイヤリングしやすさを向上。",
    "waterproof": null,
+   "wp": "",
    "warmth": "Coreloft合成素材で小雨にあっても暖かさを保ち、一年を通して高負荷アクティビティ向けダウンの代わりに着用できる一枚です",
    "size_note": null,
    "season": [
@@ -3658,6 +3708,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "アウトドアアクティビティのマストアイテムであるアトムジャケットは通気性と保温性に優れ、気温の低いスタート地点から頂上での想定外のスコールまで、さまざまなシーンに対応",
    "size_note": null,
    "season": [
@@ -3735,6 +3786,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性が最も重要となる環境で活躍するフーディ",
    "size_note": null,
    "season": [
@@ -3811,6 +3863,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性が最も重要となる環境で活躍するジャケット",
    "size_note": null,
    "season": [
@@ -3888,6 +3941,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "山での安全に欠かすことができない保温性",
    "size_note": null,
    "season": [
@@ -3964,6 +4018,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "冬のハイキングや森林限界を超えるアクティビティのためにデザインされ、寒さ、湿気、強風など、あらゆるコンディションで通気性と保温性を実現",
    "size_note": null,
    "season": [
@@ -4041,6 +4096,7 @@
    "weight_note": null,
    "material": "変更点：新しいFC0素材、FC0 DWR加工、伸縮性のあるリサイクル合成素材インサレーション100%でアップデート。新しいストレッチインサレーションで動きやすさを向上。バードロゴは刺繍で耐久性を高めています。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "Coreloft合成素材で小雨にあっても暖かさを保ち、一年を通して高負荷アクティビティ向けダウンの代わりに着用できる一枚です",
    "size_note": null,
    "season": [
@@ -4117,6 +4173,7 @@
    "weight_note": null,
    "material": "変更点：新しいFC0素材でアップデートし、サイドパネルとライニングにはリサイクル素材を使用しました。低めの襟の新しいレギュラーフィットで、レイヤリングもより簡単に。",
    "waterproof": null,
+   "wp": "",
    "warmth": "Coreloft合成素材で小雨にあっても暖かさを保ち、一年を通して高負荷アクティビティ向けダウンの代わりに着用できる一枚です",
    "size_note": null,
    "season": [
@@ -4191,6 +4248,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -4269,6 +4327,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -4345,6 +4404,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -4423,6 +4483,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "季節の変わり目のハイキングでも、冬場の軽いランニングでも、リサイクル素材を使った伸縮性のあるインサレーションが、動きを制限することなく要所の保温性を確保",
    "size_note": null,
    "season": [
@@ -4499,6 +4560,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -4569,6 +4631,7 @@
    "weight_note": null,
    "material": "見た目はスウェットシャツ、本格的なクライミングや山岳ハイキングではテクニカルレイヤーとして大活躍。柔らかな肌触りながら、毛羽立ちや抜け落ちに強い耐久性のあるポーラテックフリース素材を使用しています。さらに、驚くほどの熱効率のよさで軽暖性能に優れ、レイヤリングが必要になったときのために荷物に入れておけ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -4643,6 +4706,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -4705,6 +4769,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -4779,6 +4844,7 @@
    "weight_note": null,
    "material": "完全防水素材に加え、摩擦音がなく通気性に優れ、涼しく快適な裏地を使用して、街に映えるようにデザイン。コードルーティングを採用した薄手のStormHood™で、移動中もドライな状態を保ちます。",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -4853,6 +4919,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -4915,6 +4982,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -4977,6 +5045,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -5039,6 +5108,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -5113,6 +5183,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -5175,6 +5246,7 @@
    "weight_note": null,
    "material": "立体感のあるオーバーサイズのシルエットと最新の機能を備えた素材を組み合わせ、都会のあらゆる環境やコンディションに最適。通気性と防風・撥水性を両立した素材が必要十分な耐候性を発揮します。",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -5249,6 +5321,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -5324,6 +5397,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -5398,6 +5472,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -5473,6 +5548,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -5548,6 +5624,7 @@
    "weight_note": null,
    "material": "すっきりとしたシルエットが魅力的な、通気性のある軽量デザインのブレザー。新採用の単一素材ソフトシェルが洗練されたドレープ感を引き出し、フィット感を改善。DWR（耐久撥水）加工により確実に水を弾きます。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -5622,6 +5699,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -5685,6 +5763,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -5747,6 +5826,7 @@
    "weight_note": null,
    "material": "3層GORE-TEX、マッピング構造の化繊中綿",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": "マッピング構造の化繊中綿",
    "size_note": null,
    "season": [
@@ -5822,6 +5902,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -5892,6 +5973,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "Arc’teryxのデザインチームと先進コンセプトチームがディテールにこだわりぬいて作り上げた、超軽量の高性能ダウンジャケット",
    "size_note": null,
    "season": [
@@ -5967,6 +6049,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "Arc’teryxのデザインチームと先進コンセプトチームがディテールにこだわりぬいて作り上げた、超軽量の高性能ダウンパンツ",
    "size_note": null,
    "season": [
@@ -6042,6 +6125,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -6116,6 +6200,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -6190,6 +6275,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "登山以外のアクティビティにも幅広く使える、抜群の着心地と保温性を備えた3シーズン対応の高性能レイヤーです",
    "size_note": null,
    "season": [
@@ -6266,6 +6352,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "登山以外のアクティビティにも幅広く使える、抜群の着心地と保温性を備えた3シーズン対応の高性能ジップネックです",
    "size_note": null,
    "season": [
@@ -6342,6 +6429,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "春秋シーズンにちょうどよい保温性を備えたフリースです",
    "size_note": null,
    "season": [
@@ -6419,6 +6507,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "使用しているFortius 2.0は、中軽量の保温性、防風性、撥水性に加えて、通気性にも優れており、耐久性も抜群です",
    "size_note": null,
    "season": [
@@ -6494,6 +6583,7 @@
    "weight_note": null,
    "material": "ガンマ最軽量のパンツが登場。優れた通気性を備えた二重織りのリサイクル素材を使用し、小雨や風を防いで、予期せぬ天候や急な斜面、過酷な距離を快適に突破できるソフトシェルのハイキングパンツです。よりスリムなフィットと立体構造パターンですっきりした見た目と自然な動きを叶えるスペースを実現し、トレイルでも普段",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -6568,6 +6658,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -6643,6 +6734,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -6717,6 +6809,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -6791,6 +6884,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -6861,6 +6955,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -6935,6 +7030,7 @@
    "weight_note": null,
    "material": "クライミングに焦点を当てながら、他のアクティビティにも適したパンツ。ガンマ コレクションの着やすさに、アークテリクスで最も高性能なクライミングウェアの耐久性と機能を組み合わせています。暖かく耐候性のあるソフトシェル素材が小雨や風に対応し、ラミネート加工のヘムと袖口のドローコードですきま風や小石をシャ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -7005,6 +7101,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "ほどよい保温性を提供する起毛裏地を採用",
    "size_note": null,
    "season": [
@@ -7080,6 +7177,7 @@
    "weight_note": null,
    "material": "変更点：リサイクル素材の割合を増やし、PFASを添加しないFC0 DWR（耐久撥水）加工に変更。ファスナー式の2つの胸ポケットが収納力を向上し、1点調節式フードでフィット感の調整が簡単になりました。新しいデザインラインが、よりすっきりとしたフィットを実現。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -7155,6 +7253,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -7229,6 +7328,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -7304,6 +7404,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -7378,6 +7479,7 @@
    "weight_note": null,
    "material": "耐候性・耐摩耗性のあるナイロン（bluesign認定素材）",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -7447,6 +7549,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -7509,6 +7612,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -7579,6 +7683,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -7653,6 +7758,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -7727,6 +7833,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "肌寒い日のセッションでハードに動いた体をしっかりと保温してくれるフーディ",
    "size_note": null,
    "season": [
@@ -7801,6 +7908,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性、耐久性、抜群の動きやすさが特徴です",
    "size_note": null,
    "season": [
@@ -7876,6 +7984,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -7938,6 +8047,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -8000,6 +8110,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -8062,6 +8173,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性に優れた3Dニットデザインの軽量ハーフジップウールミッドレイヤー",
    "size_note": null,
    "season": [
@@ -8136,6 +8248,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性に優れた3Dニットデザインの軽量ウールホルター",
    "size_note": null,
    "season": [
@@ -8210,6 +8323,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性に優れた3Dニットデザインの軽量ミッドレイヤー",
    "size_note": null,
    "season": [
@@ -8284,6 +8398,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性に優れた3Dニットデザインの軽量ミッドレイヤー",
    "size_note": null,
    "season": [
@@ -8358,6 +8473,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "ハイキングはもちろん、普段使いにもぴったりの耐久性と保温性を備えたリラックスフィットのプルオーバー",
    "size_note": null,
    "season": [
@@ -8432,6 +8548,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "ハイキングはもちろん、普段使いにもぴったりの耐久性と保温性を備えたプルオーバー",
    "size_note": null,
    "season": [
@@ -8510,6 +8627,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "ハイキングはもちろん、普段使いにもぴったりの耐久性と保温性を備えたリラックスフィットのフーディ",
    "size_note": null,
    "season": [
@@ -8584,6 +8702,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "ハイキングはもちろん、普段使いにもぴったりの耐久性と保温性を備えたベスト",
    "size_note": null,
    "season": [
@@ -8658,6 +8777,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -8728,6 +8848,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -8798,6 +8919,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "ウエストには隠し調節機能を採用し、中綿入りの袖口のガスケットが風をシャットアウト",
    "size_note": null,
    "season": [
@@ -8873,6 +8995,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -8947,6 +9070,7 @@
    "weight_note": null,
    "material": "動きを妨げるものを排除し、クライミングに集中できるコンシールポケット Tシャツ。リサイクル繊維を混紡した速乾性素材が身体の呼吸をサポートし、熱くなっても涼しさを保ちます。さらに、ラミネート加工のジッパー付き胸ポケットで、小物類へのアクセスも簡単。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9017,6 +9141,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9091,6 +9216,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9161,6 +9287,7 @@
    "weight_note": null,
    "material": "ハードな山岳アクティビティに幅広く対応できる機能と性能で、気温が高い日の挑戦をしっかりサポートするフーディ。リサイクルポリエステルのワッフル素材が吸湿発散性、防臭性、速乾性を発揮。空気の通りを最大化し、肌擦れを抑えたレギュラーフィットで、アウトドアで過ごす時間を快適に過ごせます。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9231,6 +9358,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9305,6 +9433,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9379,6 +9508,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9453,6 +9583,7 @@
    "weight_note": null,
    "material": "\" ハイキングやハードなアクティビティで最適な、ソフトな肌触りのフーディ。暑さや重さを感じさせない通気性に優れた軽量素材が肌を保護し、汗を素早く放出。手を保護できるサムホール付きの袖と、日差しから頭部と首を保護するヘルメット対応のつば付きフードが特徴です。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9527,6 +9658,7 @@
    "weight_note": null,
    "material": "Arc’teryxのアイコニックなデザインラインに着想を得て、洗練されたスタイルとArc’teryx独自の防水性能を融合したジャケット。シンプルな見た目ながら、GORE-TEX ePEの表地と収納可能なStowHood™が雨や風からしっかり体を守ります。雨の日の散歩やのんびり楽しむハイキングに最適な",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9598,6 +9730,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9673,6 +9806,7 @@
    "weight_note": null,
    "material": "樹木のない稜線でのスクランブリングで重宝する、UVカットジャケット。UPF40+の伸縮素材がオーバーヒートを防ぎながら、日差しから肌を守ります。耐久性と通気性に優れた生地を採用し、脇下に施したベンチレーションが熱を放出。太陽の下で安全にアクティビティを行うために欠かせないアイテムです。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9747,6 +9881,7 @@
    "weight_note": null,
    "material": "シーマ シャツで、次のハイキングでは涼しさをキープ。軽量で風通しがよく耐久性のあるリサイクルポリエステル素材は、UPF 50+の紫外線防止効果を備えています。メッシュのバックパネルや、パックを下ろさずに使える胸ポケットなど、トレイルに特化したスマートな機能を備え、暑い日差しの下でのハイキングの必需品",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9817,6 +9952,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9893,6 +10029,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -9963,6 +10100,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -10038,6 +10176,7 @@
    "weight_note": null,
    "material": "シーマ シャツで、次のハイキングでは涼しさをキープ。軽量で風通しがよく耐久性のあるリサイクルポリエステル素材は、UPF 50+の紫外線防止効果を備えています。メッシュのバックパネルや、パックを下ろさずに使える胸ポケットなど、トレイルに特化したスマートな機能を備え、暑い日差しの下でのハイキングの必需品",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -10108,6 +10247,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -10182,6 +10322,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "アーバンライフの必需品であるクラシックなボタンダウン シャツを、サステナブルな素材とすっきりとしたシルエットでアップグレードしました",
    "size_note": null,
    "season": [
@@ -10259,6 +10400,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -10333,6 +10475,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -10407,6 +10550,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -10478,6 +10622,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -10549,6 +10694,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -10619,6 +10765,7 @@
    "weight_note": null,
    "material": "変更点：保温性と伸縮性を高める275gsmのソフトシェル素材、PFASフリーのFC0 DWR（耐久撥水）加工でアップデートしました。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "変更点：保温性と伸縮性を高める275gsmのソフトシェル素材、PFASフリーのFC0 DWR（耐久撥水）加工でアップデートしました。",
    "size_note": null,
    "season": [
@@ -10696,6 +10843,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -10766,6 +10914,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -10840,6 +10989,7 @@
    "weight_note": null,
    "material": "伸縮性や通気性と同様、保温性にも着目した Serratus フーディで、最難関のクライミングに挑戦。背面と脇下には軽量で通気性の高い素材を使用して重量を抑えながら必要な部分の通気性を向上。摩耗しやすい露出部分にはより耐久性のあるソフトシェル素材を配し、岩場の擦れやすり減りの心配がありません。",
    "waterproof": null,
+   "wp": "",
    "warmth": "伸縮性や通気性と同様、保温性にも着目した Serratus フーディで、最難関のクライミングに挑戦",
    "size_note": null,
    "season": [
@@ -10916,6 +11066,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "コンパクトに収納可能で抜群の暖かさを誇るセリウム SL フーディは、ベースキャンプでの朝食やノースカスケードの山頂へ向かう道中の小休止など、低負荷のアクティビティに適したダウンレイヤー",
    "size_note": null,
    "season": [
@@ -10991,6 +11142,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "寒冷な高山での使用を想定したミッドレイヤーとして、休憩時には保温レイヤーとして",
    "size_note": null,
    "season": [
@@ -11066,6 +11218,7 @@
    "weight_note": null,
    "material": "トレッキングやフロントカントリーで重宝する多機能ジャケット。必需品を快適に携帯できるように工夫されたデザインが特徴です。中身を出し入れしやすいポケットを6つ配置することで、デイパックの代わりになるほどの収納力を実現。通気性に優れたソフトシェル素材が小雨や突然の強風から体を守ります。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -11140,6 +11293,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -11214,6 +11368,7 @@
    "weight_note": null,
    "material": "変更点：PFASフリーゴアテックスePE素材とストレッチ織のライニング、新しいハイブリット構造でアップデートし、通気性、伸縮性、快適さを高めました。新しい短め丈で、さらに動きやすく。",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -11289,6 +11444,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -11364,6 +11520,7 @@
    "weight_note": null,
    "material": "高度に対応するハイキングシェルで、危険なルートや容赦ない向かい風を突破。ボディ、フード、袖に配した2層のゴアテックス素材が、かさばることなく防風性と耐候性をしっかり発揮します。脇下に使用した通気性の高い素材とストレッチ織のライナーで、スクランブルや吹き付ける風の中でも動きやすさ抜群。",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -11439,6 +11596,7 @@
    "weight_note": null,
    "material": "高度に対応するハイキングシェルで、危険なルートや容赦ない向かい風を突破。ボディ、フード、袖に配した2層のゴアテックス素材が、かさばることなく防風性と耐候性をしっかり発揮します。脇下に使用した通気性の高い素材とストレッチ織のライナーで、スクランブルや吹き付ける風の中でも動きやすさ抜群。",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -11514,6 +11672,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -11589,6 +11748,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -11663,6 +11823,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -11737,6 +11898,7 @@
    "weight_note": null,
    "material": "風が強い日のハイキングで頼れる保護性能を発揮する、丈夫な軽量ジャケット。上りのトレイルで汗をかいても、通気性に優れた素材が余分な熱を放出。フードを使う必要がないときには襟にしまい込むことができます。降水確率が低い日の風対策としてバックパックに携帯しておきたい、クロップド丈のリラックスフィットレイヤー",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -11811,6 +11973,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -11881,6 +12044,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -11951,6 +12115,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12025,6 +12190,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12095,6 +12261,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12165,6 +12332,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12228,6 +12396,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12290,6 +12459,7 @@
    "weight_note": null,
    "material": "変更点：PFASを添加することなく製造された、防水通気性のあるGORE-TEX PRO ePE素材を採用。",
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12365,6 +12535,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12435,6 +12606,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12510,6 +12682,7 @@
    "weight_note": null,
    "material": "アーバンシーンでの要望に応えるオーバーシャツ。通気性がありシワになりにくいソフトシェル素材で一日中パリッとしてさわやかな着心地が持続し、保温性を備えて小雨も弾きます。",
    "waterproof": null,
+   "wp": "",
    "warmth": "アーバンシーンでの要望に応えるオーバーシャツ。通気性がありシワになりにくいソフトシェル素材で一日中パリッとしてさわやかな着心地が持続し、保温性を備えて小雨も弾きます。",
    "size_note": null,
    "season": [
@@ -12586,6 +12759,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12655,6 +12829,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12717,6 +12892,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12779,6 +12955,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12853,6 +13030,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12927,6 +13105,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -12989,6 +13168,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -13051,6 +13231,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "素材のサーモマッピングにより、最適なバランスで保温性と通気性を両立",
    "size_note": null,
    "season": [
@@ -13128,6 +13309,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "素材のサーモマッピングにより、最適なバランスで保温性と通気性を両立",
    "size_note": null,
    "season": [
@@ -13203,6 +13385,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "素材のサーモマッピングにより、最適なバランスで保温性と通気性を両立",
    "size_note": null,
    "season": [
@@ -13280,6 +13463,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "サーモマッピングを採用した素材が、最適なバランスで保温性と通気性を両立し、寒い山でも思いっきり走ることができます",
    "size_note": null,
    "season": [
@@ -13355,6 +13539,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "通気性のあるOcta® Loftインサレーションが濡れた状態でも保温性を発揮",
    "size_note": null,
    "season": [
@@ -13429,6 +13614,7 @@
    "weight_note": null,
    "material": "変更点：オリジナルモデルを忠実に再現しながら、発売以来初めてとなる素材の大幅改良を実施。PFASを意図的に添加することなく製造した、リサイクルナイロン表地のGORE-TEX® ePEを採用。捜索救助活動をサポートするRECCO®テクノロジーも搭載しています。",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": "Arc’teryx初の革新的な高機能ダウンヒルハードシェルはこうして誕生しました",
    "size_note": null,
    "season": [
@@ -13504,6 +13690,7 @@
    "weight_note": null,
    "material": "変更点：オリジナルモデルを忠実に再現しながら、発売以来初めてとなる素材の大幅改良を実施。PFASを意図的に添加することなく製造した、リサイクルナイロン表地のGORE-TEX® ePEを採用。捜索救助活動をサポートするRECCO®テクノロジーも搭載しています。",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": "金具が顎にすれないよう熱成形によって丸い形状を出したファスナーを備えた、Arc’teryx初の革新的な高機能ダウンヒルハードシェルはこうして誕生しました",
    "size_note": null,
    "season": [
@@ -13579,6 +13766,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -13653,6 +13841,7 @@
    "weight_note": "490g（K8.0・片足。公式記載）",
    "material": "アッパー：撥水スエード、ポリエステル、TPU、ライニング：ゴアテックス インシュレーテッド コンフォート、ミッドソール：EVA（AS Tech）、アウトソール：アゾロクロス",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": "断熱材入りライニング（ゴアテックス インシュレーテッド コンフォート）。快適使用温度-15°C（アゾロ社表記）",
    "size_note": "25.0〜29.5cm（0.5cm刻み・レギュラー）",
    "season": [
@@ -13727,6 +13916,7 @@
    "weight_note": "約705g（26.0cm・片足標準。公式記載）",
    "material": "2.0mmヌバックレザー（ランドラバー補強）、ミッドソール：EVA、アウトソール：ヴィブラムTSAVO",
    "waterproof": "ゴアテックス・メンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "22.5〜29.0cm、30.0cm（ワイズ3E）",
    "season": [
@@ -13799,6 +13989,7 @@
    "weight_note": "約605g（26.0cm・片足標準。公式記載）",
    "material": "アッパー：2.0〜2.2mmスエードレザー／合成皮革／メッシュポリエステル（ランドラバー補強）、ミッドソール：EVA（硬度の異なる2層構造）、アウトソール：ヴィブラムPEPE",
    "waterproof": "ゴアテックス・メンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "100グレー・131グラファイト：23.0〜29.0cm、30.0cm／688ミントブルー：23.0〜26.0cm（ワイズ3E）",
    "season": [],
@@ -13862,6 +14053,7 @@
    "weight_note": "約590g（26.0cm・片足標準。公式記載）",
    "material": "アッパー：メッシュポリエステル／合成皮革（トゥガード／TPU補強）、ミッドソール：EVA、アウトソール：キャラバントレックソール、インソール：EVAインソール（ハーフインソール付属）",
    "waterproof": "ゴアテックス メンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "22.5〜29.0cm、30.0cm（262デザートサンドは22.5〜26.0cm。ワイズ3E）",
    "season": [],
@@ -13932,6 +14124,7 @@
    "weight_note": "約390g（26.0cm・片足標準。公式記載）",
    "material": "アッパー：ポリエステルメッシュ／TPU（トゥ・ヒール発泡TPUシート補強）、ミッドソール：EVA、アウトソール：キャラバンオリジナルLITEソール、インソール：高通気ヒールユニットインソール（ハーフインソール付属）",
    "waterproof": "ゴアテックス・メンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "23.0〜29.0cm、30.0cm（ワイズ3E）",
    "season": [],
@@ -13994,6 +14187,7 @@
    "weight_note": "公式記載",
    "material": "■ルーフフライにダークルームテクノロジーを採用​、遮光性に優れた素材を生地に施し、光を90％以上ブロック",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14057,6 +14251,7 @@
    "weight_note": "公式記載",
    "material": "遮光性に優れた素材を生地に施し、光をブロックします。",
    "waterproof": "耐水圧1500mm",
+   "wp": "耐水圧1,500mm",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14120,6 +14315,7 @@
    "weight_note": "公式記載",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14182,6 +14378,7 @@
    "weight_note": "公式記載",
    "material": null,
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14245,6 +14442,7 @@
    "weight_note": "公式記載",
    "material": "●材質：PVC、210Dポリエステルオックスフォード",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14307,6 +14505,7 @@
    "weight_note": "公式記載",
    "material": null,
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14370,6 +14569,7 @@
    "weight_note": "公式記載",
    "material": "●材質・素材：フライ／75D ポリエステルタフタ(UVPRO、PU防水、シームシール)、インナー／68D ポリエステルタフタ、フロア／75Dポリエステルタフタ(PU防水、シームシール) ポール／FRP",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14433,6 +14633,7 @@
    "weight_note": "公式記載",
    "material": "●材質・素材：フライ／75D ポリエステルタフタ(UVPRO、PU防水、シームシール)、インナー／68D ポリエステルタフタ、フロア／210Dポリエステルオックスフォード(PU防水、シームシール） ポール／アルミ合金",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14496,6 +14697,7 @@
    "weight_note": "公式記載",
    "material": "●材質・素材：インナーシート／ポリエステル、PUスポンジ(厚さ約5mm)、グランドシート／ポリエチレン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14558,6 +14760,7 @@
    "weight_note": "公式記載",
    "material": "●材質：ポリエステル、ポリウレタンフォーム",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14620,6 +14823,7 @@
    "weight_note": "公式記載",
    "material": "●材質：ポリエステル、ポリウレタンフォーム",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14682,6 +14886,7 @@
    "weight_note": "公式記載",
    "material": "●材質：表地／ポリエステル 裏地／ポリエステル 中綿／ポリエステル",
    "waterproof": null,
+   "wp": "",
    "warmth": "●材質：表地／ポリエステル 裏地／ポリエステル 中綿／ポリエステル",
    "size_note": null,
    "season": [],
@@ -14745,6 +14950,7 @@
    "weight_note": "公式記載",
    "material": "●材質：表地／ポリエステル 裏地／ポリエステル 中綿／ポリエステル",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14807,6 +15013,7 @@
    "weight_note": "公式記載",
    "material": "●材質：ポリエステル、ポリウレタンフォーム",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14869,6 +15076,7 @@
    "weight_note": "公式記載",
    "material": "●材質：表地／ポリエステル 裏地／ポリエステル 中綿／ポリエステル",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -14931,6 +15139,7 @@
    "weight_note": "公式記載",
    "material": "ポリエステル（背面パネル・ショルダーベルトはメッシュ）",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15002,6 +15211,7 @@
    "weight_note": "公式記載",
    "material": "ナイロン／ポリエステル（背面パネル・ショルダーベルトはメッシュ）",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15089,6 +15299,7 @@
    "weight_note": "公式記載",
    "material": "背面パネルとショルダーベルトにはメッシュ素材を使用",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15158,6 +15369,7 @@
    "weight_note": "公式記載",
    "material": "●素材：ポリエステル",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15227,6 +15439,7 @@
    "weight_note": "27.0cm",
    "material": null,
    "waterproof": "アウトドライ（コロンビアの防水透湿）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15301,6 +15514,7 @@
    "weight_note": "27.0cm",
    "material": "ポリエステルラッセル、シンセティックレザー",
    "waterproof": "アウトドライ（コロンビアの防水透湿）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15378,6 +15592,7 @@
    "weight_note": "24.0cm",
    "material": "ポリエステルラッセル、シンセティックレザー",
    "waterproof": "アウトドライ（アッパー内側に防水透湿膜を直接接着）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15457,6 +15672,7 @@
    "weight_note": "27.0cm",
    "material": "ウォータープルーフシンセティックレザー、ポリエステルメッシュ、リップストップ素材",
    "waterproof": "アウトドライ（コロンビアの防水透湿）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15531,6 +15747,7 @@
    "weight_note": "24.0cm",
    "material": "ウォータープルーフシンセティックレザー、ポリエステルメッシュ、リップストップ素材",
    "waterproof": "アウトドライ（コロンビアの防水透湿）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15605,6 +15822,7 @@
    "weight_note": "27.0cm（24.0cmは268g）",
    "material": "はっ水加工を施したポリエステル素材",
    "waterproof": "商品名に「ウォータープルーフ」と記載",
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15680,6 +15898,7 @@
    "weight_note": "27.0cm",
    "material": null,
    "waterproof": "アウトドライ（コロンビアの防水透湿）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15754,6 +15973,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "防水（2.5層）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15833,6 +16053,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "防水透湿（3層）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15908,6 +16129,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "防水（3層）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -15980,6 +16202,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "アウトドライ エクストリーム",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -16054,6 +16277,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "防水透湿（2.75層）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -16127,6 +16351,7 @@
    "weight_note": null,
    "material": "420D HD OXナイロン、N420D Nail Headナイロン（一部カラーは400D OXポリエステル）",
    "waterproof": "撥水（防水ではない）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -16203,6 +16428,7 @@
    "weight_note": "本体",
    "material": "420D HD OXナイロン、N420D Nail Headナイロン（一部カラーは400D OXポリエステル）",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "約47×30×18cm",
    "season": [
@@ -16284,6 +16510,7 @@
    "weight_note": "本体",
    "material": "420D GC TM OXナイロン、420D Nail Headナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -16360,6 +16587,7 @@
    "weight_note": "本体",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -16430,6 +16658,7 @@
    "weight_note": "本体",
    "material": "210Dリップストップナイロン、420Dナイロン",
    "waterproof": "撥水（水をはじく機能）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -16516,6 +16745,7 @@
    "weight_note": "24.0cm、目安",
    "material": "ポリエステル、シンセティックレザー、TPU",
    "waterproof": "OutDry（防水透湿メンブレン）",
+   "wp": "防水",
    "warmth": null,
    "size_note": "22.5〜26cm（0.5cm刻み）",
    "season": [
@@ -16588,6 +16818,7 @@
    "weight_note": "ウィメンズ",
    "material": "表地：15デニールナイロンリップストップ／中間層：エバーブレス®メンブレン／裏地：20デニールポリエステルニット",
    "waterproof": "エバーブレス®ファブリック（防水透湿）",
+   "wp": "防水",
    "warmth": null,
    "size_note": "S・M・L",
    "season": [
@@ -16674,6 +16905,7 @@
    "weight_note": "メンズ",
    "material": "表地：ナイロン100%／裏地：ナイロン100%／中わた：ポリエステル100%（ファインポリゴン®）",
    "waterproof": null,
+   "wp": "",
    "warmth": "シート状立体保温素材「ファインポリゴン®」を2枚封入",
    "size_note": "S・M・L・XL",
    "season": [
@@ -16765,6 +16997,7 @@
    "weight_note": "SM/MD（MD/LGは1.42kg）公式記載",
    "material": "ナイロン60%、ポリエステル40%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "SM/MD（28L）・MD/LG（30L）の2サイズ",
    "season": [
@@ -16854,6 +17087,7 @@
    "weight_note": null,
    "material": "ナイロン100%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "One size（背面サイズ調整可能）。寸法52.0×28.0×20.0cm",
    "season": [
@@ -16939,6 +17173,7 @@
    "weight_note": null,
    "material": "ナイロン100%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "One size（トルソー約89mm調節可能）。寸法48.9×28.0×22.9cm",
    "season": [
@@ -17016,6 +17251,7 @@
    "weight_note": "公式記載",
    "material": "ナイロン100%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "ワンサイズ（背面長調節可）",
    "season": [
@@ -17103,6 +17339,7 @@
    "weight_note": "公式記載（1.05kg）",
    "material": "ナイロン60%、ポリエステル40%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "ワンサイズ（寸法 55.0 x 29.0 x 19.0cm）",
    "season": [
@@ -17185,6 +17422,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": "ゴアテックスプロ",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -17256,6 +17494,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -17330,6 +17569,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": "ゴアテックスプロ",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -17404,6 +17644,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": "耐水圧20,000mm以上",
+   "wp": "耐水圧20,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -17479,6 +17720,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": "耐水圧20,000mm以上",
+   "wp": "耐水圧20,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -17554,6 +17796,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": "耐水圧3,000mm以上",
+   "wp": "耐水圧3,000mm",
    "warmth": "フロントフラップは、上部分離型のデザインを採用。襟部分の前立てが高く、太めの設計になっており、保温性や水の入りにくさが向上。首まわりのフィット感を調節しやすいのも魅力です。袖口はダブルカフで気密性をもたせ、水の浸入を軽減しています。",
    "size_note": null,
    "season": [
@@ -17631,6 +17874,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": null,
+   "wp": "",
    "warmth": "表地は、オーガニックコットンとリサイクルナイロンをベースに織り上げたタフタ生地で、ナチュラルでハリ感のある風合いが魅力。裏地には、軽くて保温性のあるフリースを配しています。",
    "size_note": null,
    "season": [
@@ -17701,6 +17945,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -17771,6 +18016,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -17841,6 +18087,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -17911,6 +18158,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": null,
+   "wp": "",
    "warmth": "裏地を起毛させていることで、暖かさを確保し、動き易さと保温性の両立が特徴です",
    "size_note": null,
    "season": [
@@ -17982,6 +18230,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -18052,6 +18301,7 @@
    "weight_note": "公式記載",
    "material": "素材について",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -18125,6 +18375,7 @@
    "weight_note": "約750g",
    "material": "500Dリサイクルポリエステル（ポリエステル100%）",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -18202,6 +18453,7 @@
    "weight_note": "公式記載",
    "material": "素材について",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -18274,6 +18526,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -18336,6 +18589,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "毛足の長いシャギーフリースはデッドエアを溜め込みやすく、保温力の高いミドラーとして活躍。防水アウターのイェラグライトジャケットと連結できるZIP IN ZIP仕様で、着丈や身幅がフィットした組み合わせを楽しめます。",
    "size_note": null,
    "season": [
@@ -18411,6 +18665,7 @@
    "weight_note": null,
    "material": "素材について",
    "waterproof": null,
+   "wp": "",
    "warmth": "＜表地＞50Dナイロンリップストップ（ナイロン100%） ＜中わた＞650FILウォッシュドグレーダックダウン（ダウン80％、フェザー20％） ＜裏地＞50D軽量高密度タフタ（ポリエステル100%）",
    "size_note": null,
    "season": [
@@ -18485,6 +18740,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "ダウンジャケット・ダウンベスト",
    "size_note": null,
    "season": [
@@ -18555,6 +18811,7 @@
    "weight_note": "公式記載",
    "material": "表側（ナイロン100％）",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": "ダウンジャケット・ダウンベスト",
    "size_note": null,
    "season": [
@@ -18627,6 +18884,7 @@
    "weight_note": "公式記載",
    "material": "WTX™ 2.5L（ナイロン 100%）",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "ダウンジャケット・ダウンベスト",
    "size_note": null,
    "season": [
@@ -18703,6 +18961,7 @@
    "weight_note": "公式記載",
    "material": "ウエスト内側に吸水速乾素材採用",
    "waterproof": null,
+   "wp": "",
    "warmth": "ダウンジャケット・ダウンベスト",
    "size_note": null,
    "season": [
@@ -18774,6 +19033,7 @@
    "weight_note": "公式記載",
    "material": "ウエスト内側に吸水速乾素材採用",
    "waterproof": null,
+   "wp": "",
    "warmth": "ダウンジャケット・ダウンベスト",
    "size_note": null,
    "season": [
@@ -18845,6 +19105,7 @@
    "weight_note": "公式記載",
    "material": "適度な厚みでタテヨコ2wayストレッチ素材を採用した通年モデルの定番マルチポケットパンツ。収納に便利な計7箇所の大小様々なポケットを配置。ウエストはシャーリング＋アジャスト＋ベルトループを搭載。ライフシーンでも活躍する一着。",
    "waterproof": null,
+   "wp": "",
    "warmth": "ダウンジャケット・ダウンベスト",
    "size_note": null,
    "season": [
@@ -18916,6 +19177,7 @@
    "weight_note": "公式記載",
    "material": "・中肉でほどよい厚みのはっ水素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "ダウンジャケット・ダウンベスト",
    "size_note": null,
    "season": [
@@ -18988,6 +19250,7 @@
    "weight_note": "公式記載",
    "material": "〈 2024SSモデル 〉フィールド LW パンツ 軽量ストレッチ素材を採用したアクティブ向けパンツ。",
    "waterproof": null,
+   "wp": "",
    "warmth": "ダウンジャケット・ダウンベスト",
    "size_note": null,
    "season": [
@@ -19059,6 +19322,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "ダウンジャケット・ダウンベスト",
    "size_note": null,
    "season": [
@@ -19133,6 +19397,7 @@
    "weight_note": "公式記載",
    "material": "通年使用可能な軽量・コンパクト性に優れたダウンジャケット。ポーランド産900FPダウンを封入したパッカブルモデル。フロントはレイヤリング時のジッパーの重なりを考慮したアシンメトリー設計。ダブルジッパーに加えてスナップボタンを追加する事で様々なシーンに適用。腰ポケット内側には抗菌加工素材を採用。",
    "waterproof": null,
+   "wp": "",
    "warmth": "ダウンジャケット・ダウンベスト",
    "size_note": null,
    "season": [
@@ -19208,6 +19473,7 @@
    "weight_note": "公式記載",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -19281,6 +19547,7 @@
    "weight_note": "公式記載",
    "material": "シリコン加工を施した50デニールリップストップナイロンを使用した、パッカブル仕様の軽量小型ロールトップリュックサック。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -19353,6 +19620,7 @@
    "weight_note": "公式記載",
    "material": "カリマーのアーカイブをモチーフに、素材・機能・使い勝手を現代仕様へとアップデート。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -19425,6 +19693,7 @@
    "weight_note": "公式記載",
    "material": "・表地には程よい通気をもたらすPERTEXQUANTUMAIRの中でも耐摩耗性に優れたDIAMONDFUSEを採用",
    "waterproof": null,
+   "wp": "",
    "warmth": "副素材:PRIMALOFT Evolve（ポリエステル100%）",
    "size_note": null,
    "season": [
@@ -19500,6 +19769,7 @@
    "weight_note": "公式記載",
    "material": "3シーズン対応のCRAFTEVO®AQUAX40D3L素材を採用(耐水圧30,000mm、透湿20,000g/m2/24h)",
    "waterproof": "耐水圧30,000mm",
+   "wp": "耐水圧30,000mm",
    "warmth": "ダウンジャケット・ダウンベスト",
    "size_note": null,
    "season": [
@@ -19572,6 +19842,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -19641,6 +19912,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -19710,6 +19982,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -19785,6 +20058,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -19855,6 +20129,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "生地には、優れた保温性を持ち、独特の凹凸感が上品な光沢を生み出す14W（ウェール）のコーデュロイ生地を採用しています",
    "size_note": null,
    "season": [
@@ -19925,6 +20200,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -19995,6 +20271,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -20065,6 +20342,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "表地には軽量なナイロン素材、裏地には暖かなフリース素材を組み合わせることで、優れた防風性と保温性を両立した一着",
    "size_note": null,
    "season": [
@@ -20139,6 +20417,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "インナーにダウンベストなどの中綿アイテムを重ね着しやすいようオーバーサイズで作られており、寒い季節のレイヤードスタイルにも柔軟に対応します",
    "size_note": null,
    "season": [
@@ -20213,6 +20492,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "中綿には、宇宙開発の場でも採用される高機能断熱材「PRIMALOFT」をたっぷりと130g封入",
    "size_note": null,
    "season": [
@@ -20287,6 +20567,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "表地にはコットンのような柔らかな質感のSupplexナイロンを、中綿には宇宙開発の場でも採用される高機能断熱材「PRIMALOFT」を採用しました",
    "size_note": null,
    "season": [
@@ -20361,6 +20642,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -20431,6 +20713,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "KAVU カブー メンズ バラノフオーバーパンツ は機能的な素材を贅沢に組み合わせた中綿入りのオーバーパンツです。",
    "size_note": null,
    "season": [
@@ -20501,6 +20784,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -20571,6 +20855,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -20641,6 +20926,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -20711,6 +20997,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -20781,6 +21068,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -20851,6 +21139,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -20921,6 +21210,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -20991,6 +21281,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "裏地は肌さわりの良い細かいフリース、外側は発色と保温性の高い起毛フリースを採用して独自のデザインを持つフリースに仕上がっています",
    "size_note": null,
    "season": [
@@ -21065,6 +21356,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "裏地は肌さわりの良い細かいフリース、外側は発色と保温性の高い起毛フリースを採用して独自のデザインを持つフリースに仕上がっています",
    "size_note": null,
    "season": [
@@ -21139,6 +21431,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "採用したフリースは中肉で軽量、柔らかで滑らかな質感が特長で、保温性と通気性に優れた高機能",
    "size_note": null,
    "season": [
@@ -21215,6 +21508,7 @@
    "weight_note": null,
    "material": "サイズ・素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "採用したフリースは中肉で軽量、柔らかで滑らかな質感が特長で、保温性と通気性に優れた高機能",
    "size_note": null,
    "season": [
@@ -21291,6 +21585,7 @@
    "weight_note": "530g（1/2ペア。公式記載）",
    "material": "アッパー：ヌバックレザー、ライニング：GORE-TEX ePE Extended Comfort、インソール：Ortholite Hybrid Mountain Hiking 5MM、ミッドソール：CM EVA、アウトソール：Vibram Megagrip（Impact Brake System）。リソール対応",
    "waterproof": "GORE-TEX ePE",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "EU40〜48",
    "season": [],
@@ -21361,6 +21656,7 @@
    "weight_note": "355g（1/2ペア。公式記載）",
    "material": "アッパー/ゲイター：リサイクルメッシュ、ライニング：GORE-TEX Extended Comfort、インソール：Ortholite Hybrid Mountain Hiking 5mm、アウトソール：FriXion White（Impact Brake System）",
    "waterproof": "GORE-TEX Extended Comfort",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "EU36〜42",
    "season": [],
@@ -21429,6 +21725,7 @@
    "weight_note": null,
    "material": "メッシュで裏打ちされた防水性のあるナイロン素材を使用したジャケット。縫い目をテープで処理してあるので、高い防水性を発揮します。本体のポケットに収納できる、携帯に便利なアイテムです。洗濯機の使用可。",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "ダウン・中綿",
    "size_note": null,
    "season": [
@@ -21501,6 +21798,7 @@
    "weight_note": "公式記載",
    "material": "軽量ながらも丈夫なリップストップ素材を使用した、防水性のあるウインドブレーカー。ハイキングやサイクリングはもちろん、日常での着用にも最適です。",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "ダウン・中綿",
    "size_note": null,
    "season": [
@@ -21573,6 +21871,7 @@
    "weight_note": "公式記載",
    "material": "耐久性のある3層構造の防水透湿素材ゴアテックス®ファブリックが、雨、風、雪に対して優れたプロテクションを発揮するジャケット。確かな防水性、防風性、透湿性が特長のGUARANTEED TO KEEP YOU DRY&#153;素材を使用しています。",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": "ダウン・中綿",
    "size_note": null,
    "season": [
@@ -21649,6 +21948,7 @@
    "weight_note": null,
    "material": "雨の強い日でも快適に過ごせるH2OFFレイン・ジャケットに待望のメンズ・スタイルが登場。しわになりにくく、防水性の高い薄手のポリエステル製マイクロファイバーを使用しているので、通勤や旅行、日常にも最適な一着です。",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "ダウン・中綿",
    "size_note": null,
    "season": [
@@ -21720,6 +22020,7 @@
    "weight_note": null,
    "material": "素材＆ケア方法 厚手の300ウェイト・シェルパ・フリースを使用",
    "waterproof": null,
+   "wp": "",
    "warmth": "ダウン・中綿",
    "size_note": null,
    "season": [
@@ -21794,6 +22095,7 @@
    "weight_note": null,
    "material": "素材＆ケア方法 ウール61%/ポリエステル39%製フリース",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -21868,6 +22170,7 @@
    "weight_note": null,
    "material": "当社のデザイナーが、エル・エル・ビーンのアーカイブから見つけたクラシックなフリースを参考にデザインしたジャケット。ディテールはオリジナルに忠実に、フィットと機能性をアップデートしました。環境にも優しい、100%再生素材を使用し、ソフトに暖かく仕上げました。",
    "waterproof": null,
+   "wp": "",
    "warmth": "ダウン・中綿",
    "size_note": null,
    "season": [
@@ -21942,6 +22245,7 @@
    "weight_note": null,
    "material": "素材＆ケア方法 耐風、耐水性のあるシェルは丈夫なポリエステル製、裏地はナイロン製",
    "waterproof": null,
+   "wp": "",
    "warmth": "ダウン・中綿",
    "size_note": null,
    "season": [
@@ -22016,6 +22320,7 @@
    "weight_note": "公式記載",
    "material": "素材＆ケア方法 本体は裏にポリウレタンコーティングを施した、丈夫で耐水性のある420デニールのナイロン100%製",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22089,6 +22394,7 @@
    "weight_note": "公式記載",
    "material": "素材＆ケア方法 本体は裏にポリウレタンコーティングを施した、丈夫で耐水性のある420デニールのリップストップ・ナイロン100%製",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22159,6 +22465,7 @@
    "weight_note": "公式記載",
    "material": "当社の人気のストアウェイ・デイ・パックをさらに軽量化したパックが登場。環境にも優しいブルーサイン®認証の再生ポリエステル素材を使用。短時間のハイキングにも日常の使用にも最適です。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22225,6 +22532,7 @@
    "weight_note": "公式記載",
    "material": "スニーカーの軽さや快適な履き心地をお楽しみいただけるハイキング・ブーツ。アッパーのライニングに防水透湿素材TEK2.5®を搭載しています。",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22294,6 +22602,7 @@
    "weight_note": "UK 8.5（公式記載。片足かペアかの記載なし）",
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22369,6 +22678,7 @@
    "weight_note": "UK 8.5（公式記載。片足かペアかの記載なし）",
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22446,6 +22756,7 @@
    "weight_note": "UK 5.5（公式記載。片足かペアかの記載なし）",
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22522,6 +22833,7 @@
    "weight_note": "UK5.5・片足",
    "material": "アッパー：Mastrottoスエードレザー（TPU補強ランド）／アウトソール：Vibram XS TREK",
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22600,6 +22912,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22676,6 +22989,7 @@
    "weight_note": "UK 8.5（公式記載。片足かペアかの記載なし）",
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22758,6 +23072,7 @@
    "weight_note": "UK 8.5・片足かペアか記載なし",
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22835,6 +23150,7 @@
    "weight_note": "UK 5.5（公式記載。片足かペアかの記載なし）",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22906,6 +23222,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -22975,6 +23292,7 @@
    "weight_note": "UK 8.5（公式記載。片足かペアかの記載なし）",
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -23048,6 +23366,7 @@
    "weight_note": "UK 8.5（公式記載。片足かペアかの記載なし）",
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -23122,6 +23441,7 @@
    "weight_note": "UK 5.5（公式記載。片足かペアかの記載なし）",
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -23209,6 +23529,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -23281,6 +23602,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -23350,6 +23672,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -23422,6 +23745,7 @@
    "weight_note": "UK 8.5（公式記載。片足かペアかの記載なし）",
    "material": null,
    "waterproof": "DRYtechメンブレン",
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -23490,6 +23814,7 @@
    "weight_note": "公式記載（サイズの記載なし）",
    "material": "面材：リサイクルポリエステル78%・ポリエステル22%、保温材：Polartec Alpha Direct（ライニングなし）",
    "waterproof": null,
+   "wp": "",
    "warmth": "Polartec Alpha Direct（通気しながら保温すると記載）",
    "size_note": "XS〜XXL（EUROサイズ表記。XXLはblackのみ）",
    "season": [
@@ -23577,6 +23902,7 @@
    "weight_note": "公式記載（サイズの記載なし）",
    "material": "2.5層 Mammut DRY Tour（面材：リサイクルポリアミド100%、メンブレン：ポリウレタン100%、50D）",
    "waterproof": "2.5層 Mammut DRY Tour（耐水圧10,000mm・透湿性10,000g/m²/24h、PFCフリー耐久撥水加工）",
+   "wp": "耐水圧10,000mm",
    "warmth": null,
    "size_note": "XS〜XXL（EUROサイズ表記）",
    "season": [
@@ -23672,6 +23998,7 @@
    "weight_note": "国内公式に記載なし（グローバル公式では640g）",
    "material": null,
    "waterproof": "PFCフリー耐久撥水（DWR）加工のリップストップ",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "22L（実寸 幅約34×高さ約48×マチ約8.5cm、国内公式）",
    "season": [],
@@ -23746,6 +24073,7 @@
    "weight_note": "国内公式に記載なし",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "32L（実寸 幅約23.5×高さ約57.5×マチ約14cm、国内公式）",
    "season": [],
@@ -23829,6 +24157,7 @@
    "weight_note": null,
    "material": "メイン布地 100D Nylon Robic recycled、ベース布地 210D Nylon Dragon recycled（ポリアミド100%）",
    "waterproof": "PFCフリー耐久撥水（DWR）加工、取り外し可能な一体型レインカバー付き",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "20L（幅約22.5×高さ約51.5×マチ約9cm、国内公式）",
    "season": [],
@@ -23912,6 +24241,7 @@
    "weight_note": "Lサイズ",
    "material": "ナイロン100%（GORE-TEX ePEメンブレンをラミネート）",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -23995,6 +24325,7 @@
    "weight_note": "Mサイズ",
    "material": "ナイロン100％（ePE〈ポリエチレン膜〉をラミネート）",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -24080,6 +24411,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -24159,6 +24491,7 @@
    "weight_note": "Mサイズ",
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -24239,6 +24572,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -24319,6 +24653,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -24392,6 +24727,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -24465,6 +24801,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "防水シェル（2.5層）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -24545,6 +24882,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "耐水圧30,000mm以上（公式記載）",
+   "wp": "耐水圧30,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -24626,6 +24964,7 @@
    "weight_note": "Mサイズ",
    "material": null,
    "waterproof": "耐水圧30,000mm以上（公式記載）",
+   "wp": "耐水圧30,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -24706,6 +25045,7 @@
    "weight_note": "サイズの記載なし",
    "material": null,
    "waterproof": "オリジナルファブリック（防水・通気）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -24780,6 +25120,7 @@
    "weight_note": "Lサイズ",
    "material": "50デニールのリサイクルポリエステル平織り（ポリエステル100%）",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "アジアフィット",
    "season": [
@@ -24855,6 +25196,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -24933,6 +25275,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "耐水圧30,000mm以上（公式記載）",
+   "wp": "耐水圧30,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -25011,6 +25354,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -25088,6 +25432,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "耐久撥水",
+   "wp": "撥水",
    "warmth": "1000FPダウン（ダウン95%／フェザー5%）",
    "size_note": null,
    "season": [
@@ -25168,6 +25513,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "耐久撥水",
+   "wp": "撥水",
    "warmth": "750FP撥水ダウン",
    "size_note": null,
    "season": [
@@ -25243,6 +25589,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "耐久撥水",
+   "wp": "撥水",
    "warmth": "750FP撥水ダウン",
    "size_note": null,
    "season": [
@@ -25334,6 +25681,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "耐久はっ水",
+   "wp": "撥水",
    "warmth": "Padded Insulation（ポリエステル100%）",
    "size_note": null,
    "season": [
@@ -25412,6 +25760,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "POLARTEC 100（ポリエステル100%）",
    "size_note": null,
    "season": [
@@ -25490,6 +25839,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "POLARTEC 100",
    "size_note": null,
    "season": [
@@ -25563,6 +25913,7 @@
    "weight_note": "Lサイズ",
    "material": null,
    "waterproof": "GORE-TEX WINDSTOPPER（耐水の記載あり）",
+   "wp": "防風",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -25638,6 +25989,7 @@
    "weight_note": "Lサイズ",
    "material": "ポリエステル100％",
    "waterproof": null,
+   "wp": "",
    "warmth": "Polartec Thermal Pro（総裏仕様）",
    "size_note": "ややオーバーサイズのシルエット（アジアフィット）",
    "season": [
@@ -25712,6 +26064,7 @@
    "weight_note": "約400g（24.0cm・片足。公式記載）",
    "material": "アッパー：撥水ピッグスキンレザー、メッシュ。ミッドソール：EVA、メレル エアークッション。アウトソール：Vibram TC5+（ラグ5mm）。ナイロンシャンク",
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -25777,6 +26130,7 @@
    "weight_note": "約400g（27.0cm・片足。公式記載）",
    "material": "アッパー：リップストップナイロン×TPU補強。ミッドソール：FLOATPRO™ EVAフォーム＋FLEXPLATE™。アウトソール：Vibram TC5+（Vibram TRACTION LUG、ラグ4mm）",
    "waterproof": "GORE-TEXメンブレン",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "25.0〜30.0cm（0.5cm刻み）",
    "season": [],
@@ -25848,6 +26202,7 @@
    "weight_note": "Mサイズ",
    "material": null,
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -25924,6 +26279,7 @@
    "weight_note": "Mサイズ",
    "material": null,
    "waterproof": "防水シェル",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -25999,6 +26355,7 @@
    "weight_note": "Mサイズ",
    "material": null,
    "waterproof": "防水シェル",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -26075,6 +26432,7 @@
    "weight_note": "Mサイズ",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -26147,6 +26505,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -26220,6 +26579,7 @@
    "weight_note": "Mサイズ",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -26289,6 +26649,7 @@
    "weight_note": "S/Mサイズ（XS/S 1,160g／M/L 1,200g）",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -26360,6 +26721,7 @@
    "weight_note": "S/Mサイズ。M/Lは1,202g",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -26428,6 +26790,7 @@
    "weight_note": "本体",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -26499,6 +26862,7 @@
    "weight_note": "S/Mサイズ（M/L 2,197g）",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -26567,6 +26931,7 @@
    "weight_note": "Mサイズ",
    "material": "表地：Pertex Quantum Air 20Dストレッチリップストップ、裏地：アクティブメッシュ（テイジン オクタ）",
    "waterproof": null,
+   "wp": "",
    "warmth": "メッシュ裏地付きの薄手の行動保温着（中綿なし）",
    "size_note": null,
    "season": [
@@ -26651,6 +27016,7 @@
    "weight_note": "Mサイズの目安",
    "material": "Polartec Power Grid",
    "waterproof": null,
+   "wp": "",
    "warmth": "Polartec Power Grid（薄手のフリース）",
    "size_note": null,
    "season": [
@@ -26734,6 +27100,7 @@
    "weight_note": "Mサイズの目安",
    "material": "表地：ナイロン100%（10Dリップストップ、リサイクルナイロン）、裏地：ナイロン100%",
    "waterproof": null,
+   "wp": "",
    "warmth": "800フィルRDS認定ダウン（ダウン90%・フェザー10%）、両袖口のファーストバッフルに化繊インサレーション",
    "size_note": "S、M、L",
    "season": [
@@ -26816,6 +27183,7 @@
    "weight_note": "公式記載",
    "material": "ナイロン 500D CORDURA®",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -26887,6 +27255,7 @@
    "weight_note": "公式記載",
    "material": "コーデュラ®オックス 210D ナイロン100% / 耐水1,500",
    "waterproof": "耐水圧1,500mm以上",
+   "wp": "耐水圧1,500mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -26958,6 +27327,7 @@
    "weight_note": "公式記載",
    "material": "コーデュラ®オックス 210D ナイロン100% / 耐水1,500",
    "waterproof": "耐水圧1,500mm以上",
+   "wp": "耐水圧1,500mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27029,6 +27399,7 @@
    "weight_note": "公式記載",
    "material": "ソリューション ダイ 210D ナイロン97% PU3%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27099,6 +27470,7 @@
    "weight_note": "公式記載",
    "material": "・耐久性の高いコーデュラ®ナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27169,6 +27541,7 @@
    "weight_note": "公式記載",
    "material": "ソリューション ダイ 210D ナイロン97% PU3%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27239,6 +27612,7 @@
    "weight_note": "公式記載",
    "material": "210D ミニリップストップ ナイロン100% x 600D ポリエステル100%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27310,6 +27684,7 @@
    "weight_note": "公式記載",
    "material": "ソリューション ダイ 210D ナイロン97% PU3%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27380,6 +27755,7 @@
    "weight_note": "公式記載",
    "material": "100Dナイロン／200D UHMWPEのリップストップ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27453,6 +27829,7 @@
    "weight_note": "公式記載",
    "material": "コーデュラ®オックス 210D ナイロン100% / 耐水1,500",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27533,6 +27910,7 @@
    "weight_note": "公式記載",
    "material": "ミニ リップストップ 330D ナイロン66 100%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27603,6 +27981,7 @@
    "weight_note": "公式記載",
    "material": "ナイロン 200D PU 撥水",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27686,6 +28065,7 @@
    "weight_note": "公式記載",
    "material": "100D ロビック ナイロン100%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27762,6 +28142,7 @@
    "weight_note": "公式記載",
    "material": "ナイロン 210D HONEYCOMB ROBIC",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27831,6 +28212,7 @@
    "weight_note": "公式記載",
    "material": "ナイロン 210D HONEYCOMB ROBIC",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27900,6 +28282,7 @@
    "weight_note": "公式記載",
    "material": "無駄を省いたアルパインシェイプデザインの本体は、生地に軽量で引き裂きに強い3ラインハニカムナイロンと摩擦に強いコドラナイロン1000Dを効果的に採用し、軽量性と強靱性を高い次元でバランスさせたミレー独自生地を採用。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -27969,6 +28352,7 @@
    "weight_note": "公式記載",
    "material": "・軽量かつ高耐久なダイニーマ、ストレッチ性を備えたダイニーマストレッチ素材を採用",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28044,6 +28428,7 @@
    "weight_note": "公式記載",
    "material": "ツイン チップ ロビック 300D ナイロン100%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28115,6 +28500,7 @@
    "weight_note": "公式記載",
    "material": "ダーリントンメッシュ×N66 330Dミニリップストップ・ナイロン",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28187,6 +28573,7 @@
    "weight_note": "公式記載",
    "material": "ツイン チップ ロビック 300D ナイロン100%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28258,6 +28645,7 @@
    "weight_note": "公式記載",
    "material": "ナイロン 500D CORDURA®",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28332,6 +28720,7 @@
    "weight_note": "公式記載",
    "material": "420D ナイロン HD",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28402,6 +28791,7 @@
    "weight_note": "公式記載",
    "material": "・耐久性の高いコーデュラ®ナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28471,6 +28861,7 @@
    "weight_note": "公式記載",
    "material": "210D ミニリップストップ ナイロン100% x 600D ポリエステル100%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28542,6 +28933,7 @@
    "weight_note": "公式記載",
    "material": "ソリューション ダイ 210D ナイロン97% PU3%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28616,6 +29008,7 @@
    "weight_note": "公式記載",
    "material": "多彩な収納と快適な背負い心地を備え、日帰りのアウトドア・アクティビティに最適な25リットルの軽量リュックサック。テンションフックで留める大きなフロントポケットの他、多彩な外部ポケットを備え、必要なアイテムを便利に収納できます。最新の染色加工技術と100％リサイクル素材の組み合わせにより環境への負荷が",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28686,6 +29079,7 @@
    "weight_note": "公式記載",
    "material": "420D ナイロン100% 撥水",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28760,6 +29154,7 @@
    "weight_note": "公式記載",
    "material": "軽量で高耐久のリップストップナイロン素材で構成されたパッカブルなサブリュック。ショルダーに薄いフォームを配置し、軽量ながら快適な背負い心地を提供します。一本締めバックルによるメイン収納の雨蓋には外付け用のギアループも備えています。収納ポーチ付き。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28833,6 +29228,7 @@
    "weight_note": "公式記載",
    "material": "メランジ ナイロン83% ポリエステル17% 撥水",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28907,6 +29303,7 @@
    "weight_note": "公式記載",
    "material": "210D ミニリップストップ ナイロン100% x 600D ポリエステル100%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -28977,6 +29374,7 @@
    "weight_note": "公式記載",
    "material": "・軽さと耐久性を備えたロビックナイロン素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29048,6 +29446,7 @@
    "weight_note": "公式記載",
    "material": "・高密度ナイロン素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29119,6 +29518,7 @@
    "weight_note": "公式記載",
    "material": "ナイロン 100D ROBIC MIX RIPSTOP",
    "waterproof": "耐水圧1,000mm",
+   "wp": "耐水圧1,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29193,6 +29593,7 @@
    "weight_note": "公式記載",
    "material": "・高耐久のリップストップナイロン素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29264,6 +29665,7 @@
    "weight_note": "公式記載",
    "material": "0505 NOIR/NOIR :ナイロン 210D DOUBLE R/S SD (68*62) PU",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29338,6 +29740,7 @@
    "weight_note": "公式記載",
    "material": "・高密度ナイロン素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29408,6 +29811,7 @@
    "weight_note": "公式記載",
    "material": "・耐久性の高いコーデュラ®ナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29482,6 +29886,7 @@
    "weight_note": "公式記載",
    "material": "200D ナイロン100% / 耐水1,500 撥水",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29553,6 +29958,7 @@
    "weight_note": "公式記載",
    "material": "・高耐水のダイニーマ®素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29627,6 +30033,7 @@
    "weight_note": "公式記載",
    "material": "100D ナイロン95%/ UHMWPE5% × 420D ナイロン100%",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29702,6 +30109,7 @@
    "weight_note": "公式記載",
    "material": "200D ナイロン100%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29773,6 +30181,7 @@
    "weight_note": "公式記載",
    "material": "・高い撥水性を備えた丈夫なリップストップナイロン素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29844,6 +30253,7 @@
    "weight_note": "公式記載",
    "material": "・耐久性のある、TPUコーティング 420Dリサイクルナイロン",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29915,6 +30325,7 @@
    "weight_note": "公式記載",
    "material": "ブラック ダイニーマ® 300D ナイロン100% x ダイアモンドロビック ナイロン100%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -29989,6 +30400,7 @@
    "weight_note": "公式記載",
    "material": "・軽量性と強度を兼ね備えたリサイクル素材のリップストップポリエステル",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30063,6 +30475,7 @@
    "weight_note": "公式記載",
    "material": "N200D MAXI リップストップ TPU ナイロン100% PFCフリー耐久撥水加工",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30137,6 +30550,7 @@
    "weight_note": "公式記載",
    "material": "・PFCフリーの撥水加工を施した100％リサイクル素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30212,6 +30626,7 @@
    "weight_note": "公式記載",
    "material": "2D ダーリントンメッシュ 180g リサイクル ポリエステル100% x N66 330D ミニリップストップ ナイロン100% PFCフリー耐久撥水加工",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30283,6 +30698,7 @@
    "weight_note": "公式記載",
    "material": "ブラック ダイニーマ® 70D ナイロン100% x ダイアモンドロビック 100D ナイロン100%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30356,6 +30772,7 @@
    "weight_note": "公式記載",
    "material": "N66-330D ミニ リップストップナイロン x 100Dリップストップナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30429,6 +30846,7 @@
    "weight_note": "公式記載",
    "material": "N66-330D ミニ リップストップナイロン x 100Dリップストップナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30499,6 +30917,7 @@
    "weight_note": "公式記載",
    "material": "ロビック 100/200D ナイロン100%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30568,6 +30987,7 @@
    "weight_note": "公式記載",
    "material": "ナイロン 300D TWIN CHIP ROBIC / ナイロン 210D DYNAJIN HT",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30639,6 +31059,7 @@
    "weight_note": "公式記載",
    "material": "コーデュラ®オックス 210D ナイロン100% / 耐水1,500",
    "waterproof": "耐水圧1,500mm以上",
+   "wp": "耐水圧1,500mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30710,6 +31131,7 @@
    "weight_note": "公式記載",
    "material": "ソリューション ダイ 210D ナイロン97% PU3%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30780,6 +31202,7 @@
    "weight_note": "公式記載",
    "material": "ナイロン 500D CORDURA®",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30851,6 +31274,7 @@
    "weight_note": "公式記載",
    "material": "ソリューション ダイ 210D ナイロン97% PU3%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30921,6 +31345,7 @@
    "weight_note": "公式記載",
    "material": "・高耐久のリップストップナイロン素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -30992,6 +31417,7 @@
    "weight_note": "公式記載",
    "material": "ツイン チップ ロビック 300D ナイロン100%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -31063,6 +31489,7 @@
    "weight_note": "公式記載",
    "material": "・裏地グリッド状起毛フリースの3層防風素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "優れたプロテクションと保温性で寒い季節のアウトドアに最適なソフトシェルフーディ",
    "size_note": null,
    "season": [
@@ -31139,6 +31566,7 @@
    "weight_note": "公式記載",
    "material": "・エレメントシールド PCM素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "生地には優れた耐水性を実現したエレメントシールド PCMを採用し、強風や不意の雨にも耐えつつ、適度な保温性を提供します",
    "size_note": null,
    "season": [
@@ -31218,6 +31646,7 @@
    "weight_note": "公式記載",
    "material": "・フィルム入の3層素材で風をシャットダウン",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・フィルム入の3層素材で風をシャットダウン",
    "size_note": null,
    "season": [
@@ -31297,6 +31726,7 @@
    "weight_note": "公式記載",
    "material": "【ブリーズバリヤー®】表面の撥水加工ではなく、繊維自体に水を弾く加工を施し、水滴が生地に残留するスペースを極限に抑えることで、低い水分吸収率を実現した持続型の超撥水素材。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -31376,6 +31806,7 @@
    "weight_note": "公式記載",
    "material": "・フィルム入の3層素材で風をシャットダウン",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・フィルム入の3層素材で風をシャットダウン",
    "size_note": null,
    "season": [
@@ -31455,6 +31886,7 @@
    "weight_note": "公式記載",
    "material": "・薄手で軽量な二重織のソフトシェル素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -31532,6 +31964,7 @@
    "weight_note": "公式記載",
    "material": "・ボディマッピング構造で背面とサイドパネルには通気性の高いグリッド素材を配置",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -31608,6 +32041,7 @@
    "weight_note": "公式記載",
    "material": "・裏地グリッド状起毛フリースの3層防風素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "優れたプロテクションと保温性で寒い季節のアウトドアに最適なソフトシェルフーディ",
    "size_note": null,
    "season": [
@@ -31686,6 +32120,7 @@
    "weight_note": "公式記載",
    "material": "・より自然の素材の感触に近い軽量ブリーズバリヤー®タスランナイロンを使用",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -31765,6 +32200,7 @@
    "weight_note": "公式記載",
    "material": "・引き裂きに強いリップストップ素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -31844,6 +32280,7 @@
    "weight_note": "公式記載",
    "material": "・ドライタッチの軽量ナイロンタッサー素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -31919,6 +32356,7 @@
    "weight_note": "公式記載",
    "material": "・撥水性と防風性、ストレッチ性を備えたWINDFACE WOOL素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -31995,6 +32433,7 @@
    "weight_note": "公式記載",
    "material": "【ブリーズバリヤー®】表面の撥水加工ではなく、繊維自体に水を弾く加工を施し、水滴が生地に残留するスペースを極限に抑えることで、低い水分吸収率を実現した持続型の超撥水素材。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・適度な保温性と通気性を両立したインシュレーション素材「スルーウォーム®」を使用",
    "size_note": null,
    "season": [
@@ -32076,6 +32515,7 @@
    "weight_note": "公式記載",
    "material": "・異なる素材を組み合わせて暖かさと動きやすさ、快適さを高いレベルで備えたハイブリッド構造",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -32155,6 +32595,7 @@
    "weight_note": "公式記載",
    "material": "・表地に非常に高い撥水性と防風性を備えた「ブリーズバリヤー®」マイクロミニリップストップ素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "ブリーズバリヤー®リップストップ ナイロン100％ 超耐久撥水 x 中綿 ポリエステル100%",
    "size_note": null,
    "season": [
@@ -32231,6 +32672,7 @@
    "weight_note": "公式記載",
    "material": "ブリーザブルニット ポリエステル100% x ポーラテック アルファ™ 40 ポリエステル100% (72% リサイクル)",
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性と優れた通気性による高い汗処理性能を備えた中綿のポーラテック アルファ™と、通気性の良いニット素材との組み合わせによって、ストップ＆ゴーを繰り返す行動中でも常に安定した快適さを提供します",
    "size_note": null,
    "season": [
@@ -32311,6 +32753,7 @@
    "weight_note": "公式記載",
    "material": "ブリーザブルニット ポリエステル100% x ポーラテック アルファ™ 40 ポリエステル100% (72% リサイクル)",
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性と通気性に優れた中綿、ポーラテック アルファ™を採用したベスト",
    "size_note": null,
    "season": [
@@ -32391,6 +32834,7 @@
    "weight_note": null,
    "material": "・軽量でソフトな防水透湿素材、ドライエッジ2層",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "インナーJKT：ナイロン100％ x 中綿 ポリエステル100％",
    "size_note": null,
    "season": [
@@ -32469,6 +32913,7 @@
    "weight_note": null,
    "material": "・軽量でソフトな防水透湿素材、ドライエッジ2層",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "ドライエッジ メカニカルストレッチ 2層 ポリエステル100% 撥水加工 PFCフリー x 中綿 ポリエステル100%",
    "size_note": null,
    "season": [
@@ -32547,6 +32992,7 @@
    "weight_note": "公式記載",
    "material": "・裾と袖口はストレッチ素材によって優しくフィット",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "ウルトラライト ダウンプルーフ リサイクルポリエステル100% 撥水加工 PFCフリー × サーモ ストレッチ ライト ポリエステル100%(45%リサイクル) x リプリーブ® リサイクル中綿 ポリエステル100%",
    "size_note": null,
    "season": [
@@ -32626,6 +33072,7 @@
    "weight_note": "公式記載",
    "material": "・適度な断熱性のあるリサイクルポリエステル100%の中綿",
    "waterproof": null,
+   "wp": "",
    "warmth": "ウルトラライト ダウンプルーフ リサイクルポリエステル100% x サーモストレッチ ライト リサイクルポリエステル45% ポリエステル55% x 化繊中綿 100G ポリエステル100%",
    "size_note": null,
    "season": [
@@ -32704,6 +33151,7 @@
    "weight_note": "公式記載",
    "material": "ドライナミック スルー ポリエステル90％ ポリウレタン10％",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -32779,6 +33227,7 @@
    "weight_note": "公式記載",
    "material": "X.C.S アクティブ リサイクル リサイクルポリエステル96％ ポリウレタン6％ 耐水圧10,000mm : 透湿性5,000g/㎡/24h PFCフリー撥水",
    "waterproof": "耐水圧10,000mm",
+   "wp": "耐水圧10,000mm",
    "warmth": "トレッキングをはじめとした寒い季節の幅広いアクティビティに対応する保温性と動きやすさを備えたソフトシェルトレッキングパンツ",
    "size_note": null,
    "season": [
@@ -32856,6 +33305,7 @@
    "weight_note": "公式記載",
    "material": "軽量かつ高耐久な二重織ソフトシェル素材を採用したトレッキングパンツ。裏微起毛の生地は伸縮性と防風性を備え、屋外の厳しい環境においても快適さをキープします。他にも幅広い体型にフィットするベルトループ付きの伸縮ウェストや便利な3つのジッパー付きポケットなど、秋冬のトレッキングに役立つ機能が充実しています",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・軽量ながら耐久性と防風撥水性、保温性、ストレッチ性を兼ね備えたX.C.S. 200™二重織ソフトシェル素材",
    "size_note": null,
    "season": [
@@ -32929,6 +33379,7 @@
    "weight_note": "公式記載",
    "material": "・フィルム入の3層素材で風をシャットダウン",
    "waterproof": "耐水圧10,000mm",
+   "wp": "耐水圧10,000mm",
    "warmth": "・フィルム入の3層素材で風をシャットダウン",
    "size_note": null,
    "season": [
@@ -33006,6 +33457,7 @@
    "weight_note": "公式記載",
    "material": "X.C.S 30 ナイロン85％ポリウレタン15％ × ダイニーマ® ライトシールド ナイロン73％ ダイニーマ®15％ ポリウレタン12％",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -33082,6 +33534,7 @@
    "weight_note": "公式記載",
    "material": "X.C.S ウールストライプ 撥水 160G ナイロン83% ピュアメリノウール 6% ポリウレタン11% x ダイニーマ® XCS レインフォースメント ナイロン83% ダイニーマ10% ポリウレタン7% x ナイロン83% ダイニーマ10% ポリウレタン7%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -33159,6 +33612,7 @@
    "weight_note": "公式記載",
    "material": "【ブリーズバリヤー®】表面の撥水加工ではなく、繊維自体に水を弾く加工を施し、水滴が生地に残留するスペースを極限に抑えることで、低い水分吸収率を実現した持続型耐久撥水素材。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -33235,6 +33689,7 @@
    "weight_note": "公式記載",
    "material": "・ポーラテック パワーストレッチ™ プロフリース素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "スキーでの保温性と動きやすさを重視した、3/4丈のサーマルタイツ",
    "size_note": null,
    "season": [
@@ -33307,6 +33762,7 @@
    "weight_note": "公式記載",
    "material": "ポーラテック パワーストレッチ™ プロ リサイクルポリエステル57% ナイロン33% ポリウレタン10%",
    "waterproof": null,
+   "wp": "",
    "warmth": "ウィンターアクティビティの保温性と動きやすさを重視した、3/4丈のサーマルタイツ",
    "size_note": null,
    "season": [
@@ -33379,6 +33835,7 @@
    "weight_note": "公式記載",
    "material": "・オーガニックコットンとポリエステルの混紡素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -33449,6 +33906,7 @@
    "weight_note": "公式記載",
    "material": "・オーガニックコットンとポリエステルの混紡素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -33519,6 +33977,7 @@
    "weight_note": "公式記載",
    "material": "・コットンライクなポリエステル100%素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -33590,6 +34049,7 @@
    "weight_note": "公式記載",
    "material": "・耐久性の高いCORDURA®ナイロン",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -33664,6 +34124,7 @@
    "weight_note": "公式記載",
    "material": "軽量かつUPF50+の高い紫外線カット効果。多目的に使えるプレーンなストレッチ素材を採用。キックバックに優れ、多方向の動きにフィット。快適な履き心地のフラットシーム。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -33735,6 +34196,7 @@
    "weight_note": "公式記載",
    "material": "・２WAYストレッチの2レイヤー防水透湿素材ドライエッジ™を採用",
    "waterproof": "耐水圧10,000mm",
+   "wp": "耐水圧10,000mm",
    "warmth": "・適度な保温性を提供するポリエステル中綿",
    "size_note": null,
    "season": [
@@ -33812,6 +34274,7 @@
    "weight_note": "公式記載",
    "material": "・薄手素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -33885,6 +34348,7 @@
    "weight_note": "公式記載",
    "material": "ヘザーニット ポリエステル100% × ポーラテック®アルファ40 ポリエステル 100% (リサイクル72%)",
    "waterproof": null,
+   "wp": "",
    "warmth": "寒さを感じさせない適度な保温性と優れた通気性による非常に優れた汗処理性能を備えた中綿、ポーラテック® アルファ®を、速乾性に優れたドライナミックヘザーメッシュニット素材ではさんだ生地は、寒空の下で止まっていても動いても常に快適でいられます",
    "size_note": null,
    "season": [
@@ -33965,6 +34429,7 @@
    "weight_note": null,
    "material": "穏やかな気候でのアウトドアを楽しむためにデザインされたハイキングパンツ。軽量で耐久性と伸縮性に優れたナイロン混紡生地を採用し、巧みな立体裁断によって足上げ時にストレスのない自然な穿き心地を提供します。左右のポケットの他、背面にもポケットを配置。裾上げ可能な仕様で、幅広い体型に調節することができます。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -34036,6 +34501,7 @@
    "weight_note": "公式記載",
    "material": "・不快な虫が生地に触れると嫌がる接触忌避剤 ペルメトリンを後加工した素材「インセクト バリヤー®」採用",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -34112,6 +34578,7 @@
    "weight_note": "公式記載",
    "material": "・引き裂きに強いリップストップ素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -34191,6 +34658,7 @@
    "weight_note": "公式記載",
    "material": "・軽量素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -34266,6 +34734,7 @@
    "weight_note": "公式記載",
    "material": "・耐水圧（20,000mm）と透湿性（20,000g/m2/24h）を備えた2.5層防水透湿素材",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -34345,6 +34814,7 @@
    "weight_note": "公式記載",
    "material": "・2.5層メンブレン素材",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -34422,6 +34892,7 @@
    "weight_note": "公式記載",
    "material": "・軽量で速乾性の高いストレッチ素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -34498,6 +34969,7 @@
    "weight_note": "公式記載",
    "material": "・軽量で速乾性の高いストレッチ素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -34574,6 +35046,7 @@
    "weight_note": "公式記載",
    "material": "ウルトラライト ダウンプルーフ ナイロン100% x Kドライ グレイグースダウン 800FP x 中綿 40G ポリエステル100%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・インナーフラップは中綿40g使用",
    "size_note": null,
    "season": [
@@ -34653,6 +35126,7 @@
    "weight_note": "公式記載",
    "material": "ウルトラライト ダウンプルーフ x Kドライ ダックダウン 700FP x リプリーブ 80G リサイクルポリエステル100%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "ウルトラライト ダウンプルーフ x Kドライ ダックダウン 700FP x リプリーブ 80G リサイクルポリエステル100%",
    "size_note": null,
    "season": [
@@ -34734,6 +35208,7 @@
    "weight_note": "公式記載",
    "material": "東レ ライト リップストップ リサイクルポリエステル100% x Kドライ ダックダウン 700FP x リプリーブ リサイクルポリエステル100%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "東レ ライト リップストップ リサイクルポリエステル100% x Kドライ ダックダウン 700FP x リプリーブ リサイクルポリエステル100%",
    "size_note": null,
    "season": [
@@ -34813,6 +35288,7 @@
    "weight_note": "公式記載",
    "material": "東レ ライト リップストップ リサイクルポリエステル100% x Kドライ ダックダウン 700FP x リプリーブ リサイクルポリエステル100%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "東レ ライト リップストップ リサイクルポリエステル100% x Kドライ ダックダウン 700FP x リプリーブ リサイクルポリエステル100%",
    "size_note": null,
    "season": [
@@ -34892,6 +35368,7 @@
    "weight_note": "公式記載",
    "material": "東レ® ライトリップストップ リサイクルナイロン100% x Kドライ ダックダウンRDS 700フィルパワー ダウン90% フェザー10% 撥水加工 x リプリーブ® リサイクル中綿 ポリエステル100%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "東レ® ライトリップストップ リサイクルナイロン100% x Kドライ ダックダウンRDS 700フィルパワー ダウン90% フェザー10% 撥水加工 x リプリーブ® リサイクル中綿 ポリエステル100%",
    "size_note": null,
    "season": [
@@ -34969,6 +35446,7 @@
    "weight_note": "公式記載",
    "material": "東レ® ライトリップストップ リサイクルナイロン100% x Kドライ ダックダウンRDS 700フィルパワー ダウン90% フェザー10% 撥水加工 x リプリーブ® リサイクル中綿 ポリエステル100%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "東レ® ライトリップストップ リサイクルナイロン100% x Kドライ ダックダウンRDS 700フィルパワー ダウン90% フェザー10% 撥水加工 x リプリーブ® リサイクル中綿 ポリエステル100%",
    "size_note": null,
    "season": [
@@ -35048,6 +35526,7 @@
    "weight_note": "公式記載",
    "material": "・保温性とストレッチ性に優れた二重織の裏起毛素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・保温性とストレッチ性に優れた二重織の裏起毛素材",
    "size_note": null,
    "season": [
@@ -35121,6 +35600,7 @@
    "weight_note": "公式記載",
    "material": "・リサイクルポリエステル使用",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -35197,6 +35677,7 @@
    "weight_note": "公式記載",
    "material": "ゴアテックス ePE 2L リサイクルポリエステル100% PFCフリー撥水加工",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -35273,6 +35754,7 @@
    "weight_note": "公式記載",
    "material": "ゴアテックス ePE 3L リサイクルポリエステル100% PFCフリー撥水加工",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -35349,6 +35831,7 @@
    "weight_note": "公式記載",
    "material": "長時間のトレッキングをはじめさまざまなアウトドアに対応するハイキングショーツ。肌触りが柔らかく耐久性とストレッチ性に優れたナイロン生地は吸水速乾性も高く、激しい動きの多いアクティビティ中も快適性をキープします。撥水加工が施されているので不意の小雨でも安心。ストレートカットと長めの丈で足さばきをサポー",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -35421,6 +35904,7 @@
    "weight_note": "公式記載",
    "material": "・軽量で耐摩耗性、ストレッチ性、速乾性に優れたナイロン素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -35493,6 +35977,7 @@
    "weight_note": "公式記載",
    "material": "・軽量で耐摩耗性、ストレッチ性、速乾性に優れたナイロン素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -35565,6 +36050,7 @@
    "weight_note": "公式記載",
    "material": "・速乾性とストレッチ性を兼ね備えた素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -35637,6 +36123,7 @@
    "weight_note": "公式記載",
    "material": "・運動時に快適な暖かさのポーラテック®ミニグリッド フリース素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "適度な保温性と快適性で季節やアクティビティを問わず便利に使える軽量フリースジャケット",
    "size_note": null,
    "season": [
@@ -35717,6 +36204,7 @@
    "weight_note": "公式記載",
    "material": "・4Wayストレッチ素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -35793,6 +36281,7 @@
    "weight_note": "公式記載",
    "material": "・10Dの薄手、軽量ナイロン素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -35870,6 +36359,7 @@
    "weight_note": "公式記載",
    "material": "・耐摩耗性、4ウェイストレッチ性、速乾性を兼ね備えた軽量ナイロン素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -35945,6 +36435,7 @@
    "weight_note": "公式記載",
    "material": "・耐摩耗性、4WAYストレッチ性、速乾性を兼ね備えた軽量ナイロン素材",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -36020,6 +36511,7 @@
    "weight_note": "公式記載",
    "material": "・軽量ながら耐久性と防風撥水性、ストレッチ性を兼ね備えたX.C.S. 100™二重織素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -36092,6 +36584,7 @@
    "weight_note": "公式記載",
    "material": "・耐久性、伸縮性、通気性に優れたリサイクルナイロンとポリウレタン混紡ソフトシェル",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -36168,6 +36661,7 @@
    "weight_note": "公式記載",
    "material": "X.C.S. ナイロンストレッチ リサイクルナイロン88% ポリウレタン12% PFCフリー撥水加工 2WAYストレッチ",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -36244,6 +36738,7 @@
    "weight_note": "公式記載",
    "material": "・運動時に快適な暖かさのポーラテック®パワーグリッド素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性と通気性をバランスよく兼ね備えた耐久性のあるフリースジャケット",
    "size_note": null,
    "season": [
@@ -36323,6 +36818,7 @@
    "weight_note": "公式記載",
    "material": "・運動時に快適な暖かさのポーラテック® パワーグリッド素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性と通気性をバランスよく兼ね備えた軽量で耐久性のあるフリースフーディ",
    "size_note": null,
    "season": [
@@ -36402,6 +36898,7 @@
    "weight_note": "公式記載",
    "material": "ゴアテックス プレイン 3L ナイロン100% 耐久性撥水",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -36478,6 +36975,7 @@
    "weight_note": "公式記載",
    "material": "ULT ダウンプルーフ ナイロン100% PFCフリー耐久撥水加工 x Kドライ 90/10 RDS 700FP ダックダウン PFCフリー耐久撥水加工 x リップストップ ウルトラライト ダウンプルーフ ナイロン100%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "ULT ダウンプルーフ ナイロン100% PFCフリー耐久撥水加工 x Kドライ 90/10 RDS 700FP ダックダウン PFCフリー耐久撥水加工 x リップストップ ウルトラライト ダウンプルーフ ナイロン100%",
    "size_note": null,
    "season": [
@@ -36554,6 +37052,7 @@
    "weight_note": "公式記載",
    "material": "・ポーラテック パワーストレッチ™ プロフリース素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "ポーラテック パワーストレッチ™ プロ ファブリックは、過酷な環境での高い保温性と耐摩耗性を提供します",
    "size_note": null,
    "season": [
@@ -36630,6 +37129,7 @@
    "weight_note": "公式記載",
    "material": "・ポーラテック パワーストレッチ™ プロフリース素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "冬のマウンテンアクティビティやスキーでの保温性と動きやすさを重視したサーマルタイツ",
    "size_note": null,
    "season": [
@@ -36702,6 +37202,7 @@
    "weight_note": "公式記載",
    "material": "・ポーラテック® パワーストレッチ™ プロ素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "ポーラテック® パワーストレッチ™ プロ は、過酷な環境での高い保温性と耐摩耗性を提供します",
    "size_note": null,
    "season": [
@@ -36778,6 +37279,7 @@
    "weight_note": "公式記載",
    "material": "ポーラテック® パワーストレッチ™ プロ リサイクルポリエステル57% ナイロン33% ポリウレタン10%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -36849,6 +37351,7 @@
    "weight_note": "公式記載",
    "material": "パーテックス® カンタム ウルトラライト ナイロン100% PFCフリー撥水 × Kドライ ダックダウン RDS 700フィルパワー ダウン90% フェザー10% PFCフリー撥水",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "パーテックス® カンタム ウルトラライト ナイロン100% PFCフリー撥水 × Kドライ ダックダウン RDS 700フィルパワー ダウン90% フェザー10% PFCフリー撥水",
    "size_note": null,
    "season": [
@@ -36925,6 +37428,7 @@
    "weight_note": "公式記載",
    "material": "・コットンとポリエステルの混紡素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "フレンチテリーの優しい肌触りと保温性、伸縮性を備えたクイックドライのポリエステルとコットン混紡素材を採用",
    "size_note": null,
    "season": [
@@ -36996,6 +37500,7 @@
    "weight_note": "公式記載",
    "material": "・コットンとポリエステルの混紡素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "フレンチテリーの優しい肌触りと保温性、伸縮性を備えたクイックドライのポリエステルとコットン混紡素材を採用",
    "size_note": null,
    "season": [
@@ -37071,6 +37576,7 @@
    "weight_note": "公式記載",
    "material": "・ストレッチ性に優れた二重織素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -37143,6 +37649,7 @@
    "weight_note": "公式記載",
    "material": "・ドライエッジ™素材",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -37220,6 +37727,7 @@
    "weight_note": "公式記載",
    "material": "ドライエッジ グリッド 2L ナイロン93% ポリエステル7% PFCフリー耐久撥水加工 x ドライエッジ MAT 2L リサイクルポリエステル50% ポリエステル50% x PADDING 60G PFCフリー耐久撥水加工",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "暖かな中綿によって適度な保温性を備えつつ、内股のベンチレーションが温度調節にも対応",
    "size_note": null,
    "season": [
@@ -37297,6 +37805,7 @@
    "weight_note": "公式記載",
    "material": "ドライエッジ MAT 2L リサイクルポリエステル50% ポリエステル50% x ドライエッジ グリッド 2L ナイロン93% ポリエステル7% x リプリーブ リサイクル中綿100G/80G リサイクル ポリエステル100% PFCフリー耐久撥水加工",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "裏地のリサイクル中綿と背面のストレッチメッシュパネルによって十分な保温性と通気性を両立しました",
    "size_note": null,
    "season": [
@@ -37376,6 +37885,7 @@
    "weight_note": "公式記載",
    "material": "・4WAYストレッチ素材",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "ドライエッジ 4WAY MAT 2L リサイクルナイロン85% ポリウレタン15% x プリマロフト® シルバー100g リサイクルポリエステル100% x ソフトストレッチ ライニング ポリエステル100% PFCフリー耐久撥水加工",
    "size_note": null,
    "season": [
@@ -37455,6 +37965,7 @@
    "weight_note": "公式記載",
    "material": "・4WAYストレッチ素材",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "高いプロテクションを備えたドライエッジ防水透湿素材と中綿の組み合わせによって、耐久性と保温性を両立させました",
    "size_note": null,
    "season": [
@@ -37532,6 +38043,7 @@
    "weight_note": "公式記載",
    "material": "ゴアテックス® 2層 ePE ライト リップストップ リサイクルポリエステル100% PFCフリー撥水 x プリマロフト®シルバー エコ 60g リサイクルポリエステル100%",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": "ゴアテックス® 2層 ePE ライト リップストップ リサイクルポリエステル100% PFCフリー撥水 x プリマロフト®シルバー エコ 60g リサイクルポリエステル100%",
    "size_note": null,
    "season": [
@@ -37609,6 +38121,7 @@
    "weight_note": "公式記載",
    "material": "信頼性の高い防水透湿性と耐久性を備えたゴアテックスと軽量プリマロフト中綿を採用したスキーパンツ。ハイシーズンに最適な保温性だけでなく、動きやすさを考慮した立体裁断や大きなサイドジップベンチレーションなど、パウダー好きスキーヤーの要求を細部まで意識してデザインされています。",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": "信頼性の高い防水透湿性と耐久性を備えたゴアテックスと軽量プリマロフト中綿を採用したスキーパンツ",
    "size_note": null,
    "season": [
@@ -37686,6 +38199,7 @@
    "weight_note": "公式記載",
    "material": "ゴアテックス® 2層 ePE ライト リップストップ リサイクルポリエステル100% PFCフリー撥水",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": "重ね着を意識したゆとりのあるシルエットに加え、内側に中綿を使用しないことで、コンディションや用途に応じてレイヤリングを調整できます",
    "size_note": null,
    "season": [
@@ -37763,6 +38277,7 @@
    "weight_note": "公式記載",
    "material": "ゴアテックス® 2層 ePE ライト リサイクルポリエステル100% PFCフリー撥水 x オクスフォード ダル レインフォースメント リサイクルポリエステル100%",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": "中綿を使用しないことで、寒いときにはインナーを穿き、暖かい春スキーでは1枚で穿くなど状況に合わせて調整できます",
    "size_note": null,
    "season": [
@@ -37840,6 +38355,7 @@
    "weight_note": "公式記載",
    "material": "・表地には環境に配慮したリサイクルポリエステル100%を使用",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -37917,6 +38433,7 @@
    "weight_note": "公式記載",
    "material": "・表地には環境に配慮したリサイクルポリエステル100%を使用",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -37993,6 +38510,7 @@
    "weight_note": "公式記載",
    "material": "・耐久性の高いコーデュラナイロンを編み込んだ裏起毛フリース素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "・ソフトでストレッチ性があり、裏起毛による優れた保温性で高い快適性を実現",
    "size_note": null,
    "season": [
@@ -38065,6 +38583,7 @@
    "weight_note": "公式記載",
    "material": "・耐久性の高いコーデュラナイロンを編み込んだ裏起毛フリース素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "コーデュラナイロンを編み込んだことでアウターとしても着用可能な耐久性の高さを備え、裏起毛仕様によって保温性、滑らかな穿き心地も備えています",
    "size_note": null,
    "season": [
@@ -38137,6 +38656,7 @@
    "weight_note": "公式記載",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -38207,6 +38727,7 @@
    "weight_note": "公式記載",
    "material": "コットン68% ポリエステル30% ポリウレタン2% ウィッキング",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -38278,6 +38799,7 @@
    "weight_note": "公式記載",
    "material": "・リサイクルポリエステルを使用した起毛フリース素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "軽量でしなやかなリサイクル素材で作られた起毛フリースは保温性と伸縮性、通気速乾性をバランスよく兼ね備え、寒い季節でのクライミングに対応します",
    "size_note": null,
    "season": [
@@ -38356,6 +38878,7 @@
    "weight_note": "公式記載",
    "material": "・リサイクルポリエステルを使用した起毛フリース素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "軽量でしなやかなリサイクル素材で作られた起毛フリースは保温性と伸縮性、通気速乾性をバランスよく兼ね備え、寒い季節でのクライミングに対応します",
    "size_note": null,
    "season": [
@@ -38434,6 +38957,7 @@
    "weight_note": "公式記載",
    "material": "・耐久性と速乾性に優れ、4WAYストレッチのナイロン混紡素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -38506,6 +39030,7 @@
    "weight_note": "公式記載",
    "material": "・耐久性と速乾性に優れ、4WAYストレッチのナイロン混紡素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -38578,6 +39103,7 @@
    "weight_note": "公式記載",
    "material": "・軽量で通気性に優れたストレッチフリース素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "軽量で適度な保温性と通気性を備えたフリース生地は伸縮性に優れ、アクティブなカッティングよってクライミングでの快適性を最大限に高めます",
    "size_note": null,
    "season": [
@@ -38656,6 +39182,7 @@
    "weight_note": "公式記載",
    "material": "メイン：ドライエッジ プレーン 3層 リサイクルポリエステル100% PFCフリー耐久撥水加工",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "中綿：リプリーブ リサイクル中綿 リサイクルポリエステル100%",
    "size_note": null,
    "season": [
@@ -38735,6 +39262,7 @@
    "weight_note": "公式記載",
    "material": "Main Fabrics : SHINY DOWNPROOF // ナイロン100%",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "1980年代にラインホルト・メスナーが着用した象徴的なダウンジャケットを忠実に復刻した一着",
    "size_note": null,
    "season": [
@@ -38812,6 +39340,7 @@
    "weight_note": "公式記載",
    "material": "サーマル スペーサーニット 起毛メッシュ コットン66% ポリエステル34%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -38882,6 +39411,7 @@
    "weight_note": "公式記載",
    "material": "・100%リサイクルポリエステル",
    "waterproof": null,
+   "wp": "",
    "warmth": "・裏起毛で優しい着心地と保温力を提供",
    "size_note": null,
    "season": [
@@ -38959,6 +39489,7 @@
    "weight_note": "公式記載",
    "material": "ややゆったりしたシルエットでクラシックなスタイルながらもふるさを感じさせないデザインの、汎用性の高いスウェットパーカ。環境への負荷を意識してリサイクルオーガニックコットン、リサイクルポリエステルを使用しています。ドローコードで調節可能なフードとカンガルーポケットを備えています。(レギュラーフィット)",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -39033,6 +39564,7 @@
    "weight_note": "公式記載",
    "material": "・保温性を高める機能素材を採用",
    "waterproof": null,
+   "wp": "",
    "warmth": "・保温性を高める機能素材を採用",
    "size_note": null,
    "season": [
@@ -39109,6 +39641,7 @@
    "weight_note": "公式記載",
    "material": "・保温性を高める機能素材を採用",
    "waterproof": null,
+   "wp": "",
    "warmth": "・保温性を高める機能素材を採用",
    "size_note": null,
    "season": [
@@ -39185,6 +39718,7 @@
    "weight_note": "公式記載",
    "material": "メイン：ニットフリース ヘザー リサイクルポリエステル65% ポリエステル35% メカニカルストレッチ",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "洗練された杢セーター調の表地と厚手の起毛フリースの裏地とを組み合わせた生地は、十分な保温性と心地よさを備えています",
    "size_note": null,
    "season": [
@@ -39262,6 +39796,7 @@
    "weight_note": "公式記載",
    "material": "・パイルは2WAYストレッチ、フリースは4WAYストレッチ素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "ソフトな肌触りと高い保温性を兼ね備えたフリースジャケット",
    "size_note": null,
    "season": [
@@ -39338,6 +39873,7 @@
    "weight_note": "公式記載",
    "material": "・パイルは2WAYストレッチ、フリースは4WAYストレッチ素材",
    "waterproof": null,
+   "wp": "",
    "warmth": "ソフトな肌触りと高い保温性を兼ね備えたフリース",
    "size_note": null,
    "season": [
@@ -39414,6 +39950,7 @@
    "weight_note": "公式記載",
    "material": "・軽量コンパクト性に優れたリップストップナイロン PUコーティング（2,000mm）",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -39489,6 +40026,7 @@
    "weight_note": "公式記載",
    "material": "・軽量コンパクト性に優れたリップストップナイロン PUコーティング（2,000mm）",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -39564,6 +40102,7 @@
    "weight_note": "公式記載",
    "material": "ゴアテックス ePE 2層、リサイクルポリエステル100%",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -39640,6 +40179,7 @@
    "weight_note": "公式記載",
    "material": "ゴアテックス ePE 2層 リサイクルポリエステル100% PFCフリー撥水加工",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -39716,6 +40256,7 @@
    "weight_note": "公式記載",
    "material": "・耐風性と防水性を兼ね揃えた3層素材",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -39792,6 +40333,7 @@
    "weight_note": "公式記載",
    "material": "・ストレッチ素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "背面と股下の裏地には通気性を重視したグリッドフリースと、フロントの裏地には保温性に優れたハイロフトフリースを適材適所に配置し、行動時には快適な保温性を提供しつつ、同時に余分な熱を逃してくれます",
    "size_note": null,
    "season": [
@@ -39869,6 +40411,7 @@
    "weight_note": "公式記載",
    "material": "ドライエッジ 2.5L ナイロン100%",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -39945,6 +40488,7 @@
    "weight_note": "公式記載",
    "material": "・薄手、軽量性に優れるストレッチナイロン素材（リサイクル)",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -40021,6 +40565,7 @@
    "weight_note": "公式記載",
    "material": "・撥水リップストップ素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "撥水加工を施したリップストップの表地に起毛メッシュの裏地を合わせた生地は寒さが気になる季節の山歩きに必要な保温性を提供します",
    "size_note": null,
    "season": [
@@ -40093,6 +40638,7 @@
    "weight_note": "公式記載",
    "material": "・薄手素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -40165,6 +40711,7 @@
    "weight_note": "公式記載",
    "material": "・優れた透湿性とストレッチ性を備えた3層ティフォン 50000防水透湿素材 (20,000mm/50,000g/m 2 /24h)",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -40242,6 +40789,7 @@
    "weight_note": "公式記載",
    "material": "・優れた透湿性とストレッチ性を備えた3層ティフォン 50000防水透湿素材 (20,000mm/50,000g/m 2 /24h)",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -40319,6 +40867,7 @@
    "weight_note": "公式記載",
    "material": "・高い耐水圧(30,000mm)と優れた透湿性(40,000g)を両立、保温性を高める裏起毛仕様とストレッチで快適な 「ティフォンウォームNX」 素材を採用",
    "waterproof": "耐水圧30,000mm",
+   "wp": "耐水圧30,000mm",
    "warmth": "・高い耐水圧(30,000mm)と優れた透湿性(40,000g)を両立、保温性を高める裏起毛仕様とストレッチで快適な 「ティフォンウォームNX」 素材を採用",
    "size_note": null,
    "season": [
@@ -40396,6 +40945,7 @@
    "weight_note": "公式記載",
    "material": "・高い耐水圧(30,000mm)と優れた透湿性(40,000g)を両立、保温性を高める裏起毛仕様とストレッチで快適な 「ティフォンウォームNX」 素材を採用",
    "waterproof": "耐水圧30,000mm",
+   "wp": "耐水圧30,000mm",
    "warmth": "・高い耐水圧(30,000mm)と優れた透湿性(40,000g)を両立、保温性を高める裏起毛仕様とストレッチで快適な 「ティフォンウォームNX」 素材を採用",
    "size_note": null,
    "season": [
@@ -40473,6 +41023,7 @@
    "weight_note": "公式記載",
    "material": "・高い耐水圧(30,000mm)と優れた透湿性(40,000g)を両立、保温性を高める裏起毛仕様とストレッチで快適な 「ティフォンウォームNX」 素材を採用",
    "waterproof": "耐水圧30,000mm",
+   "wp": "耐水圧30,000mm",
    "warmth": "・高い耐水圧(30,000mm)と優れた透湿性(40,000g)を両立、保温性を高める裏起毛仕様とストレッチで快適な 「ティフォンウォームNX」 素材を採用",
    "size_note": null,
    "season": [
@@ -40550,6 +41101,7 @@
    "weight_note": "公式記載",
    "material": "・動きやすいストレッチ素材",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "ダイナミックな下半身の動きにも無理なく追従するとともに、適度なストレッチ性と起毛裏地のほどよい保温性がミックスされ、アクティブな行動中にも快適な着心地を実現しました",
    "size_note": null,
    "season": [
@@ -40627,6 +41179,7 @@
    "weight_note": "公式記載",
    "material": "・高い透湿性（50,000g/m²/24h）と十分な耐水圧（30,000mm）を両立、ソフトでストレッチ性に優れる3層防水透湿素材",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -40704,6 +41257,7 @@
    "weight_note": "公式記載",
    "material": "・高い透湿性（50,000g/m²/24h）と十分な耐水圧（30,000mm）を両立、ソフトでストレッチ性に優れる3層防水透湿素材",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -40781,6 +41335,7 @@
    "weight_note": "公式記載",
    "material": "・軽量でしなやかながら耐久性に優れる3レイヤー素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -40857,6 +41412,7 @@
    "weight_note": "公式記載",
    "material": "・ウエストナイロンベルト仕様",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -40934,6 +41490,7 @@
    "weight_note": "公式記載",
    "material": "・ウエストナイロンベルト仕様",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -41007,6 +41564,7 @@
    "weight_note": "公式記載",
    "material": "ダブルウィーブ ストレッチ ナイロン90% ポリウレタン10% 撥水",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -41080,6 +41638,7 @@
    "weight_note": "公式記載",
    "material": "GORE-TEX® PRO ASTREE 3L ナイロン100% × GORE-TEX® PRO PEGASE 3L ナイロン100%",
    "waterproof": "GORE-TEX PRO",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -41157,6 +41716,7 @@
    "weight_note": "公式記載",
    "material": "ゴアテックスプロ 3L ナイロン100％ 耐久性撥水",
    "waterproof": "ゴアテックスプロ",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -41233,6 +41793,7 @@
    "weight_note": "公式記載",
    "material": "ゴアテックス プロ ePE 3層 70D リサイクルナイロン100% PFCフリー耐久撥水加工",
    "waterproof": "ゴアテックスプロ",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -41310,6 +41871,7 @@
    "weight_note": "公式記載",
    "material": "ゴアテックス プロ ePE 3層 40D ナイロン100% PFCフリー耐久撥水加工",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -41386,6 +41948,7 @@
    "weight_note": "公式記載",
    "material": "・最高レベルのプロテクションと機動性を両立した3層 ゴアテックス プロ ファブリクスとX.C.Sソフトシェル素材のハイブリッド構造",
    "waterproof": "ゴアテックス",
+   "wp": "ゴアテックス",
    "warmth": "頭部には保温性とフィット感の高いウールバラクラバが標準装備されています",
    "size_note": null,
    "season": [
@@ -41463,6 +42026,7 @@
    "weight_note": "公式記載",
    "material": "・最高レベルのプロテクションと機動性を両立した3L ゴアテックス PRO ファブリクスとX.C.Sソフトシェル素材のハイブリッド構造",
    "waterproof": "ゴアテックス プロ",
+   "wp": "ゴアテックス",
    "warmth": "頭部には保温性とフィット感が最適化されたウールバラクラバが標準装備されています",
    "size_note": null,
    "season": [
@@ -41540,6 +42104,7 @@
    "weight_note": "公式記載",
    "material": "ゴアテックスプロ アストリ 3層 ナイロン100％ 撥水加工",
    "waterproof": "ゴアテックス プロ",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -41616,6 +42181,7 @@
    "weight_note": "公式記載",
    "material": "雨の日の行動をもっと楽しくしてくれるレインカバー。20L〜25Lを想定したレインカバーに、自然写真のオリジナルプリントを施しました。耐水圧2,000mmの素材にシームシーリングを施し、背面にはザックにフィットさせ、風で飛ばされないようにするコンプレッションストラップを装備しています。軽量でコンパクト",
    "waterproof": "耐水圧2,000mm",
+   "wp": "耐水圧2,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -41691,6 +42257,7 @@
    "weight_note": "公式記載",
    "material": "雨の日の行動をもっと楽しくしてくれるレインカバー。30L〜40Lを想定したレインカバーに、自然写真のオリジナルプリントを施したモデル。耐水圧2,000mmの素材にシームシーリングを施し、背面にはザックにフィットさせ、風で飛ばされないようにするコンプレッションストラップを装備しています。軽量でコンパク",
    "waterproof": "耐水圧2,000mm",
+   "wp": "耐水圧2,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -41766,6 +42333,7 @@
    "weight_note": "公式記載",
    "material": "RS 20D 400T ポリエステル100% PFCフリー撥水/ 20D 380T ポリエステル100%/ K DRY ダックダウン ダウン90% フェザー10% PFCフリー撥水",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "RS 20D 400T ポリエステル100% PFCフリー撥水/ 20D 380T ポリエステル100%/ K DRY ダックダウン ダウン90% フェザー10% PFCフリー撥水",
    "size_note": null,
    "season": [],
@@ -41835,6 +42403,7 @@
    "weight_note": "公式記載",
    "material": "10L〜15Lを想定したレインカバー。耐水圧2,000mmの素材にシームシーリングを施し、背面にはザックにフィットさせ、かつ風飛び防止のコンプレッションストラップを装備しています。軽量でコンパクトな点も魅力です。 装備",
    "waterproof": "耐水圧2,000mm",
+   "wp": "耐水圧2,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -41910,6 +42479,7 @@
    "weight_note": "公式記載",
    "material": "50L〜75Lを想定したレインカバー。耐水圧2,000mmの素材にシームシーリングを施し、背面にはザックにフィットさせ、かつ風飛び防止のコンプレッションストラップを装備しています。軽量でコンパクトな点も魅力です。 装備",
    "waterproof": "耐水圧2,000mm",
+   "wp": "耐水圧2,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -41985,6 +42555,7 @@
    "weight_note": "公式記載",
    "material": "ティフォン 3L ニットバック（ナイロン100%）、15デニールのニット裏地",
    "waterproof": "3層防水透湿素材（耐水圧30,000mm・透湿性50,000g/m²/24h）",
+   "wp": "耐水圧30,000mm",
    "warmth": null,
    "size_note": "XS〜XL（EUROサイズ表記。Sが日本のM相当）",
    "season": [
@@ -42066,6 +42637,7 @@
    "weight_note": "平均重量",
    "material": "●表地：30デニール・ バリスティック® ナイロン・リップストップ（はっ水加工）／40デニール・ バリスティック® ナイロン・タッサー（肩から袖／はっ水加工）●中綿：800フィルパワー・ EXダウン ●裏地：30デニール・ バリスティック® ナイロン・タフタ",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：800フィルパワー・ EXダウン",
    "size_note": "S、M、L、XL",
    "season": [
@@ -42139,6 +42711,7 @@
    "weight_note": "平均重量",
    "material": "表地：70デニール・ナイロン・タッサー［はっ水加工］ / 裏地：20デニール・ナイロン・タフタ 中綿：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：800フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL （男女兼用）",
    "season": [
@@ -42209,6 +42782,7 @@
    "weight_note": "平均重量",
    "material": "7デニール・ バリスティック エアライト® ナイロン・リップストップ［はっ水加工］ / 中綿：1000フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：1000フィルパワー・ EXダウン",
    "size_note": "S、M、L、XL、XXL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -42292,6 +42866,7 @@
    "weight_note": "平均重量",
    "material": "7デニール・ バリスティック エアライト® ナイロン・リップストップ[はっ水加工] / 中綿:1000フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿:1000フィルパワー・ EXダウン",
    "size_note": "S、M、L、XL、XXL",
    "season": [
@@ -42373,6 +42948,7 @@
    "weight_note": "平均重量",
    "material": "7デニール・ バリスティック エアライト® ナイロン・リップストップ[はっ水加工] / 中綿:1000フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿:1000フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL",
    "season": [
@@ -42463,6 +43039,7 @@
    "weight_note": "平均重量",
    "material": "表地:70デニール・フルダル・スパンライク・ナイロン・タッサー[はっ水加工] / 裏地:20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 中綿:800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿:800フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL （男女兼用）",
    "season": [
@@ -42533,6 +43110,7 @@
    "weight_note": "平均重量",
    "material": "7デニール・ バリスティック® エアライトナイロン・リップストップ[はっ水加工] / 中綿:1000フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿:1000フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL",
    "season": [
@@ -42614,6 +43192,7 @@
    "weight_note": "平均重量",
    "material": "表地：20デニール・ バリスティック® ナイロン・リップストップ[はっ水加工・帯電防止加工] / 裏地：20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 中綿：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：800フィルパワー・ EXダウン",
    "size_note": "S、M、L、XL",
    "season": [
@@ -42692,6 +43271,7 @@
    "weight_note": "平均重量",
    "material": "表地：20デニール・ バリスティック® ナイロン・リップストップ[はっ水加工・帯電防止加工] / 裏地：20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 中綿：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：800フィルパワー・ EXダウン",
    "size_note": "S、M、L、XL",
    "season": [
@@ -42770,6 +43350,7 @@
    "weight_note": "平均重量",
    "material": "10デニール・ バリスティック エアライト® ナイロン・リップストップ[はっ水加工・帯電防止加工] / 中綿：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：800フィルパワー・ EXダウン",
    "size_note": "S、M、L、XL、XXL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -42852,6 +43433,7 @@
    "weight_note": "平均重量",
    "material": "10デニール・ バリスティック エアライト® ナイロン・リップストップ[はっ水加工・帯電防止加工] / 中綿：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：800フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -42941,6 +43523,7 @@
    "weight_note": "平均重量",
    "material": "10デニール・ バリスティック エアライト® ナイロン・リップストップ[はっ水加工・帯電防止加工] / 中綿：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：800フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL、XXL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -43025,6 +43608,7 @@
    "weight_note": "平均重量",
    "material": "10デニール・ バリスティック エアライト® ナイロン・リップストップ[はっ水加工・帯電防止加工] / 中綿：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：800フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -43109,6 +43693,7 @@
    "weight_note": "平均重量",
    "material": "表地：20デニール・ バリスティック® ナイロン・リップストップ[はっ水加工] / 裏地：20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 中綿：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：800フィルパワー・ EXダウン",
    "size_note": "S、M、L、XL、XXL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -43185,6 +43770,7 @@
    "weight_note": "平均重量",
    "material": "表地：20デニール・ バリスティック® ナイロン・リップストップ[はっ水加工] / 裏地：20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 中綿：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：800フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -43261,6 +43847,7 @@
    "weight_note": "平均重量",
    "material": "表地：20デニール・ バリスティック® ナイロン・リップストップ[はっ水加工・帯電防止加工] / 裏地：20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 中綿：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：800フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL",
    "season": [
@@ -43339,6 +43926,7 @@
    "weight_note": "平均重量",
    "material": "表地：20デニール・ バリスティック® ナイロン・リップストップ[はっ水加工・帯電防止加工] / 裏地：20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 中綿：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "中綿：800フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL",
    "season": [
@@ -43417,6 +44005,7 @@
    "weight_note": "平均重量",
    "material": "表地： スーパー ドライテック 2レイヤー / 12デニール・ バリスティック エアライト® ナイロン・リップストップ[はっ水加工] / 裏地：7デニール・ バリスティック エアライト® ナイロン・タフタ / 保温材：1000フィルパワー・ EXダウン",
    "waterproof": "スーパー ドライテック 2レイヤー",
+   "wp": "",
    "warmth": "保温材：1000フィルパワー・ EXダウン",
    "size_note": "S、M、L、XL、XXL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -43504,6 +44093,7 @@
    "weight_note": "平均重量",
    "material": "表地： スーパー ドライテック 2レイヤー / 12デニール・ バリスティック エアライト® ナイロン・リップストップ[はっ水加工] / 裏地：7デニール・ バリスティック エアライト® ナイロン・タフタ / 保温材：1000フィルパワー・ EXダウン",
    "waterproof": "スーパー ドライテック 2レイヤー",
+   "wp": "",
    "warmth": "保温材：1000フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -43584,6 +44174,7 @@
    "weight_note": "平均重量",
    "material": "表地：20デニール・ナイロン・リップストップ[はっ水加工] / 裏地：20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 保温材：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "保温材：800フィルパワー・ EXダウン",
    "size_note": "S、M、L、XL",
    "season": [
@@ -43661,6 +44252,7 @@
    "weight_note": "平均重量",
    "material": "表地：20デニール・ナイロン・リップストップ[はっ水加工] / 裏地：20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 保温材：800フィルパワー・ EXダウン",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "保温材：800フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL",
    "season": [
@@ -43738,6 +44330,7 @@
    "weight_note": "平均重量",
    "material": "表地： スーパー ドライテック 2レイヤー / 30デニール・ナイロン・リップストップ[はっ水加工] / 裏地：20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 保温材：800フィルパワー・ EXダウン",
    "waterproof": "スーパー ドライテック 2レイヤー",
+   "wp": "",
    "warmth": "保温材：800フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL、XXL、M-R(M ゆったり幅)、L-R(L ゆったり幅) （男女兼用）",
    "season": [
@@ -43813,6 +44406,7 @@
    "weight_note": "平均重量",
    "material": "表地： スーパー ドライテック 2レイヤー / 12デニール・ バリスティック エアライト® ナイロン・リップストップ[はっ水加工] / 裏地：20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 保温材：800フィルパワー・ EXダウン",
    "waterproof": "スーパー ドライテック 2レイヤー",
+   "wp": "",
    "warmth": "保温材：800フィルパワー・ EXダウン",
    "size_note": "S、M、L、XL、XXL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -43891,6 +44485,7 @@
    "weight_note": "平均重量",
    "material": "表地： スーパー ドライテック 2レイヤー / 12デニール・ バリスティック エアライト® ナイロン・リップストップ[はっ水加工] / 裏地：20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 保温材：800フィルパワー・ EXダウン",
    "waterproof": "スーパー ドライテック 2レイヤー",
+   "wp": "",
    "warmth": "保温材：800フィルパワー・ EXダウン",
    "size_note": "XS、S、M、L、XL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -43969,6 +44564,7 @@
    "weight_note": "平均重量",
    "material": "表地： スーパー ドライテック 2レイヤー / 12デニール・ バリスティック エアライト® ナイロン・リップストップ[はっ水加工] / 裏地：20デニール・ バリスティック® ナイロン・タフタ[帯電防止加工] / 保温材：800フィルパワー・ EXダウン",
    "waterproof": "スーパー ドライテック 2レイヤー",
+   "wp": "",
    "warmth": "保温材：800フィルパワー・ EXダウン",
    "size_note": "S、M、L、XL",
    "season": [
@@ -44047,6 +44643,7 @@
    "weight_note": "平均重量",
    "material": "ナイロン94%＋ポリウレタン6%・リップストップ（はっ水加工）",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、XXL、L-SS(L ダブルショート丈)、XL-SS(XL ダブルショート丈)、M-S(M ショート丈)、L-S(L",
    "season": [
@@ -44124,6 +44721,7 @@
    "weight_note": "平均重量",
    "material": "ナイロン94%＋ポリウレタン6%・リップストップ（はっ水加工）",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、L-SS(L ダブルショート丈)、XL-SS(XL ダブルショート丈)、M-S(M ショート丈)、L-S(L ショー",
    "season": [
@@ -44201,6 +44799,7 @@
    "weight_note": "平均重量",
    "material": "ナイロン94%＋ポリウレタン6%・リップストップ（はっ水加工）",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -44273,6 +44872,7 @@
    "weight_note": "平均重量",
    "material": "ポリエステル100%（はっ水加工）",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、XXL、L-SS(L ダブルショート丈)、XL-SS(XL ダブルショート丈)、M-S(M ショート丈)、L-S(L",
    "season": [
@@ -44347,6 +44947,7 @@
    "weight_note": "平均重量",
    "material": "ポリエステル100%（はっ水加工）",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、L-SS(L ダブルショート丈)、XL-SS(XL ダブルショート丈)、M-S(M ショート丈)、L-S(L ショー",
    "season": [
@@ -44421,6 +45022,7 @@
    "weight_note": "平均重量",
    "material": "ナイロン100%［はっ水加工］",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -44493,6 +45095,7 @@
    "weight_note": "平均重量",
    "material": "ナイロン100%［はっ水加工］",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL",
    "season": [
@@ -44565,6 +45168,7 @@
    "weight_note": "平均重量",
    "material": "ナイロン94%+ポリウレタン6%・リップストップ［はっ水加工］",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -44637,6 +45241,7 @@
    "weight_note": "平均重量",
    "material": "ナイロン94%+ポリウレタン6%・リップストップ［はっ水加工］",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL",
    "season": [
@@ -44709,6 +45314,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック [表地：ナイロン85%＋ポリウレタン15% 裏地：ポリエステル100%]",
    "waterproof": "スーパー ドライテック",
+   "wp": "",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、XXL-S(XXLショート丈)、S",
    "season": [
@@ -44786,6 +45392,7 @@
    "weight_note": "平均重量",
    "material": "（ウエストから膝上）ナイロン95%＋ポリウレタン5%[はっ水加工] / （膝上から下） スーパー ドライテック [表地：ナイロン85%＋ポリウレタン15% 裏地：ポリエステル100%]",
    "waterproof": "スーパー ドライテック",
+   "wp": "防水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、XXL-S(XXLショート丈)、S",
    "season": [
@@ -44862,6 +45469,7 @@
    "weight_note": "平均重量",
    "material": "（ウエストから膝上）ナイロン95%＋ポリウレタン5%[はっ水加工] / （膝上から下） スーパー ドライテック [表地：ナイロン85%＋ポリウレタン15% 裏地：ポリエステル100%]",
    "waterproof": "スーパー ドライテック",
+   "wp": "防水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、XXL-S(XXLショート丈)、S",
    "season": [
@@ -44938,6 +45546,7 @@
    "weight_note": "平均重量",
    "material": "ナイロン94%＋ポリウレタン6%・リップストップ（はっ水加工）",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、L-SS(L ダブルショート丈)、XL-SS(XL ダブルショート丈)、M-S(M ショート丈)、L-S(L ショー",
    "season": [
@@ -45015,6 +45624,7 @@
    "weight_note": "平均重量",
    "material": "ナイロン94%＋ポリウレタン6%・リップストップ（はっ水加工）",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、XXL-S(XXLショート丈)、S",
    "season": [
@@ -45092,6 +45702,7 @@
    "weight_note": "平均重量",
    "material": "ナイロン94%＋ポリウレタン6%・リップストップ（はっ水加工）",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、XXL-S(XXLショート丈)、S",
    "season": [
@@ -45169,6 +45780,7 @@
    "weight_note": "本体重量",
    "material": "本体：20デニール・ポリエステル・リップストップ[はっ水加工、難燃加工] / フロア：40デニール・ナイロン・リップストップ[耐水圧2,000mmウレタン・コーティング、難燃加工] / レインフライ：20デニール・ポリエステル・リップストップ[耐水圧1,500mmウレタン・コーティング、難燃加工] / ポール：アルミニウム合金（ポール径）Φ8.7mm、天頂部Φ11.1mm",
    "waterproof": "耐水圧の記載あり（素材欄参照）",
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -45233,6 +45845,7 @@
    "weight_note": "本体重量",
    "material": "本体：20デニール・ポリエステル・リップストップ[はっ水加工、難燃加工] / フロア：40デニール・ナイロン・リップストップ[耐水圧2,000mmウレタン・コーティング、難燃加工] / レインフライ：20デニール・ポリエステル・リップストップ[耐水圧1,500mmウレタン・コーティング、難燃加工] / ポール：アルミニウム合金（ポール径）Φ10.2mm、天頂部Φ11.1mm",
    "waterproof": "耐水圧の記載あり（素材欄参照）",
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -45297,6 +45910,7 @@
    "weight_note": "本体重量",
    "material": "本体：15デニール・ナイロン・リップストップ[はっ水加工] / フロア：30デニール・ナイロン・リップストップ[耐水圧1,500mmウレタン・コーティング] / ポール：アルミニウム合金（ポール径）Φ8.5mm",
    "waterproof": "耐水圧の記載あり（素材欄参照）",
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -45364,6 +45978,7 @@
    "weight_note": "本体重量",
    "material": "本体：15デニール・ナイロン・リップストップ[はっ水加工] / フロア：30デニール・ナイロン・リップストップ[耐水圧1,500mmウレタン・コーティング] / ポール：アルミニウム合金（ポール径）Φ8.5mm",
    "waterproof": "耐水圧の記載あり（素材欄参照）",
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -45431,6 +46046,7 @@
    "weight_note": "本体重量",
    "material": "本体： ブリーズドライテック® 3レイヤー[表：12デニール・ナイロン・リップストップ（ ポルカテックス® 加工）]耐水圧10,000mm以上 / フロア：30デニール・ナイロン・リップストップ[耐水圧1,500mmウレタン・コーティング] / ポール：アルミニウム合金（ポール径）Φ8.5mm",
    "waterproof": "ブリーズドライテック® 3レイヤー",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -45499,6 +46115,7 @@
    "weight_note": "本体重量",
    "material": "本体： ブリーズドライテック® 3レイヤー[表：12デニール・ナイロン・リップストップ（ ポルカテックス® 加工）]耐水圧10,000mm以上 / フロア：30デニール・ナイロン・リップストップ[耐水圧1,500mmウレタン・コーティング] / ポール：アルミニウム合金（ポール径）Φ8.5mm",
    "waterproof": "ブリーズドライテック® 3レイヤー",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -45567,6 +46184,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:20デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL、XXL",
    "season": [
@@ -45652,6 +46270,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:20デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "XS、S、M、L、XL",
    "season": [
@@ -45730,6 +46349,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:20デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、S-L(S ロング丈)、M-L(M ロン",
    "season": [
@@ -45804,6 +46424,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:20デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、XXL-S(XXLショート丈)、S",
    "season": [
@@ -45878,6 +46499,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:20デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、S-L(S ロング丈)、M-L(M ロン",
    "season": [
@@ -45952,6 +46574,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:20デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、XXL-S(XXLショート丈)、S",
    "season": [
@@ -46026,6 +46649,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:50デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL、XXL",
    "season": [
@@ -46100,6 +46724,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:50デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "XS、S、M、L、XL",
    "season": [
@@ -46174,6 +46799,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:15デニール・ バリスティック エアライト® ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL、XXL",
    "season": [
@@ -46254,6 +46880,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:15デニール・ バリスティック エアライト® ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "XS、S、M、L、XL",
    "season": [
@@ -46334,6 +46961,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック 3レイヤー［表：30デニール・ バリスティック® ナイロン・リップストップ］ / 透湿性: 40,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "スーパー ドライテック 3レイヤー",
+   "wp": "耐水圧20,000mm",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、XXL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -46419,6 +47047,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック 3レイヤー［表：30デニール・ バリスティック® ナイロン・リップストップ］ / 透湿性: 40,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "スーパー ドライテック 3レイヤー",
+   "wp": "耐水圧20,000mm",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、M-R(M ゆったり幅)、L-R(L ゆったり幅)",
    "season": [
@@ -46497,6 +47126,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック 3レイヤー［表：30デニール・ バリスティック® ナイロン・リップストップ］ / 透湿性: 40,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "スーパー ドライテック 3レイヤー",
+   "wp": "防水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、XXL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、XXL-S(XXLショート",
    "season": [
@@ -46575,6 +47205,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック 3レイヤー［表：30デニール・ バリスティック® ナイロン・リップストップ］ / 透湿性: 40,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "スーパー ドライテック 3レイヤー",
+   "wp": "防水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、XXL-S(XXLショート丈)、S",
    "season": [
@@ -46653,6 +47284,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック 3レイヤー［表：30デニール・ バリスティック® ナイロン・リップストップ］ / 透湿性: 40,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "スーパー ドライテック 3レイヤー",
+   "wp": "防水",
    "warmth": null,
    "size_note": "S、M、L、XL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、S-L(S ロング丈)、M-L(M ロン",
    "season": [
@@ -46731,6 +47363,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック 3レイヤー［表：30デニール・ バリスティック® ナイロン・リップストップ］ / 透湿性: 40,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "スーパー ドライテック 3レイヤー",
+   "wp": "防水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL、M-S(M ショート丈)、L-S(L ショート丈)、XL-S(XL ショート丈)、XXL-S(XXLショート丈)、S",
    "season": [
@@ -46809,6 +47442,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック 3レイヤー[表：15デニール・ バリスティック エアライト® ナイロン・リップストップ] / 透湿性： 50,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧： 20,000mm以上",
    "waterproof": "スーパー ドライテック 3レイヤー",
+   "wp": "防水",
    "warmth": null,
    "size_note": "S、M、L、XL、XXL",
    "season": [
@@ -46889,6 +47523,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック 3レイヤー[表：15デニール・ バリスティック エアライト® ナイロン・リップストップ] / 透湿性： 50,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧： 20,000mm以上",
    "waterproof": "スーパー ドライテック 3レイヤー",
+   "wp": "防水",
    "warmth": null,
    "size_note": "XS、S、M、L、XL",
    "season": [
@@ -46969,6 +47604,7 @@
    "weight_note": "重量 （25.5cm・片足）",
    "material": "アッパー：ポリエステル、レザー、ラバー / ライニング： ゴアテックス ファブリクス / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス ファブリクス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "24.0〜29.0cm",
    "season": [
@@ -47045,6 +47681,7 @@
    "weight_note": "重量 （25.5cm・片足）",
    "material": "アッパー：牛革、ポリエステル＋ポリウレタン、ゴム / ライニング： ゴアテックス ファブリクス / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス ファブリクス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "24.0〜29.0cm",
    "season": [
@@ -47114,6 +47751,7 @@
    "weight_note": "重量 （24.0cm・片足）",
    "material": "アッパー：牛革、ポリエステル＋ポリウレタン、ゴム / ライニング： ゴアテックス ファブリクス / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス ファブリクス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "23.0〜26.0cm",
    "season": [
@@ -47183,6 +47821,7 @@
    "weight_note": "重量 （25.5cm・片足）",
    "material": "アッパー：ポリエステル、レザー、ラバー / ライニング： ゴアテックス ファブリクス / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス ファブリクス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "24.0〜31.0cm",
    "season": [
@@ -47261,6 +47900,7 @@
    "weight_note": "25.5cm・片足",
    "material": "アッパー：ポリエステル、レザー、ラバー / ライニング： ゴアテックス ファブリクス / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス ファブリクス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "24.0〜29.0cm",
    "season": [
@@ -47346,6 +47986,7 @@
    "weight_note": "重量 （25.5cm・片足）",
    "material": "アッパー：ポリエステル、レザー、ラバー / ライニング： ゴアテックス ファブリクス / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス ファブリクス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "24.0〜29.0cm",
    "season": [
@@ -47425,6 +48066,7 @@
    "weight_note": "重量 （25.5cm・片足）",
    "material": "アッパー：ポリエステル、レザー、ラバー / ライニング： ゴアテックス ファブリクス / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス ファブリクス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "24.0〜29.0cm",
    "season": [
@@ -47504,6 +48146,7 @@
    "weight_note": "重量 （25.5cm・片足）",
    "material": "アッパー：ポリエステル、合成皮革、TPU / ライニング： ゴアテックス ファブリクス / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス ファブリクス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "24.0〜29.0cm",
    "season": [
@@ -47579,6 +48222,7 @@
    "weight_note": "重量 （24.0cm・片足）",
    "material": "アッパー：ポリエステル、合成皮革、TPU / ライニング： ゴアテックス ファブリクス / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス ファブリクス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "22.0〜26.0cm",
    "season": [
@@ -47654,6 +48298,7 @@
    "weight_note": "重量 （25.5cm・片足）",
    "material": "アッパー：ポリエステル、ポリウレタン、ラバー / ライニング： ゴアテックス ファブリクス / ゲーター： ドライテック 3レイヤー[70デニール・アンチグリース・ナイロン・ツイル] / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス ファブリクス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "24.0〜29.0cm",
    "season": [
@@ -47729,6 +48374,7 @@
    "weight_note": "重量 （24.0cm・片足）",
    "material": "アッパー：ポリエステル、ポリウレタン、ラバー / ライニング： ゴアテックス ファブリクス / ゲーター： ドライテック 3レイヤー[70デニール・アンチグリース・ナイロン・ツイル] / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス ファブリクス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "22.0〜26.0cm",
    "season": [
@@ -47804,6 +48450,7 @@
    "weight_note": "重量 （25.5cm・片足）",
    "material": "アッパー：ポリエステル、ポリウレタン、ラバー / ライニング： ゴアテックス ファブリクス / ゲーター： ドライテック 3レイヤー[70デニール・アンチグリース・ナイロン・ツイル] / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス ファブリクス",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "24.0〜29.0cm",
    "season": [
@@ -47879,6 +48526,7 @@
    "weight_note": "重量 （26.0cm・片足）",
    "material": "アッパー：牛革、人工皮革、ポリエステル、ゴム / ライニング： ドライテック / 保温材： シンサレート / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス/ドライテック",
+   "wp": "ゴアテックス",
    "warmth": "保温材： シンサレート",
    "size_note": "24.0〜29.0cm",
    "season": [
@@ -47948,6 +48596,7 @@
    "weight_note": "重量 （24.0cm・片足）",
    "material": "アッパー：牛革、人工皮革、ポリエステル、ゴム / ライニング： ドライテック / 保温材： シンサレート / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス/ドライテック",
+   "wp": "ゴアテックス",
    "warmth": "保温材： シンサレート",
    "size_note": "23.0〜26.0cm",
    "season": [
@@ -48017,6 +48666,7 @@
    "weight_note": "重量 （26.0cm・片足）",
    "material": "アッパー：牛革、人工皮革、ポリエステル、ゴム / ライニング： ドライテック / 保温材： シンサレート / アウトソール：トレールグリッパー®",
    "waterproof": "ゴアテックス/ドライテック",
+   "wp": "ゴアテックス",
    "warmth": "保温材： シンサレート",
    "size_note": "24.0〜29.0cm",
    "season": [
@@ -48086,6 +48736,7 @@
    "weight_note": "重量",
    "material": "70デニール・ナイロン・リップストップ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -48159,6 +48810,7 @@
    "weight_note": "重量",
    "material": "70デニール・ナイロン・リップストップ［ウレタン・コーティング］",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -48232,6 +48884,7 @@
    "weight_note": "重量",
    "material": "70デニール・ナイロン・リップストップ［ウレタン・コーティング］",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -48305,6 +48958,7 @@
    "weight_note": null,
    "material": "100Dバリスティックナイロン・リップストップ（底部210D）",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -48378,6 +49032,7 @@
    "weight_note": "重量",
    "material": "本体：100デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 底部：210デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 背面：3Dメッシュ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -48449,6 +49104,7 @@
    "weight_note": "重量",
    "material": "本体：100デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 底部：210デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 背面：3Dメッシュ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -48527,6 +49183,7 @@
    "weight_note": "重量",
    "material": "本体：100デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 底部：210デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 背面：3Dメッシュ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -48598,6 +49255,7 @@
    "weight_note": "重量",
    "material": "本体：100デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 底部：210デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 背面：3Dメッシュ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -48669,6 +49327,7 @@
    "weight_note": "重量",
    "material": "本体：100デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 底部：210デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 背面：3Dメッシュ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -48740,6 +49399,7 @@
    "weight_note": "公式記載",
    "material": "本体：100デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 底部：210デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 背面：3Dメッシュ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "高さ77×幅36×奥行き25cm",
    "season": [
@@ -48815,6 +49475,7 @@
    "weight_note": null,
    "material": "本体：100デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 底部：210デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 背面：3Dメッシュ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -48886,6 +49547,7 @@
    "weight_note": null,
    "material": "本体：100デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 底部：210デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 背面：3Dメッシュ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -48961,6 +49623,7 @@
    "weight_note": "重量",
    "material": "本体：100デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 底部：210デニール・ バリスティック® ナイロン・リップストップ[ウレタン・コーティング] / 背面：3Dメッシュ",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -49032,6 +49695,7 @@
    "weight_note": "重量",
    "material": "330デニール・ナイロン[ウレタン・コーティング]",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -49106,6 +49770,7 @@
    "weight_note": "重量",
    "material": "330デニール・ナイロン[ウレタン・コーティング]",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -49180,6 +49845,7 @@
    "weight_note": "重量",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "【使用サイズ】105～130cm",
    "season": [
@@ -49259,6 +49925,7 @@
    "weight_note": "重量",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "【使用サイズ】105～130cm",
    "season": [
@@ -49347,6 +50014,7 @@
    "weight_note": "重量",
    "material": "（シャフト）カーボン繊維強化プラスチック、アルミニウム合金 / （グリップ）EVA / （ストラップ）ナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -49426,6 +50094,7 @@
    "weight_note": "重量",
    "material": "（シャフト）カーボン繊維強化プラスチック、アルミニウム合金 / （グリップ）EVA / （ストラップ）ナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -49507,6 +50176,7 @@
    "weight_note": "重量",
    "material": "（シャフト）カーボン繊維強化プラスチック、アルミニウム合金 / （グリップ）EVA / （ストラップ）ナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -49586,6 +50256,7 @@
    "weight_note": "重量",
    "material": "（シャフト/上３段）アルミニウム合金 / （シャフト/下2段）カーボン繊維強化樹脂 / （グリップ）EVA / （ストラップ）ナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -49665,6 +50336,7 @@
    "weight_note": "重量",
    "material": "（シャフト/上３段）アルミニウム合金 / （シャフト/下2段）カーボン繊維強化樹脂 / （グリップ）EVA / （ストラップ）ナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -49744,6 +50416,7 @@
    "weight_note": "重量",
    "material": "（シャフト/上３段）アルミニウム合金 / （シャフト/下2段）カーボン繊維強化樹脂 / （グリップ）EVA / （ストラップ）ナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -49823,6 +50496,7 @@
    "weight_note": "重量",
    "material": "（シャフト/上３段）アルミニウム合金 / （シャフト/下2段）カーボン繊維強化樹脂 / （グリップ）エラストマー、ポリプロピレン / （ストラップ）ナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -49902,6 +50576,7 @@
    "weight_note": "重量",
    "material": "（シャフト/上３段）アルミニウム合金 / （シャフト/下2段）カーボン繊維強化樹脂 / （グリップ）エラストマー、ポリプロピレン / （ストラップ）ナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -49981,6 +50656,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:20デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -50060,6 +50736,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:20デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -50139,6 +50816,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:20デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -50213,6 +50891,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:20デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -50287,6 +50966,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:50デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -50362,6 +51042,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:50デニール・ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -50437,6 +51118,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:15デニール・ バリスティック エアライト® ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -50518,6 +51200,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表:15デニール・ バリスティック エアライト® ナイロン・リップストップ］ / 透湿性: 20,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -50599,6 +51282,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック 3レイヤー［表：30デニール・ バリスティック® ナイロン・リップストップ］ / 透湿性: 40,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "スーパー ドライテック 3レイヤー",
+   "wp": "耐水圧20,000mm",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -50677,6 +51361,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック 3レイヤー［表：30デニール・ バリスティック® ナイロン・リップストップ］ / 透湿性: 40,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "スーパー ドライテック 3レイヤー",
+   "wp": "耐水圧20,000mm",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -50755,6 +51440,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック 3レイヤー［表：30デニール・ バリスティック® ナイロン・リップストップ］ / 透湿性: 40,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "スーパー ドライテック 3レイヤー",
+   "wp": "防水",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -50833,6 +51519,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック 3レイヤー［表：30デニール・ バリスティック® ナイロン・リップストップ］ / 透湿性: 40,000g/m²・24hrs（JIS L-1099B-1法・参考値） / 耐水圧: 20,000mm以上",
    "waterproof": "スーパー ドライテック 3レイヤー",
+   "wp": "防水",
    "warmth": null,
    "size_note": "S、M、L、XL",
    "season": [
@@ -50911,6 +51598,7 @@
    "weight_note": "平均重量",
    "material": "ゴアテックス ファブリクス3レイヤー［表：70デニール・アンチグリース・バリスティックナイロン・タフタ］",
    "waterproof": "ゴアテックス ファブリクス3レイヤー",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "XS〜XL",
    "season": [
@@ -50983,6 +51671,7 @@
    "weight_note": "平均重量",
    "material": "表地：ウィンドストッパー ファブリクス バイ ゴアテックス ラボ2レイヤー［表：50デニール・アンチグリース・ポリエステル］／裏地：20デニール・バリスティックナイロン・タフタ［帯電防止加工］／保温材：エクセロフト［ポリエステル］",
    "waterproof": "ウィンドストッパー ファブリクス バイ ゴアテックス ラボ2レイヤー",
+   "wp": "防風",
    "warmth": "保温材：エクセロフト（フードを含む全面に封入）",
    "size_note": "S〜XXL",
    "season": [
@@ -51053,6 +51742,7 @@
    "weight_note": "平均重量",
    "material": "スーパー ドライテック3レイヤー［表：40デニール・アンチグリース・ナイロン・タフタ］",
    "waterproof": "スーパー ドライテック3レイヤー",
+   "wp": "防水",
    "warmth": null,
    "size_note": "S〜XL",
    "season": [
@@ -51123,6 +51813,7 @@
    "weight_note": "平均重量",
    "material": "クリマバリア［表地：ナイロン83%＋ポリウレタン17%〈はっ水加工〉／裏地：ポリエステル］",
    "waterproof": null,
+   "wp": "",
    "warmth": "クリマバリア（防風・保温）",
    "size_note": "S〜XXL",
    "season": [
@@ -51193,6 +51884,7 @@
    "weight_note": "平均重量",
    "material": "表地：スーパー ドライテック2レイヤー［表：75デニール・アンチグリース・ポリエステル・タフタ］／裏地：30デニール・ポリエステル・タフタ／保温材（身頃、袖）：シンサレート",
    "waterproof": "スーパー ドライテック2レイヤー",
+   "wp": "防水",
    "warmth": "保温材（身頃、袖）：シンサレート",
    "size_note": "S〜XXL、M-R・L-R（ゆったり幅）",
    "season": [
@@ -51263,6 +51955,7 @@
    "weight_note": "平均重量",
    "material": "クリマバリア［表地：ポリエステル〈はっ水加工〉／裏地：ポリエステル］",
    "waterproof": null,
+   "wp": "",
    "warmth": "クリマバリア（防風・保温）",
    "size_note": "S〜XXL",
    "season": [
@@ -51333,6 +52026,7 @@
    "weight_note": "平均重量",
    "material": "表地：スーパー ドライテック2レイヤー［表：75デニール・アンチグリース・ポリエステル・タフタ］［エッジガード：1260デニール・バリスティックナイロン］／裏地：30デニール・ポリエステル・タフタ／保温材：シンサレート",
    "waterproof": "スーパー ドライテック2レイヤー",
+   "wp": "防水",
    "warmth": "保温材：シンサレート（お尻と膝）",
    "size_note": "S〜XXL＋ショート丈・ロング丈",
    "season": [
@@ -51403,6 +52097,7 @@
    "weight_note": "平均重量",
    "material": "表地：ウィンドストッパー ファブリクス バイ ゴアテックス ラボ2レイヤー［表：50デニール・アンチグリース・ポリエステル］［エッジガード：1260デニール・バリスティックナイロン］／裏地身頃：20デニール・ナイロン・タフタ／保温材：シンサレート",
    "waterproof": "ウィンドストッパー ファブリクス バイ ゴアテックス ラボ2レイヤー",
+   "wp": "防風",
    "warmth": "保温材：シンサレート",
    "size_note": "S〜XXL＋ショート丈・ロング丈",
    "season": [
@@ -51472,6 +52167,7 @@
    "weight_note": "平均重量",
    "material": "表地：スーパー ドライテック3レイヤー［表：70デニール・アンチグリース・ナイロン・タフタ］［エッジガード：1260デニール・バリスティックナイロン］",
    "waterproof": "スーパー ドライテック3レイヤー",
+   "wp": "防水",
    "warmth": null,
    "size_note": "S〜XXL＋ショート丈・ロング丈",
    "season": [
@@ -51542,6 +52238,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "耐水圧20,394mm",
+   "wp": "耐水圧20,394mm",
    "warmth": "・ダウン量：380g",
    "size_note": null,
    "season": [],
@@ -51611,6 +52308,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "耐水圧20,394mm",
+   "wp": "耐水圧20,394mm",
    "warmth": "・ダウン量480gを封入し、軽量性を保ちながら朝晩の冷え込みにも対応",
    "size_note": null,
    "season": [],
@@ -51679,6 +52377,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "耐水圧20,394mm",
+   "wp": "耐水圧20,394mm",
    "warmth": "・ダウン量630gを封入し、厳しい冷え込みにも対応する高い保温性を実現",
    "size_note": null,
    "season": [],
@@ -51747,6 +52446,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "耐水圧20,394mm",
+   "wp": "耐水圧20,394mm",
    "warmth": "・ダウン量780gを封入し、氷点下の環境でも快適な睡眠をサポート",
    "size_note": null,
    "season": [],
@@ -51815,6 +52515,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "耐水圧20,394mm",
+   "wp": "耐水圧20,394mm",
    "warmth": "・ダウン量900gを封入し、厳しい冷え込みにも対応する高い保温性を発揮",
    "size_note": null,
    "season": [],
@@ -51883,6 +52584,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "耐水圧20,394mm",
+   "wp": "耐水圧20,394mm",
    "warmth": "・ダウン量1,100gを封入し、極寒環境でも優れた保温性を発揮",
    "size_note": null,
    "season": [],
@@ -51951,6 +52653,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・ダウン量：310g",
    "size_note": null,
    "season": [],
@@ -52019,6 +52722,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・ダウン量：430g",
    "size_note": null,
    "season": [],
@@ -52087,6 +52791,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・ダウン量：470g",
    "size_note": null,
    "season": [],
@@ -52155,6 +52860,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・ダウン量：630g",
    "size_note": null,
    "season": [],
@@ -52223,6 +52929,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・ダウン量：900g",
    "size_note": null,
    "season": [],
@@ -52291,6 +52998,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・Re:CYCLE DOWN(80-20) を440g封入し、3シーズンに適した保温性を実現",
    "size_note": null,
    "season": [],
@@ -52359,6 +53067,7 @@
    "weight_note": "公式記載",
    "material": "■ 生地・素材",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "・Re:CYCLE DOWN(80-20) を540g封入し、4シーズンに適した保温性を実現",
    "size_note": null,
    "season": [],
@@ -52427,6 +53136,7 @@
    "weight_note": null,
    "material": "NANGAが独自に開発した防水透湿素材AURORA TEX® LIGHTを採用したスリーピングバッグシリーズを直営店限定仕様にアレンジ。配色はアメリカ軍のフライトジャケットをイメージしております。",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "ボックスキルト構造に加え、ダウン量600g以上のモデルにはアルミスパッタリング材を採用することで輻射による蓄熱・保温効果を高めるなど、高機能なテクノロジーを体感することができます。",
    "size_note": null,
    "season": [],
@@ -52494,6 +53204,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "保温性が必要な胸から上を横バッフルに、胸よりしたは縦バッフルにする事でよりフィット感を向上される設計になっています",
    "size_note": null,
    "season": [],
@@ -52561,6 +53272,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": "SONAE BAG 350DXには、NANGAのダウンジャケットにもよく使用されるスペイン産のダックダウン（ダウン90%、フェザー10%）を封入していますので、軽量コンパクトながらもしっかり温かい寝袋になりました",
    "size_note": null,
    "season": [],
@@ -52627,6 +53339,7 @@
    "weight_note": null,
    "material": "NANGAオリジナルの高機能素材「WINDREX」を採用したソフトシェルジャケット。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -52703,6 +53416,7 @@
    "weight_note": null,
    "material": "NANGA独自の高機能素材「WINDREX」を採用したソフトシェルパンツ。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -52779,6 +53493,7 @@
    "weight_note": null,
    "material": "ナンガの独自の難燃素材 『HINOC(ヒノック)』生地で、キャンプ場に舞う火の粉にも安心",
    "waterproof": null,
+   "wp": "",
    "warmth": "インナーダウンと重ねて着用することで、シェルとして寒い環境下でも高い保温性をキープ",
    "size_note": null,
    "season": [
@@ -52854,6 +53569,7 @@
    "weight_note": null,
    "material": "防水透湿素材を3層構造に進化させたウェザーシールドジャケット。寝袋やダウンジャケットにも使用されてきたこの防水透湿素材をさらに強化し、日常からアウトドア活動まで、あらゆるシーンで活躍する一着が新たに登場しました。",
    "waterproof": "耐水圧20,000mm",
+   "wp": "耐水圧20,000mm",
    "warmth": "防水透湿素材を3層構造に進化させたウェザーシールドジャケット。寝袋やダウンジャケットにも使用されてきたこの防水透湿素材をさらに強化し、日常からアウトドア活動まで、あらゆるシーンで活躍する一着が新たに登場しました。",
    "size_note": null,
    "season": [
@@ -52929,6 +53645,7 @@
    "weight_note": null,
    "material": "防水透湿素材を3層構造に進化させた、ウェザーシールドパンツ。寝袋やダウンジャケットにも使用されてきたこの防水透湿素材をさらに強化し、日常からアウトドア活動まで、あらゆるシーンで活躍する一着が新たに登場しました。",
    "waterproof": "耐水圧20,000mm",
+   "wp": "耐水圧20,000mm",
    "warmth": "防水透湿素材を3層構造に進化させた、ウェザーシールドパンツ。寝袋やダウンジャケットにも使用されてきたこの防水透湿素材をさらに強化し、日常からアウトドア活動まで、あらゆるシーンで活躍する一着が新たに登場しました。",
    "size_note": null,
    "season": [
@@ -53004,6 +53721,7 @@
    "weight_note": "公式記載",
    "material": "NANGA独自防水透湿素材、オーロラテックスR生地を採用したNANGA定番モデルのダウンパンツ",
    "waterproof": "耐水圧20,000mm",
+   "wp": "耐水圧20,000mm",
    "warmth": "NANGA独自防水透湿素材、オーロラテックスR生地を採用したNANGA定番モデルのダウンパンツ",
    "size_note": null,
    "season": [
@@ -53081,6 +53799,7 @@
    "weight_note": null,
    "material": "表地には7d×7dのミニリップストップナイロンを採用。驚くほど軽量かつ耐久性に優れ、行動中のストレスを最小限に抑えます。コンパクトに収納できるため、限られた荷物で挑む山行においても抜群の携行性を発揮します。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "山岳ガイドが監修したウルトラライトダウンパンツ",
    "size_note": null,
    "season": [
@@ -53158,6 +53877,7 @@
    "weight_note": null,
    "material": "防水透湿素材「AURORA TEX®」と760FPダックダウンを採用。街からアウトドアまで活躍する、高い保温性を備えた万能ダウンウェア",
    "waterproof": "耐水圧20,000mm",
+   "wp": "耐水圧20,000mm",
    "warmth": "・DX（760FPのスペイン産ホワイトダックダウン）を92g封入",
    "size_note": null,
    "season": [
@@ -53233,6 +53953,7 @@
    "weight_note": null,
    "material": "表地には23DのCORDURARナイロンを採用。軽量でしなやかでありながら摩擦に強く、デイリーからキャンプやハイキングまでタフに活躍します。さらに、肩部分にはNANGA独自のAURORA TEX?を配置し、防水透湿性を確保。突然の雨や雪でも快適さをキープします。",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "ダウンには国内で丁寧に洗浄したスペイン産ホワイトダックダウン（90-10%、760FP）を120g封入。軽量ながらしっかり暖かさを確保し、アウターとしてはもちろん、ジャケットのインナーにも最適です。",
    "size_note": null,
    "season": [
@@ -53310,6 +54031,7 @@
    "weight_note": "L/XL（S/Mは1.84kg）公式記載",
    "material": "メイン：bluesign認証420Dリサイクルナイロン（PFASフリーDWR）、ボトム：bluesign認証500Dリサイクル高強度ナイロン（PFASフリーDWR）",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "S/M（36L・背面長43〜53cm）・L/XL（38L・背面長48〜58cm）の2サイズ",
    "season": [
@@ -53381,6 +54103,7 @@
    "weight_note": "公式記載",
    "material": "メイン：bluesign認証リサイクル100D×210Dハニカムリップストップ（PFASフリーDWR）、ボトム：bluesign認証420Dリサイクルナイロン（PFASフリーDWR）",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "ワンサイズ（背面長43〜56cm調整式、外寸60×34×24cm）",
    "season": [
@@ -53455,6 +54178,7 @@
    "weight_note": "公式記載",
    "material": "本体：bluesign認証100%リサイクル100Dナイロン、ボトム：420Dナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "ワンサイズ（背面長46〜56cm調整式、推奨荷重4.5〜13.6kg）",
    "season": [],
@@ -53521,6 +54245,7 @@
    "weight_note": "メンズ",
    "material": null,
    "waterproof": "H2Noパフォーマンス・スタンダード（3層構造）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -53601,6 +54326,7 @@
    "weight_note": "ウィメンズ",
    "material": null,
    "waterproof": "H2Noパフォーマンス・スタンダード（3層構造）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -53679,6 +54405,7 @@
    "weight_note": "メンズ",
    "material": null,
    "waterproof": "H2Noパフォーマンス・スタンダード（3層構造）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -53752,6 +54479,7 @@
    "weight_note": "メンズ",
    "material": null,
    "waterproof": "H2Noパフォーマンス・スタンダード（3層構造）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -53831,6 +54559,7 @@
    "weight_note": "ウィメンズ",
    "material": null,
    "waterproof": "H2Noパフォーマンス・スタンダード（3層構造）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -53909,6 +54638,7 @@
    "weight_note": "メンズ",
    "material": null,
    "waterproof": "H2Noパフォーマンス・スタンダード（3層構造）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -53983,6 +54713,7 @@
    "weight_note": "メンズ",
    "material": "超軽量なリサイクル・ナイロン100％のリップストップ（DWR撥水加工済み）",
    "waterproof": "DWR（耐久性撥水）加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -54063,6 +54794,7 @@
    "weight_note": "メンズ",
    "material": "表地・裏地：1.3オンスのリサイクル・ポリエステル100％リップストップ。中綿：60gプリマロフト・ゴールド・インサレーション・エコ（ポストコンシューマーリサイクル・ポリエステル100％）",
    "waterproof": "DWR（耐久性撥水）加工",
+   "wp": "撥水",
    "warmth": "化繊中綿 プリマロフト・ゴールド・インサレーション・エコ 60g",
    "size_note": "XS〜3XL",
    "season": [
@@ -54145,6 +54877,7 @@
    "weight_note": "公式記載",
    "material": "ポーラテック・パワー・グリッド（リサイクル・ポリエステル93％／ポリウレタン7％のグリッド・フリース）",
    "waterproof": null,
+   "wp": "",
    "warmth": "Polartec Power Grid",
    "size_note": "スリム・フィット",
    "season": [
@@ -54223,6 +54956,7 @@
    "weight_note": "メンズ",
    "material": "表地：20デニールのリサイクル・ナイロン100%リップストップ（DWR加工、PFAS不使用）。中わた：800フィルパワーのダウン100%（RDS認証）",
    "waterproof": "DWR（耐久性撥水）加工",
+   "wp": "撥水",
    "warmth": "800フィルパワーのダウン100%（RDS認証）",
    "size_note": null,
    "season": [
@@ -54304,6 +55038,7 @@
    "weight_note": null,
    "material": "本体：70デニール・リサイクル・ナイロン100%リップストップ（ポリウレタン・コーティング）",
    "waterproof": "取り外し可能なレインカバー付属（ポリウレタン・コーティング、DWR加工）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": "S（46×28×17cm）・M（50×28×17cm）・L（53×28×17cm）",
    "season": [],
@@ -54376,6 +55111,7 @@
    "weight_note": "公式記載",
    "material": "中空糸を使ったリサイクル・ポリエステル100%の5.7オンス・ジャカード・フリース（ブルーサイン認証）",
    "waterproof": null,
+   "wp": "",
    "warmth": "中空糸のジャカード・フリース",
    "size_note": "スリム・フィット／XXS〜XL",
    "season": [
@@ -54457,6 +55193,7 @@
    "weight_note": "440g（公式記載）",
    "material": "アッパー：PU加工レザー、テキスタイル（Matryx®）。ミッドソール：EnergyCell™。アウトソール：All Terrain Contagrip®",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "25.0〜29.0cm（0.5cm刻み）、30.0cm、31.0cm",
    "season": [],
@@ -54536,6 +55273,7 @@
    "weight_note": "434g（公式記載）",
    "material": "本体：ナイロン100%（PFCフリー撥水加工）、YKKジッパー",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "48×26×21cm（背面長48cm）",
    "season": [],
@@ -54615,6 +55353,7 @@
    "weight_note": "393g（公式記載）",
    "material": "アッパー：合成素材／テキスタイル（リサイクル素材を最大50%使用）。ミッドソール：EnergyCell™（EVAフォーム）。アウトソール：All Terrain Contagrip®。インソール：成型OrthoLite®ソックライナー",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "25.0〜29.0cm（0.5cm刻み）、30.0cm、31.0cm",
    "season": [],
@@ -54682,6 +55421,7 @@
    "weight_note": "570g（#38、1/2ペア。公式記載）",
    "material": "アッパー：ペルワンガー耐水スエード（1.6〜1.8mm）＋ファブリック、ライニング：GORE-TEX、ソール：ビブラムABSプレシジョンクランプ。ソール貼り替え可能。イタリア製",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "37〜42（EU）",
    "season": [
@@ -54754,6 +55494,7 @@
    "weight_note": "約600g（26.0cm・片足。公式記載）",
    "material": "撥水加工済みアラミド繊維（デュポン™ ケブラー®）、撥水加工済みナイロン、TPUリブゲージ。ソール：シリオ・VIBRAM® ŌKAMI（張替え可）、シャンク：プラスチックソフトA",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "22.5〜29.0cm（ワイズ3E+）",
    "season": [],
@@ -54835,6 +55576,7 @@
    "weight_note": "公式記載",
    "material": "使用する素材・各パーツは、すべてPFASフリー。人体や環境への影響が懸念されるPFAS（有機フッ素化合物）を使用せず、次世代のアウトドアライフにふさわしい性能と安全性を備えたシェルターです。​",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -54897,6 +55639,7 @@
    "weight_note": "公式記載",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -54959,6 +55702,7 @@
    "weight_note": "公式記載",
    "material": null,
    "waterproof": "耐水圧3,000mm",
+   "wp": "耐水圧3,000mm",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -55022,6 +55766,7 @@
    "weight_note": null,
    "material": "撥水性、防風性、保温性を備え、自然な風合いの素材を使用しています。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "撥水性、防風性、保温性を備え、自然な風合いの素材を使用しています。",
    "size_note": null,
    "season": [
@@ -55097,6 +55842,7 @@
    "weight_note": null,
    "material": "撥水性、防風性、保温性を備え、自然な風合いの素材を使用しています。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "撥水性、防風性、保温性を備え、自然な風合いの素材を使用しています。",
    "size_note": null,
    "season": [
@@ -55172,6 +55918,7 @@
    "weight_note": null,
    "material": "表地:ナイロン 100%/裏地:ナイロン 100%/中綿:ダウン 80%,フェザー 20%/裏打ち基布:ポリエステル 100%/ポケット:ポリエステル 100%",
    "waterproof": null,
+   "wp": "",
    "warmth": "表地:ナイロン 100%/裏地:ナイロン 100%/中綿:ダウン 80%,フェザー 20%/裏打ち基布:ポリエステル 100%/ポケット:ポリエステル 100%",
    "size_note": null,
    "season": [
@@ -55246,6 +55993,7 @@
    "weight_note": null,
    "material": "表地:ナイロン 100%/裏地:ナイロン 100%/中綿:ダウン 80%,フェザー 20%/裏打ち基布:ポリエステル 100%/ポケット:ポリエステル 100%",
    "waterproof": null,
+   "wp": "",
    "warmth": "表地:ナイロン 100%/裏地:ナイロン 100%/中綿:ダウン 80%,フェザー 20%/裏打ち基布:ポリエステル 100%/ポケット:ポリエステル 100%",
    "size_note": null,
    "season": [
@@ -55320,6 +56068,7 @@
    "weight_note": null,
    "material": "表地には軽量なタスランナイロンを使用。光沢を抑えたマットな質感でさまざまなシーンや着こなしに合わせやすく、環境に配慮した撥水加工も施しています。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "表地:ナイロン 100%/裏地:ポリエステル 100%/(詰物)本体:ダウン 80%,フェザー 20%/前立て部分:ポリエステル:100%/ポケット部分:ポリエステル 100%/付属部分:合成皮革",
    "size_note": null,
    "season": [
@@ -55396,6 +56145,7 @@
    "weight_note": null,
    "material": "日常からアクティブなシーンまで幅広く使えるミドルダウン。表地には軽量で光沢を抑えたタスランナイロンを使用し、裏面にアクリルコーティングを施しています。マットな質感でさまざまな着こなしに合わせやすく、撥水加工も施しています。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "日常からアクティブなシーンまで幅広く使えるミドルダウン。表地には軽量で光沢を抑えたタスランナイロンを使用し、裏面にアクリルコーティングを施しています。マットな質感でさまざまな着こなしに合わせやすく、撥水加工も施しています。",
    "size_note": null,
    "season": [
@@ -55471,6 +56221,7 @@
    "weight_note": null,
    "material": "日常からアクティブなシーンまで幅広く使えるミドルダウン。表地には軽量で光沢を抑えたタスランナイロンを使用し、裏面にアクリルコーティングを施しています。マットな質感でさまざまな着こなしに合わせやすく、撥水加工も施しています。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "日常からアクティブなシーンまで幅広く使えるミドルダウン。表地には軽量で光沢を抑えたタスランナイロンを使用し、裏面にアクリルコーティングを施しています。マットな質感でさまざまな着こなしに合わせやすく、撥水加工も施しています。",
    "size_note": null,
    "season": [
@@ -55546,6 +56297,7 @@
    "weight_note": null,
    "material": "・掲載している商品画像はサンプルを使用して撮影しております。そのため、実際の商品とは、細部のデザインや素材、加工などの仕様が一部異なる場合がございます。",
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性と通気性を備えた、軽やかなミドルレイヤー",
    "size_note": null,
    "season": [
@@ -55622,6 +56374,7 @@
    "weight_note": "約415g（9インチ/片足）",
    "material": "前足部アッパー：CORDURAリップストップナイロン／防水透湿：GORE-TEX／アウトソール：SurfaceCTRL（10％天然ラバー配合）",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -55704,6 +56457,7 @@
    "weight_note": "約475g（9インチ/片足）",
    "material": "前足部アッパー：CORDURAリップストップナイロン／防水透湿：GORE-TEX／アウトソール：SurfaceCTRL（10％天然ラバー配合）",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -55779,6 +56533,7 @@
    "weight_note": "約570g（9インチ/片足）",
    "material": "アッパー：人工皮革×リサイクルポリエステル／爪先：プロテクトラバー／防水透湿：GORE-TEX／アウトソール：Vibram XS-TREK",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -55855,6 +56610,7 @@
    "weight_note": "約445g（9インチ/片足）",
    "material": "アッパー：リップストップ／防水透湿：GORE-TEX（3層）／ミッドソール：DREAMフォーム＋EVAシャーシ／アウトソール：Vibram XS TREK EVO",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -55931,6 +56687,7 @@
    "weight_note": "約455g（9インチ/片足）",
    "material": "アッパー：Spectraリップストップ／防水透湿：GORE-TEX（3層）／ミッドソール：DREAMフォーム＋EVAシャーシ",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -56005,6 +56762,7 @@
    "weight_note": "約635g（9インチ/片足）",
    "material": "ゲイターアッパー：dyneemaリップストップ／インナーブーツ：GORE-TEXメンブレン／フィット調整：BOAシステム／アウトソール：Vibram MONT",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -56074,6 +56832,7 @@
    "weight_note": "Mサイズ約1,470g（WM 約1,410g／L 約1,570g）",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "WM・M・L",
    "season": [
@@ -56159,6 +56918,7 @@
    "weight_note": "Mサイズ約1,650g（WM 約1,570g／L 約1,770g）",
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": "WM・M・L",
    "season": [
@@ -56230,6 +56990,7 @@
    "weight_note": "約910g",
    "material": "260Dリサイクルドビーナイロン、315Dリサイクルスモールドビーナイロン",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -56304,6 +57065,7 @@
    "weight_note": "約285g（Lサイズ）",
    "material": "表地：20デニールのリサイクルナイロン（リサイクル原料率100%）／GORE-TEX PRODUCTS 3層（ePEメンブレン）",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -56399,6 +57161,7 @@
    "weight_note": "約265g（Lサイズ）",
    "material": "表地：20デニールのリサイクルナイロン（リサイクル原料率100%）／GORE-TEX PRODUCTS 3層（ePEメンブレン）",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -56479,6 +57242,7 @@
    "weight_note": "約230g（Lサイズ）",
    "material": "20デニールナイロン（2.5層）／ポリウレタンを使わずにストレッチ性を実現／肌面にドライタッチ加工",
    "waterproof": "防水透湿性素材（2.5層）",
+   "wp": "防水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -56556,6 +57320,7 @@
    "weight_note": "約810g（Lサイズ）",
    "material": "表地：150デニールのGORE-TEX PRODUCTS 2層（ePEメンブレン）／スノーカフ取り外し可",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -56626,6 +57391,7 @@
    "weight_note": "約410g（Lサイズ）",
    "material": "表地：50デニールのリサイクルポリエステル／GORE-TEX PRODUCTS 3層（ePEメンブレン）",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -56698,6 +57464,7 @@
    "weight_note": "約760g（Lサイズ）",
    "material": "表地：40デニールのリップストップナイロン（はっ水加工）／中わた：リサイクルダウンを一部使用",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": "ダウン（中わたの一部にリサイクルダウンを使用）",
    "size_note": null,
    "season": [
@@ -56768,6 +57535,7 @@
    "weight_note": "約90g（Lサイズ）／75g（WLサイズ）",
    "material": "毛足の短いグリッド構造フリース／リサイクル中空繊維（同じ直径のポリエステル繊維の約1/2の軽さと記載）",
    "waterproof": null,
+   "wp": "",
    "warmth": "特殊断面糸がデッドエアーを保持しやすく、保温性を確保と記載",
    "size_note": null,
    "season": [
@@ -56844,6 +57612,7 @@
    "weight_note": "約370g（Lサイズ）",
    "material": "ポリウレタンとリサイクルナイロンを一部使用した混用生地",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -56917,6 +57686,7 @@
    "weight_note": "約330g（Lサイズ）",
    "material": "ストレッチナイロン（一部リサイクルナイロン）のリップストップ生地／はっ水加工／UVカット（UPF15-30、紫外線カット率85％以上）",
    "waterproof": "はっ水加工",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [],
@@ -56987,6 +57757,7 @@
    "weight_note": "約655g（Lサイズ）",
    "material": "表地：40D Recycled Nylon Ripstop（はっ水加工）／中わた：CLEANDOWN（ダウン80％、フェザー20％）／肩部分・裏地：Recycled Nylon Cloth",
    "waterproof": null,
+   "wp": "",
    "warmth": "CLEANDOWN（ダウン80％、フェザー20％）",
    "size_note": null,
    "season": [
@@ -57060,6 +57831,7 @@
    "weight_note": "約445g（Lサイズ）",
    "material": "表地：40D Recycled Nylon Ripstop（はっ水加工）／中わた：CLEANDOWN（ダウン80％、フェザー20％）／肩部分・裏地：Recycled Nylon Cloth",
    "waterproof": null,
+   "wp": "",
    "warmth": "CLEANDOWN（ダウン80％、フェザー20％）",
    "size_note": null,
    "season": [
@@ -57132,6 +57904,7 @@
    "weight_note": null,
    "material": "表地：50D GORE-TEX WINDSTOPPER Insulated Shell（2層・ePE）／中わた：CLEANDOWN 光電子（ダウン72％、レーヨン20％、フェザー8％）／裏地：7D Nylon Mini Ripstop Titanium",
    "waterproof": "GORE-TEX WINDSTOPPER（防風）",
+   "wp": "防風",
    "warmth": "CLEANDOWN 光電子（ダウン72％）",
    "size_note": null,
    "season": [
@@ -57207,6 +57980,7 @@
    "weight_note": "約710g（Lサイズ）",
    "material": "表地：30デニールナイロン（はっ水加工）・GORE-TEX WINDSTOPPER 2層（ePEメンブレン）／裏地：ナイロンタフタ／中わた：CLEAN DOWN",
    "waterproof": "GORE-TEX WINDSTOPPER（防風）",
+   "wp": "",
    "warmth": "CLEAN DOWN",
    "size_note": null,
    "season": [
@@ -57282,6 +58056,7 @@
    "weight_note": "約760g（Lサイズ）",
    "material": "表地：30D GORE-TEX WINDSTOPPER Insulated Shell（2層・ePTFE）／中わた：CLEANDOWN 光電子 PRO（ダウン72％）／裏地：PERTEX Quantum Super DWR",
    "waterproof": "GORE-TEX WINDSTOPPER（防風）",
+   "wp": "防風",
    "warmth": "CLEANDOWN 光電子 PRO（ダウン72％）",
    "size_note": null,
    "season": [
@@ -57358,6 +58133,7 @@
    "weight_note": "約410g（Lサイズ）",
    "material": "表地・裏地：20D Ripstop Nylon（はっ水加工）／中わた：CLEANDOWN 光電子（ダウン72％、レーヨン20％、フェザー8％）／別布：NORTHTECH Cloth ECO",
    "waterproof": null,
+   "wp": "",
    "warmth": "CLEANDOWN 光電子（ダウン72％）",
    "size_note": null,
    "season": [
@@ -57435,6 +58211,7 @@
    "weight_note": "約345g（Lサイズ）",
    "material": "表地・裏地：20D Ripstop Nylon（はっ水加工）／中わた：CLEANDOWN 光電子（ダウン72％、レーヨン20％、フェザー8％）／別布：NORTHTECH Cloth ECO",
    "waterproof": null,
+   "wp": "",
    "warmth": "CLEANDOWN 光電子（ダウン72％）",
    "size_note": null,
    "season": [
@@ -57512,6 +58289,7 @@
    "weight_note": null,
    "material": "表地：10D Nylon Double Ripstop with DWR／中わた：CLEANDOWN 光電子（ダウン72％、レーヨン20％、フェザー8％）",
    "waterproof": null,
+   "wp": "",
    "warmth": "CLEANDOWN 光電子（ダウン72％）",
    "size_note": null,
    "season": [
@@ -57591,6 +58369,7 @@
    "weight_note": null,
    "material": "表地：10D Nylon Double Ripstop with DWR／中わた：CLEANDOWN 光電子（ダウン72％、レーヨン20％、フェザー8％）",
    "waterproof": null,
+   "wp": "",
    "warmth": "CLEANDOWN 光電子（ダウン72％）",
    "size_note": null,
    "season": [
@@ -57670,6 +58449,7 @@
    "weight_note": "約510g（Lサイズ）",
    "material": "表側：Spectra Rip AC Coating（ナイロン92％、ポリエチレン8％）／中わた：WR CLEANDOWN 900 PRO（ダウン95％、フェザー5％）／裏側：Alplight 7D Ripstop Recycled Nylon Titanium Coating",
    "waterproof": null,
+   "wp": "",
    "warmth": "900フィルパワーのはっ水プロダウン（ダウン95％）",
    "size_note": null,
    "season": [
@@ -57743,6 +58523,7 @@
    "weight_note": "約305g（Lサイズ）",
    "material": "表地・裏地：PERTEX Quantum ECO／中わた：WR CLEANDOWN PRO（ダウン90％、フェザー10％）／肩部分：GW-RISE-ECOPURE 60G（化繊わた）",
    "waterproof": null,
+   "wp": "",
    "warmth": "はっ水ダウン（ダウン90％）＋肩に化繊わた",
    "size_note": null,
    "season": [
@@ -57825,6 +58606,7 @@
    "weight_note": "約710g（Lサイズ）",
    "material": "身生地：Polartec 300 Micro（ポリエステル100％）／別布：Recycled Taslan Nylon Cloth（ナイロン100％）",
    "waterproof": null,
+   "wp": "",
    "warmth": "POLARTEC 300マイクロフリース（保温性に優れ、通気性を備えると記載）",
    "size_note": "公式にサイズ感の記載なし（サイズ表の実寸のみ）",
    "season": [
@@ -57913,6 +58695,7 @@
    "weight_note": null,
    "material": "撥水ナイロン生地を使用したSTAND UP PATNS。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -57983,6 +58766,7 @@
    "weight_note": null,
    "material": "通年で使用できる1枚仕立てのライトなナイロンパーカー。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -58054,6 +58838,7 @@
    "weight_note": null,
    "material": "保温性、通気性、速乾性に優れた温度調整機能を持つメッシュ素材、PRIMALOFT ACTIVE EVOLVEを使用したフーディ。",
    "waterproof": null,
+   "wp": "",
    "warmth": "保温性、通気性、速乾性に優れた温度調整機能を持つメッシュ素材、PRIMALOFT ACTIVE EVOLVEを使用したフーディ。",
    "size_note": null,
    "season": [
@@ -58130,6 +58915,7 @@
    "weight_note": null,
    "material": "撥水ナイロン生地を使用したMASSIF JACKETは、シティとフィールドを行",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -58205,6 +58991,7 @@
    "weight_note": null,
    "material": "撥水ナイロン生地と、裏地にフリースを使用したジャケット。",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": "中綿やダウンといったヘビーアウターにはない気軽さ・手軽さと、秋から春先まで長く活躍する汎用性がポイント",
    "size_note": null,
    "season": [
@@ -58280,6 +59067,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -58350,6 +59138,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -58424,6 +59213,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -58498,6 +59288,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "eVent",
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -58573,6 +59364,7 @@
    "weight_note": null,
    "material": "本来はクラシックなアウトドアギアであるモデルをベースにしながらも、エッジの効いたテクニカルな印象を放つシームディテールを採用。さらに、ブランドの本国タクティカルラインで採用されている実戦仕様のソフトシェルをインスピレーションとしたタフな素材感を落とし込むことで、質実剛健なミリタリーウエアへと見事に転",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -58643,6 +59435,7 @@
    "weight_note": null,
    "material": "後ろのベンツは通常より深めに設定し動きやすさをサポート。生地は抜群の通気性を誇るリップストップ調のクールドッツを使用。素材のもつ防しわ性を活かしてパッカブル仕様に。（内側のファスナーポケット）",
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -58719,6 +59512,7 @@
    "weight_note": null,
    "material": "24SSで新登場し、好評だったMASSIF JACKETの3層素材を使用。",
    "waterproof": "耐水圧20000mm",
+   "wp": "耐水圧20,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -58794,6 +59588,7 @@
    "weight_note": null,
    "material": "高密度ナイロン素材に製品染めを施し、一点一点異なる奥行きのある表情を演出。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -58864,6 +59659,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "eVent",
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -58939,6 +59735,7 @@
    "weight_note": null,
    "material": "優れた機能性と耐久性を備えたソフトシェル素材を使用したソフトシェルガイドパンツ。",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -59009,6 +59806,7 @@
    "weight_note": null,
    "material": null,
    "waterproof": "撥水加工（公式記載）",
+   "wp": "撥水",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -59085,6 +59883,7 @@
    "weight_note": null,
    "material": "内襟には首回りの保温性を高める起毛素材を配し携行に便利なポケッタブル仕様の収納袋が付属する。",
    "waterproof": null,
+   "wp": "",
    "warmth": "内襟には首回りの保温性を高める起毛素材を配し携行に便利なポケッタブル仕様の収納袋が付属する。",
    "size_note": null,
    "season": [
@@ -59160,6 +59959,7 @@
    "weight_note": null,
    "material": "WILD THINGSのシグネチャーアイテムであるデナリジャケットをベースにし、表地にはSIERRA DESIGNSを代表する素材である米国産の60/40クロス生地を採用。",
    "waterproof": null,
+   "wp": "",
    "warmth": "また、通常デナリジャケットには中綿にプリマロフトを使用するが、本コラボにおいては製品の重量を軽減するため、ALLIED社のダウンを使用。",
    "size_note": null,
    "season": [
@@ -59236,6 +60036,7 @@
    "weight_note": null,
    "material": "本体：複合繊維(ポリエステル)100%",
    "waterproof": null,
+   "wp": "耐水圧10,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -59309,6 +60110,7 @@
    "weight_note": null,
    "material": "ストレッチ素材",
    "waterproof": "耐水圧20,000mm",
+   "wp": "耐水圧20,000mm",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -59379,6 +60181,7 @@
    "weight_note": null,
    "material": "ポリエステル100%",
    "waterproof": null,
+   "wp": "",
    "warmth": null,
    "size_note": null,
    "season": [
@@ -59449,6 +60252,7 @@
    "weight_note": null,
    "material": "・極めて薄くて軽い非熱伝導性素材をテクノロジー開発。外部環境の冷気が内部への伝導を極限までガード",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "中わた・ダウン",
    "size_note": null,
    "season": [
@@ -59520,6 +60324,7 @@
    "weight_note": null,
    "material": "・極めて薄くて軽い非熱伝導性素材をテクノロジー開発。外部環境の冷気が内部への伝導を極限までガード",
    "waterproof": "防水（公式記載）",
+   "wp": "防水",
    "warmth": "中わた・ダウン",
    "size_note": null,
    "season": [
@@ -59595,6 +60400,7 @@
    "weight_note": null,
    "material": "・エアロゲル素材を使用し、より高い断熱性を保つ",
    "waterproof": "耐水圧10,000mm",
+   "wp": "耐水圧10,000mm",
    "warmth": "中わた・ダウン",
    "size_note": null,
    "season": [
@@ -59666,6 +60472,7 @@
    "weight_note": "約950g（EUR42・片足。公式記載）",
    "material": "アッパー：ハイドロブロック・スエードワックスドレザー（2.2〜2.4mm）、ライニング：ゴアテックス・パフォーマンスコンフォート、ミッドソール：PU、ソール：ヴィブラム NorTrack",
    "waterproof": "GORE-TEX",
+   "wp": "ゴアテックス",
    "warmth": null,
    "size_note": "EUR40〜47（約25.0〜28.5cm）",
    "season": [

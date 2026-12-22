@@ -138,15 +138,7 @@ put("tiktok.html", "<!--tt-static-->", "<!--/tt-static-->", videos.length ? `
     <div class="news">${links(60)}</div>
   </section>
   ` : "");
-put("index.html", "<!--tt-home-->", "<!--/tt-home-->", `
-<section class="section" style="gap: 10px">
-  <div class="row-between">
-    <h2 class="h-section">TikTokで紹介した商品</h2>
-    <a class="link-more" href="tiktok.html"><span>番号から探す</span></a>
-  </div>
-  ${videos.length ? `<div class="news">${links(3)}</div>` : '<p class="sub">動画の最後に出る番号（T01 など）から、紹介した商品を探せます。</p>'}
-</section>
-`);
+put("index.html", "<!--tt-home-->", "<!--/tt-home-->", `<a class="line-link" href="tiktok.html"><span><b>TikTokの番号から探す</b><small>動画の最後に出る番号（T01など）で探す</small></span></a>`);
 
 // sitemap.xml に番号ページを足す（build-articles.mjs も t/ を含めて作り直す）
 if (fs.existsSync("sitemap.xml")) {

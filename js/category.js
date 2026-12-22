@@ -1,4 +1,4 @@
-// カテゴリページ：?c=boots など。アイテム（products.json）と関連する最新記事（news.json）を表示
+// カテゴリページ：?c=boots など。軽い一覧（data/list/<種類>.json。tools/build-map.mjs が作る）を読む
 const CATS = {
   boots: { label: "登山靴", lead: "ローカットとミッドカットの違い、行き先に合う一足の選び方。", product: "boots", words: ["登山靴", "トレッキングシューズ", "シューズ", "ブーツ"] },
   pack: { label: "ザック", lead: "日帰りから泊まりまで、容量と背負い心地の選び方。", product: "pack", words: ["ザック", "バックパック", "リュック"] },
@@ -10,169 +10,85 @@ const CATS = {
   pants: { label: "パンツ", lead: "動きやすさと撥水、街でも穿ける山のパンツの選び方。", product: "pants", words: ["パンツ", "トレッキングパンツ", "ショーツ", "タイツ", "レギンス"] },
   tent: { label: "テント泊", lead: "テントや寝具など、泊まりの装備を選ぶヒント。", product: "tent", words: ["テント", "シュラフ", "寝袋", "キャンプ"] },
 };
-// ダウン：商品名か中わたの記載にダウンを含む上着（パンツ・寝袋・スカートは除く）
-const DOWN_FILL = /CLEAN ?DOWN|ダウン\d+％|ダウン（|フィルパワー|\d{3,4}\s?FP|ダックダウン|グースダウン|EXダウン/i;
-const isDown = (p) => ["wear", "rain"].includes(p.category) && !/パンツ|スカート|スリーピング|シュラフ|ブーティ|ソックス|インナーシーツ|ボタンダウン/i.test(p.name)
-  && (/ダウン|\bdown\b|\d{3,4}\s?FP/i.test(p.name) || DOWN_FILL.test([p.warmth, p.material].join(" ")));
-const downKind = (p) => (/ベスト|vest/i.test(p.name) ? "vest" : "jacket");
-const isGtx = (p) => /gore|ゴア|gtx/i.test([p.name, p.waterproof, p.material].join(" "));
-const gtxKind = (p) => (p.category === "boots" ? "boots" : /パンツ|pants/i.test(p.name) ? "pants" : "jacket");
-const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const norm = (s) => String(s).normalize("NFKC").toLowerCase();
-const ago = (iso) => { const m = Math.max(1, Math.round((Date.now() - new Date(iso)) / 60000)); if (m < 60) return `${m}分前`; if (m < 1440) return `${Math.floor(m / 60)}時間前`; const d = new Date(iso); return `${d.getMonth() + 1}月${d.getDate()}日`; };
-
 document.addEventListener("DOMContentLoaded", async () => {
-  const key = new URLSearchParams(location.search).get("c");
-  const cat = CATS[key] || CATS.boots;
-  const k = CATS[key] ? key : "boots";
-
+  const $ = (id) => document.getElementById(id), esc = escS;
+  const params = new URLSearchParams(location.search), key = params.get("c"), k = CATS[key] ? key : "boots", cat = CATS[k];
   document.title = `${cat.label}｜ヤマフィット`;
-  document.getElementById("cat-title").textContent = cat.label;
-  document.getElementById("cat-lead").textContent = cat.lead;
-  document.getElementById("crumb").textContent = cat.label;
-  document.getElementById("cat-nav").innerHTML =
-    '<a class="cat" href="question.html">装備診断</a>' +
-    Object.entries(CATS).map(([id, c]) => `<a class="cat" href="category.html?c=${id}"${id === k ? ' aria-current="page"' : ""}>${c.label}</a>`).join("");
+  $("cat-title").textContent = cat.label; $("cat-lead").textContent = cat.lead; $("crumb").textContent = cat.label;
+  $("cat-items-title").textContent = `${cat.label}をぜんぶ見る`;
+  $("cat-nav").innerHTML = ["boots", "pack", "rain", "wear", "down", "gtx", "pants", "tent", "poles"].map((id) => [id, CATS[id]]).map(([id, c]) => `<a class="cat" href="category.html?c=${id}"${id === k ? ' aria-current="page"' : ""}>${c.label}</a>`).join("");
+  $("cat-news-all").href = "news.html?q=" + encodeURIComponent(cat.words[0]);
+  $("cat-nav").querySelector("[aria-current]").scrollIntoView({ block: "nearest", inline: "center" });
 
-  // おすすめ（季節・クリック・購入の傾向から、最大3つ）
-  const recoEl = document.getElementById("cat-reco");
-  const SEASON = { spring: "春", summer: "夏", autumn: "秋", winter: "冬" };
-  try {
-    const [rec, pr] = await Promise.all([
-      fetch("data/recommendations.json", { cache: "no-cache" }).then((r) => r.json()),
-      fetch("data/products.json", { cache: "no-cache" }).then((r) => r.json()),
-    ]);
-    const byId = Object.fromEntries(pr.products.map((p) => [p.id, p]));
-    let picks;
-    if (k === "gtx") { // 靴・ジャケット・パンツから1つずつ（おすすめ順）
-      const all = ["boots", "rain", "wear", "pants"].flatMap((c) => (rec.categories || {})[c] || []).filter((x) => byId[x.id] && isGtx(byId[x.id]));
-      picks = ["jacket", "pants", "boots"].map((kd) => all.find((x) => gtxKind(byId[x.id]) === kd)).filter(Boolean);
-      if (picks.length < 3) {
-        const used = new Set(picks.map((x) => x.id));
-        picks = picks.concat(pr.products.filter((p) => isGtx(p) && !used.has(p.id)).slice(0, 3 - picks.length).map((p) => ({ id: p.id, reason: p.default_reason })));
-      }
-    } else if (k === "down") { // ダウン：ノース・フェイスとモンベルを中心に3つ
-      const pref = ["tnf-zi-aconcagua-jacket-m", "montbell-1101659", "montbell-1101493", "tnf-belayer-parka", "montbell-1101706"];
-      picks = [];
-      for (const id of pref) if (picks.length < 3 && byId[id] && !picks.some((x) => x.id === id)) picks.push({ id, reason: byId[id].default_reason });
-    } else picks = ((rec.categories || {})[cat.product] || []).slice(0, 3);
-    recoEl.innerHTML = picks.length ? picks.map((x, i) => {
-      const p = byId[x.id]; if (!p) return "";
-      return `<a class="res-item" href="#" data-product="${esc(p.id)}"><div class="res-row">${imgOrNone(p)}<span class="res-text">
-        <span class="eyebrow">おすすめ ${i + 1}</span><b>${esc(p.brand)} ${esc(p.name)}</b>
-        <span class="spec">${esc(tidySpec(p.spec))}</span><span class="reco-reason">${esc(x.reason)}</span></span></div></a>`;
-    }).join("") : '<div class="empty">このカテゴリのおすすめは準備中です。</div>';
-    if (picks.length) document.getElementById("cat-reco-note").textContent =
-      `${SEASON[rec.season] || ""}の時期に合わせ、閲覧・クリックの傾向をもとに選んでいます（${(rec.updated || "").slice(0, 10)} 更新）`;
-  } catch { recoEl.innerHTML = '<div class="empty">このカテゴリのおすすめは準備中です。</div>'; }
+  let D; try { D = await fetch(`data/list/${k}.json`, { cache: "no-cache" }).then((r) => r.json()); } catch { $("cat-items").innerHTML = '<div class="empty">商品を読み込めませんでした。時間をおいて、もう一度開いてください。</div>'; return; }
+  const all = D.items, yen = (n) => `¥${n.toLocaleString()}`, gram = (v) => (v >= 1000 ? `${+(v / 1000).toFixed(2)}kg` : `${v}g`);
 
-  // 購入ランキング（このカテゴリの上位3位）
-  const rankEl = document.getElementById("cat-rank");
-  try {
-    const r = await (await fetch("data/rankings.json", { cache: "no-cache" })).json();
-    const top3 = ((r.purchaseByCategory || {})[k] || []).slice(0, 3);
-    rankEl.innerHTML = top3.length ? top3.map((x, i) => `<li class="rank"><a href="${esc(x.url)}">
-      <span class="rank-no">${i + 1}</span><span class="item-body"><span class="item-title">${esc(x.title)}</span></span>
-      <span class="rank-count">${Number(x.count).toLocaleString()}件</span></a></li>`).join("") : '<li class="empty">集計中です。</li>';
-    if (top3.length) document.getElementById("cat-rank-note").textContent = `直近30日のリンク経由の購入数${r.updated ? "（" + r.updated.slice(0, 10) + " 時点）" : ""}`;
-  } catch { rankEl.innerHTML = '<li class="empty">集計中です。</li>'; }
-
-  // ブランドから選ぶ → 商品（価格帯・並び順で絞り込み）
-  const itemsEl = document.getElementById("cat-items");
-  let products = [];
-  try { products = (await (await fetch("data/products.json", { cache: "no-cache" })).json()).products; } catch {}
-  const recoOrder = {};
-  try { const rec = await (await fetch("data/recommendations.json", { cache: "no-cache" })).json(); Object.values(rec.categories || {}).flat().forEach((x, i) => { if (!(x.id in recoOrder)) recoOrder[x.id] = i; }); } catch {}
-  const mine = k === "gtx" ? products.filter(isGtx) : k === "down" ? products.filter(isDown) : cat.product ? products.filter((p) => p.category === cat.product) : [];
-  const params = new URLSearchParams(location.search);
-  const PRICES = [["all", "すべて"], ["0-10000", "〜1万円"], ["10000-30000", "1〜3万円"], ["30000-60000", "3〜6万円"], ["60000-", "6万円〜"]];
-  const st = { brand: params.get("b") || "", price: params.get("p") || "all", sort: params.get("s") || "reco" };
-  const brandCount = {};
-  mine.forEach((p) => { brandCount[p.brand] = (brandCount[p.brand] || 0) + 1; });
-  const brands = Object.entries(brandCount).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ja"));
-  if (st.brand && !brandCount[st.brand]) st.brand = "";
-  const brandSel = document.getElementById("cat-brand");
-  const priceSel = document.getElementById("cat-price");
-  const sortSel = document.getElementById("cat-sort");
-  sortSel.value = st.sort;
-  const save = () => {
-    const q = new URLSearchParams({ c: k });
-    if (st.brand) q.set("b", st.brand);
-    if (st.price !== "all") q.set("p", st.price);
-    if (st.sort !== "reco") q.set("s", st.sort);
-    history.replaceState(null, "", "category.html?" + q.toString());
-  };
-  const inRange = (p, range) => {
-    if (range === "all") return true;
-    if (!p.price) return false;
-    const [lo, hi] = range.split("-").map((v) => (v ? Number(v) : null));
-    return (lo == null || p.price >= lo) && (hi == null || p.price < hi);
-  };
-  const brandRank = (p) => (p.brand === "ザ・ノース・フェイス" ? 0 : p.brand === "モンベル" ? 1 : 2); // ダウンはノース・フェイス→モンベルを先に
-  const sorter = {
-    reco: (a, b) => (k === "down" ? brandRank(a) - brandRank(b) : 0) || (recoOrder[a.id] ?? 1e9) - (recoOrder[b.id] ?? 1e9),
-    "price-asc": (a, b) => (a.price || 1e12) - (b.price || 1e12),
-    "price-desc": (a, b) => (b.price || -1) - (a.price || -1),
-    light: (a, b) => (a.weight_g || 1e12) - (b.weight_g || 1e12),
-  };
-  const PAGE = 20;
-  let shownN = PAGE;
-  const drawBrands = () => {
-    brandSel.innerHTML = `<option value="">すべてのブランド（${mine.length}件）</option>` + brands.map(([b, n]) => `<option value="${esc(b)}">${esc(b)}（${n}件）</option>`).join("");
-    brandSel.value = st.brand;
-    brandSel.classList.toggle("is-set", !!st.brand);
-  };
-  const drawPrice = () => {
-    const base = mine.filter((p) => !st.brand || p.brand === st.brand);
-    priceSel.innerHTML = PRICES.map(([v, l]) => { const n = base.filter((p) => inRange(p, v)).length; return `<option value="${v}"${n || v === "all" ? "" : " disabled"}>${l}（${n}）</option>`; }).join("");
-    priceSel.value = st.price;
-    priceSel.classList.toggle("is-set", st.price !== "all");
-  };
-  brandSel.addEventListener("change", () => { st.brand = brandSel.value; st.price = "all"; shownN = PAGE; drawBrands(); drawPrice(); draw(); save(); });
-  priceSel.addEventListener("change", () => { st.price = priceSel.value; shownN = PAGE; drawPrice(); draw(); save(); });
-  sortSel.addEventListener("change", () => { st.sort = sortSel.value; shownN = PAGE; draw(); save(); });
-  VIEW.attach(itemsEl, document.getElementById("cat-view"));
-  const row = (p) => `<a class="res-item" href="#" data-product="${esc(p.id)}"><div class="res-row">${imgOrNone(p)}<span class="res-text">
-      <span class="eyebrow">${esc(p.brand)}</span><b>${esc(p.name)}</b><span class="spec">${esc(tidySpec(p.spec))}</span>${p.price ? `<span class="price-tag" style="font-size:18px">¥${p.price.toLocaleString()}<small>（税込）</small></span>` : '<span class="sub">価格：不明</span>'}</span></div></a>`;
-  const draw = () => {
-    const list = mine.filter((p) => (!st.brand || p.brand === st.brand) && inRange(p, st.price)).sort(sorter[st.sort] || sorter.reco);
-    document.getElementById("cat-items-title").textContent = st.brand ? `${st.brand}の${cat.label}` : `${cat.label}の商品`;
-    const cnt = document.getElementById("cat-items-count");
-    cnt.innerHTML = `${list.length}件${st.brand ? '　<button type="button" class="brand-change">ブランドを解除</button>' : ""}`;
-    const chg = cnt.querySelector(".brand-change");
-    if (chg) chg.addEventListener("click", () => { st.brand = ""; st.price = "all"; shownN = PAGE; drawBrands(); drawPrice(); draw(); save(); });
-    const groups = k === "gtx"
-      ? [["ジャケット", "jacket"], ["パンツ", "pants"], ["靴", "boots"]].map(([label, kd]) => ({ label, items: list.filter((p) => gtxKind(p) === kd) })).filter((g) => g.items.length)
-      : k === "down" ? [["ジャケット・パーカ", "jacket"], ["ベスト", "vest"]].map(([label, kd]) => ({ label, items: list.filter((p) => downKind(p) === kd) })).filter((g) => g.items.length)
-      : [{ label: "", items: list }];
-    let left = shownN;
-    itemsEl.innerHTML = list.length ? groups.map((g) => { const take = g.items.slice(0, Math.max(0, left)); left -= take.length; return (g.label && take.length ? `<h3 class="grp-title">${g.label}（${g.items.length}件）</h3>` : "") + take.map(row).join(""); }).join("") +
-      (list.length > shownN ? `<button class="btn more-items" type="button" style="margin-top: 12px; width: 100%; background: var(--mist-2); color: var(--ink)">もっと見る（残り${list.length - shownN}件）</button>` : "")
-      : '<div class="empty">条件に合う商品がありません。価格を「すべての価格」に戻してください。</div>';
-    const more = itemsEl.querySelector(".more-items");
-    if (more) more.addEventListener("click", () => { shownN += PAGE; draw(); });
-  };
-  if (mine.length) { drawBrands(); drawPrice(); draw(); }
-  else { document.getElementById("cat-brand-sec").hidden = true; itemsEl.innerHTML = '<div class="empty">このカテゴリのアイテムは準備中です。</div>'; }
-
-  // このカテゴリーの記事（運営記事・今週の7選）
-  const artEl = document.getElementById("cat-articles");
-  if (artEl) {
-    try {
-      const arts = (await (await fetch("data/articles.json", { cache: "no-cache" })).json());
-      const hit = arts.filter((a) => (k === "gtx" ? false : (a.cats || []).includes(k))).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
-      artEl.innerHTML = hit.length ? hit.map((a) => `<a class="news-item" href="articles/${esc(a.slug)}.html"><span class="news-meta"><span class="news-brand">${esc(a.category)}</span><span>${esc(a.date)}</span></span><span class="news-title">${esc(a.title)}</span></a>`).join("") : '<div class="empty">このカテゴリの記事は準備中です。</div>';
-    } catch { artEl.innerHTML = '<div class="empty">記事を読み込めませんでした。</div>'; }
+  // 迷ったら、この3つ
+  if (D.picks) {
+    const seg = $("pick-g"), draw = () => { const g = PICKG.get(); $("picks").innerHTML = D.picks[g].map(pickCard).join(""); seg.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.g === g)); };
+    seg.addEventListener("click", (e) => { const b = e.target.closest("[data-g]"); if (b) { PICKG.set(b.dataset.g); draw(); } });
+    draw(); $("cat-picks").hidden = false;
   }
 
-  // 関連する最新記事
-  const newsEl = document.getElementById("cat-news");
-  document.getElementById("cat-news-all").href = "news.html?q=" + encodeURIComponent(cat.words[0]);
+  // ── しぼりこみ。条件は URL に残す（共有・戻るで元どおり） ──
+  const st = { brand: params.get("b") || "", g: params.get("g") || "", sort: params.get("s") || "reco", price: null, weight_g: null };
+  const PQ = { price: "p", weight_g: "w" };
+  for (const r in PQ) { const m = (params.get(PQ[r]) || "").match(/^(\d*)-(\d*)$/); if (m && (m[1] || m[2])) st[r] = [Number(m[1] || 0), m[2] ? Number(m[2]) : Infinity]; }
+  if (st.brand && !all.some((p) => p.brand === st.brand)) st.brand = "";
+  const hitBy = (p, s) => (!s.brand || p.brand === s.brand) && (!s.g || p.gender === "unisex" || p.gender === s.g) && ["price", "weight_g"].every((r) => !s[r] || (p[r] && p[r] >= s[r][0] && p[r] <= s[r][1]));
+  const sorter = { "price-asc": (a, b) => (a.price || 1e12) - (b.price || 1e12), "price-desc": (a, b) => (b.price || -1) - (a.price || -1), light: (a, b) => (a.weight_g || 1e12) - (b.weight_g || 1e12) };
+  const GN = { mens: "メンズ", womens: "ウィメンズ" };
+  const label = (r, v) => { const f = r === "price" ? yen : gram; return v[1] === Infinity ? `${f(v[0])}から` : v[0] <= 0 ? `${f(v[1])}まで` : `${f(v[0])}〜${f(v[1])}`; };
+  const card = (p) => `<a class="gcard${p.out ? " is-gone" : ""}" href="products/${esc(p.id)}.html" data-product="${esc(p.id)}"><span class="gcard-img">${imgOrNone(p)}${p.out ? "<i>在庫なし</i>" : ""}</span><small>${esc(p.brand)}${GN[p.gender] ? `<em>${GN[p.gender]}</em>` : ""}</small><b>${esc(p.name)}</b><span class="facts">${keyFacts(p).map((x) => `<i>${esc(x)}</i>`).join("")}</span>${p.price ? `<span class="price-tag">${yen(p.price)}</span>` : '<span class="sub">価格の記載なし</span>'}</a>`;
+  const line = (p) => `<a class="lrow" href="products/${esc(p.id)}.html" data-product="${esc(p.id)}"><span class="noimg">${catIcon(p)}</span><span class="lrow-t"><small>${esc(p.brand)}${GN[p.gender] ? `<em>${GN[p.gender]}</em>` : ""}</small><b>${esc(p.name)}</b><span class="facts">${keyFacts(p).map((x) => `<i>${esc(x)}</i>`).join("")}${p.out ? "<i>在庫なし</i>" : ""}</span></span>${p.price ? `<span class="price-tag">${yen(p.price)}</span>` : ""}</a>`;
+  let nA = 12, nB = 8;
+  const save = () => { const q = new URLSearchParams({ c: k }); if (st.brand) q.set("b", st.brand); if (st.g) q.set("g", st.g); for (const r in PQ) if (st[r]) q.set(PQ[r], `${st[r][0] || ""}-${st[r][1] === Infinity ? "" : st[r][1]}`); if (st.sort !== "reco") q.set("s", st.sort); history.replaceState(null, "", "category.html?" + q); };
+  const draw = () => {
+    const list = all.filter((p) => hitBy(p, st)); if (sorter[st.sort]) list.sort(sorter[st.sort]);
+    const A = list.filter((p) => p.ai_image || p.image), B = list.filter((p) => !(p.ai_image || p.image));
+    const on = [["g", st.g && GN[st.g]], ["price", st.price && label("price", st.price)], ["weight_g", st.weight_g && label("weight_g", st.weight_g)], ["brand", st.brand]].filter((x) => x[1]);
+    $("cat-on").innerHTML = `<b>${list.length}点</b>` + on.map(([id, t]) => `<button type="button" data-off="${id}">${esc(t)}<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span class="sr">をはずす</span></button>`).join("");
+    $("f-open").classList.toggle("is-on", on.length > 0);
+    const more = (n, id) => (n > 0 ? `<button class="more-btn" type="button" id="${id}">もっと見る（残り${n}点）</button>` : "");
+    $("cat-items").innerHTML = !list.length ? '<div class="empty">この条件に合う商品はありません。上の条件を1つはずしてみてください。</div>'
+      : (A.length ? `<div class="gcards">${A.slice(0, nA).map(card).join("")}</div>${more(A.length - nA, "more-a")}` : "")
+      + (B.length ? `${A.length ? '<h3 class="grp-title">写真を準備中の商品</h3>' : ""}<div class="lrows">${B.slice(0, A.length ? nB : nB + 12).map(line).join("")}</div>${more(B.length - (A.length ? nB : nB + 12), "more-b")}` : "");
+    const a = $("more-a"), b = $("more-b"); if (a) a.onclick = () => { nA += 12; draw(); }; if (b) b.onclick = () => { nB += 20; draw(); };
+  };
+  const reset = () => { nA = 12; nB = 8; draw(); save(); };
+  $("cat-sort").value = st.sort; $("cat-sort").addEventListener("change", (e) => { st.sort = e.target.value; reset(); });
+  $("cat-on").addEventListener("click", (e) => { const b = e.target.closest("[data-off]"); if (!b) return; const id = b.dataset.off; st[id] = id === "brand" || id === "g" ? "" : null; reset(); });
+
+  // しぼりこみの画面：動かすたびに、合う数が下のボタンに出る
+  const dlg = $("f-sheet"), tmp = {};
+  const stops = (vals, unit) => { const a = [...vals].sort((x, y) => x - y), n = Math.min(24, a.length), s = new Set([Math.floor(a[0] / unit) * unit]); for (let i = 1; i < n; i++) s.add(Math.round(a[Math.round((a.length - 1) * i / n)] / unit) * unit); s.add(Math.ceil(a[a.length - 1] / unit) * unit); return [...s].sort((x, y) => x - y); };
+  const R = [...dlg.querySelectorAll(".hani-one")].map((el) => { const r = el.dataset.r, v = all.map((p) => p[r]).filter(Boolean); el.hidden = v.length < 6; return { el, r, f: r === "price" ? yen : gram, stops: v.length < 6 ? [0, 1] : stops(v, r === "price" ? 1000 : 10), out: el.querySelector("output"), bar: el.querySelector("i"), in: [...el.querySelectorAll("input")] }; });
+  const gs = [["", "すべて"], ["mens", "メンズ"], ["womens", "ウィメンズ"]].filter(([v]) => !v || all.some((p) => p.gender === v));
+  const drawF = () => {
+    R.forEach((r) => { const m = r.stops.length - 1, [a, b] = r.in.map((x) => +x.value), lo = Math.min(a, b), hi = Math.max(a, b);
+      tmp[r.r] = lo === 0 && hi === m ? null : [lo === 0 ? 0 : r.stops[lo], hi === m ? Infinity : r.stops[hi]];
+      r.out.textContent = `${r.f(r.stops[lo])} 〜 ${r.f(r.stops[hi])}`; r.bar.style.left = `${lo / m * 100}%`; r.bar.style.right = `${100 - hi / m * 100}%`; r.in.forEach((x) => x.setAttribute("aria-valuetext", r.f(r.stops[+x.value]))); });
+    const n = all.filter((p) => hitBy(p, tmp)).length, ok = $("f-ok"); ok.textContent = n ? `${n}点を見る` : "合う商品がありません"; ok.disabled = !n;
+    $("f-g").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.g === tmp.g));
+    const sel = $("f-brand"), cnt = {}; all.filter((p) => hitBy(p, { ...tmp, brand: "" })).forEach((p) => { cnt[p.brand] = (cnt[p.brand] || 0) + 1; }); if (tmp.brand) cnt[tmp.brand] ||= 0;
+    sel.innerHTML = '<option value="">すべてのブランド</option>' + Object.entries(cnt).sort((a, b) => b[1] - a[1]).map(([b, c]) => `<option value="${esc(b)}">${esc(b)}（${c}）</option>`).join(""); sel.value = tmp.brand;
+  };
+  const near = (r, v, up) => { if (v === Infinity) return r.stops.length - 1; let i = 0; r.stops.forEach((s, j) => { if (Math.abs(s - v) < Math.abs(r.stops[i] - v)) i = j; }); return v === 0 && !up ? 0 : i; };
+  $("f-g").innerHTML = gs.map(([v, t]) => `<button type="button" class="chip" data-g="${v}">${t}</button>`).join(""); $("f-g").hidden = gs.length < 3;
+  $("f-open").addEventListener("click", () => { Object.assign(tmp, st); R.forEach((r) => { r.in.forEach((x) => { x.max = r.stops.length - 1; }); r.in[0].value = st[r.r] ? near(r, st[r.r][0]) : 0; r.in[1].value = st[r.r] ? near(r, st[r.r][1], true) : r.stops.length - 1; }); drawF(); dlg.showModal(); document.body.style.overflow = "hidden"; });
+  let on = false; R.forEach((r) => r.in.forEach((x) => x.addEventListener("input", () => { if (!on) { on = true; requestAnimationFrame(() => { on = false; drawF(); }); } })));
+  $("f-g").addEventListener("click", (e) => { const b = e.target.closest("[data-g]"); if (b) { tmp.g = b.dataset.g; drawF(); } });
+  $("f-brand").addEventListener("change", (e) => { tmp.brand = e.target.value; drawF(); });
+  $("f-clear").addEventListener("click", () => { tmp.g = tmp.brand = ""; R.forEach((r) => { r.in[0].value = 0; r.in[1].value = r.stops.length - 1; }); drawF(); });
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close("x"); });
+  dlg.addEventListener("close", () => { document.body.style.overflow = ""; if (dlg.returnValue === "ok") { Object.assign(st, { g: tmp.g, brand: tmp.brand, price: tmp.price, weight_g: tmp.weight_g }); reset(); $("cat-items-sec").scrollIntoView({ block: "start" }); } dlg.returnValue = ""; });
+  draw();
+
+  // この種類の記事
   try {
-    const items = (await (await fetch("data/news.json", { cache: "no-cache" })).json()).items;
-    const hit = items.filter((n) => cat.words.some((w) => norm(n.title).includes(norm(w)))).slice(0, 8);
-    newsEl.innerHTML = hit.length ? hit.map((n) => `<a class="news-item" href="${esc(n.url)}" target="_blank" rel="noopener">
-      <span class="news-meta"><span class="news-brand">${esc(n.brands.join("・"))}</span><span>${esc(n.source || "")}</span><span>${ago(n.date)}</span></span>
-      <span class="news-title">${esc(n.title)}</span></a>`).join("") : '<div class="empty">このカテゴリの最新記事はまだありません。</div>';
-  } catch { newsEl.innerHTML = '<div class="empty">最新記事を読み込めませんでした。</div>'; }
+    const hit = (await fetch("data/articles.json", { cache: "no-cache" }).then((r) => r.json())).filter((a) => (k === "gtx" ? /ゴアテックス/.test(a.title) : k === "down" ? /ダウン|防寒着/.test(a.title) : (a.cats || []).includes(k))).sort((a, b) => (a.week ? 1 : 0) - (b.week ? 1 : 0) || b.date.localeCompare(a.date)).slice(0, 4);
+    const ic = { boots: "boot", pack: "pack-l", poles: "poles", pants: "pants", tent: "tent", rain: "shell", gtx: "shell", down: "down-hood" }[k] || "jacket";
+    $("cat-articles").innerHTML = hit.map((a) => `<a class="a-card" href="articles/${esc(a.slug)}.html"><span class="a-card-img${a.image ? "" : " a-card-img--none"}">${a.image ? `<img src="${esc(thumbOf(a.image, true))}" alt="" loading="lazy">` : iconImg(ic)}</span><b>${esc(a.title)}</b></a>`).join("");
+    $("cat-art-sec").hidden = !hit.length;
+  } catch {}
 });

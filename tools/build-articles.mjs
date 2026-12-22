@@ -121,7 +121,7 @@ ${c.bottom}`);
 const PROD_CAT = Object.fromEntries((JSON.parse(fs.readFileSync("data/products.json", "utf8")).products || []).map((p) => [p.id, p.category]));
 const LABEL_CAT = { "登山靴": "boots", "ザック": "pack", "レインウェア": "rain", "ウェア": "wear", "パンツ": "pants", "トレッキングポール": "poles", "ポール": "poles", "テント泊": "tent" };
 const catsOf = (a) => [...new Set([LABEL_CAT[a.category], ...(a.products || []).map((id) => PROD_CAT[id])].filter(Boolean))];
-fs.writeFileSync("data/articles.json", JSON.stringify(ARTICLES.map((a) => ({ slug: a.slug, title: a.title, category: a.category, date: a.date, desc: a.desc, cats: catsOf(a), ...(a.week ? { week: a.week, day: a.day, slot: a.slot } : {}), ...(a.image ? { image: a.image } : {}) })), null, 1));
+fs.writeFileSync("data/articles.json", JSON.stringify(ARTICLES.map((a) => ({ slug: a.slug, title: a.title, category: a.category, date: a.date, desc: a.desc, cats: catsOf(a), ...((a.products || []).length === 1 ? { pid: a.products[0] } : {}), ...(a.week ? { week: a.week, day: a.day, slot: a.slot } : {}), ...(a.image ? { image: a.image } : {}) })), null, 1));
 
 // 今週の7選（管理アプリの週間選定から公開された記事を、週ごと・曜日順に並べる）
 {
@@ -151,12 +151,13 @@ ${c.top}
 ${c.bottom}`);
 }
 
-// ホーム（index.html）の「記事」に、最新の記事8本を写真つきで直接書く（検索エンジンもたどれる）
+// ホーム（index.html）の「Instagramで紹介した商品」に、最新の8点を直接書く（検索エンジンもたどれる。表示は js/home.js が昼の商品と価格を足して並べ直す）
 {
-  const latest = [...ARTICLES].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8);
-  const inner = `<div class="a-cards">${latest.map((a) => card(a)).join("")}</div>`;
+  const byId = Object.fromEntries((JSON.parse(fs.readFileSync("data/products.json", "utf8")).products || []).map((p) => [p.id, p]));
+  const latest = [...ARTICLES].filter((a) => a.week && a.image).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8);
+  const inner = latest.map((a) => { const p = byId[(a.products || [])[0]]; return `<a class="rcard" href="articles/${a.slug}.html"><span class="rcard-img"><img src="${esc(thumb(a.image, true))}" alt="" width="480" height="480" loading="lazy"></span><small>${esc(p ? p.brand : a.category)}</small><b>${esc(p ? p.name : a.title.split("：")[0])}</b>${p && p.price ? `<span class="price-tag">¥${p.price.toLocaleString()}</span>` : ""}</a>`; }).join("");
   let h = fs.readFileSync("index.html", "utf8");
-  h = h.replace(/<div id="articles-latest">[\s\S]*?<\/div><!--\/articles-latest-->|<div id="articles-latest"><\/div>/, `<div id="articles-latest">${inner}</div><!--/articles-latest-->`);
+  h = h.replace(/<!--feed-->[\s\S]*?<!--\/feed-->/, `<!--feed-->${inner}<!--/feed-->`);
   fs.writeFileSync("index.html", h);
 }
 
