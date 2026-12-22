@@ -110,12 +110,23 @@ ${c.top}
   <div class="stack" style="gap: 10px">
     <div class="crumb"><a href="index.html">ホーム</a> ／ 記事</div>
     <h1>記事</h1>
-    <p class="doc-lead">登山装備の選び方を、初心者の目線でまとめています。</p>
   </div>
+  <div class="viewsw a-sw" id="a-sw" role="group" aria-label="記事の切り替え"><button type="button" data-t="" aria-pressed="true">ヤマフィットの記事</button><button type="button" data-t="brand" aria-pressed="false">ブランドの記事</button></div>
+  <section class="a-pane" id="pane-yf" aria-label="ヤマフィットの記事">
+  <p class="doc-lead">登山装備の選び方を、初心者の目線でまとめています。</p>
   <div class="cats" id="a-filter" role="group" aria-label="種類でしぼる">${["すべて", ...new Set(ARTICLES.map((a) => a.category))].map((x, i) => `<button type="button" class="cat" data-cat="${i ? esc(x) : ""}"${i ? "" : ' aria-current="page"'}>${esc(x)}</button>`).join("")}</div>
   <div class="a-cards" id="a-all">${[...ARTICLES].sort((a, b) => b.date.localeCompare(a.date)).map((a) => card(a).replace('class="a-card"', `class="a-card" data-cat="${esc(a.category)}"`)).join("")}</div>
+  </section>
+  <section class="a-pane" id="pane-brand" aria-label="ブランドの記事" hidden>
+  <p class="doc-lead">モンベルやノースフェイスなど、アウトドアブランドの名前が出てくるニュースを、いろいろなサイトから自動で集めています。</p>
+  <form class="search" id="search-form" role="search"><label for="q" class="sr">ブランドの記事を検索</label><input class="input" id="q" type="search" placeholder="ブランド名・キーワードで検索" autocomplete="off"><button type="submit" aria-label="検索"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button></form>
+  <div class="cats" id="brand-chips" role="group" aria-label="ブランドでしぼる"></div>
+  <div><div class="row-between"><span class="sub" id="news-count"></span><span class="sub" id="news-updated"></span></div>
+  <div class="news" id="news-list" aria-live="polite"><div class="empty">読み込み中…</div></div></div>
+  <p class="news-note">タイトルと出典だけを出しています。押すと、その記事のサイトが開きます。リンク先の内容について、ヤマフィットは責任を負いません。</p>
+  </section>
 </main>
-${c.bottom}`);
+${c.bottom.replace("</body>", `<script src="js/news.js?v=${V}"></script>\n</body>`)}`);
 }
 // 記事が扱うカテゴリー（カテゴリーページの「記事」欄で使う）
 const PROD_CAT = Object.fromEntries((JSON.parse(fs.readFileSync("data/products.json", "utf8")).products || []).map((p) => [p.id, p.category]));
@@ -162,7 +173,7 @@ ${c.bottom}`);
 }
 
 // sitemap / robots
-const pages = ["index.html", "articles.html", "weekly.html", "news.html", "about.html", "contact.html", "privacy.html", "products.html", "osusume.html", "tiktok.html", "categories.html", ...(fs.existsSync("t") ? fs.readdirSync("t").filter((f) => f.endsWith(".html")).sort().map((f) => `t/${f}`) : []), ...(fs.existsSync("tokushu") ? fs.readdirSync("tokushu").filter((f) => f.endsWith(".html")).map((f) => `tokushu/${f}`) : []), ...JSON.parse(fs.readFileSync("data/product-pages.json", "utf8")).map((id) => `products/${id}.html`), ...ARTICLES.map((a) => `articles/${a.slug}.html`), ...["boots", "pack", "poles", "rain", "wear", "pants", "tent"].map((k) => `category.html?c=${k}`)];
+const pages = ["index.html", "articles.html", "weekly.html", "about.html", "contact.html", "privacy.html", "products.html", "osusume.html", "tiktok.html", "categories.html", ...(fs.existsSync("t") ? fs.readdirSync("t").filter((f) => f.endsWith(".html")).sort().map((f) => `t/${f}`) : []), ...(fs.existsSync("tokushu") ? fs.readdirSync("tokushu").filter((f) => f.endsWith(".html")).map((f) => `tokushu/${f}`) : []), ...JSON.parse(fs.readFileSync("data/product-pages.json", "utf8")).map((id) => `products/${id}.html`), ...ARTICLES.map((a) => `articles/${a.slug}.html`), ...["boots", "pack", "poles", "rain", "wear", "pants", "tent"].map((k) => `category.html?c=${k}`)];
 if (SITE_URL) {
   fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => { const a = p.startsWith("articles/") && bySlug[p.slice(9, -5)]; return `  <url><loc>${SITE_URL}${p === "index.html" ? "" : p}</loc>${a && a.date ? `<lastmod>${a.date}</lastmod>` : ""}</url>`; }).join("\n")}\n</urlset>\n`);
   fs.writeFileSync("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}sitemap.xml\n`);

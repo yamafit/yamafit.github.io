@@ -39,7 +39,7 @@ export const header = (rel) => `<header class="header" id="top">
 export const footer = (rel) => `<footer class="footer">
   <div class="footer-inner">
     <div class="mono">ヤマフィット</div>
-    <nav aria-label="フッター"><a href="${rel}categories.html">種類・ブランド</a><a href="${rel}products.html">商品一覧</a><a href="${rel}articles.html">記事</a><a href="${rel}weekly.html">今週の7選</a><a href="${rel}osusume.html">今週のおすすめ</a><a href="${rel}question.html">装備診断</a><a href="${rel}news.html">ブランドのニュース</a><a href="${rel}tiktok.html">TikTokで紹介した商品</a><a href="${rel}about.html">運営者情報</a><a href="${rel}privacy.html">プライバシーポリシー</a><a href="${rel}contact.html">お問い合わせ</a><a href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">Instagram</a></nav>
+    <nav aria-label="フッター"><a href="${rel}categories.html">種類・ブランド</a><a href="${rel}products.html">商品一覧</a><a href="${rel}articles.html">記事</a><a href="${rel}weekly.html">今週の7選</a><a href="${rel}osusume.html">今週のおすすめ</a><a href="${rel}question.html">装備診断</a><a href="${rel}articles.html?t=brand">ブランドの記事</a><a href="${rel}tiktok.html">TikTokで紹介した商品</a><a href="${rel}about.html">運営者情報</a><a href="${rel}privacy.html">プライバシーポリシー</a><a href="${rel}contact.html">お問い合わせ</a><a href="https://www.instagram.com/yama_fit2026/" target="_blank" rel="noopener">Instagram</a></nav>
     <p class="foot-pr">このサイトはアフィリエイト広告を利用しています。商品の写真はAIで作成したイメージで、実際の商品とは細部が異なる場合があります。</p>
   </div>
 </footer>`;

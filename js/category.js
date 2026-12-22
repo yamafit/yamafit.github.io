@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   $("cat-title").textContent = cat.label; $("cat-lead").textContent = cat.lead; $("crumb").textContent = cat.label;
   $("cat-items-title").textContent = `${cat.label}をぜんぶ見る`;
   $("cat-nav").innerHTML = ["boots", "pack", "rain", "wear", "down", "gtx", "pants", "tent", "poles"].map((id) => [id, CATS[id]]).map(([id, c]) => `<a class="cat" href="category.html?c=${id}"${id === k ? ' aria-current="page"' : ""}>${c.label}</a>`).join("");
-  $("cat-news-all").href = "news.html?q=" + encodeURIComponent(cat.words[0]);
+  $("cat-news-all").href = "articles.html?t=brand&q=" + encodeURIComponent(cat.words[0]);
   $("cat-nav").querySelector("[aria-current]").scrollIntoView({ block: "nearest", inline: "center" });
 
   let D; try { D = await fetch(`data/list/${k}.json`, { cache: "no-cache" }).then((r) => r.json()); } catch { $("cat-items").innerHTML = '<div class="empty">商品を読み込めませんでした。時間をおいて、もう一度開いてください。</div>'; return; }

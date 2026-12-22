@@ -2,7 +2,7 @@
 //   node tools/apply-shell.mjs   ← shell.mjs のヘッダー・フッターを変えたときに実行する
 import fs from "node:fs";
 import { header, footer, V } from "./shell.mjs";
-const files = ["index.html", "products.html", "categories.html", "category.html", "osusume.html", "news.html", "about.html", "contact.html", "privacy.html", "terms.html", "result.html", "tiktok.html", "404.html", ...["down", "fleece", "inner", "montbell-snow"].map((n) => `tokushu/${n}.html`)];
+const files = ["index.html", "products.html", "categories.html", "category.html", "osusume.html", "about.html", "contact.html", "privacy.html", "terms.html", "result.html", "tiktok.html", "404.html", ...["down", "fleece", "inner", "montbell-snow"].map((n) => `tokushu/${n}.html`)];
 for (const f of files) {
   if (!fs.existsSync(f)) continue;
   const rel = f === "404.html" ? "/" : f.includes("/") ? "../" : "";

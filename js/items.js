@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     }).join("");
     box.innerHTML = `<div class="res-head"><span>「${esc(raw)}」のアイテム ${hit.length}件</span><button type="button" id="res-close">閉じる</button></div>
       ${rows || '<div class="empty" style="padding: 12px 0">見つかりませんでした。「登山靴」「ザック」「ポール」などで探してみてください。</div>'}
-      <a class="res-more" href="news.html?q=${encodeURIComponent(raw)}">「${esc(raw)}」のニュースを見る</a>`;
+      <a class="res-more" href="articles.html?t=brand&q=${encodeURIComponent(raw)}">「${esc(raw)}」が出てくるブランドの記事を見る</a>`;
     box.hidden = false;
     document.getElementById("res-close").addEventListener("click", () => { box.hidden = true; input.value = ""; });
   }
