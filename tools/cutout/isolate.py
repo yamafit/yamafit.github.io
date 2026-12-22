@@ -5,6 +5,7 @@
 """
 import glob, json, os, sys
 import cv2, numpy as np
+import mend as MEND
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, "img", "cut"); os.makedirs(OUT, exist_ok=True)
 ERASE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "erase.json"), encoding="utf-8"))
@@ -91,5 +92,6 @@ if __name__ == "__main__":
         im = isolate(im)
         if im is None: print("商品が見つからない", n); continue
         if n in LINES.get("_touch", {}): im = touch(im, LINES["_touch"][n])
+        if n in MEND.SPEC: im = MEND.mend(im, MEND.SPEC[n])
         s = min(1, 640 / max(im.shape[:2])); im = cv2.resize(im, None, fx=s, fy=s, interpolation=cv2.INTER_AREA)
         cv2.imwrite(out, im, [cv2.IMWRITE_WEBP_QUALITY, 84])

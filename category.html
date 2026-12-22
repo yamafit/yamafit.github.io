@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <title>カテゴリ｜ヤマフィット</title>
 <meta name="description" content="登山靴・ザック・ポール・レイン・ウェア・パンツ・テントのカテゴリ別に、装備を比較できます。">
-<link rel="stylesheet" href="css/style.css?v=1797946307">
+<link rel="stylesheet" href="css/style.css?v=1797973885">
 </head>
 <body>
 <div class="page">
@@ -35,49 +35,38 @@
 
 <nav class="cats" id="cat-nav" aria-label="カテゴリ"></nav>
 
-<main class="doc doc--wide">
-  <section id="cat-brand-sec" style="scroll-margin-top: 12px">
-    <h2 class="h-section" style="margin-bottom: 10px">ブランドから選ぶ</h2>
-    <div class="filter-bar" id="cat-filter">
-      <label class="sel"><span>ブランド</span><select id="cat-brand"></select></label>
-      <div class="sel-row">
-        <label class="sel"><span>価格</span><select id="cat-price"></select></label>
-        <label class="sel"><span>並び順</span><select id="cat-sort">
-          <option value="reco">おすすめ順</option><option value="price-asc">安い順</option><option value="price-desc">高い順</option><option value="light">軽い順</option>
-        </select></label>
-      </div>
-    </div>
+<main class="doc doc--wide doc--cat">
+  <section id="cat-picks" hidden>
+    <div class="pick-h"><h2 class="h-section">迷ったら、この3つ</h2><p class="sub">メーカーが公表している重さ・防水・容量と値段をくらべて、ヤマフィットが選びました。実際に使った評価ではありません。 <span class="pr-badge">PR</span></p></div>
+    <div class="viewsw" id="pick-g" role="group" aria-label="メンズとウィメンズ"><button type="button" data-g="m" aria-pressed="true">メンズ</button><button type="button" data-g="w" aria-pressed="false">ウィメンズ</button></div>
+    <div class="picks" id="picks"></div>
   </section>
+
   <section id="cat-items-sec" style="scroll-margin-top: 12px">
-    <div class="row-between" style="margin-bottom: 8px"><h2 class="h-section" id="cat-items-title">商品</h2><span class="sub" id="cat-items-count"></span></div>
-    <div class="list-tools"><span class="sub">表示</span><div id="cat-view"></div></div>
-    <div id="cat-items"></div>
+    <h2 class="h-section" id="cat-items-title">商品</h2>
+    <div class="lbar"><button class="lbar-f" type="button" id="f-open"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M18 7h2M4 17h2M11 17h9"/><circle cx="15.500" cy="7" r="2.500"/><circle cx="8.500" cy="17" r="2.500"/></svg><span>値段・重さでしぼる</span></button>
+      <label class="lbar-s"><span class="sr">並び順</span><select id="cat-sort"><option value="reco">おすすめ順</option><option value="price-asc">安い順</option><option value="price-desc">高い順</option><option value="light">軽い順</option></select></label></div>
+    <div class="on-chips" id="cat-on"></div>
+    <div id="cat-items" aria-live="polite"><div class="empty">読み込み中…</div></div>
   </section>
 
-  <section>
-    <h2 class="h-section" style="margin-bottom: 4px">おすすめ</h2>
-    <div class="sub" id="cat-reco-note"></div>
-    <div id="cat-reco"></div>
+  <section id="cat-art-sec" hidden>
+    <div class="row-between"><h2 class="h-section">読みもの</h2><a class="link-more" href="articles.html"><span>すべて見る</span></a></div>
+    <div class="a-cards" id="cat-articles"></div>
   </section>
-
-  <section>
-    <h2 class="h-section" style="margin-bottom: 4px">購入ランキング</h2>
-    <div class="sub" id="cat-rank-note"></div>
-    <ol id="cat-rank"></ol>
-    <p class="rank-basis">順位は、リンク経由の購入数だけで決めています。アフィリエイト報酬の高さは使っていません。</p>
-  </section>
-
-
-  <section>
-    <div class="row-between"><h2 class="h-section">記事</h2><a class="link-more" href="articles.html"><span>すべて見る</span></a></div>
-    <div class="news" id="cat-articles"></div>
-  </section>
-
-  <section>
-    <div class="row-between"><h2 class="h-section">最新記事</h2><a class="link-more" id="cat-news-all" href="news.html"><span>すべて見る</span></a></div>
-    <div class="news" id="cat-news"><div class="empty">読み込み中…</div></div>
-  </section>
+  <a class="line-link" id="cat-news-all" href="news.html"><span><b>関連するニュース</b><small>アウトドアブランドの新しい記事</small></span></a>
 </main>
+
+<dialog class="fsheet" id="f-sheet" aria-label="しぼりこむ">
+  <form method="dialog">
+    <div class="sheet-head"><b>しぼりこむ</b><button class="icon-btn" value="x" aria-label="閉じる"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="chips" id="f-g" role="group" aria-label="メンズ・ウィメンズ"></div>
+    <div class="hani-one" data-r="price"><div class="hani-h"><b>値段（税込）</b><output></output></div><div class="hani-bar"><i></i><input type="range" min="0" step="1" aria-label="値段の下限"><input type="range" min="0" step="1" aria-label="値段の上限"></div></div>
+    <div class="hani-one" data-r="weight_g"><div class="hani-h"><b>重さ</b><output></output></div><div class="hani-bar"><i></i><input type="range" min="0" step="1" aria-label="重さの下限"><input type="range" min="0" step="1" aria-label="重さの上限"></div><p class="sub">重さがわからない商品は、しぼると出なくなります。</p></div>
+    <label class="sel"><span>ブランド</span><select id="f-brand"></select></label>
+    <div class="f-foot"><button class="f-clear" type="button" id="f-clear">条件をはずす</button><button class="btn" value="ok" id="f-ok"></button></div>
+  </form>
+</dialog>
 
 </div>
 
@@ -88,10 +77,10 @@
     <p class="foot-pr">このサイトはアフィリエイト広告を利用しています。商品の写真はAIで作成したイメージで、実際の商品とは細部が異なる場合があります。</p>
   </div>
 </footer>
-<script src="js/site.js?v=1797946307"></script>
-<script src="js/app.js?v=1797946307"></script>
-<script src="js/menu.js?v=1797946307"></script>
-<script src="js/category.js?v=1797946307"></script>
-<script src="js/shop.js?v=1797946307"></script>
+<script src="js/site.js?v=1797973885"></script>
+<script src="js/app.js?v=1797973885"></script>
+<script src="js/menu.js?v=1797973885"></script>
+<script src="js/shop.js?v=1797973885"></script>
+<script src="js/category.js?v=1797973885"></script>
 </body>
 </html>

@@ -56,19 +56,27 @@ const a8Pixel = (o) => {
   const src = (SITE.a8Pixel || {})[o.shop];
   return src && /a8\.net/.test(o.affiliate_url || "") ? `<img src="${escS(src)}" width="1" height="1" alt="" style="position:absolute;width:1px;height:1px;border:0;opacity:0;pointer-events:none">` : "";
 };
+// いちばん上に大きいボタン（広告リンクのうち、商品ページへ直接行けるもの → 楽天）、その下に残りの店を小さく並べる
+const isSearch = (o) => /search\.rakuten|\/search\?|ProductList\.aspx/.test(decodeURIComponent(o.url || ""));
 function offerButtons(p) {
   const id = p.id;
   const offers = rankOffers(p);
   const anyStock = offers.some((o) => o.in_stock !== false);
-  const buttons = offers.map((o) => {
-    const href = o.affiliate_url || o.url;
-    const isAff = !!o.affiliate_url;
-    const note = o.in_stock === true ? '<small class="stock stock-ok">在庫あり</small>' : o.in_stock === false ? "<small>在庫なし</small>" : "<small>在庫は各サイトで確認</small>";
-    const cls = o.in_stock === false ? "shop-btn is-out" : "shop-btn";
-    return `<a class="${cls}" href="${escS(href)}" target="_blank" rel="${isAff ? "sponsored " : ""}noopener" data-shop="${o.shop}" data-item="${escS(id)}"><span>${SHOP_LABEL[o.shop] || o.shop}で見る</span><span style="display:flex;align-items:center;gap:6px">${note}${arrowS}</span></a>${a8Pixel(o)}`;
-  }).join("") || '<span class="shop-btn is-off"><span>購入先</span><small>未設定</small></span>';
+  const direct = (o) => o.affiliate_url && o.in_stock !== false;
+  const main = offers.find((o) => direct(o) && o.in_stock === true) || offers.find((o) => direct(o) && !isSearch(o)) || offers.find((o) => o.shop === "rakuten") || offers[0];
+  const one = (o, big) => {
+    const label = SHOP_LABEL[o.shop] || o.shop, note = o.in_stock === true ? '<small class="stock stock-ok">在庫あり</small>' : o.in_stock === false ? "<small>在庫なし</small>" : "";
+    return `<a class="shop-btn${big ? " shop-btn--main" : ""}${o.in_stock === false ? " is-out" : ""}" href="${escS(o.affiliate_url || o.url)}" target="_blank" rel="${o.affiliate_url ? "sponsored " : ""}noopener" data-shop="${o.shop}" data-item="${escS(id)}"><span>${big ? `${label}で${isSearch(o) ? "さがす" : "見る"}` : label}</span>${note}${big ? arrowS : ""}</a>${a8Pixel(o)}`;
+  };
+  const rest = offers.filter((o) => o !== main);
+  const buttons = main ? `${one(main, true)}${rest.length ? `<div class="shop-more"><span class="sub">ほかの店</span><div>${rest.map((o) => one(o)).join("")}</div></div>` : ""}` : '<span class="shop-btn is-off"><span>購入先</span><small>未設定</small></span>';
   return { offers, anyStock, buttons };
 }
+
+// 「迷ったら、この3つ」のカード（ホームと種類のページで共通）
+const pickCard = ({ label, why, p }) => `<article class="pick"><a class="pick-a" href="${SITE_BASE}products/${escS(p.id)}.html"><span class="pick-img">${imgOrNone(p)}</span><span class="pick-t"><span class="pick-l">${escS(label)}</span><small>${escS(p.brand)}</small><b>${escS(p.name)}</b><span class="facts">${keyFacts(p).map((x) => `<i>${escS(x)}</i>`).join("")}</span><span class="price-tag">¥${p.price.toLocaleString()}<small>税込</small></span></span></a><p>${escS(why)}</p><div class="pick-b"><button class="btn" type="button" data-product="${escS(p.id)}">購入先を見る</button><a href="${SITE_BASE}products/${escS(p.id)}.html">くわしく</a></div></article>`;
+// メンズ／ウィメンズ。選んだものは次のページでも使う
+const PICKG = { get() { try { return localStorage.getItem("yf-g") === "w" ? "w" : "m"; } catch { return "m"; } }, set(v) { try { localStorage.setItem("yf-g", v); } catch {} } };
 
 async function openSheet(id, trigger) {
   const p = await loadOne(id).catch(() => null);
@@ -89,8 +97,8 @@ async function openSheet(id, trigger) {
   const outMsg = anyStock ? "" : '<p class="news-note" style="color: var(--accent)">いま確認できた販売先では、在庫がありません。入荷は公式サイトでご確認ください。</p>';
   overlay.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="購入先を選ぶ">
     <div class="sheet-head"><b>購入先を選ぶ</b><button class="icon-btn" type="button" aria-label="閉じる"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-    <div class="res-row">${imgOrNone(p)}<div class="sheet-item"><b>${escS(p.brand)} ${escS(p.name)}</b><span class="sub">${escS(tidySpec(p.spec))}</span>${p.price ? `<span class="mono" style="font-size:13px">¥${p.price.toLocaleString()}<small>税込</small></span>` : ""}</div></div>
-    ${outMsg}<div class="sheet-shops">${buttons}</div>${p.ai_article ? `<a class="sheet-detail" href="${SITE_BASE}articles/${escS(p.ai_article)}.html">この商品の紹介記事を読む</a>` : ""}<a class="sheet-detail" href="${SITE_BASE}products/${escS(id)}.html">この商品の詳しい情報を見る</a>${altHtml}
+    <a class="sheet-top" href="${SITE_BASE}products/${escS(id)}.html">${imgOrNone(p)}<span class="sheet-item"><small>${escS(p.brand)}</small><b>${escS(p.name)}</b><span class="facts">${keyFacts(p).map((x) => `<i>${escS(x)}</i>`).join("")}</span>${p.price ? `<span class="price-tag">¥${p.price.toLocaleString()}<small>税込</small></span>` : ""}</span></a>
+    ${outMsg}<div class="sheet-shops">${buttons}</div>${p.ai_article ? `<a class="sheet-detail" href="${SITE_BASE}articles/${escS(p.ai_article)}.html">この商品の紹介記事を読む</a>` : ""}<a class="sheet-detail" href="${SITE_BASE}products/${escS(id)}.html">良いところ・気をつけたいところを見る</a>${altHtml}
     <p class="news-note"><span class="pr-badge">PR</span> アフィリエイトリンクを含みます。価格・在庫は確認時点（${checked}）の情報で、変わることがあります。商品の画像・仕様は各公式サイトの記載にもとづきます。</p></div>`;
   overlay.querySelector(".icon-btn").addEventListener("click", close);
   lastFocus = trigger || null;
@@ -101,7 +109,7 @@ async function openSheet(id, trigger) {
 
 document.addEventListener("click", (e) => {
   const trigger = e.target.closest("[data-product]");
-  if (trigger) { e.preventDefault(); openSheet(trigger.dataset.product, trigger); return; }
+  if (trigger && !(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); openSheet(trigger.dataset.product, trigger); return; }
   const shop = e.target.closest("a[data-shop]");
   if (shop && shop.getAttribute("href") !== "#") track("affiliate_click", { item_id: shop.dataset.item || "", shop: shop.dataset.shop, entry: window.yfEntry ? window.yfEntry() : "other", page: location.pathname });
   if (shop && shop.getAttribute("href") === "#") e.preventDefault();

@@ -2,6 +2,16 @@
 import { iconOf } from "./icon-of.mjs";
 import fs from "node:fs";
 const out = [];
+// 一覧や商品ページの先頭に出す、防水の短い表示（公式の記載から。読み取れないときは空）
+const wpOf = (p) => {
+  const w = String(p.waterproof || ""), all = [p.name, w, p.material].join(" "), no = /防水では(ない|なく)|完全防水ではない/.test([w, ...((p.evaluation || {}).cons || [])].join(" "));
+  if (no) return /撥水|はっ水|DWR/i.test(w) ? "撥水" : ""; // 公式に「防水ではない」とあるものは、防水と出さない
+  if (/gore|ゴア|gtx/i.test(all)) return /wind ?stopper|ウインドストッパー|ウィンドストッパー/i.test(all) && !/防水/.test(w) ? "防風" : "ゴアテックス";
+  const m = [w, ...((p.evaluation || {}).pros || [])].join(" ").match(/耐水圧[^\d]{0,6}([\d,]{4,})\s*mm/); if (m) return `耐水圧${Number(m[1].replace(/,/g, "")).toLocaleString()}mm`;
+  if (/防水(?!性?(の|は).{0,4}(ない|なし))|アウトドライ|outdry|ドライテック|H2No|エバーブレス/i.test(w)) return "防水";
+  return /撥水|はっ水|DWR/i.test(w) ? "撥水" : "";
+};
+
 // ヒマラヤ・アルペンの商品ページ直リンク（作成者がA8.netで作ったリンク）。data/offers-override.json: { "<商品id>": { "himaraya": {"url":"商品ページ","affiliate_url":"A8のリンク"}, "alpen": {…} } }
 const OVR = "data/offers-override.json";
 const ovr = fs.existsSync(OVR) ? JSON.parse(fs.readFileSync(OVR, "utf8")) : {};
@@ -28,7 +38,7 @@ for (const f of fs.readdirSync("data/master").filter((x) => x.endsWith(".json"))
     out.push({
       id: p.id, category: p.category, brand: p.brand, name: p.name, gender: p.gender,
       spec: parts.join("／") || e.summary,
-      price: p.price, capacity_l: p.capacity_l ?? null, weight_g: p.weight_g, weight_note: p.weight_note || null, material: p.material, waterproof: p.waterproof,
+      price: p.price, capacity_l: p.capacity_l ?? null, weight_g: p.weight_g, weight_note: p.weight_note || null, material: p.material, waterproof: p.waterproof, wp: wpOf(p),
       warmth: p.warmth, size_note: p.size_note,
       season: e.season, features: e.pros, cons: e.cons, for_whom: (e.good_for || []).join("・"), not_for: (e.not_for || []).join("・"),
       terrain: (e.uses || []).filter((u) => ["low", "mid", "hut", "tent"].includes(u)), uses: e.uses,
