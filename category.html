@@ -31,7 +31,7 @@
   </div>
   <img class="c-hero-gear" id="c-hero-gear" alt="" hidden>
 </div>
-<script>/* 見出しと道具の写真は、ページの移り変わりに間に合うよう先に出す */(()=>{const k=new URLSearchParams(location.search).get("c")||"boots",G={boots:[706,490],pack:[339,744],rain:[494,571],down:[563,672],wear:[444,579],gtx:[612,801]}[k],N={boots:"登山靴",pack:"ザック",poles:"ポール",gtx:"ゴアテックス",rain:"レインウェア",down:"ダウン",wear:"ウェア",pants:"パンツ",tent:"テント泊"}[k];if(N)document.getElementById("cat-title").textContent=N;if(G){const i=document.getElementById("c-hero-gear");i.width=G[0];i.height=G[1];i.src="img/top/"+k+".webp";i.hidden=false;document.getElementById("c-hero").dataset.k=k}})()</script>
+<script>/* 見出しと道具の写真は、ページの移り変わりに間に合うよう先に出す */(()=>{const k=new URLSearchParams(location.search).get("c")||"boots",G={boots:[706,490],pack:[339,744],rain:[494,571],down:[563,672],wear:[444,579],gtx:[612,801]}[k],N={boots:"登山靴",pack:"ザック",poles:"ポール",gtx:"ゴアテックス",rain:"レインウェア",down:"ダウン",wear:"ウェア",pants:"パンツ",tent:"テント泊"}[k];if(N)document.getElementById("cat-title").textContent=N;if(G){const i=document.getElementById("c-hero-gear");i.width=G[0];i.height=G[1];i.src="img/top/"+k+".webp";i.hidden=false;document.getElementById("c-hero").dataset.k=k}else if(N){const i=document.getElementById("c-hero-gear");i.width=i.height=120;i.src="img/icon/"+({pants:"pants-rain",tent:"tent",poles:"poles"}[k])+".svg";i.hidden=false;document.getElementById("c-hero").dataset.k=k}})()</script>
 
 <nav class="cats" id="cat-nav" aria-label="カテゴリ"></nav>
 
