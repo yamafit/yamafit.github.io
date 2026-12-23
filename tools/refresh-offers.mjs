@@ -36,7 +36,7 @@ async function check(url) {
   }
   if (/mammut\.jp/.test(u.host)) { const p = [...html.matchAll(/"price"\s*:\s*"?(\d{3,7})/g)].map((x) => Number(x[1])); return { price: p.length ? Math.min(...p) : null, in_stock: null }; } // サイズ別のため不明
   // サイトごとの価格・在庫の読み方（取り込み時と同じ規則にそろえる。ずれると毎日価格が行き来してしまう）
-  if (/(ec\.snowpeak\.co\.jp|ec\.coleman\.co\.jp|workman\.jp)$/.test(u.host)) { // JSON-LD の価格・在庫
+  if (/(ec\.snowpeak\.co\.jp|ec\.coleman\.co\.jp|workman\.jp|aigle\.co\.jp)$/.test(u.host)) { // JSON-LD の価格・在庫。エーグルは画面の先頭に別の金額（送料など）が出るので、JSON-LD だけを見る（2026-12-23：全商品が¥11,000になった）
     for (const m of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)) {
       try { const j = JSON.parse(m[1]); const arr = Array.isArray(j) ? j : j["@graph"] || [j]; for (const x of arr) if (/Product/.test(JSON.stringify(x["@type"] || "")) || x.offers) {
         const of = [].concat(x.offers && x.offers.offers ? x.offers.offers : x.offers || [])[0] || {};
@@ -78,6 +78,9 @@ for (const f of fs.readdirSync("data/master").filter((x) => x.endsWith(".json"))
       if (before !== after) { changed++; console.log(`変更 ${d.brand} ${p.name}: ${before} → ${after}${res.gone ? "（ページなし）" : ""}`); }
     } catch (e) { console.warn("確認失敗", p.name, e.message); }
   }
+  // 1ブランドの半分以上が同じ値段になったら、別の金額を読んだとみなして、価格だけ元に戻す
+  const cnt = {}; d.products.forEach((p) => { if (p.price) cnt[p.price] = (cnt[p.price] || 0) + 1; }); const same = Object.entries(cnt).sort((x, y) => y[1] - x[1])[0];
+  if (d.products.length >= 8 && same && same[1] > d.products.length / 2) { const was = Object.fromEntries(JSON.parse(fs.readFileSync(`data/master/${f}`, "utf8")).products.map((p) => [p.id, p.price])); d.products.forEach((p) => { if (was[p.id]) p.price = was[p.id]; }); console.log(`！${d.brand}：${same[1]}点が同じ ¥${same[0]} になったので、価格は更新しませんでした（読み取り方を確かめる）`); }
   if (!dry) fs.writeFileSync(`data/master/${f}`, JSON.stringify(d, null, 1));
 }
 console.log(`確認 ${n}件 / 変更 ${changed}件${dry ? "（dry：保存なし）" : ""}`);

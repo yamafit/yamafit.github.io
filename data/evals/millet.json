@@ -8031,6 +8031,56 @@
   }
  },
  {
+  "key": "/products/miv10730",
+  "id": "miv10730",
+  "name": "セネカ ハイブリッド フーディ",
+  "gender": "unisex",
+  "category": "wear",
+  "weight_g": 428,
+  "weight_note": "公式記載",
+  "capacity_l": null,
+  "material": "・身頃はストレッチ性のある2層素材",
+  "waterproof": "撥水加工（公式記載）",
+  "waterproof_level": "water_repellent",
+  "warmth": "十分な防風性を備えつつ、肩や腕周りには動きやすさと通気性を考慮してグリッドフリースの裏地を、保温性を高める身頃にはハイロフトフリースの裏地を組み合わせ、風や寒さを最低限防ぎながら、同時に最大限の動きやすさを提供し、汗も素早く発散させます",
+  "size_note": null,
+  "eval": {
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "uses": [
+    "low",
+    "mid",
+    "hut"
+   ],
+   "concerns": [
+    "cold",
+    "sweat"
+   ],
+   "fit": "不明（公式にサイズ感の記載なし）",
+   "summary": "ウェア。低温下での発汗量の多いアクティビティで着用することを想定したアクティブサーマルジャケット。",
+   "pros": [
+    "防水・撥水：撥水加工（公式記載）（公式記載）",
+    "重量 428g（公式記載）",
+    "保温：十分な防風性を備えつつ、肩や腕周りには動きやすさと通気性を考慮してグリッドフリー",
+    "ストレッチ性の記載あり"
+   ],
+   "cons": [
+    "不明（公式の記載から読み取れる弱点は限られます）"
+   ],
+   "good_for": [
+    "季節に合わせて重ね着をしたい人"
+   ],
+   "not_for": [],
+   "concern_reasons": {
+    "cold": "保温材やフリースなど、保温を目的とした素材が記載されています。",
+    "sweat": "通気・透湿・ベンチレーションに関する記載があります。"
+   }
+  }
+ },
+ {
   "key": "/products/miv02167",
   "id": "miv02167",
   "name": "セムノ 2.5L パンツ",
@@ -8075,6 +8125,47 @@
    "concern_reasons": {
     "sweat": "通気・透湿・ベンチレーションに関する記載があります。"
    }
+  }
+ },
+ {
+  "key": "/products/miv03261",
+  "id": "miv03261",
+  "name": "セムノ インシュレーション ジャケット",
+  "gender": "unisex",
+  "category": "wear",
+  "weight_g": null,
+  "weight_note": null,
+  "capacity_l": null,
+  "material": null,
+  "waterproof": null,
+  "waterproof_level": null,
+  "warmth": null,
+  "size_note": null,
+  "eval": {
+   "season": [
+    "spring",
+    "autumn",
+    "summer"
+   ],
+   "uses": [
+    "low",
+    "mid",
+    "hut"
+   ],
+   "concerns": [],
+   "fit": "不明（公式にサイズ感の記載なし）",
+   "summary": "ウェア。",
+   "pros": [
+    "公式ページに仕様の詳しい記載が少ないため、特徴は商品ページで確認してください"
+   ],
+   "cons": [
+    "不明（公式の記載から読み取れる弱点は限られます）"
+   ],
+   "good_for": [
+    "季節に合わせて重ね着をしたい人"
+   ],
+   "not_for": [],
+   "concern_reasons": {}
   }
  },
  {
@@ -8304,6 +8395,47 @@
    "concern_reasons": {
     "sweat": "通気・透湿・ベンチレーションに関する記載があります。"
    }
+  }
+ },
+ {
+  "key": "/products/miv03255",
+  "id": "miv03255",
+  "name": "ティフォン ウォーム ジャケット",
+  "gender": "unisex",
+  "category": "wear",
+  "weight_g": null,
+  "weight_note": null,
+  "capacity_l": null,
+  "material": null,
+  "waterproof": null,
+  "waterproof_level": null,
+  "warmth": null,
+  "size_note": null,
+  "eval": {
+   "season": [
+    "spring",
+    "autumn",
+    "summer"
+   ],
+   "uses": [
+    "low",
+    "mid",
+    "hut"
+   ],
+   "concerns": [],
+   "fit": "不明（公式にサイズ感の記載なし）",
+   "summary": "ウェア。",
+   "pros": [
+    "公式ページに仕様の詳しい記載が少ないため、特徴は商品ページで確認してください"
+   ],
+   "cons": [
+    "不明（公式の記載から読み取れる弱点は限られます）"
+   ],
+   "good_for": [
+    "季節に合わせて重ね着をしたい人"
+   ],
+   "not_for": [],
+   "concern_reasons": {}
   }
  },
  {
@@ -9335,5 +9467,60 @@
     "light": "重量 128g と公式に記載されています。"
    }
   }
+ },
+ {
+  "id": "miv03168",
+  "name": "ティフォン ストレッチ ジャケット（メンズ）",
+  "gender": "mens",
+  "category": "rain",
+  "price": 36300,
+  "weight_g": 300,
+  "weight_note": "公式記載",
+  "material": "ティフォン 3L ニットバック（ナイロン100%）、15デニールのニット裏地",
+  "waterproof": "3層防水透湿素材（耐水圧30,000mm・透湿性50,000g/m²/24h）",
+  "waterproof_level": "waterproof",
+  "warmth": null,
+  "size_note": "XS〜XL（EUROサイズ表記。Sが日本のM相当）",
+  "eval": {
+   "season": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+   ],
+   "uses": [
+    "low",
+    "mid",
+    "hut"
+   ],
+   "concerns": [
+    "sweat"
+   ],
+   "fit": "EUROサイズ表記で、Sが日本のM相当。人間工学に基づいたフィット（公式記載）",
+   "summary": "耐水圧30,000mm・透湿性50,000g/m²/24hの3層ストレッチ素材を使った、重量300gの防水透湿レインジャケット。",
+   "pros": [
+    "耐水圧30,000mm・透湿性50,000g/m²/24h（公式記載）",
+    "ストレッチ性のある3層素材",
+    "重量300g（公式記載）",
+    "ヘルメット対応の調整式バイザー付きフード",
+    "メッシュ裏地のハンドポケットが通気を兼ねる"
+   ],
+   "cons": [
+    "サイズはEURO表記で、ひとつ小さめを選ぶ必要がある",
+    "保温材の記載がない",
+    "脇下ベンチレーションの記載がない"
+   ],
+   "good_for": [
+    "雨の日も着たまま歩き続けたい人",
+    "岩場などでヘルメットをかぶる人"
+   ],
+   "not_for": [
+    "保温着としての1枚を探す人"
+   ],
+   "concern_reasons": {
+    "sweat": "透湿性50,000g/m²/24hの記載と、通気機能付きハンドポケットがあります。"
+   }
+  },
+  "key": "https://www.millet.jp/collections/mens-waterproof/products/miv03168"
  }
 ]

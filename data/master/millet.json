@@ -14441,6 +14441,293 @@
      "light": "重量 128g と公式に記載されています。"
     }
    }
+  },
+  {
+   "id": "millet-miv10730",
+   "brand": "ミレー",
+   "name": "セネカ ハイブリッド フーディ",
+   "category": "wear",
+   "gender": "unisex",
+   "price": 22000,
+   "weight_g": 428,
+   "weight_note": "公式記載",
+   "capacity_l": null,
+   "material": "・身頃はストレッチ性のある2層素材",
+   "waterproof": "撥水加工（公式記載）",
+   "waterproof_level": "water_repellent",
+   "warmth": "十分な防風性を備えつつ、肩や腕周りには動きやすさと通気性を考慮してグリッドフリースの裏地を、保温性を高める身頃にはハイロフトフリースの裏地を組み合わせ、風や寒さを最低限防ぎながら、同時に最大限の動きやすさを提供し、汗も素早く発散させます",
+   "size_note": null,
+   "sources": [
+    {
+     "url": "https://www.millet.jp/products/miv10730",
+     "checked_at": "2026-10-12"
+    }
+   ],
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0948/6444/1628/files/MIV10730_N3536_01.jpg?v=1788939801",
+    "angle": "main",
+    "src_page": "https://www.millet.jp/products/miv10730",
+    "checked_at": "2026-10-12",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.millet.jp/products/miv10730",
+     "affiliate_url": "",
+     "in_stock": null,
+     "checked_at": "2026-10-12"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-10-12",
+    "season": [
+     "autumn",
+     "winter",
+     "spring"
+    ],
+    "uses": [
+     "low",
+     "mid",
+     "hut"
+    ],
+    "concerns": [
+     "cold",
+     "sweat"
+    ],
+    "fit": "不明（公式にサイズ感の記載なし）",
+    "summary": "ウェア。低温下での発汗量の多いアクティビティで着用することを想定したアクティブサーマルジャケット。",
+    "pros": [
+     "防水・撥水：撥水加工（公式記載）（公式記載）",
+     "重量 428g（公式記載）",
+     "保温：十分な防風性を備えつつ、肩や腕周りには動きやすさと通気性を考慮してグリッドフリー",
+     "ストレッチ性の記載あり"
+    ],
+    "cons": [
+     "不明（公式の記載から読み取れる弱点は限られます）"
+    ],
+    "good_for": [
+     "季節に合わせて重ね着をしたい人"
+    ],
+    "not_for": [],
+    "concern_reasons": {
+     "cold": "保温材やフリースなど、保温を目的とした素材が記載されています。",
+     "sweat": "通気・透湿・ベンチレーションに関する記載があります。"
+    }
+   }
+  },
+  {
+   "id": "millet-miv03261",
+   "brand": "ミレー",
+   "name": "セムノ インシュレーション ジャケット",
+   "category": "wear",
+   "gender": "unisex",
+   "price": 27500,
+   "weight_g": null,
+   "weight_note": null,
+   "capacity_l": null,
+   "material": null,
+   "waterproof": null,
+   "waterproof_level": null,
+   "warmth": null,
+   "size_note": null,
+   "sources": [
+    {
+     "url": "https://www.millet.jp/collections/womens-waterproof/products/miv03261",
+     "checked_at": "2026-10-28"
+    }
+   ],
+   "image": {
+    "url": "https://www.millet.jp/cdn/shop/files/MIV03261_N3172_01.jpg",
+    "angle": "main",
+    "src_page": "https://www.millet.jp/collections/womens-waterproof/products/miv03261",
+    "checked_at": "2026-10-28",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.millet.jp/collections/womens-waterproof/products/miv03261",
+     "affiliate_url": "",
+     "in_stock": null,
+     "checked_at": "2026-10-28"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-10-28",
+    "season": [
+     "spring",
+     "autumn",
+     "summer"
+    ],
+    "uses": [
+     "low",
+     "mid",
+     "hut"
+    ],
+    "concerns": [],
+    "fit": "不明（公式にサイズ感の記載なし）",
+    "summary": "ウェア。",
+    "pros": [
+     "公式ページに仕様の詳しい記載が少ないため、特徴は商品ページで確認してください"
+    ],
+    "cons": [
+     "不明（公式の記載から読み取れる弱点は限られます）"
+    ],
+    "good_for": [
+     "季節に合わせて重ね着をしたい人"
+    ],
+    "not_for": [],
+    "concern_reasons": {}
+   }
+  },
+  {
+   "id": "millet-miv03255",
+   "brand": "ミレー",
+   "name": "ティフォン ウォーム ジャケット",
+   "category": "wear",
+   "gender": "unisex",
+   "price": 39600,
+   "weight_g": null,
+   "weight_note": null,
+   "capacity_l": null,
+   "material": null,
+   "waterproof": null,
+   "waterproof_level": null,
+   "warmth": null,
+   "size_note": null,
+   "sources": [
+    {
+     "url": "https://www.millet.jp/products/miv03255",
+     "checked_at": "2026-10-14"
+    }
+   ],
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0948/6444/1628/files/MIV03255_N0062_01.jpg?v=1787621454",
+    "angle": "main",
+    "src_page": "https://www.millet.jp/products/miv03255",
+    "checked_at": "2026-10-14",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.millet.jp/products/miv03255",
+     "affiliate_url": "",
+     "in_stock": null,
+     "checked_at": "2026-10-14"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-10-14",
+    "season": [
+     "spring",
+     "autumn",
+     "summer"
+    ],
+    "uses": [
+     "low",
+     "mid",
+     "hut"
+    ],
+    "concerns": [],
+    "fit": "不明（公式にサイズ感の記載なし）",
+    "summary": "ウェア。",
+    "pros": [
+     "公式ページに仕様の詳しい記載が少ないため、特徴は商品ページで確認してください"
+    ],
+    "cons": [
+     "不明（公式の記載から読み取れる弱点は限られます）"
+    ],
+    "good_for": [
+     "季節に合わせて重ね着をしたい人"
+    ],
+    "not_for": [],
+    "concern_reasons": {}
+   }
+  },
+  {
+   "id": "millet-miv03168",
+   "brand": "ミレー",
+   "name": "ティフォン ストレッチ ジャケット（メンズ）",
+   "category": "rain",
+   "gender": "mens",
+   "price": 36300,
+   "weight_g": 300,
+   "weight_note": "公式記載",
+   "capacity_l": null,
+   "material": "ティフォン 3L ニットバック（ナイロン100%）、15デニールのニット裏地",
+   "waterproof": "3層防水透湿素材（耐水圧30,000mm・透湿性50,000g/m²/24h）",
+   "waterproof_level": "waterproof",
+   "warmth": null,
+   "size_note": "XS〜XL（EUROサイズ表記。Sが日本のM相当）",
+   "sources": [
+    {
+     "url": "https://www.millet.jp/collections/mens-waterproof/products/miv03168",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0948/6444/1628/files/MIV03168_N5439_01.jpg?v=1787807365",
+    "angle": "main",
+    "src_page": "https://www.millet.jp/collections/mens-waterproof/products/miv03168",
+    "checked_at": "2026-12-22",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.millet.jp/collections/mens-waterproof/products/miv03168",
+     "affiliate_url": "",
+     "in_stock": true,
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-12-22",
+    "season": [
+     "spring",
+     "summer",
+     "autumn",
+     "winter"
+    ],
+    "uses": [
+     "low",
+     "mid",
+     "hut"
+    ],
+    "concerns": [
+     "sweat"
+    ],
+    "fit": "EUROサイズ表記で、Sが日本のM相当。人間工学に基づいたフィット（公式記載）",
+    "summary": "耐水圧30,000mm・透湿性50,000g/m²/24hの3層ストレッチ素材を使った、重量300gの防水透湿レインジャケット。",
+    "pros": [
+     "耐水圧30,000mm・透湿性50,000g/m²/24h（公式記載）",
+     "ストレッチ性のある3層素材",
+     "重量300g（公式記載）",
+     "ヘルメット対応の調整式バイザー付きフード",
+     "メッシュ裏地のハンドポケットが通気を兼ねる"
+    ],
+    "cons": [
+     "サイズはEURO表記で、ひとつ小さめを選ぶ必要がある",
+     "保温材の記載がない",
+     "脇下ベンチレーションの記載がない"
+    ],
+    "good_for": [
+     "雨の日も着たまま歩き続けたい人",
+     "岩場などでヘルメットをかぶる人"
+    ],
+    "not_for": [
+     "保温着としての1枚を探す人"
+    ],
+    "concern_reasons": {
+     "sweat": "透湿性50,000g/m²/24hの記載と、通気機能付きハンドポケットがあります。"
+    }
+   }
   }
  ]
 }

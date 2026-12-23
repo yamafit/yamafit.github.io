@@ -50,6 +50,13 @@ const idOf = (key) => {
   return seg.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
 };
 
+// 記事・昼の投稿・写真で使っている商品は、件数の上限や同じ名前の重なりで捨てない（2026-12-23：当日の記事の商品が消えたため）
+const readJ = (p, d) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return d; } };
+const used = new Set([...Object.keys(readJ("data/product-images.json", {})), ...readJ("data/articles.json", []).map((a) => a.pid), ...Object.values(readJ("data/noon-picks.json", {})).map((n) => n && n.id)].filter((x) => x && x.startsWith(slug + "-")).map((x) => x.slice(slug.length + 1)));
+// 記事のために手で書いた評価（サイズ感が書いてあるもの）は、自動の文で上書きしない
+const hand = readJ(`data/evals/${slug}.json`, []).filter((e) => used.has(e.id) && raw[e.key] && !/^不明（公式にサイズ感/.test((e.eval || {}).fit || "不明（公式にサイズ感"));
+const handIds = new Set(hand.map((e) => e.id));
+
 const out = [];
 const seen = new Set();
 const seenNames = new Set();
@@ -60,11 +67,13 @@ for (const [key, r] of Object.entries(raw)) {
   if ((excl && excl.test(name)) || EXCLUDE.test(name) || /^(エラー|404|Not Found)/i.test(name)) continue;
   let category = classify(r);
   if (!category) continue;
-  if ((r.availability || []).length && r.availability.every((a) => /OutOfStock|SoldOut/.test(a))) continue; // 在庫がなく販売終了の可能性があるものは載せない
-  if ((catCount[category] || 0) >= perCat) continue;
+  const isUsed = used.has(idOf(key));
+  if (handIds.has(idOf(key))) continue; // 最後にそのまま足す
+  if (!isUsed && (r.availability || []).length && r.availability.every((a) => /OutOfStock|SoldOut/.test(a))) continue; // 在庫がなく販売終了の可能性があるものは載せない
+  if (!isUsed && (catCount[category] || 0) >= perCat) continue;
   const id = idOf(key);
   const dupKey = `${name}|${gender(name)}|${classify(r)}`;
-  if (seenNames.has(dupKey)) continue; seenNames.add(dupKey); // 色違いは1件にまとめる
+  if (!isUsed && seenNames.has(dupKey)) continue; seenNames.add(dupKey); // 色違いは1件にまとめる
   if (!id || seen.has(id)) continue; seen.add(id);
   const lines = [...(r.weight || []), ...(r.material || []), ...(r.waterproof || []), ...(r.warmth || []), ...(r.size || []), ...String(r.body || r.desc || "").split(/\n|。/)].map((l) => l.trim()).filter(Boolean);
   const body = lines.join("\n");
@@ -130,6 +139,7 @@ for (const [key, r] of Object.entries(raw)) {
     eval: { season, uses, concerns, fit: "不明（公式にサイズ感の記載なし）", summary: `${CAT_WORD[category]}。${firstSentence(r.desc)}`.slice(0, 140), pros: pros.slice(0, 4), cons, good_for, not_for: [], concern_reasons },
   });
 }
+out.push(...hand);
 fs.writeFileSync(`data/evals/${slug}.json`, JSON.stringify(out, null, 1));
 console.log(`${slug}: evals ${out.length}件`);
 const c = {}; out.forEach((x) => (c[x.category] = (c[x.category] || 0) + 1)); console.log(c);
