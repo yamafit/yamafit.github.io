@@ -9,6 +9,9 @@
  "https://yamafit.github.io/osusume.html": "sent",
  "https://yamafit.github.io/tiktok.html": "sent",
  "https://yamafit.github.io/categories.html": "sent",
+ "https://yamafit.github.io/t/t01.html": "2026-12-21",
+ "https://yamafit.github.io/t/t02.html": "2026-12-23",
+ "https://yamafit.github.io/t/t03.html": "2026-12-23",
  "https://yamafit.github.io/tokushu/down.html": "sent",
  "https://yamafit.github.io/tokushu/fleece.html": "sent",
  "https://yamafit.github.io/tokushu/inner.html": "sent",
@@ -908,14 +911,12 @@
  "https://yamafit.github.io/articles/2026-12-21-montbell-1101709.html": "2026-12-21",
  "https://yamafit.github.io/articles/2026-12-22-osprey-talon-22.html": "2026-12-22",
  "https://yamafit.github.io/articles/2026-12-23-millet-miv03168.html": "2026-12-23",
+ "https://yamafit.github.io/articles/2026-12-24-montbell-1129717.html": "2026-12-24",
  "https://yamafit.github.io/category.html?c=boots": "sent",
  "https://yamafit.github.io/category.html?c=pack": "sent",
  "https://yamafit.github.io/category.html?c=poles": "sent",
  "https://yamafit.github.io/category.html?c=rain": "sent",
  "https://yamafit.github.io/category.html?c=wear": "sent",
  "https://yamafit.github.io/category.html?c=pants": "sent",
- "https://yamafit.github.io/category.html?c=tent": "sent",
- "https://yamafit.github.io/t/t03.html": "2026-12-23",
- "https://yamafit.github.io/t/t02.html": "2026-12-23",
- "https://yamafit.github.io/t/t01.html": "2026-12-21"
+ "https://yamafit.github.io/category.html?c=tent": "sent"
 }
