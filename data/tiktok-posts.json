@@ -52,5 +52,14 @@
   "post_ids": [],
   "posted_at": "2026-12-23T16:06:56.495Z",
   "video": "out/muse/tiktok-18122503361468848.mp4"
+ },
+ "tiktok:tiktok-2026-12-24-montbell-1129717.mp4": {
+  "publish_id": "v_inbox_file~v2.7722623272164018183",
+  "status": "SEND_TO_USER_INBOX",
+  "mode": "inbox",
+  "privacy": "",
+  "post_ids": [],
+  "posted_at": "2026-12-23T22:02:54.617Z",
+  "video": "out/tiktok/tiktok-2026-12-24-montbell-1129717.mp4"
  }
 }
