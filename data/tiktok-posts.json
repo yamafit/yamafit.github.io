@@ -43,5 +43,14 @@
   "post_ids": [],
   "posted_at": "2026-12-22T22:32:20.463Z",
   "video": "out/muse/tiktok-17898621327437112.mp4"
+ },
+ "tiktok:tiktok-18122503361468848.mp4": {
+  "publish_id": "v_inbox_file~v2.7722531420052293640",
+  "status": "SEND_TO_USER_INBOX",
+  "mode": "inbox",
+  "privacy": "",
+  "post_ids": [],
+  "posted_at": "2026-12-23T16:06:56.495Z",
+  "video": "out/muse/tiktok-18122503361468848.mp4"
  }
 }
