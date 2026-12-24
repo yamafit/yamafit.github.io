@@ -61,5 +61,14 @@
   "post_ids": [],
   "posted_at": "2026-12-23T22:02:54.617Z",
   "video": "out/tiktok/tiktok-2026-12-24-montbell-1129717.mp4"
+ },
+ "tiktok:mammut-history.mp4": {
+  "publish_id": "v_inbox_file~v2.7722873495155197958",
+  "status": "SEND_TO_USER_INBOX",
+  "mode": "inbox",
+  "privacy": "",
+  "post_ids": [],
+  "posted_at": "2026-12-24T14:15:19.428Z",
+  "video": "img/reels/mammut-history.mp4"
  }
 }
