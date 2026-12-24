@@ -4,12 +4,17 @@ const SHOPS = [["amazon", "Amazon"], ["rakuten", "楽天市場"], ["yahoo", "Yah
 const escS = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const track = (name, params) => { try { if (window.gtag) window.gtag("event", name, params); } catch {} };
 
+// A8.netの画面で発行したリンク（data/a8-issued.json。キーは「店|飛び先」）。商品データと一緒に読み、ボタンを作る前にそろえる
+let A8_ISSUED = {};
+let a8Promise = null;
+const loadA8 = () => (a8Promise ||= fetch(SITE_BASE + "data/a8-issued.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).then((d) => { A8_ISSUED = (d && d.links) || {}; }).catch(() => {}));
+
 let productsPromise = null;
-const loadProducts = () => (productsPromise ||= fetch(SITE_BASE + "data/products.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => d.products));
+const loadProducts = () => (productsPromise ||= Promise.all([fetch(SITE_BASE + "data/products.json", { cache: "no-cache" }).then((r) => r.json()), loadA8()]).then(([d]) => d.products));
 
 // 1商品だけ必要なときは小さいデータを読む。無ければ全部入りから探す
 const oneCache = {};
-const loadOne = (id) => (oneCache[id] ||= productsPromise ? productsPromise.then((a) => a.find((x) => x.id === id)) : fetch(`${SITE_BASE}data/item/${encodeURIComponent(id)}.json`, { cache: "no-cache" }).then((r) => { if (!r.ok) throw 0; return r.json(); }).catch(() => loadProducts().then((a) => a.find((x) => x.id === id))));
+const loadOne = (id) => (oneCache[id] ||= Promise.all([productsPromise ? productsPromise.then((a) => a.find((x) => x.id === id)) : fetch(`${SITE_BASE}data/item/${encodeURIComponent(id)}.json`, { cache: "no-cache" }).then((r) => { if (!r.ok) throw 0; return r.json(); }).catch(() => loadProducts().then((a) => a.find((x) => x.id === id))), loadA8()]).then(([p]) => p));
 
 let overlay = null, lastFocus = null;
 function close() { if (!overlay) return; overlay.hidden = true; document.body.style.overflow = ""; if (lastFocus) lastFocus.focus(); }
@@ -47,13 +52,18 @@ function rankOffers(p) {
     const dest = "https://store.alpen-group.jp/Form/Product/ProductList.aspx?swrd=" + encodeURIComponent(kw).replace(/%20/g, "+");
     offers.push({ shop: "alpen", url: dest, affiliate_url: SITE.alpenLink(dest), in_stock: null });
   }
+  // A8の画面で発行したリンクがある店は、そのリンクと計測画像をそのまま使う（同じ店・同じ飛び先のときだけ）
+  for (const o of offers) {
+    const a8 = A8_ISSUED[`${o.shop}|${o.url}`];
+    if (a8 && a8.href) { o.affiliate_url = a8.href; o.a8_img = a8.img || ""; o.a8_issued = true; }
+  }
   return offers.sort((a, b) => state(a) - state(b) || (SHOP_ORDER[a.shop] ?? 9) - (SHOP_ORDER[b.shop] ?? 9));
 }
 
 // 購入先ボタン（シートと商品ページで共通）。在庫あり → 未確認 → 在庫なし の順
 // A8の表示計測（1px画像）。A8経由のリンクのときだけ付ける
 const a8Pixel = (o) => {
-  const src = (SITE.a8Pixel || {})[o.shop];
+  const src = o.a8_issued ? o.a8_img : (SITE.a8Pixel || {})[o.shop];
   return src && /a8\.net/.test(o.affiliate_url || "") ? `<img src="${escS(src)}" width="1" height="1" alt="" style="position:absolute;width:1px;height:1px;border:0;opacity:0;pointer-events:none">` : "";
 };
 // いちばん上に大きいボタン（広告リンクのうち、商品ページへ直接行けるもの → 楽天）、その下に残りの店を小さく並べる
@@ -66,7 +76,7 @@ function offerButtons(p) {
   const main = offers.find((o) => direct(o) && o.in_stock === true) || offers.find((o) => direct(o) && !isSearch(o)) || offers.find((o) => o.shop === "rakuten") || offers[0];
   const one = (o, big) => {
     const label = SHOP_LABEL[o.shop] || o.shop, note = o.in_stock === true ? '<small class="stock stock-ok">在庫あり</small>' : o.in_stock === false ? "<small>在庫なし</small>" : "";
-    return `<a class="shop-btn${big ? " shop-btn--main" : ""}${o.in_stock === false ? " is-out" : ""}" href="${escS(o.affiliate_url || o.url)}" target="_blank" rel="${o.affiliate_url ? "sponsored " : ""}noopener" data-shop="${o.shop}" data-item="${escS(id)}"><span>${big ? `${label}で${isSearch(o) ? "さがす" : "見る"}` : label}</span>${note}${big ? arrowS : ""}</a>${a8Pixel(o)}`;
+    return `<a class="shop-btn${big ? " shop-btn--main" : ""}${o.in_stock === false ? " is-out" : ""}" href="${escS(o.affiliate_url || o.url)}" target="_blank" rel="${o.a8_issued ? "nofollow " : ""}${o.affiliate_url ? "sponsored " : ""}noopener" data-shop="${o.shop}" data-item="${escS(id)}"><span>${big ? `${label}で${isSearch(o) ? "さがす" : "見る"}` : label}</span>${note}${big ? arrowS : ""}</a>${a8Pixel(o)}`;
   };
   const rest = offers.filter((o) => o !== main);
   const buttons = main ? `${one(main, true)}${rest.length ? `<div class="shop-more"><span class="sub">ほかの店</span><div>${rest.map((o) => one(o)).join("")}</div></div>` : ""}` : '<span class="shop-btn is-off"><span>購入先</span><small>未設定</small></span>';
