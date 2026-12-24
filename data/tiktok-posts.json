@@ -79,5 +79,14 @@
   "post_ids": [],
   "posted_at": "2026-12-24T16:01:27.712Z",
   "video": "out/muse/tiktok-18069379649796071.mp4"
+ },
+ "tiktok:tiktok-2026-12-25-nanga-aurora-down-jacket-mens.mp4": {
+  "publish_id": "v_inbox_file~v2.7722994251956586516",
+  "status": "SEND_TO_USER_INBOX",
+  "mode": "inbox",
+  "privacy": "",
+  "post_ids": [],
+  "posted_at": "2026-12-24T22:02:37.608Z",
+  "video": "out/tiktok/tiktok-2026-12-25-nanga-aurora-down-jacket-mens.mp4"
  }
 }
