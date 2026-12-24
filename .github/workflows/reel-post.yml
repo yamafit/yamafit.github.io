@@ -23,6 +23,10 @@ on:
         description: "表紙にする位置（ミリ秒。例 4600）"
         required: false
         default: ""
+      wait_until:
+        description: "この時刻（日本時間 HH:MM）まで待ってから投稿する（例 07:28）。過ぎていればすぐ投稿"
+        required: false
+        default: ""
 concurrency:
   group: reel-post
   cancel-in-progress: false
@@ -39,6 +43,7 @@ jobs:
       REEL_CAPTION_FILE: ${{ github.event.inputs.caption_file }}
       REEL_THUMB_MS: ${{ github.event.inputs.thumb_ms }}
       REEL_COVER_FILE: ${{ github.event.inputs.cover_file }}
+      REEL_WAIT_UNTIL: ${{ github.event.inputs.wait_until }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -52,6 +57,12 @@ jobs:
         if: env.REEL_NO_PUBLISH != '1' && env.REEL_FILE == ''
         run: |
           target=$(TZ=Asia/Tokyo date -d "19:00" +%s); now=$(date +%s)
+          if [ "$now" -lt "$target" ]; then echo "$((target-now))秒待ちます"; sleep $((target-now)); fi
+      - name: 指定の時刻まで待つ
+        if: env.REEL_WAIT_UNTIL != '' && env.REEL_NO_PUBLISH != '1'
+        run: |
+          [[ "$REEL_WAIT_UNTIL" =~ ^[0-2][0-9]:[0-5][0-9]$ ]] || { echo "時刻の形が違います"; exit 1; }
+          target=$(TZ=Asia/Tokyo date -d "$REEL_WAIT_UNTIL" +%s); now=$(date +%s)
           if [ "$now" -lt "$target" ]; then echo "$((target-now))秒待ちます"; sleep $((target-now)); fi
       - name: リールを作って投稿
         run: |
