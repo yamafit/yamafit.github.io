@@ -1,0 +1,25 @@
+name: 写真まとめ作りの見本を集める
+# 4商品まとめて写真を作るときの見本に、公式の商品画像を photo-ref ブランチに一時的に置く（サイトには載せない。使い終わったらブランチを消す）
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: "商品id（空白区切り）", required: true }
+concurrency: { group: photo-ref, cancel-in-progress: false }
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: 集める
+        env: { IDS: "${{ github.event.inputs.ids }}" }
+        run: node tools/photo-ref.mjs "$IDS"
+      - name: photo-ref ブランチに置く
+        run: |
+          cd out/photo-ref && git init -q -b photo-ref
+          git config user.name "yamafit-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A && git commit -qm "写真づくりの見本" && git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" photo-ref
