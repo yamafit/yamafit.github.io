@@ -1,0 +1,153 @@
+{
+ "_note": "写真を4商品ずつまとめて作る順番（2026-12-24 作成者「毎日4枚ずつ」）。done はサイトに入れた日",
+ "batches": [
+  {
+   "ids": [
+    "tnf-alpine-light-pants",
+    "mhw-ascent-pants",
+    "karrimor-101632",
+    "hellyhansen-hh22514"
+   ],
+   "sent": "2026-12-24",
+   "done": ""
+  },
+  {
+   "ids": [
+    "tnf-mountain-color-pants",
+    "mhw-chockstone-alpine-pants",
+    "karrimor-101512",
+    "hellyhansen-hoe22634"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "hellyhansen-hh22520",
+    "mhw-dynama-pants",
+    "karrimor-101511",
+    "hellyhansen-ho22550"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "hellyhansen-hh22494",
+    "hellyhansen-hh22591",
+    "karrimor-101529",
+    "tnf-nuptse-jacket"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "tnf-short-nuptse-jacket-w",
+    "tnf-belayer-parka",
+    "tnf-zi-aconcagua-jacket-w",
+    "tnf-light-heat-jacket-m"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "tnf-thunder-jacket-m",
+    "tnf-nuptse-vest-w",
+    "tnf-ascent-peak-cloud-down-hoodie",
+    "tnf-baltro-jacket"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "tnf-offtrail-hike-gtx",
+    "tnf-offtrail-hike-mid-gtx",
+    "tnf-creston-neo-mid-gtx",
+    "tnf-fastpack-ultra-gtx"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "tnf-summit-fastpack-gtx",
+    "mhw-kazam-60l",
+    "mhw-dyatissima-55l",
+    "karrimor-501287"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "karrimor-501292",
+    "karrimor-501296",
+    "hellyhansen-hy92324",
+    "hellyhansen-hy92471"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "tnf-mountain-jacket",
+    "tnf-climb-light-jacket-w",
+    "tnf-mountain-rounder-jacket",
+    "mhw-trail-birth-gtx-jacket"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "tnf-expedition-grid-fleece-light-crew",
+    "tnf-baltro-three-climb-light-jacket",
+    "hellyhansen-ho12554",
+    "hellyhansen-hh12602"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "hellyhansen-hh12555",
+    "hellyhansen-hh12510",
+    "hellyhansen-hh12511",
+    "hellyhansen-hh12540"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "hellyhansen-hh52473",
+    "hellyhansen-hm12580",
+    "mhw-cloud-cipher-hooded-jacket",
+    "mhw-stretch-ozonic-jacket"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "karrimor-101520",
+    "karrimor-101565",
+    "karrimor-101603",
+    "karrimor-101549"
+   ],
+   "sent": "",
+   "done": ""
+  },
+  {
+   "ids": [
+    "karrimor-101656",
+    "karrimor-101647"
+   ],
+   "sent": "",
+   "done": ""
+  }
+ ]
+}
