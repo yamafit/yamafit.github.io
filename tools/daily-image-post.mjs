@@ -643,7 +643,7 @@ async function reel() {
     const pick = readJSON(NOON, {})[today];
     const reg = readJSON(REG, {});
     p = pick && masters.find((x) => x.id === pick.id);
-    img = pick && ((reg[pick.id] && reg[pick.id].image) || pick.image);
+    img = pick && ((reg[pick.id] && !reg[pick.id].plain && reg[pick.id].image) || pick.image);
     if (!p || !img || !fs.existsSync(img)) return log("今日はリールにする写真がありません（朝・昼の写真が入っていません）");
     caption = productCaption(p);
     feats = factsFromProduct(p).features.map((f) => f.h);
@@ -674,7 +674,7 @@ function noonPickFor(date, skip = new Set()) {
   delete picks[date];
   const reg = readJSON(REG, {});
   const rec = readJSON("data/recommendations.json", { categories: {} });
-  const used = new Set([...Object.values(picks).map((x) => x.id), ...Object.keys(reg)]);
+  const used = new Set([...Object.values(picks).map((x) => x.id), ...Object.keys(reg).filter((k) => !reg[k].plain)]); // plain＝4商品まとめ作りの写真（説明なし）。昼の候補には残す
   const weekIds = new Set(articles.filter((a) => a.week && a.week === (article && article.week)).flatMap((a) => a.products || []));
   const morningSlot = article ? article.slot : "outer";
   const order = [...(NOON_CAT[morningSlot] || ["pack", "boots"]), "rain", "wear", "pack", "boots", "pants"];
@@ -761,7 +761,7 @@ async function noonInstagram() {
 async function videoOnly() { // 確認用：今日の朝（VIDEO_FOR=noon なら昼）の動画だけを作る
   if (process.env.VIDEO_FOR === "noon") {
     const pick = readJSON(NOON, {})[today]; const reg = readJSON(REG, {});
-    const p = masters.find((x) => x.id === pick.id); const img = (reg[pick.id] && reg[pick.id].image) || pick.image;
+    const p = masters.find((x) => x.id === pick.id); const img = (reg[pick.id] && !reg[pick.id].plain && reg[pick.id].image) || pick.image;
     const feats = videoFeatures(null, p); log(feats.join("\n")); return log(makeVideo(img, feats, `noon-${today}`));
   }
   const feats = videoFeatures(article, product); log(feats.join("\n")); log(makeVideo(article.image, feats, `morning-${today}`));

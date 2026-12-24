@@ -92,7 +92,7 @@ ${c.top}
   <div class="crumb"><a href="../index.html">ホーム</a> ／ <a href="../category.html?c=${p.category}">${esc(KIND[p.category] || p.category)}</a> ／ <a href="../categories.html?b=${encodeURIComponent(p.brand)}">${esc(p.brand)}</a></div>
   <div class="p-top">
     ${shotOf(p) ? `<figure class="p-gal"><span class="p-cut"><img src="../${fs.existsSync(`img/cut/${p.id}.webp`) ? `img/cut/${p.id}.webp` : esc(thumb(IMGS[p.id].image, true))}" alt="${esc(title)}" fetchpriority="high" data-vt></span>
-      <figcaption>写真はAIで作成したイメージで、実際の商品とは細部が異なる場合があります。<a href="#tokucho">特徴を1枚で見る</a></figcaption>
+      <figcaption>写真はAIで作成したイメージで、実際の商品とは細部が異なる場合があります。${IMGS[p.id].plain ? "" : `<a href="#tokucho">特徴を1枚で見る</a>`}</figcaption>
     </figure>` : RKI[p.id] && RKI[p.id].image ? `<figure class="p-gal"><span class="p-cut p-cut--shop"><img src="${esc(RKI[p.id].image)}" alt="${esc(title)}" width="400" height="400" fetchpriority="high" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></span>
       <figcaption>画像：楽天市場の販売ページ（${esc(RKI[p.id].shop || "")}）より。色・仕様は販売ページでご確認ください。</figcaption>
     </figure>` : `<figure class="p-gal p-gal--ic"><span class="p-cut"><img class="ic" src="../img/icon/${iconOf(p)}.svg" alt="" width="120" height="120"></span><figcaption>種類を表すイラストです。実際の色や形は、購入先の写真でご確認ください。</figcaption></figure>`}
@@ -119,7 +119,7 @@ ${c.top}
   ${(e.cons || []).filter((c) => !/^不明/.test(c)).length ? `<section><h2 class="article-h2">気をつけたいところ</h2>${li(e.cons.filter((c) => !/^不明/.test(c)), "con")}</section>` : ""}
   </div>
 
-  ${shotOf(p) ? `<section id="tokucho" class="p-one"><h2 class="article-h2">特徴を1枚で</h2><img src="../${esc(IMGS[p.id].image)}" alt="${esc(title)}の特徴をまとめたイメージ画像（AI生成）" width="${IMGS[p.id].w}" height="${IMGS[p.id].h}" loading="lazy"></section>` : ""}
+  ${shotOf(p) && !IMGS[p.id].plain ? `<section id="tokucho" class="p-one"><h2 class="article-h2">特徴を1枚で</h2><img src="../${esc(IMGS[p.id].image)}" alt="${esc(title)}の特徴をまとめたイメージ画像（AI生成）" width="${IMGS[p.id].w}" height="${IMGS[p.id].h}" loading="lazy"></section>` : ""}
 
   ${compare(p)}
 

@@ -1195,5 +1195,41 @@
   "date": "2026-12-24",
   "noon": "2026-12-24",
   "alt": "マーモット GTX Avalon Jacket 3Lの特徴をまとめたイメージ画像（AI生成）"
+ },
+ "tnf-alpine-light-pants": {
+  "image": "img/products/tnf-alpine-light-pants.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-24",
+  "plain": true,
+  "alt": "ザ・ノース・フェイス アルパインライトパンツのイメージ画像（AI生成）"
+ },
+ "mhw-ascent-pants": {
+  "image": "img/products/mhw-ascent-pants.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-24",
+  "plain": true,
+  "alt": "マウンテンハードウェア アセントパンツのイメージ画像（AI生成）"
+ },
+ "karrimor-101632": {
+  "image": "img/products/karrimor-101632.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-24",
+  "plain": true,
+  "alt": "カリマー multi field pantsのイメージ画像（AI生成）"
+ },
+ "hellyhansen-hh22514": {
+  "image": "img/products/hellyhansen-hh22514.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-24",
+  "plain": true,
+  "alt": "ヘリーハンセン トレッキングストレッチパンツのイメージ画像（AI生成）"
  }
 }
