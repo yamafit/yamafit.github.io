@@ -41,8 +41,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   const label = (r, v) => { const f = r === "price" ? yen : gram; return v[1] === Infinity ? `${f(v[0])}から` : v[0] <= 0 ? `${f(v[1])}まで` : `${f(v[0])}〜${f(v[1])}`; };
   const card = (p) => `<a class="gcard${p.out ? " is-gone" : ""}" href="products/${esc(p.id)}.html" data-product="${esc(p.id)}"><span class="gcard-img">${imgOrNone(p)}${p.out ? "<i>在庫なし</i>" : ""}</span><small>${esc(p.brand)}${GN[p.gender] ? `<em>${GN[p.gender]}</em>` : ""}</small><b>${esc(p.name)}</b><span class="facts">${keyFacts(p).map((x) => `<i>${esc(x)}</i>`).join("")}</span>${p.price ? `<span class="price-tag">${yen(p.price)}</span>` : '<span class="sub">価格の記載なし</span>'}</a>`;
   const line = (p) => `<a class="lrow" href="products/${esc(p.id)}.html" data-product="${esc(p.id)}"><span class="noimg">${catIcon(p)}</span><span class="lrow-t"><small>${esc(p.brand)}${GN[p.gender] ? `<em>${GN[p.gender]}</em>` : ""}</small><b>${esc(p.name)}</b><span class="facts">${keyFacts(p).map((x) => `<i>${esc(x)}</i>`).join("")}${p.out ? "<i>在庫なし</i>" : ""}</span></span>${p.price ? `<span class="price-tag">${yen(p.price)}</span>` : ""}</a>`;
-  let nA = 12, nB = 8;
-  const save = () => { const q = new URLSearchParams({ c: k }); if (st.brand) q.set("b", st.brand); if (st.g) q.set("g", st.g); for (const r in PQ) if (st[r]) q.set(PQ[r], `${st[r][0] || ""}-${st[r][1] === Infinity ? "" : st[r][1]}`); if (st.sort !== "reco") q.set("s", st.sort); history.replaceState(null, "", "category.html?" + q); };
+  let nA = 12, nB = 20, openB = params.get("n") === "1"; // openB：写真のない商品を開いているか
+  const save = () => { const q = new URLSearchParams({ c: k }); if (st.brand) q.set("b", st.brand); if (st.g) q.set("g", st.g); for (const r in PQ) if (st[r]) q.set(PQ[r], `${st[r][0] || ""}-${st[r][1] === Infinity ? "" : st[r][1]}`); if (st.sort !== "reco") q.set("s", st.sort); if (openB) q.set("n", "1"); history.replaceState(null, "", "category.html?" + q); };
   const draw = () => {
     const list = all.filter((p) => hitBy(p, st)); if (sorter[st.sort]) list.sort(sorter[st.sort]);
     const A = list.filter((p) => p.ai_image || p.image), B = list.filter((p) => !(p.ai_image || p.image));
@@ -52,10 +52,12 @@ document.addEventListener("DOMContentLoaded", async () => {
     const more = (n, id) => (n > 0 ? `<button class="more-btn" type="button" id="${id}">もっと見る（残り${n}点）</button>` : "");
     $("cat-items").innerHTML = !list.length ? '<div class="empty">この条件に合う商品はありません。上の条件を1つはずしてみてください。</div>'
       : (A.length ? `<div class="gcards">${A.slice(0, nA).map(card).join("")}</div>${more(A.length - nA, "more-a")}` : "")
-      + (B.length ? `${A.length ? '<h3 class="grp-title">写真を準備中の商品</h3>' : ""}<div class="lrows">${B.slice(0, A.length ? nB : nB + 12).map(line).join("")}</div>${more(B.length - (A.length ? nB : nB + 12), "more-b")}` : "");
+      + (!B.length ? "" : A.length && !openB ? `<button class="more-btn" type="button" id="open-b">写真のない商品も見る（${B.length}点）</button>`
+        : `${A.length ? '<h3 class="grp-title" id="b-top" tabindex="-1">写真のない商品</h3>' : ""}<div class="lrows">${B.slice(0, nB).map(line).join("")}</div>${more(B.length - nB, "more-b")}`);
     const a = $("more-a"), b = $("more-b"); if (a) a.onclick = () => { nA += 12; draw(); }; if (b) b.onclick = () => { nB += 20; draw(); };
+    const o = $("open-b"); if (o) o.onclick = () => { openB = true; draw(); save(); $("b-top").focus({ preventScroll: true }); };
   };
-  const reset = () => { nA = 12; nB = 8; draw(); save(); };
+  const reset = () => { nA = 12; nB = 20; draw(); save(); };
   $("cat-sort").value = st.sort; $("cat-sort").addEventListener("change", (e) => { st.sort = e.target.value; reset(); });
   $("cat-on").addEventListener("click", (e) => { const b = e.target.closest("[data-off]"); if (!b) return; const id = b.dataset.off; st[id] = id === "brand" || id === "g" ? "" : null; reset(); });
 
