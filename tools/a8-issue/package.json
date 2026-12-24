@@ -1,0 +1,9 @@
+{
+  "name": "yamafit-a8-issue",
+  "private": true,
+  "type": "module",
+  "description": "A8.net の管理画面でリンクを1件ずつ発行して保存する（Mac用）",
+  "dependencies": {
+    "playwright": "1.49.1"
+  }
+}
