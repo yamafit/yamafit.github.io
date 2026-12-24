@@ -10092,5 +10092,20 @@
   "size": [],
   "weight_labeled": null,
   "checked_at": "2026-12-15"
+ },
+ "https://store.nanga.jp/products/aurora-down-jacket-mens": {
+  "status": 200,
+  "price_text": [],
+  "availability": [
+   "InStock"
+  ],
+  "image": "https://store.nanga.jp/cdn/shop/files/0001_23preorder__3_0013_23_06_15_0443_74f69ee0-358f-4495-91ef-a5b2a089d7da.jpg?v=1769402197",
+  "url": "https://store.nanga.jp/products/aurora-down-jacket-mens",
+  "category": "wear",
+  "name": "オーロラテックス ダウンジャケット",
+  "title": "オーロラテックス ダウンジャケット",
+  "price_min": 49500,
+  "price_max": 49500,
+  "checked_at": "2026-12-24"
  }
 }

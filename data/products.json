@@ -54252,6 +54252,85 @@
    }
   },
   {
+   "id": "nanga-aurora-down-jacket-mens",
+   "category": "wear",
+   "brand": "ナンガ",
+   "name": "オーロラテックス ダウンジャケット",
+   "gender": "mens",
+   "spec": "オーロラテックス（耐水圧20,000mm・透湿性6,000g/m²/24hrs）",
+   "price": 49500,
+   "capacity_l": null,
+   "weight_g": null,
+   "weight_note": null,
+   "material": "表地：オーロラテックス（ナンガ独自の防水透湿素材）／中わた：スペイン産ホワイトダックダウン 90-10% 760FP",
+   "waterproof": "オーロラテックス（耐水圧20,000mm・透湿性6,000g/m²/24hrs）",
+   "wp": "耐水圧20,000mm",
+   "warmth": "スペイン産ホワイトダックダウン 90-10%・760FP",
+   "size_note": "S〜XXL",
+   "season": [
+    "autumn",
+    "winter"
+   ],
+   "features": [
+    "防水透湿：耐水圧20,000mm・透湿性6,000g/m²/24hrs（公式記載）",
+    "保温：760FPのホワイトダックダウン（公式記載）",
+    "高めのフード・止水ファスナー・袖口アジャスター・裾ドローコード",
+    "腕の立体カットでダウンが潰れにくい"
+   ],
+   "cons": [
+    "重量の記載なし",
+    "透湿性6,000g/m²/24hrsで、汗をかく行動中の着用には向きにくい"
+   ],
+   "for_whom": "冬の登山口や山小屋まわりで止まっている時間の防寒着がほしい人・雨や雪の日にも着られるダウンを探す人",
+   "not_for": "登りの行動中に着続ける上着を探す人",
+   "terrain": [
+    "low",
+    "hut",
+    "tent"
+   ],
+   "uses": [
+    "low",
+    "hut",
+    "tent",
+    "town"
+   ],
+   "concerns": [
+    "cold"
+   ],
+   "reasons": {
+    "cold": "760FPのダウンと高めのフード、袖口・裾の調節で冷気を防ぐ作りです。"
+   },
+   "default_reason": "防水透湿の表地で760FPのダウンを包んだ、フード付きの防寒用ダウンジャケット。",
+   "fit": "不明（公式にサイズ感の記載なし）",
+   "image": "",
+   "image_src": "",
+   "rakuten_url": "",
+   "ai_image": "",
+   "ai_article": "",
+   "icon": "down",
+   "sources": [
+    {
+     "url": "https://store.nanga.jp/products/aurora-down-jacket-mens",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://store.nanga.jp/products/aurora-down-jacket-mens",
+     "affiliate_url": "",
+     "in_stock": true,
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "related": [],
+   "affiliate": {
+    "amazon": "",
+    "rakuten": "",
+    "yahoo": ""
+   }
+  },
+  {
    "id": "osprey-kestrel-38",
    "category": "pack",
    "brand": "オスプレー",
