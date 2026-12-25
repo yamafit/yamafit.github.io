@@ -140,6 +140,8 @@ for (const [key, r] of Object.entries(raw)) {
   });
 }
 out.push(...hand);
+// 記事・昼の投稿・写真で使っている商品は、名前の絞り込み（--only など）で外れても、前の評価をそのまま残す（2026-12-25：朝に投稿したナンガが消えたため）
+for (const e of readJ(`data/evals/${slug}.json`, [])) if (used.has(e.id) && raw[e.key] && !out.some((x) => x.id === e.id)) { out.push(e); console.log("残す（紹介済み）: " + e.name); }
 fs.writeFileSync(`data/evals/${slug}.json`, JSON.stringify(out, null, 1));
 console.log(`${slug}: evals ${out.length}件`);
 const c = {}; out.forEach((x) => (c[x.category] = (c[x.category] || 0) + 1)); console.log(c);
