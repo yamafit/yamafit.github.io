@@ -241,45 +241,67 @@ async function openBrowser() {
 }
 
 function selCfg() { return { ...DEFAULT_SEL, ...readJSON(F.selectors, {}) }; }
-async function firstVisible(page, list) {
-  for (const fr of page.frames()) for (const css of list) {
-    const l = fr.locator(css).first();
-    try { if ((await l.count()) && (await l.isVisible())) return l; } catch {}
+// 入力欄などは、画面全体（各フレーム）か、決めた範囲（scope）の中で探す
+const roots = (where) => (where.frames ? where.frames() : [where]);
+// 見えている最初のもの（無ければ null）
+async function visibleOne(l) {
+  const n = Math.min(await l.count().catch(() => 0), 20);
+  for (let i = 0; i < n; i++) if (await l.nth(i).isVisible().catch(() => false)) return l.nth(i);
+  return null;
+}
+async function firstVisible(where, list) {
+  for (const fr of roots(where)) for (const css of list) {
+    const v = await visibleOne(fr.locator(css));
+    if (v) return v;
   }
   return null;
 }
-async function byLabel(page, re) {
-  for (const fr of page.frames()) { const l = fr.getByLabel(new RegExp(re)).first(); try { if ((await l.count()) && (await l.isVisible())) return l; } catch {} }
+// 見出しの文字（ラベル）から欄を探す。label の結び付けが無い画面でも、見出しのすぐ後の入力欄を使う
+async function byLabel(where, re) {
+  for (const fr of roots(where)) {
+    for (const l of [fr.getByLabel(new RegExp(re)), fr.getByPlaceholder(new RegExp(re))]) {
+      const v = await visibleOne(l);
+      if (v) return v;
+    }
+    for (const w of re.split("|")) {
+      const v = await visibleOne(fr.locator(`xpath=.//*[self::th or self::dt or self::label or self::p or self::div or self::span or self::td][normalize-space(text())][contains(normalize-space(.), "${w}")][not(.//input) and not(.//textarea)]/following::*[(self::input and (not(@type) or @type="text" or @type="url")) or self::textarea][1]`));
+      if (v) return v;
+    }
+  }
   return null;
 }
-async function findFields(page) {
+// テキストのリンクの欄を探す。この画面には「バナー生成」の欄（リンク先URL・掲載サイト・作成ボタン）もあるので、
+// 「表示テキスト」の欄を含む範囲（その範囲の作成ボタンまで）の中だけで、URL欄・掲載サイト・作成ボタンを使う
+async function findFields(page, allowTab = true) {
   const s = selCfg();
-  let url = (await firstVisible(page, s.url)) || (await byLabel(page, s.urlLabel));
-  let text = (await firstVisible(page, s.text)) || (await byLabel(page, s.textLabel));
-  if (!url || !text) {
+  const look = async () => (await firstVisible(page, s.text)) || (await byLabel(page, s.textLabel));
+  let text = await look();
+  if (!text && allowTab) {
     // 「テキスト生成」の切り替えがあれば押してから探し直す（リンクの作成ではない）
     for (const fr of page.frames()) { const t = fr.getByText(new RegExp(s.tab)).first(); try { if ((await t.count()) && (await t.isVisible())) { await t.click(); await sleep(1500); break; } } catch {} }
-    url ||= (await firstVisible(page, s.url)) || (await byLabel(page, s.urlLabel));
-    text ||= (await firstVisible(page, s.text)) || (await byLabel(page, s.textLabel));
+    text = await look();
   }
-  return url && text ? { url, text } : null;
+  if (!text) return null;
+  const scope = text.locator('xpath=ancestor::*[.//button[contains(normalize-space(.), "リンクを作成")] or .//input[contains(@value, "リンクを作成")]][1]');
+  if (!(await scope.count().catch(() => 0))) return null;
+  const url = (await firstVisible(scope, s.url)) || (await byLabel(scope, s.urlLabel));
+  if (!url) return null;
+  return { url, text, scope };
 }
-// 掲載サイトの選択肢を探し、小文字の yamafit を選ぶ。選べなければ理由を返す
-async function chooseSite(page) {
-  for (const fr of page.frames()) {
-    const sels = fr.locator("select");
-    const n = await sels.count();
-    for (let i = 0; i < n; i++) {
-      const sel = sels.nth(i);
-      const opts = await sel.locator("option").evaluateAll((os) => os.map((o) => ({ v: o.value, t: (o.textContent || "").trim() })));
-      if (!opts.some((o) => /yamafit|RUN FIT|ランフィット/i.test(o.t))) continue;
-      const hits = opts.filter((o) => SITE_OK.test(o.t) && !/RUN|ランフィット/.test(o.t));
-      if (hits.length !== 1) return { err: `掲載サイトの「yamafit」が${hits.length}個ある` };
-      await sel.selectOption(hits[0].v);
-      const cur = await sel.evaluate((s) => (s.options[s.selectedIndex]?.textContent || "").trim());
-      if (!SITE_OK.test(cur)) return { err: `掲載サイトが ${cur} になっている` };
-      return { ok: cur };
-    }
+// 掲載サイトの選択肢を探し、小文字の yamafit を選ぶ（テキストのリンクの範囲の中だけ）。選べなければ理由を返す
+async function chooseSite(scope) {
+  const sels = scope.locator("select");
+  const n = await sels.count();
+  for (let i = 0; i < n; i++) {
+    const sel = sels.nth(i);
+    const opts = await sel.locator("option").evaluateAll((os) => os.map((o) => ({ v: o.value, t: (o.textContent || "").trim() })));
+    if (!opts.some((o) => /yamafit|RUN FIT|ランフィット/i.test(o.t))) continue;
+    const hits = opts.filter((o) => SITE_OK.test(o.t) && !/RUN|ランフィット/.test(o.t));
+    if (hits.length !== 1) return { err: `掲載サイトの「yamafit」が${hits.length}個ある` };
+    await sel.selectOption(hits[0].v);
+    const cur = await sel.evaluate((s) => (s.options[s.selectedIndex]?.textContent || "").trim());
+    if (!SITE_OK.test(cur)) return { err: `掲載サイトが ${cur} になっている` };
+    return { ok: cur };
   }
   return { err: "掲載サイトの選択欄が見つからない（probe で画面を調べてください）" };
 }
@@ -297,50 +319,76 @@ async function readCodes(page) {
   }
   return out;
 }
-async function clickCreate(page) {
+async function clickCreate(scope) {
   const re = new RegExp(selCfg().create);
-  for (const fr of page.frames()) {
-    for (const l of [fr.getByRole("button", { name: re }), fr.locator('input[type="submit"], input[type="button"]'), fr.getByText(re)]) {
-      const n = await l.count().catch(() => 0);
-      for (let i = 0; i < n; i++) {
-        const b = l.nth(i);
-        const label = ((await b.getAttribute("value").catch(() => null)) || (await b.innerText().catch(() => ""))).trim();
-        if (!re.test(label)) continue;
-        if (await b.isVisible().catch(() => false)) { await b.click(); return true; }
-      }
+  for (const l of [scope.getByRole("button", { name: re }), scope.locator('input[type="submit"], input[type="button"]'), scope.getByText(re)]) {
+    const n = await l.count().catch(() => 0);
+    for (let i = 0; i < n; i++) {
+      const b = l.nth(i);
+      const label = ((await b.getAttribute("value").catch(() => null)) || (await b.innerText().catch(() => ""))).trim();
+      if (!re.test(label)) continue;
+      if (await b.isVisible().catch(() => false)) { await b.click(); return true; }
     }
   }
   return false;
 }
 
-async function gotoShop(page, shop) {
+// 店の名前が画面に出ているか（ヒマラヤの画面でアルペンのリンクを作らないため）。最後は発行されたコードの識別コードでも確かめる
+const SHOP_WORDS = { himaraya: /ヒマラヤ|HIMARAYA|himaraya/i, alpen: /アルペン|Alpen|ALPEN/, rakuten: /楽天/ };
+async function pageInfo(p, shop) {
+  const pid = SHOPS[shop].programId;
+  let body = "";
+  try { body = await p.evaluate(() => document.body ? document.body.innerText.slice(0, 20000) : ""); } catch {}
+  const f = await findFields(p, false).catch(() => null);
+  const urlOk = !pid || p.url().includes(pid);
+  const nameOk = SHOP_WORDS[shop].test(body);
+  const login = /ログイン|本人確認/.test(body) && !f;
+  return { p, f, urlOk, nameOk, login, where: (() => { try { const u = new URL(p.url()); return u.host + u.pathname; } catch { return p.url(); } })() };
+}
+let ACTIVE = null, CTX = null, misses = 0;
+async function gotoShop(shop) {
   const pages = readJSON(F.pages, {});
-  const target = opt("page-url") || pages[shop] || SHOPS[shop].page;
-  if (target) await page.goto(target, { waitUntil: "domcontentloaded" }).catch(() => {});
+  const pid = SHOPS[shop].programId;
+  // 覚えた画面がなければ、A8の楽天リンクの画面（ログインが要れば、ログインの画面になる）を開いて、そこから案内する
+  const target = opt("page-url") || pages[shop] || SHOPS[shop].page || SHOPS.rakuten.page;
+  ACTIVE ||= CTX.pages()[0] || (await CTX.newPage());
+  if (target) await ACTIVE.goto(target, { waitUntil: "domcontentloaded" }).catch(() => {});
+  await ACTIVE.bringToFront().catch(() => {});
   for (;;) {
-    await page.waitForLoadState("domcontentloaded").catch(() => {});
     await sleep(2000);
-    const pid = SHOPS[shop].programId;
-    const right = !pid || page.url().includes(pid);
-    if (right && (await findFields(page))) {
-      if (pid && pages[shop] !== page.url()) { pages[shop] = page.url(); fs.writeFileSync(F.pages, JSON.stringify(pages, null, 1)); }
-      return;
+    // プログラムが開いた窓のタブを全部見て、この店のリンク作成の画面を探す
+    const infos = [];
+    for (const p of CTX.pages()) infos.push(await pageInfo(p, shop));
+    let hit = infos.find((i) => i.f && (i.urlOk || i.nameOk));
+    if (!hit) { // 欄が「テキスト生成」の切り替えの奥にあるとき
+      const cand = infos.find((i) => !i.f && (i.urlOk || (pid && i.nameOk)));
+      if (cand && (await findFields(cand.p, true))) hit = await pageInfo(cand.p, shop);
     }
-    await ask(`ブラウザで A8.net にログインし、${SHOPS[shop].label}の${pid ? "「商品リンク作成」（テキストのリンク）" : "楽天の「任意ページリンク」"}の画面を出してください。\n出せたら Enter を押してください（やめるときは q）。`);
+    if (hit && hit.f) {
+      ACTIVE = hit.p; misses = 0;
+      if (pid && pages[shop] !== ACTIVE.url()) { pages[shop] = ACTIVE.url(); fs.writeFileSync(F.pages, JSON.stringify(pages, null, 1)); }
+      console.log(`${SHOPS[shop].label}の画面が見つかりました: ${hit.where}`);
+      return ACTIVE;
+    }
+    misses++;
+    console.log("\nプログラムの窓で今開いているタブ:");
+    for (const i of infos) console.log(`  ${i.where}｜入力欄 ${i.f ? "あり" : "なし"}｜店の名前 ${i.nameOk ? "あり" : "なし"}${i.login ? "｜ログインの画面" : ""}`);
+    if (misses >= 2) { const f2 = await dumpPages(shop).catch(() => ""); if (f2) console.log(`画面の部品を書き出しました（Claude に送ると直せます）: ${f2}`); }
+    await ask(`このプログラムが開いた Chrome の窓（「自動テスト ソフトウェアによって制御されています」と出ている窓）で、A8.net にログインし、${SHOPS[shop].label}の${pid ? "「商品リンク作成」の、テキストのリンクを作る画面" : "楽天の「任意ページリンク」の画面"}を出してください。\nいつもの Chrome ではなく、この窓で開いてください。出せたら Enter（やめるときは q）。`);
   }
 }
 
-async function issueOne(page, it, exp) {
-  if (SHOPS[it.shop].programId && !page.url().includes(SHOPS[it.shop].programId)) await gotoShop(page, it.shop);
-  let f = await findFields(page);
-  if (!f) { await gotoShop(page, it.shop); f = await findFields(page); }
+async function issueOne(it, exp) {
+  let f = ACTIVE ? await findFields(ACTIVE) : null;
+  if (!f) { await gotoShop(it.shop); f = await findFields(ACTIVE); }
+  const page = ACTIVE;
   await f.url.fill(it.entered);
   await f.text.fill(it.text);
   if ((await f.url.inputValue()) !== it.entered || (await f.text.inputValue()) !== it.text) return { err: "欄に正しく入らなかった" };
-  const site = await chooseSite(page);
+  const site = await chooseSite(f.scope);
   if (site.err) return site;
   const before = new Set(await readCodes(page));
-  if (!(await clickCreate(page))) return { err: "「リンクを作成」のボタンが見つからない" };
+  if (!(await clickCreate(f.scope))) return { err: "「リンクを作成」のボタンが見つからない" };
   // 出てきたコードを、画面の欄からそのまま読む
   let lastBad = "コードが出てこない";
   for (let t = 0; t < 30; t++) {
@@ -366,15 +414,16 @@ async function cmdRun() {
   console.log(`作るもの: ${Math.min(todo.length, limit)}件（残り全体 ${todo.length}件）。1件ごとに約${waitS}秒あけます。記録: ${DIR}`);
   if (!todo.length) return cmdList();
   const { ctx, page } = await openBrowser();
+  CTX = ctx; ACTIVE = page;
   let made = 0, bad = 0, inRow = 0;
   const failedNow = [];
   try {
     let cur = "";
     for (const it of todo) {
       if (made + bad >= limit) break;
-      if (it.shop !== cur) { await gotoShop(page, it.shop); cur = it.shop; }
+      if (it.shop !== cur) { await gotoShop(it.shop); cur = it.shop; }
       let r;
-      try { r = await issueOne(page, it, exp); } catch (e) { if (e.message === "STOP") throw e; r = { err: "画面の操作で止まった: " + String(e.message).split("\n")[0] }; }
+      try { r = await issueOne(it, exp); } catch (e) { if (e.message === "STOP") throw e; r = { err: "画面の操作で止まった: " + String(e.message).split("\n")[0] }; }
       if (r.code) {
         append(F.issued, { shop: it.shop, kind: it.kind, ids: it.ids, text: it.text, dest: it.dest, entered: it.entered, code: r.code, site: r.site, issued_at: now() });
         made++; inRow = 0;
@@ -385,7 +434,7 @@ async function cmdRun() {
         console.log(`× ${made + bad} ${SHOPS[it.shop].label}｜${it.text}：${r.err}`);
         if (inRow >= 3) {
           await ask("続けて3件うまくいきませんでした。ログインが切れたか、画面が変わったかもしれません。\nブラウザを見て直したら Enter（やめるときは q）。");
-          inRow = 0; await gotoShop(page, it.shop);
+          inRow = 0; await gotoShop(it.shop);
         }
       }
       await sleep(waitS * 1000 + Math.floor(Math.random() * 4000));
@@ -402,28 +451,37 @@ async function cmdRun() {
   cmdReport();
 }
 
-async function cmdProbe() {
-  const shop = opt("shop", "rakuten");
-  const { ctx, page } = await openBrowser();
-  try {
-    const pages = readJSON(F.pages, {});
-    const target = pages[shop] || SHOPS[shop]?.page;
-    if (target) await page.goto(target, { waitUntil: "domcontentloaded" }).catch(() => {});
-    await ask(`ブラウザで、${SHOPS[shop]?.label || shop}のリンクを作る画面を出してください（必要ならログイン）。出せたら Enter。`);
+// 画面の部品を書き出す（入力した値やパスワードは入れない）。プログラムの窓のタブを全部
+async function dumpPages(shop) {
+  const tabs = [];
+  for (const page of CTX.pages()) {
     const dump = [];
     for (const fr of page.frames()) {
-      dump.push({ frame: fr.url().split("?")[0], items: await fr.evaluate(() => [...document.querySelectorAll("input, textarea, select, button, a[role=button], [onclick]")].map((e) => ({
+      dump.push({ frame: fr.url().split("?")[0], items: await fr.evaluate(() => [...document.querySelectorAll("input, textarea, select, button, a[role=button], [onclick], th, label, h2, h3")].map((e) => ({
         tag: e.tagName.toLowerCase(), type: e.type || "", name: e.name || "", id: e.id || "",
-        label: (e.labels && e.labels[0] ? e.labels[0].textContent : e.getAttribute("aria-label") || "").trim().slice(0, 60),
-        text: (e.tagName === "SELECT" ? "" : (e.value && e.tagName === "INPUT" && /button|submit/.test(e.type) ? e.value : e.innerText || "")).trim().slice(0, 60),
+        label: (e.labels && e.labels[0] ? e.labels[0].textContent : e.getAttribute("aria-label") || e.getAttribute("placeholder") || "").trim().slice(0, 60),
+        text: (/^(SELECT|INPUT|TEXTAREA)$/.test(e.tagName) ? (e.tagName === "INPUT" && /button|submit/.test(e.type) ? e.value : "") : e.innerText || "").trim().slice(0, 60),
         options: e.tagName === "SELECT" ? [...e.options].map((o) => o.textContent.trim()).slice(0, 10) : undefined,
-        has_code: !!(e.value && e.value.includes("a8mat=")), visible: !!(e.offsetWidth || e.offsetHeight),
-      })).filter((x) => x.tag !== "input" || x.type !== "hidden")) });
+        has_code: !!(e.value && String(e.value).includes("a8mat=")), visible: !!(e.offsetWidth || e.offsetHeight),
+      })).filter((x) => x.tag !== "input" || x.type !== "hidden")).catch(() => []) });
     }
-    fs.mkdirSync(DIR, { recursive: true });
-    const out = path.join(DIR, `probe-${shop}.json`);
-    fs.writeFileSync(out, JSON.stringify({ url: page.url().split("?")[0], at: now(), dump }, null, 1));
-    console.log("画面の部品を書き出しました: " + out + "\n（パスワードや入力した値は入れていません）");
+    tabs.push({ url: page.url().split("?")[0] + (page.url().includes("programId=") ? "?programId=" + (page.url().match(/programId=([\w]+)/) || [])[1] : ""), dump });
+  }
+  fs.mkdirSync(DIR, { recursive: true });
+  const out = path.join(DIR, `probe-${shop}.json`);
+  fs.writeFileSync(out, JSON.stringify({ at: now(), tabs }, null, 1));
+  return out;
+}
+async function cmdProbe() {
+  const shop = opt("shop", "himaraya");
+  const { ctx, page } = await openBrowser();
+  CTX = ctx;
+  try {
+    const target = readJSON(F.pages, {})[shop] || SHOPS[shop]?.page || SHOPS.rakuten.page;
+    await page.goto(target, { waitUntil: "domcontentloaded" }).catch(() => {});
+    await page.bringToFront().catch(() => {});
+    await ask(`この窓で A8.net にログインし、${SHOPS[shop]?.label || shop}のリンクを作る画面を出してください。出せたら Enter。`);
+    console.log("画面の部品を書き出しました: " + (await dumpPages(shop)) + "\n（パスワードや入力した値は入れていません）");
   } catch (e) { if (e.message !== "STOP") throw e; } finally { await ctx.close().catch(() => {}); rl?.close(); }
 }
 
