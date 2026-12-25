@@ -2896,5 +2896,71 @@
   "size": [],
   "weight_labeled": null,
   "checked_at": "2026-11-27"
+ },
+ "/products/wt25187sk": {
+  "url": "https://wildthings.jp/products/wt25187sk",
+  "category": "auto",
+  "status": 200,
+  "name": "ショットフリースオーバーパンツ｜SCHOTT FLEECE OVER PANTS",
+  "title": "ショットフリースオーバーパンツ｜SCHOTT FLEECE OVER PANTS",
+  "product_type": "",
+  "tags": [
+   "25FW",
+   "NEW",
+   "new-arrival",
+   "tpl-regular-updated",
+   "メンズ",
+   "レディース"
+  ],
+  "price_min": 27500,
+  "price_max": 27500,
+  "price_text": [],
+  "availability": [
+   "InStock"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0765/0541/5912/files/99253499b_b_05.jpg?v=1798204789",
+  "og_image": null,
+  "desc": "ミリタリーパンツから着想を得たオーバーサイズなデザイン。 裾にはドローコードが付いているため調節可能。 コーディネートのアクセントになるインパクト大なツリー柄の生地はハンター系カモフラージュを得意とする、アメリカSCHOTT社のフリース生地を採用。",
+  "body": "ミリタリーパンツから着想を得たオーバーサイズなデザイン。 裾にはドローコードが付いているため調節可能。 コーディネートのアクセントになるインパクト大なツリー柄の生地はハンター系カモフラージュを得意とする、アメリカSCHOTT社のフリース生地を採用。",
+  "weight": [],
+  "material": [],
+  "waterproof": [],
+  "warmth": [],
+  "size": [],
+  "weight_labeled": null,
+  "checked_at": "2026-12-25"
+ },
+ "/products/wt26425sk-rcc": {
+  "url": "https://wildthings.jp/products/wt26425sk-rcc",
+  "category": "auto",
+  "status": 200,
+  "name": "マカルジャケット｜MAKALU JACKET",
+  "title": "マカルジャケット｜MAKALU JACKET",
+  "product_type": "",
+  "tags": [
+   "26FW",
+   "NEW",
+   "new-arrival",
+   "tpl-regular-updated",
+   "メンズ",
+   "レディース"
+  ],
+  "price_min": 82500,
+  "price_max": 82500,
+  "price_text": [],
+  "availability": [
+   "InStock"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0765/0541/5912/files/WT26425SK-RCC_1.jpg?v=1798202376",
+  "og_image": null,
+  "desc": "マカルジャケットをベースに現代のスタイルに合わせてアップデート。本格的な機能性と、街で着やすいデザイン。その絶妙なバランスが魅力の一着です。 アウトドアで培われた機能性を備えた表地と、800FPダウンによる確かな暖かさ。冷たい風の日や天候の変化が気になる日も、頼れる存在として活躍します。 程よくボリュームのあるシルエットは、厚手のニットやスウェットの上からでも自然に羽織れるゆとりを確保。裾のドローコードでフォルムの変化も楽しめるため、ボリューム感を活かした着こなしからすっきりとしたスタイルまで幅広く対応します。 長い冬を快適に、相棒として長く愛用できるダウンジャケットです。",
+  "body": "マカルジャケットをベースに現代のスタイルに合わせてアップデート。本格的な機能性と、街で着やすいデザイン。その絶妙なバランスが魅力の一着です。\nアウトドアで培われた機能性を備えた表地と、800FPダウンによる確かな暖かさ。冷たい風の日や天候の変化が気になる日も、頼れる存在として活躍します。\n程よくボリュームのあるシルエットは、厚手のニットやスウェットの上からでも自然に羽織れるゆとりを確保。裾のドローコードでフォルムの変化も楽しめるため、ボリューム感を活かした着こなしからすっきりとしたスタイルまで幅広く対応します。\n長い冬を快適に、相棒として長く愛用できるダウンジャケットです。",
+  "weight": [],
+  "material": [],
+  "waterproof": [],
+  "warmth": [],
+  "size": [],
+  "weight_labeled": null,
+  "checked_at": "2026-12-25"
  }
 }
