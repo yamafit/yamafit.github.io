@@ -1248,5 +1248,50 @@
   "date": "2026-12-25",
   "noon": "2026-12-25",
   "alt": "ミレー パルマラン 25の特徴をまとめたイメージ画像（AI生成）"
+ },
+ "tnf-mountain-color-pants": {
+  "image": "img/products/tnf-mountain-color-pants.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-25",
+  "plain": true,
+  "alt": "ザ・ノース・フェイス マウンテンカラーパンツのイメージ画像（AI生成）"
+ },
+ "mhw-chockstone-alpine-pants": {
+  "image": "img/products/mhw-chockstone-alpine-pants.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-25",
+  "plain": true,
+  "alt": "マウンテンハードウェア チョックストン アルパインパンツのイメージ画像（AI生成）"
+ },
+ "karrimor-101512": {
+  "image": "img/products/karrimor-101512.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-25",
+  "plain": true,
+  "alt": "カリマー multi field MW pantsのイメージ画像（AI生成）"
+ },
+ "hellyhansen-hoe22634": {
+  "image": "img/products/hellyhansen-hoe22634.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-25",
+  "plain": true,
+  "alt": "ヘリーハンセン ハイカーズパンツのイメージ画像（AI生成）"
+ },
+ "nanga-aurora-down-pants-1": {
+  "image": "img/products/nanga-aurora-down-pants-1.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-26",
+  "noon": "2026-12-26",
+  "alt": "ナンガ オーロラテックス ダウンパンツの特徴をまとめたイメージ画像（AI生成）"
  }
 }
