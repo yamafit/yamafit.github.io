@@ -1,4 +1,4 @@
-// 使い方: node tools/build-a8-issued.mjs 発行済みのファイル.jsonl
+// 使い方: node tools/build-a8-issued.mjs 発行済みのファイル.jsonl（または tools/a8-issue の report が出す 発行済み.csv）
 // A8の画面で発行したコード（tools/a8-issue が保存した issued.jsonl）から、サイトで使うリンクを data/a8-issued.json に書き出す。
 // コードの href と計測画像の src は、発行されたものを1文字も変えずに取り出す。
 // 入れるのは「今のサイトの同じ商品・同じ飛び先」と合うものだけ。合わないものは入れずに理由を出す。
@@ -17,9 +17,31 @@ const siteLink = {
   himaraya: pick(/himarayaLink:\s*(\(dest\)\s*=>\s*"[^\n]*?),\n/),
   alpen: pick(/alpenLink:\s*(\(dest\)\s*=>\s*"[^\n]*?),\n/),
 };
+// 発行済み.csv（report が出すもの）も読めるようにする
+function parseCSV(text) {
+  const rows = []; let row = [], cell = "", q = false;
+  text = text.replace(/^\ufeff/, "");
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; }
+    else if (c !== "\r") cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows;
+}
+const SHOP_OF = { ヒマラヤ: "himaraya", アルペン: "alpen", 楽天: "rakuten" };
+function records(f) {
+  const text = fs.readFileSync(f, "utf8");
+  if (!/\.csv$/i.test(f)) return text.split("\n").filter(Boolean).map((l) => JSON.parse(l));
+  const [head, ...rows] = parseCSV(text);
+  const col = (n) => head.indexOf(n);
+  return rows.filter((r) => r.length > 1).map((r) => ({ shop: SHOP_OF[r[col("店")]] || r[col("店")], kind: r[col("種類")], ids: (r[col("商品ID")] || "").split(" ").filter(Boolean), text: r[col("表示テキスト")], dest: r[col("サイトの飛び先")], code: r[col("コード")], at: r[col("発行日時")] }));
+}
 const out = {}; const left = []; let same = 0;
-for (const line of fs.readFileSync(file, "utf8").split("\n").filter(Boolean)) {
-  const r = JSON.parse(line);
+for (const r of records(file)) {
   const it = queue.get(`${r.shop}|${r.dest}`);
   if (!it) { left.push(["今のサイトにこの飛び先が無い", r]); continue; }
   if (!(r.ids || []).every((id) => it.ids.includes(id))) { left.push(["商品が変わった", r]); continue; }
