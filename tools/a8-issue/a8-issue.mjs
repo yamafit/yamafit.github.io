@@ -371,10 +371,23 @@ async function gotoShop(shop) {
       return ACTIVE;
     }
     misses++;
+    const login = infos.some((i) => i.login);
+    // ログインの画面が無いのに見つからないときは、覚えた画面（楽天は決まった画面）を開き直してもう一度見る
+    if (!login && misses === 1 && target && (pages[shop] || SHOPS[shop].page)) {
+      await ACTIVE.goto(target, { waitUntil: "domcontentloaded" }).catch(() => {});
+      continue;
+    }
     console.log("\nプログラムの窓で今開いているタブ:");
     for (const i of infos) console.log(`  ${i.where}｜入力欄 ${i.f ? "あり" : "なし"}｜店の名前 ${i.nameOk ? "あり" : "なし"}${i.login ? "｜ログインの画面" : ""}`);
-    if (misses >= 2) { const f2 = await dumpPages(shop).catch(() => ""); if (f2) console.log(`画面の部品を書き出しました（Claude に送ると直せます）: ${f2}`); }
-    await ask(`このプログラムが開いた Chrome の窓（「自動テスト ソフトウェアによって制御されています」と出ている窓）で、A8.net にログインし、${SHOPS[shop].label}の${pid ? "「商品リンク作成」の、テキストのリンクを作る画面" : "楽天の「任意ページリンク」の画面"}を出してください。\nいつもの Chrome ではなく、この窓で開いてください。出せたら Enter（やめるときは q）。`);
+    if (misses >= 3) { const f2 = await dumpPages(shop).catch(() => ""); if (f2) console.log(`画面の部品を書き出しました（Claude に送ると直せます）: ${f2}`); }
+    const known = pages[shop] || SHOPS[shop].page;
+    if (login) {
+      await ask(`A8.net がログインのし直し（本人確認）を求めています。このプログラムが開いた Chrome の窓（「自動テスト ソフトウェアによって制御されています」と出ている窓）でログインし直してから、Enter を押してください。\n${known ? "リンクを作る画面は、プログラムが開き直します。" : `そのあと、${SHOPS[shop].label}の「商品リンク作成」の、テキストのリンクを作る画面も出してください。`}（やめるときは q）`);
+    } else {
+      await ask(`このプログラムが開いた Chrome の窓（「自動テスト ソフトウェアによって制御されています」と出ている窓）で、${pid ? `${SHOPS[shop].label}の「商品リンク作成」の、テキストのリンクを作る画面` : "楽天の「任意ページリンク」の画面"}を出してください。\nいつもの Chrome ではなく、この窓で開いてください。出せたら Enter（やめるときは q）。`);
+    }
+    // ログインのあとは、A8のトップに戻ることが多いので、覚えた画面を開き直す
+    if (login && known) await ACTIVE.goto(target, { waitUntil: "domcontentloaded" }).catch(() => {});
   }
 }
 
