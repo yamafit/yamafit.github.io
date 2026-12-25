@@ -38,12 +38,12 @@ function rankOffers(p) {
     offers.push({ shop: "rakuten", url: p.rakuten_url, affiliate_url: SITE.rakutenLink(p.rakuten_url), in_stock: null });
   }
   if (SITE.rakutenLink && !offers.some((o) => o.shop === "rakuten" && o.affiliate_url)) {
-    const q = encodeURIComponent(`${p.brand} ${p.name}`.replace(/\s*(Men's|Women's|メンズ|レディース|ユニセックス)\s*/g, " ").trim());
+    const q = encodeURIComponent(`${p.brand} ${p.name}`.replace(/\s*(Men's|Women's|ウィメンズ|メンズ|レディース|ユニセックス)\s*/g, " ").trim());
     const dest = `https://search.rakuten.co.jp/search/mall/${q}/`;
     offers.push({ shop: "rakuten", url: dest, affiliate_url: SITE.rakutenLink(dest), in_stock: null });
   }
   // ヒマラヤ・アルペン：その商品名で各公式通販を検索するアフィリエイトリンク（A8.net経由）
-  const kw = `${p.brand} ${p.name}`.replace(/\s*(Men's|Women's|メンズ|レディース|ユニセックス)\s*/g, " ").trim();
+  const kw = `${p.brand} ${p.name}`.replace(/\s*(Men's|Women's|ウィメンズ|メンズ|レディース|ユニセックス)\s*/g, " ").trim();
   if (SITE.himarayaLink && !offers.some((o) => o.shop === "himaraya")) {
     const dest = "https://www.himaraya.co.jp/search?q=" + encodeURIComponent(kw).replace(/%20/g, "+");
     offers.push({ shop: "himaraya", url: dest, affiliate_url: SITE.himarayaLink(dest), in_stock: null });

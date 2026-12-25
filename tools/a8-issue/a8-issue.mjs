@@ -81,7 +81,7 @@ function expectedA8mat() {
 }
 
 // 女性用などの言葉を外した検索の言葉（js/shop.js と同じ）
-const kwOf = (p) => `${p.brand} ${p.name}`.replace(/\s*(Men's|Women's|メンズ|レディース|ユニセックス)\s*/g, " ").trim();
+const kwOf = (p) => `${p.brand} ${p.name}`.replace(/\s*(Men's|Women's|ウィメンズ|メンズ|レディース|ユニセックス)\s*/g, " ").trim();
 
 function buildQueue() {
   const products = readJSON(path.join(REPO, "data/products.json"), {}).products || [];
@@ -103,7 +103,7 @@ function buildQueue() {
     const offers = (p.offers || []).filter((o) => o.url || o.affiliate_url);
     const name = `${p.brand} ${p.name}`.trim();
     const base = { kind: "product", ids: [p.id], text: name, featured: featured.has(p.id) };
-    const womens = /ウィメンズ/.test(name); // 検索の言葉が「ウィ」で切れている
+    const womens = false; // 2026-12-26 サイトの検索の言葉を直したので、女性用も普通に作る（前は「ウィ」で切れていた）
     // 楽天（js/shop.js と同じ順で飛び先を決める）
     const rk = offers.find((o) => o.shop === "rakuten" && o.affiliate_url);
     if (rk) add({ ...base, shop: "rakuten", dest: rk.url, direct: true, womens: false });

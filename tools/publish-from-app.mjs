@@ -132,7 +132,7 @@ function convert(md, title) {
 const siteSrc = fs.readFileSync("js/site.js", "utf8");
 const rl = siteSrc.match(/rakutenLink:\s*(\(dest\)\s*=>\s*\{[\s\S]*?\n\s*\}),/);
 const rakutenLink = rl ? (0, eval)(rl[1]) : null;
-const rakutenSearch = (p) => `https://search.rakuten.co.jp/search/mall/${encodeURIComponent(`${p.brand} ${p.name}`.replace(/\s*(Men's|Women's|メンズ|レディース|ユニセックス)\s*/g, " ").trim())}/`;
+const rakutenSearch = (p) => `https://search.rakuten.co.jp/search/mall/${encodeURIComponent(`${p.brand} ${p.name}`.replace(/\s*(Men's|Women's|ウィメンズ|メンズ|レディース|ユニセックス)\s*/g, " ").trim())}/`;
 
 const masters = allMasters();
 const results = [];

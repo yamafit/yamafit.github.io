@@ -6,10 +6,11 @@ document.addEventListener("DOMContentLoaded", async () => {
   if (!openers.length) return;
 
   // 商品データ（大きい）は、メニューを開いたときに初めて読む
-  let brands = [], products = [], loaded = null;
+  let brands = [], products = [], loaded = null, a8b = {};
   const loadAll = () => (loaded ||= (async () => {
     try { brands = (await (await fetch(SITE_BASE + "data/brands.json", { cache: "no-cache" })).json()).brands; } catch {}
     try { products = (await (await fetch(SITE_BASE + "data/products.json", { cache: "no-cache" })).json()).products; } catch {}
+    if (window.yfA8Brands) a8b = await window.yfA8Brands();
     show("list");
   })());
   const CAT_LABEL = { boots: "靴", pack: "ザック", wear: "ウェア", rain: "レインウェア", pants: "パンツ", poles: "ポール", tent: "テント" };
@@ -47,7 +48,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   const rakutenSearch = (b) => typeof SITE !== "undefined" && SITE.rakutenLink
     ? `<h2>楽天市場で探す <span class="pr-badge">PR</span></h2>` + RAKUTEN_TERMS.map(([w, label]) => {
         const dest = `https://search.rakuten.co.jp/search/mall/${encodeURIComponent(b.name + " " + w)}/`;
-        return `<a class="menu-row" href="${escM(SITE.rakutenLink(dest))}" target="_blank" rel="sponsored noopener" data-shop="rakuten" data-item="menu-${escM(b.name)}-${w}"><span>${escM(b.name)}の${label}</span>${arrow}</a>`;
+        const l = window.yfRakutenBrandLink ? window.yfRakutenBrandLink(a8b, dest) : { href: SITE.rakutenLink(dest), img: "", rel: "sponsored noopener" };
+        return `<a class="menu-row" href="${escM(l.href)}" target="_blank" rel="${l.rel}" data-shop="rakuten" data-item="menu-${escM(b.name)}-${w}"><span>${escM(b.name)}の${label}</span>${arrow}</a>${window.yfPixel ? window.yfPixel(l.img) : ""}`;
       }).join("")
     : "";
   // ブランドはプルダウンで選ぶ（選ぶと、その下にカテゴリ→商品が出る）

@@ -45,18 +45,26 @@ for (const r of records(file)) {
   const it = queue.get(`${r.shop}|${r.dest}`);
   if (!it) { left.push(["今のサイトにこの飛び先が無い", r]); continue; }
   if (!(r.ids || []).every((id) => it.ids.includes(id))) { left.push(["商品が変わった", r]); continue; }
-  const bad = verify(it, r.code, exp);
+  // 表示テキストは、発行したときに入れた文字（記録の text）と比べる。同じ飛び先を持つ商品が2つあると、一覧の名前はどちらか一方になるため
+  const bad = verify({ ...it, text: r.text || it.text }, r.code, exp);
   if (bad) { left.push([bad, r]); continue; }
   const href = r.code.match(/<a\b[^>]*\bhref="([^"]*)"/i)[1];
   const img = (r.code.match(/<img\b[^>]*\bsrc="([^"]*)"/i) || [])[1] || "";
   if (/&amp;|&lt;|&quot;/.test(href + img)) { left.push(["コードの中に文字の置き換えがある", r]); continue; }
   if (siteLink[r.shop] && siteLink[r.shop](r.dest) === href) same++;
-  out[`${r.shop}|${r.dest}`] = { href, img, ids: it.ids, at: r.at || r.issued_at || "" };
+  out[`${r.shop}|${r.dest}`] = { href, img, ids: it.ids, at: r.at || r.issued_at || "", brand: it.kind === "brand" };
 }
+// 商品のリンクは data/a8-issued.json（js/shop.js）、楽天のブランド検索は data/a8-issued-brands.json（js/menu.js・js/find.js）
 const keys = Object.keys(out).sort();
+const pk = keys.filter((k) => !out[k].brand), bk = keys.filter((k) => out[k].brand);
+const strip = (o) => { const { brand, ...x } = o; return x; };
 fs.writeFileSync("data/a8-issued.json", JSON.stringify({
   _note: "A8.netの画面で発行したリンク（tools/build-a8-issued.mjs が作る。直接編集しない）。キーは「店|飛び先」。href と img は発行されたコードのまま。js/shop.js が、同じ店・同じ飛び先のボタンにこれを使う。",
-  links: Object.fromEntries(keys.map((k) => [k, out[k]])),
+  links: Object.fromEntries(pk.map((k) => [k, strip(out[k])])),
 }, null, 0) + "\n");
-console.log(`入れた ${keys.length}件（うち今の組み立てと同じURL ${same}件）、入れなかった ${left.length}件`);
+fs.writeFileSync("data/a8-issued-brands.json", JSON.stringify({
+  _note: "A8.netの画面で発行した、楽天のブランド検索のリンク（tools/build-a8-issued.mjs が作る。直接編集しない）。js/menu.js と js/find.js が使う。",
+  links: Object.fromEntries(bk.map((k) => [k, { href: out[k].href, img: out[k].img }])),
+}, null, 0) + "\n");
+console.log(`入れた ${keys.length}件（商品 ${pk.length}件・ブランド検索 ${bk.length}件。うち今の組み立てと同じURL ${same}件）、入れなかった ${left.length}件`);
 for (const [why, r] of left) console.log(`  ${why}｜${r.shop}｜${r.text}`);

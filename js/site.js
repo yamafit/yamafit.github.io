@@ -23,6 +23,17 @@ const SITE = {
   contactFormEmbed: "https://docs.google.com/forms/d/e/1FAIpQLSfvFy4hSFQVu8UjpPLeIzHWq9-jfRqji3tfP2HuQbCtkdDalw/viewform?embedded=true", // Googleフォームの「埋め込み」URL（https://docs.google.com/forms/d/e/…/viewform?embedded=true）。どちらか一方でOK
 };
 
+// A8.netの画面で発行した、楽天のブランド検索のリンク（data/a8-issued-brands.json）。メニューと「探す」のページが使う
+let yfA8BrandsP = null;
+window.yfA8Brands = () => (yfA8BrandsP ||= fetch(SITE_BASE + "data/a8-issued-brands.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).then((d) => (d && d.links) || {}).catch(() => ({})));
+// 楽天の検索のリンク（ブランド）：発行したものがあればそのまま使い、計測画像も付ける
+window.yfRakutenBrandLink = (map, dest) => {
+  const a = (map || {})["rakuten|" + dest];
+  return a && a.href ? { href: a.href, img: a.img || "", rel: "nofollow sponsored noopener" } : { href: SITE.rakutenLink(dest), img: "", rel: "sponsored noopener" };
+};
+const yfPixel = (src) => (src ? `<img src="${String(src).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]))}" width="1" height="1" alt="" style="position:absolute;width:1px;height:1px;border:0;opacity:0;pointer-events:none">` : "");
+window.yfPixel = yfPixel;
+
 // GA4（測定IDが入っているときだけ読み込む）
 if (SITE.ga4Id) {
   window.dataLayer = window.dataLayer || [];

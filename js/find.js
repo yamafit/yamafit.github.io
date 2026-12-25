@@ -40,6 +40,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   let products = [], brandsMeta = [], recoOrder = {};
   try { products = (await (await fetch(SITE_BASE + "data/products.json", { cache: "no-cache" })).json()).products; } catch { root.innerHTML = '<div class="empty">商品を読み込めませんでした。</div>'; return; }
   try { brandsMeta = (await (await fetch(SITE_BASE + "data/brands.json", { cache: "no-cache" })).json()).brands; } catch {}
+  const a8b = window.yfA8Brands ? await window.yfA8Brands() : {};
   try { const rec = await (await fetch(SITE_BASE + "data/recommendations.json", { cache: "no-cache" })).json(); Object.values(rec.categories || {}).flat().forEach((x, i) => { if (!(x.id in recoOrder)) recoOrder[x.id] = i; }); } catch {}
   const meta = Object.fromEntries(brandsMeta.map((b) => [b.name, b]));
   const byBrand = {};
@@ -169,7 +170,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     const rk = typeof SITE !== "undefined" && SITE.rakutenLink ? (() => {
       const w = st.c === "wear" ? "ジャケット" : st.c === "pants" ? "パンツ" : st.c === "boots" ? "登山靴" : st.c === "pack" ? "ザック" : st.c === "rain" ? "レインウェア" : "";
       const dest = `https://search.rakuten.co.jp/search/mall/${encodeURIComponent((b + " " + w).trim())}/`;
-      return `<a class="menu-row fbrand" href="${escF2(SITE.rakutenLink(dest))}" target="_blank" rel="sponsored noopener" data-shop="rakuten" data-item="find-${escF2(b)}-${st.c || "all"}"><span class="fbrand-text"><b>楽天市場で${escF2(b)}をさがす <span class="pr-badge">PR</span></b><small>ここに無い商品も探せます</small></span>${arrow}</a>`;
+      const l = window.yfRakutenBrandLink ? window.yfRakutenBrandLink(a8b, dest) : { href: SITE.rakutenLink(dest), img: "", rel: "sponsored noopener" };
+      return `<a class="menu-row fbrand" href="${escF2(l.href)}" target="_blank" rel="${l.rel}" data-shop="rakuten" data-item="find-${escF2(b)}-${st.c || "all"}"><span class="fbrand-text"><b>楽天市場で${escF2(b)}をさがす <span class="pr-badge">PR</span></b><small>ここに無い商品も探せます</small></span>${arrow}</a>${window.yfPixel ? window.yfPixel(l.img) : ""}`;
     })() : "";
     const drawLinks = () => {
       root.querySelector("#f-more-links").innerHTML = rk + (m.site ? `<a class="fbrand" href="${escF2(m.site)}" target="_blank" rel="noopener"><span class="fbrand-text"><b>${escF2(b)}の公式サイト</b></span>${arrow}</a>` : "");
