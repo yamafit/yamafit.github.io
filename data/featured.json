@@ -249,6 +249,32 @@
      "image": "https://itemimg.goldwin.co.jp/itemimg/GDW01/A0GDW00011KO/01_001.jpg"
     }
    ]
+  },
+  {
+   "from": "2026-12-27",
+   "title": "フリース特集",
+   "until": "2027-02-28",
+   "page": "tokushu/fleece.html",
+   "items": [
+    {
+     "id": "millet-miv10693",
+     "label": "寒い日の中間着に",
+     "comment": "毛足の長いハイロフトフリースに、脇下だけ伸びるフリースを組み合わせた一着。首を包む高めの襟で、ポケットはハーネスに干渉しない高い位置（426g）。",
+     "image": "https://cdn.shopify.com/s/files/1/0948/6444/1628/files/MIV10693_N7094_01.jpg?v=1787806843"
+    },
+    {
+     "id": "mhw-polartec-power-grid-fz-hoody",
+     "label": "歩きながら着る中間着に",
+     "comment": "裏面がグリッド構造の薄手フリース、Polartec Power Gridのフーディ。冬は行動中の中間着、夏の高い山では羽織りに。フードとサムホール付き（425g）。",
+     "image": "https://www.mountainhardwear.jp/img/goods/S/F26_OM0793_219_C.jpg"
+    },
+    {
+     "id": "wildthings-wt26130ad",
+     "label": "山でも街でも羽織る上着に",
+     "comment": "撥水ナイロンの表地に、裏地がフリースの男女兼用ジャケット。内側も合わせて4つのポケット付き。中わた入りより気軽に、秋から春先まで着やすい一着。",
+     "image": "https://cdn.shopify.com/s/files/1/0765/0541/5912/files/WT26130AD_DUSKPURPLE_product_1.jpg?v=1789707468"
+    }
+   ]
   }
  ]
 }
