@@ -106,5 +106,14 @@
   "post_ids": [],
   "posted_at": "2026-12-25T22:03:12.794Z",
   "video": "out/tiktok/tiktok-2026-12-26-arcteryx-arro-22-backpack.mp4"
+ },
+ "tiktok:tiktok-18059877092612177.mp4": {
+  "publish_id": "v_inbox_file~v2.7723634138582108161",
+  "status": "SEND_TO_USER_INBOX",
+  "mode": "inbox",
+  "privacy": "",
+  "post_ids": [],
+  "posted_at": "2026-12-26T15:26:17.168Z",
+  "video": "out/muse/tiktok-18059877092612177.mp4"
  }
 }
