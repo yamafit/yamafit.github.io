@@ -26,5 +26,30 @@
   "price_min": 25300,
   "price_max": 25300,
   "checked_at": "2026-12-16"
+ },
+ "/products/womens_mtl-thermo-rogue-4-mid-gore-tex": {
+  "url": "https://merrell.jp/products/womens_mtl-thermo-rogue-4-mid-gore-tex",
+  "category": "boots",
+  "status": 404,
+  "name": "404 Not Found",
+  "title": "404 Not Found &ndash; MERRELL 公式オンラインストア",
+  "price_min": null,
+  "price_max": null,
+  "price_text": [
+   "一律330円(税込)で",
+   "ご購入100円ごとに1ポイント貯まり"
+  ],
+  "availability": null,
+  "image": "https://cdn.shopify.com/s/files/1/0265/3261/0091/files/logo_1200628.png?v=1634631295",
+  "og_image": "https://cdn.shopify.com/s/files/1/0265/3261/0091/files/logo_1200628.png?v=1634631295",
+  "desc": "",
+  "weight_labeled": null,
+  "weight": [],
+  "material": [],
+  "waterproof": [],
+  "warmth": [],
+  "stock_lines": [],
+  "size": [],
+  "checked_at": "2026-12-26"
  }
 }
