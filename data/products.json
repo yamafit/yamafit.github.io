@@ -39889,6 +39889,10 @@
      "checked_at": "2026-12-25"
     }
    ],
+   "hide_shops": [
+    "himaraya",
+    "alpen"
+   ],
    "related": [],
    "affiliate": {
     "amazon": "",
@@ -56954,6 +56958,10 @@
      "in_stock": true,
      "checked_at": "2026-12-25"
     }
+   ],
+   "hide_shops": [
+    "himaraya",
+    "alpen"
    ],
    "related": [],
    "affiliate": {

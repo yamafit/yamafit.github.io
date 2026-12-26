@@ -1,0 +1,5 @@
+{
+ "_note": "購入ボタンを出さない店。店で検索しても0件の商品だけ（作成者の承認を得て足す）。発行済みのA8リンクは data/a8-issued.json に残したままなので、店に商品が入ったら、ここから消して build-products → build-product-pages で元に戻る。checked＝店を確かめた日",
+ "tnf-creston-neo-mid-gtx": { "shops": ["himaraya", "alpen"], "checked": "2026-12-26" },
+ "millet-miv10693": { "shops": ["himaraya", "alpen"], "checked": "2026-12-26" }
+}

@@ -57,7 +57,8 @@ function rankOffers(p) {
     const a8 = A8_ISSUED[`${o.shop}|${o.url}`];
     if (a8 && a8.href) { o.affiliate_url = a8.href; o.a8_img = a8.img || ""; o.a8_issued = true; }
   }
-  return offers.sort((a, b) => state(a) - state(b) || (SHOP_ORDER[a.shop] ?? 9) - (SHOP_ORDER[b.shop] ?? 9));
+  // その店に置いていない商品は、ボタンを出さない（data/hide-shops.json）
+  return offers.filter((o) => !(p.hide_shops || []).includes(o.shop)).sort((a, b) => state(a) - state(b) || (SHOP_ORDER[a.shop] ?? 9) - (SHOP_ORDER[b.shop] ?? 9));
 }
 
 // 購入先ボタン（シートと商品ページで共通）。在庫あり → 未確認 → 在庫なし の順

@@ -15,6 +15,8 @@ const wpOf = (p) => {
 // ヒマラヤ・アルペンの商品ページ直リンク（作成者がA8.netで作ったリンク）。data/offers-override.json: { "<商品id>": { "himaraya": {"url":"商品ページ","affiliate_url":"A8のリンク"}, "alpen": {…} } }
 const OVR = "data/offers-override.json";
 const ovr = fs.existsSync(OVR) ? JSON.parse(fs.readFileSync(OVR, "utf8")) : {};
+// 購入ボタンを出さない店（店で検索しても0件の商品）。data/hide-shops.json
+const HIDE = fs.existsSync("data/hide-shops.json") ? JSON.parse(fs.readFileSync("data/hide-shops.json", "utf8")) : {};
 // 今週の7選で作った記事の写真（AIで作成）を、その商品の写真として使う。
 // data/product-images.json に記録し、記事が入れ替わっても消さない（新しい写真が来たら差し替える）。
 const REG = "data/product-images.json";
@@ -51,6 +53,7 @@ for (const f of fs.readdirSync("data/master").filter((x) => x.endsWith(".json"))
       sources: p.sources,
       offers: [...p.offers.filter((o) => !(ovr[p.id] && ovr[p.id][o.shop])).map((o) => ({ shop: o.shop, url: o.url, affiliate_url: o.affiliate_url || "", in_stock: o.in_stock, checked_at: o.checked_at })),
         ...Object.entries(ovr[p.id] || {}).map(([shop, o]) => ({ shop, url: o.url, affiliate_url: o.affiliate_url || "", in_stock: null, checked_at: o.checked_at || "" }))],
+      ...(HIDE[p.id] ? { hide_shops: HIDE[p.id].shops } : {}),
       related: [],
       affiliate: { amazon: aff("amazon"), rakuten: aff("rakuten"), yahoo: aff("yahoo") },
     });
