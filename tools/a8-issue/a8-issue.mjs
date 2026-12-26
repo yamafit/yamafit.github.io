@@ -7,6 +7,7 @@
 //   node tools/a8-issue/a8-issue.mjs probe              画面の部品を書き出す（うまく動かないとき）
 //   node tools/a8-issue/a8-issue.mjs report             作れた分・作れなかった分を CSV に出す
 //   node tools/a8-issue/a8-issue.mjs import ファイル      前に保存したコード（JSONL）を確かめて取り込む
+//   node tools/a8-issue/a8-issue.mjs pending            サイトでまだA8発行のリンクになっていない件数（Macの記録は使わない）
 //
 // オプション: --shop himaraya|alpen|rakuten  --only-featured（InstagramとTikTokで出した商品だけ）
 //             --include-womens（女性用の検索リンクも作る）  --include-brands（楽天のブランド検索も作る）
@@ -498,8 +499,19 @@ async function cmdProbe() {
   } catch (e) { if (e.message !== "STOP") throw e; } finally { await ctx.close().catch(() => {}); rl?.close(); }
 }
 
+// サイトのデータ（data/a8-issued.json と data/a8-issued-brands.json）と今の商品を比べ、まだ発行していないものを数える
+function cmdPending() {
+  const have = new Set([...Object.keys(readJSON(path.join(REPO, "data/a8-issued.json"), {}).links || {}), ...Object.keys(readJSON(path.join(REPO, "data/a8-issued-brands.json"), {}).links || {})]);
+  const left = buildQueue().filter((it) => !have.has(it.key));
+  const by = {};
+  for (const it of left) { const g = it.kind === "brand" ? "楽天のブランド検索" : SHOPS[it.shop].label; by[g] = (by[g] || 0) + 1; }
+  if (flag("json")) { console.log(JSON.stringify({ total: left.length, by, items: left.slice(0, 50).map((it) => ({ shop: it.shop, kind: it.kind, text: it.text })) })); return; }
+  console.log(`まだA8で発行していないリンク: ${left.length}件`, by);
+  for (const it of left.slice(0, 20)) console.log(`  ${SHOPS[it.shop].label}｜${it.text}`);
+}
+
 export { verify, buildQueue, expectedA8mat };
-const cmds = { list: cmdList, run: cmdRun, probe: cmdProbe, report: cmdReport, import: cmdImport };
+const cmds = { list: cmdList, run: cmdRun, probe: cmdProbe, report: cmdReport, import: cmdImport, pending: cmdPending };
 if (process.argv[1] && import.meta.url !== pathToFileURL(path.resolve(process.argv[1])).href) { /* 読み込まれただけ */ }
 else if (!cmds[cmd]) { console.log(fs.readFileSync(fileURLToPath(import.meta.url), "utf8").split("\n").slice(1, 14).map((l) => l.replace(/^\/\/ ?/, "")).join("\n")); process.exit(0); }
 else await cmds[cmd]();
