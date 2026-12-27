@@ -80,12 +80,12 @@ try {
     orderBys: [{ metric: { metricName: "sessions" }, desc: true }], limit: 20,
   });
   snap.ga4_sources = rows(src, ["channel", "source"], ["sessions"]);
-  // イベント（affiliate_click・diagnosis_result・select_item）の件数とページ別
+  // イベント（affiliate_click・diagnosis_result・select_item・ig_tile_click）の件数とページ別
   const ev = await ga(tk, {
     dateRanges: [{ startDate: week.start, endDate: week.end }],
     dimensions: [{ name: "eventName" }, { name: "pagePath" }],
     metrics: [{ name: "eventCount" }],
-    dimensionFilter: { filter: { fieldName: "eventName", inListFilter: { values: ["affiliate_click", "diagnosis_result", "select_item"] } } },
+    dimensionFilter: { filter: { fieldName: "eventName", inListFilter: { values: ["affiliate_click", "diagnosis_result", "select_item", "ig_tile_click"] } } },
     orderBys: [{ metric: { metricName: "eventCount" }, desc: true }], limit: 100,
   });
   snap.ga4_events = rows(ev, ["eventName", "pagePath"], ["eventCount"]);
