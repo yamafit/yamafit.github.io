@@ -1,0 +1,427 @@
+{
+ "week": {
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "report_date": "2026-12-28"
+ },
+ "prev_week": {
+  "start": "2026-12-14",
+  "end": "2026-12-20"
+ },
+ "instagram": {
+  "week": {
+   "n": 20,
+   "reach": 3107,
+   "views": 3591,
+   "likes": 42,
+   "saved": 4,
+   "shares": 0,
+   "total_interactions": 46,
+   "avg_reach": 155.3,
+   "by_type": {
+    "CAROUSEL_ALBUM": {
+     "n": 7,
+     "reach": 269,
+     "views": 510,
+     "likes": 14,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 14,
+     "avg_reach": 38.4
+    },
+    "VIDEO": {
+     "n": 13,
+     "reach": 2838,
+     "views": 3081,
+     "likes": 28,
+     "saved": 4,
+     "shares": 0,
+     "total_interactions": 32,
+     "avg_reach": 218.3
+    }
+   }
+  },
+  "prev": {
+   "reach": 21500,
+   "views": 24117,
+   "likes": 169,
+   "saved": 40,
+   "shares": 3,
+   "total_interactions": 216,
+   "n": 19,
+   "avg_reach": 1131.6
+  },
+  "morning": {
+   "reel": {
+    "n": 7,
+    "reach": 1621,
+    "views": 1748,
+    "likes": 15,
+    "saved": 3,
+    "shares": 0,
+    "total_interactions": 18,
+    "avg_reach": 231.6
+   }
+  },
+  "noon_video_carousel": {
+   "n": 7,
+   "reach": 269,
+   "views": 510,
+   "likes": 14,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 14,
+   "avg_reach": 38.4
+  },
+  "knowledge_video": {
+   "n": 6,
+   "reach": 1217,
+   "views": 1333,
+   "likes": 13,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 14,
+   "avg_reach": 202.8
+  },
+  "knowledge_median": [
+   {
+    "period": "12/1〜12/8",
+    "n": 8,
+    "median": 3493.0,
+    "min": 1516,
+    "max": 7151
+   },
+   {
+    "period": "12/10〜12/20",
+    "n": 8,
+    "median": 695.5,
+    "min": 259,
+    "max": 15769
+   },
+   {
+    "period": "12/21〜12/27",
+    "n": 6,
+    "median": 181.0,
+    "min": 143,
+    "max": 361
+   }
+  ],
+  "noon_5weeks": {
+   "image": {
+    "n": 19,
+    "avg_reach": 164.3
+   },
+   "video_carousel": {
+    "n": 16,
+    "avg_reach": 40.7
+   }
+  },
+  "morning_by_category": {
+   "wear": {
+    "n": 2,
+    "reach": 561,
+    "views": 624,
+    "likes": 2,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 3,
+    "avg_reach": 280.5
+   },
+   "pack": {
+    "n": 2,
+    "reach": 369,
+    "views": 395,
+    "likes": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 5,
+    "avg_reach": 184.5
+   },
+   "rain": {
+    "n": 1,
+    "reach": 159,
+    "views": 172,
+    "likes": 2,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 3,
+    "avg_reach": 159.0
+   },
+   "boots": {
+    "n": 2,
+    "reach": 532,
+    "views": 557,
+    "likes": 6,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 7,
+    "avg_reach": 266.0
+   }
+  },
+  "morning_by_brand": {
+   "モンベル": {
+    "n": 2,
+    "reach": 801,
+    "views": 860,
+    "likes": 6,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 8,
+    "avg_reach": 400.5
+   },
+   "オスプレー": {
+    "n": 1,
+    "reach": 194,
+    "views": 212,
+    "likes": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "avg_reach": 194.0
+   },
+   "ミレー": {
+    "n": 1,
+    "reach": 159,
+    "views": 172,
+    "likes": 2,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 3,
+    "avg_reach": 159.0
+   },
+   "ナンガ": {
+    "n": 1,
+    "reach": 163,
+    "views": 180,
+    "likes": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_reach": 163.0
+   },
+   "アークテリクス": {
+    "n": 1,
+    "reach": 175,
+    "views": 183,
+    "likes": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "avg_reach": 175.0
+   },
+   "ザ・ノース・フェイス": {
+    "n": 1,
+    "reach": 129,
+    "views": 141,
+    "likes": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "avg_reach": 129.0
+   }
+  },
+  "noon_by_category": {
+   "pack": {
+    "n": 2,
+    "reach": 79,
+    "views": 148,
+    "likes": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 5,
+    "avg_reach": 39.5
+   },
+   "boots": {
+    "n": 1,
+    "reach": 68,
+    "views": 105,
+    "likes": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "avg_reach": 68.0
+   },
+   "wear": {
+    "n": 2,
+    "reach": 62,
+    "views": 130,
+    "likes": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "avg_reach": 31.0
+   },
+   "rain": {
+    "n": 1,
+    "reach": 27,
+    "views": 60,
+    "likes": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "avg_reach": 27.0
+   },
+   "pants": {
+    "n": 1,
+    "reach": 33,
+    "views": 67,
+    "likes": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "avg_reach": 33.0
+   }
+  },
+  "noon_by_brand": {
+   "ミレー": {
+    "n": 3,
+    "reach": 101,
+    "views": 200,
+    "likes": 8,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 8,
+    "avg_reach": 33.7
+   },
+   "マムート": {
+    "n": 1,
+    "reach": 68,
+    "views": 105,
+    "likes": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "avg_reach": 68.0
+   },
+   "ザ・ノース・フェイス": {
+    "n": 1,
+    "reach": 40,
+    "views": 78,
+    "likes": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_reach": 40.0
+   },
+   "マーモット": {
+    "n": 1,
+    "reach": 27,
+    "views": 60,
+    "likes": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "avg_reach": 27.0
+   },
+   "ナンガ": {
+    "n": 1,
+    "reach": 33,
+    "views": 67,
+    "likes": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "avg_reach": 33.0
+   }
+  },
+  "followers": {
+   "2026-12-20": 150,
+   "2026-12-27": 153
+  },
+  "checklist_1224": "中止（作成者の希望で、いつもの商品紹介に変更）"
+ },
+ "site_ga4": {
+  "week": {
+   "views": 98,
+   "sessions": 48,
+   "users": 40
+  },
+  "prev": {
+   "views": 320,
+   "sessions": 187,
+   "users": 180
+  },
+  "sources_sessions": {
+   "Instagram": 6,
+   "Facebook": 24,
+   "直接": 14,
+   "検索": 2,
+   "TikTok": 1,
+   "その他": 1
+  },
+  "affiliate_click": 1,
+  "affiliate_click_prev": 16,
+  "ig_html_views": 4,
+  "ig_tile_click": 0,
+  "top_pages": [
+   [
+    "/",
+    14
+   ],
+   [
+    "/index.html",
+    11
+   ],
+   [
+    "/osusume.html",
+    9
+   ],
+   [
+    "/articles.html",
+    8
+   ],
+   [
+    "/categories.html",
+    7
+   ],
+   [
+    "/t/t01.html",
+    6
+   ],
+   [
+    "/articles/pack-size.html",
+    5
+   ],
+   [
+    "/articles/2026-11-05-caravan-c1-02s.html",
+    4
+   ]
+  ]
+ },
+ "search_console": {
+  "total_week": {
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 12.3
+  },
+  "total_28d": {
+   "clicks": 4,
+   "impressions": 23,
+   "ctr": 0.1739,
+   "position": 4.6
+  },
+  "queries_28d": [
+   {
+    "query": "yamafit",
+    "clicks": 1,
+    "impressions": 1,
+    "ctr": 1,
+    "position": 1
+   }
+  ],
+  "sitemap": {
+   "pending": true,
+   "lastSubmitted": "2026-12-21",
+   "lastDownloaded": null,
+   "indexed": 0
+  }
+ },
+ "articles_published": 7,
+ "ai_label_warnings": 0,
+ "proposals": [
+  "【昼を1週間だけリールに】昼の動画つき投稿は平均38で、朝のリール（平均232）の約6分の1。昼も朝と同じ作りのリールで1週間試す。リールにしない場合は、画像1枚に戻す（前回からの継続。承認待ち）。",
+  "【知識リールの型を戻して試す】知識リールの真ん中の値は、12/1〜12/8の3,493から12/21〜12/27の181に下がった。よく伸びていた「〜って何？」の型を1本試し、投稿文の1行目は「#PR」だけにせず題名も入れる（#PRは残す。MUSEへの依頼は作成者。承認待ち）。",
+  "【モンベルを昼とおすすめに戻す】朝のリールの上位2本はどちらもモンベル（403と398。ほかの5本の平均は164）。購入ボタンの1回もモンベルの商品ページ（2本だけなので目安。承認待ち）。"
+ ]
+}
