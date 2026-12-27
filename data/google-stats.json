@@ -2493,10 +2493,390 @@
     }
    ],
    "errors": []
+  },
+  {
+   "at": "2026-12-27T23:07:59.903Z",
+   "date": "2026-12-28",
+   "range": {
+    "start": "2026-12-21",
+    "end": "2026-12-27"
+   },
+   "prev_range": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+   },
+   "ga4_total": {
+    "prev": {
+     "views": 320,
+     "sessions": 187,
+     "users": 180
+    },
+    "week": {
+     "views": 98,
+     "sessions": 48,
+     "users": 40
+    }
+   },
+   "ga4_pages": [
+    {
+     "pagePath": "/",
+     "pageTitle": "YAMAFIT（ヤマフィット）｜登山装備の選び方と、条件に合う装備の診断",
+     "screenPageViews": 14,
+     "sessions": 12
+    },
+    {
+     "pagePath": "/index.html",
+     "pageTitle": "YAMAFIT（ヤマフィット）｜登山装備の選び方と、条件に合う装備の診断",
+     "screenPageViews": 11,
+     "sessions": 8
+    },
+    {
+     "pagePath": "/osusume.html",
+     "pageTitle": "今週のおすすめ｜ヤマフィット",
+     "screenPageViews": 9,
+     "sessions": 7
+    },
+    {
+     "pagePath": "/articles.html",
+     "pageTitle": "記事一覧｜ヤマフィット",
+     "screenPageViews": 8,
+     "sessions": 4
+    },
+    {
+     "pagePath": "/categories.html",
+     "pageTitle": "カテゴリ｜ヤマフィット",
+     "screenPageViews": 7,
+     "sessions": 4
+    },
+    {
+     "pagePath": "/t/t01.html",
+     "pageTitle": "ヤマフィット T01｜TikTokで紹介した商品：ゴアテックス、始まりは引っ張りすぎた実験",
+     "screenPageViews": 6,
+     "sessions": 4
+    },
+    {
+     "pagePath": "/articles/pack-size.html",
+     "pageTitle": "ザックは何リットルを選べばいいか：日帰り・小屋泊・テント泊の目安｜ヤマフィット",
+     "screenPageViews": 5,
+     "sessions": 5
+    },
+    {
+     "pagePath": "/articles/2026-11-05-caravan-c1-02s.html",
+     "pageTitle": "キャラバン C1_02S：雨の低山に、幅広3Eで履きやすい入門ブーツ｜ヤマフィット",
+     "screenPageViews": 4,
+     "sessions": 4
+    },
+    {
+     "pagePath": "/articles/2026-11-14-millet-mis0756.html",
+     "pageTitle": "ミレー サースフェー NX 30+5：雨の週末も中身を守る撥水30L｜ヤマフィット",
+     "screenPageViews": 4,
+     "sessions": 4
+    },
+    {
+     "pagePath": "/ig.html",
+     "pageTitle": "Instagramで紹介した商品｜ヤマフィット",
+     "screenPageViews": 4,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/tokushu/inner.html",
+     "pageTitle": "山のインナー特集｜ベースレイヤー｜ヤマフィット",
+     "screenPageViews": 4,
+     "sessions": 4
+    },
+    {
+     "pagePath": "/articles/2026-12-12-patagonia-terravia-pack-22l.html",
+     "pageTitle": "テラヴィア・パック 22L：カバー付きで低山にも街にもなじむ672g｜ヤマフィット",
+     "screenPageViews": 3,
+     "sessions": 3
+    },
+    {
+     "pagePath": "/category.html",
+     "pageTitle": "ゴアテックス｜ヤマフィット",
+     "screenPageViews": 2,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/articles/2026-11-26-zamberlan-fujiyama-nw-gt.html",
+     "pageTitle": "ザンバラン フジヤマ NW GT：霜と泥の冷えた山道に、縫いの革ブーツ｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/articles/2026-12-04-patagonia-torrentshell-3l-jacket-m.html",
+     "pageTitle": "トレントシェル 3L メンズ：週末の雨に備える400gの3層レイン｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/articles/2026-12-22-osprey-talon-22.html",
+     "pageTitle": "オスプレー タロン22：冬晴れの低山日帰りに、背面長を合わせる22L｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/articles/2026-12-23-millet-miv03168.html",
+     "pageTitle": "ティフォン ストレッチ ジャケット：雨でも動きやすい300gの3層シェル｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/articles/gore-tex-types.html",
+     "pageTitle": "ゴアテックスは12種類ある：種類ごとの違いと、用途別の選び方｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/category.html",
+     "pageTitle": "ザック｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/news.html",
+     "pageTitle": "最新記事｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products.html",
+     "pageTitle": "商品一覧｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/mammut-ducan-3-high-gtx-m.html",
+     "pageTitle": "マムート デュカン 3 ハイ ゴアテックス｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/mammut-ducan-3-low-gtx-m.html",
+     "pageTitle": "マムート デュカン 3 ロー ゴアテックス｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/millet-miv10558.html",
+     "pageTitle": "ミレー カメット ダウン フーディ｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/montbell-1101676.html",
+     "pageTitle": "モンベル ライトアルパイン ダウンジャケット Women's｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/nanga-drydrate-bag-310dx.html",
+     "pageTitle": "ナンガ ドライドレイト バッグ 310DX｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/products/zamberlan-fujiyama-nw-gt.html",
+     "pageTitle": "ザンバラン フジヤマ NW GT｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 2
+    },
+    {
+     "pagePath": "/question.html",
+     "pageTitle": "装備診断 1/2｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/tiktok.html",
+     "pageTitle": "TikTokで紹介した商品｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    },
+    {
+     "pagePath": "/weekly.html",
+     "pageTitle": "今週の7選｜ヤマフィット",
+     "screenPageViews": 1,
+     "sessions": 1
+    }
+   ],
+   "ga4_sources": [
+    {
+     "channel": "Direct",
+     "source": "(direct)",
+     "sessions": 14
+    },
+    {
+     "channel": "Organic Social",
+     "source": "m.facebook.com",
+     "sessions": 13
+    },
+    {
+     "channel": "Organic Social",
+     "source": "facebook.com",
+     "sessions": 11
+    },
+    {
+     "channel": "Organic Social",
+     "source": "ig",
+     "sessions": 3
+    },
+    {
+     "channel": "Organic Social",
+     "source": "instagram",
+     "sessions": 3
+    },
+    {
+     "channel": "Organic Search",
+     "source": "bing",
+     "sessions": 2
+    },
+    {
+     "channel": "Organic Social",
+     "source": "tiktok.com",
+     "sessions": 1
+    },
+    {
+     "channel": "Unassigned",
+     "source": "referral",
+     "sessions": 1
+    }
+   ],
+   "ga4_events": [
+    {
+     "eventName": "affiliate_click",
+     "pagePath": "/products/montbell-1101676.html",
+     "eventCount": 1
+    },
+    {
+     "eventName": "select_item",
+     "pagePath": "/t/t01.html",
+     "eventCount": 1
+    }
+   ],
+   "ga4_affiliate_items": null,
+   "ga4_note": "商品ごとのクリック（item_id）は、GA4 のカスタムディメンションに未登録のため未取得",
+   "gsc": {
+    "site": "https://yamafit.github.io/",
+    "range_week": {
+     "start": "2026-12-18",
+     "end": "2026-12-24"
+    },
+    "range_28d": {
+     "start": "2026-11-27",
+     "end": "2026-12-24"
+    },
+    "total_week": {
+     "clicks": 0,
+     "impressions": 3,
+     "ctr": 0,
+     "position": 12.3
+    },
+    "total_28d": {
+     "clicks": 4,
+     "impressions": 23,
+     "ctr": 0.1739,
+     "position": 4.6
+    },
+    "queries_28d": [
+     {
+      "query": "yamafit",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 1
+     }
+    ],
+    "pages_28d": [
+     {
+      "page": "https://yamafit.github.io/",
+      "clicks": 4,
+      "impressions": 17,
+      "ctr": 0.2353,
+      "position": 2.5
+     },
+     {
+      "page": "https://yamafit.github.io/articles.html",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 9.9
+     },
+     {
+      "page": "https://yamafit.github.io/products.html",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5
+     }
+    ]
+   },
+   "gsc_sitemaps": [
+    {
+     "path": "https://yamafit.github.io/sitemap.xml",
+     "lastSubmitted": "2026-12-21T11:36:11.871Z",
+     "lastDownloaded": null,
+     "isPending": true,
+     "errors": 0,
+     "warnings": 0,
+     "submitted": 0,
+     "indexed": 0
+    }
+   ],
+   "gsc_inspect": [
+    {
+     "url": "https://yamafit.github.io/",
+     "verdict": "PASS",
+     "coverage": "送信して登録されました",
+     "lastCrawl": "2026-11-28T17:14:04Z",
+     "googleCanonical": "https://yamafit.github.io/",
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/articles.html",
+     "verdict": "PASS",
+     "coverage": "送信して登録されました",
+     "lastCrawl": "2026-12-03T13:37:50Z",
+     "googleCanonical": "https://yamafit.github.io/articles.html",
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/products.html",
+     "verdict": "PASS",
+     "coverage": "送信して登録されました",
+     "lastCrawl": "2026-12-03T13:37:48Z",
+     "googleCanonical": "https://yamafit.github.io/products.html",
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/articles/2026-12-28-montbell-1101714.html",
+     "verdict": "NEUTRAL",
+     "coverage": "URL が Google に認識されていません",
+     "lastCrawl": null,
+     "googleCanonical": null,
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/articles/2026-12-27-tnf-creston-neo-mid-gtx.html",
+     "verdict": "NEUTRAL",
+     "coverage": "URL が Google に認識されていません",
+     "lastCrawl": null,
+     "googleCanonical": null,
+     "sitemap": 0
+    },
+    {
+     "url": "https://yamafit.github.io/articles/2026-12-26-arcteryx-arro-22-backpack.html",
+     "verdict": "NEUTRAL",
+     "coverage": "URL が Google に認識されていません",
+     "lastCrawl": null,
+     "googleCanonical": null,
+     "sitemap": 0
+    }
+   ],
+   "errors": []
   }
  ],
  "last_run": {
-  "at": "2026-12-21T00:56:35.248Z",
+  "at": "2026-12-27T23:07:59.903Z",
   "errors": []
  }
 }
