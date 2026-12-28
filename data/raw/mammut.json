@@ -1365,5 +1365,20 @@
   "price_min": 14960,
   "price_max": 18700,
   "checked_at": "2026-12-18"
+ },
+ "https://www.mammut.jp/items/2520-03842": {
+  "status": 200,
+  "price_text": [],
+  "availability": [
+   "InStock"
+  ],
+  "image": "https://mammt.store-image.jp/img01/101/2520-03842/w_750.h_750/trim_fce_item65a606b5d9599.jpg",
+  "url": "https://www.mammut.jp/items/2520-03842",
+  "category": "pack",
+  "name": "トリオン 38（Trion 38）",
+  "title": "トリオン 38（Trion 38）（2520-03842）|MOUNTAINEERING|MAMMUT - マムート - 公式オンラインストア",
+  "price_min": 25520,
+  "price_max": 31900,
+  "checked_at": "2026-12-28"
  }
 }

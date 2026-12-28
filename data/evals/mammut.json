@@ -954,5 +954,54 @@
    "concern_reasons": {}
   },
   "key": "https://www.mammut.jp/items/2530-03172"
+ },
+ {
+  "id": "trion-38",
+  "name": "トリオン 38",
+  "gender": "unisex",
+  "category": "pack",
+  "price": 31900,
+  "weight_g": 1200,
+  "weight_note": "国内公式の記載",
+  "capacity_l": 38,
+  "material": "メイン：リサイクル N.210 SD X-GRID、ベース：リサイクル210Dナイロン",
+  "waterproof": "PFCフリー耐久撥水（DWR）加工",
+  "waterproof_level": "water_repellent",
+  "warmth": null,
+  "size_note": "38L（実寸 幅約30×高さ約61×マチ約15.5cm、国内公式）",
+  "eval": {
+   "season": [
+    "winter"
+   ],
+   "uses": [
+    "hut",
+    "winter"
+   ],
+   "concerns": [],
+   "fit": "不明（公式に背面長の記載なし）",
+   "summary": "ピッケル固定や雪崩装備専用コンパートメントを備えた、冬山向けの38Lザックです。",
+   "pros": [
+    "ピッケル固定用アタッチメントと着脱式のロープ固定用ストラップ",
+    "雪崩装備専用コンパートメント",
+    "サイドからメイン室にアクセスできる",
+    "取り外し可能なコンプレッションストラップ",
+    "PFCフリー耐久撥水（DWR）加工のリサイクルナイロン"
+   ],
+   "cons": [
+    "重量1200gと軽量ではない",
+    "撥水で、防水やレインカバーの記載はない",
+    "背面長・ヒップベルト・ハイドレーション対応の記載がない"
+   ],
+   "good_for": [
+    "雪山の小屋泊で冬装備を38Lにまとめたい人",
+    "雪崩装備を持つ冬の山行に出かける人"
+   ],
+   "not_for": [
+    "荷物の軽さを最優先する人",
+    "ハイドレーションを使いたい人"
+   ],
+   "concern_reasons": {}
+  },
+  "key": "https://www.mammut.jp/items/2520-03842"
  }
 ]
