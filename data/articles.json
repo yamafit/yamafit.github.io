@@ -1308,5 +1308,19 @@
   "day": 1,
   "slot": "pack",
   "image": "img/articles/2026-12-29-mammut-trion-38.jpg"
+ },
+ {
+  "slug": "2026-12-30-finetrack-everbreath-acro-jacket-m",
+  "title": "エバーブレスアクロジャケット：雪稜で動きやすい530gのハードシェル",
+  "category": "レインウェア",
+  "date": "2026-12-30",
+  "desc": "ファイントラックの冬期登山・アルパイン向けハードシェル「エバーブレスアクロジャケット」。タテヨコに伸びる生地、フェイスガード、ヘルメット対応フード、リンクベント®などの特徴と注意点を紹介します。",
+  "cats": [
+   "rain"
+  ],
+  "pid": "finetrack-everbreath-acro-jacket-m",
+  "week": "2026-12-28",
+  "day": 2,
+  "slot": "outer"
  }
 ]

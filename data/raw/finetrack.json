@@ -32,5 +32,22 @@
   "price_min": 26686,
   "price_max": 26686,
   "checked_at": "2026-12-08"
+ },
+ "https://www.finetrack.com/c/wear-outershell/wear-everbreath-acro/wear-everbreath-acro-men/FAM0721": {
+  "status": 200,
+  "price_text": [],
+  "availability": [
+   "InStock",
+   "LimitedAvailability",
+   "OutOfStock"
+  ],
+  "image": "https://finetrack.itembox.cloud/product/010/000000001003/000000001003-01.jpg?size=l&w=NTUw&t=20230822141126",
+  "url": "https://www.finetrack.com/c/wear-outershell/wear-everbreath-acro/wear-everbreath-acro-men/FAM0721",
+  "category": "rain",
+  "name": "エバーブレスアクロジャケット MEN'S",
+  "title": "エバーブレスアクロジャケット | アウトドアブランド ファイントラック",
+  "price_min": 68838,
+  "price_max": 68838,
+  "checked_at": "2026-12-29"
  }
 }

@@ -167,6 +167,85 @@
      "sweat": "汗処理性能と通気性、両脇のリンクベント®で蒸れを抑えます。"
     }
    }
+  },
+  {
+   "id": "finetrack-everbreath-acro-jacket-m",
+   "brand": "ファイントラック",
+   "name": "エバーブレスアクロジャケット MEN'S",
+   "category": "rain",
+   "gender": "mens",
+   "price": 68838,
+   "weight_g": 530,
+   "weight_note": "メンズ",
+   "capacity_l": null,
+   "material": "表地：50デニール4WAYストレッチナイロンタフタ／中間層：エバーブレス®メンブレン／裏地：20デニールポリエステルニット（背面〜脇：エバーブレス®ニット）",
+   "waterproof": "エバーブレス®（防水透湿）",
+   "waterproof_level": "waterproof",
+   "warmth": null,
+   "size_note": "S・M・L・XL",
+   "sources": [
+    {
+     "url": "https://www.finetrack.com/c/wear-outershell/wear-everbreath-acro/wear-everbreath-acro-men/FAM0721",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "image": {
+    "url": "https://finetrack.itembox.cloud/product/010/000000001003/000000001003-01.jpg?size=l&w=NTUw&t=20230822141126",
+    "angle": "main",
+    "src_page": "https://www.finetrack.com/c/wear-outershell/wear-everbreath-acro/wear-everbreath-acro-men/FAM0721",
+    "checked_at": "2026-12-29",
+    "ok": null
+   },
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.finetrack.com/c/wear-outershell/wear-everbreath-acro/wear-everbreath-acro-men/FAM0721",
+     "affiliate_url": "",
+     "in_stock": true,
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "evaluation": {
+    "by": "claude",
+    "at": "2026-12-29",
+    "season": [
+     "winter"
+    ],
+    "uses": [
+     "winter"
+    ],
+    "concerns": [
+     "budget"
+    ],
+    "fit": "S・M・L・XL（ストレッチ生地のため実寸に誤差や1〜2cmの個体差があるとされる）",
+    "summary": "タテヨコに伸びる生地とフェイスガード、ヘルメット対応フードを備えた、冬期登山・アルパイン向けの530gのハードシェルです。",
+    "pros": [
+     "タテヨコに伸びるエバーブレス®素材と、背面〜脇のエバーブレス®ニット",
+     "ブレスベンチレーター付きフェイスガード",
+     "ヘルメット対応の大型フード",
+     "リンクベント®で蒸れを逃がせる",
+     "止水ファスナー付きの左右大型胸ポケット",
+     "スノーカフ付きダブルカフとパウダーハーネス"
+    ],
+    "cons": [
+     "重量530gで、無雪期の雨具としては重め",
+     "防水性・透湿性の数値が公式ページに記載されていない",
+     "メンズのみ（S〜XL）",
+     "税込68,838円と高め"
+    ],
+    "good_for": [
+     "厳冬期の雪山やアルパインルートでヘルメットをかぶって行動する人",
+     "アイスクライミングやラッセルなど体を大きく動かす人"
+    ],
+    "not_for": [
+     "無雪期用の軽い雨具を探している人",
+     "レディースサイズを探している人",
+     "予算を抑えたい人"
+    ],
+    "concern_reasons": {
+     "budget": "税込68,838円と、ハードシェルの中でも高めです。"
+    }
+   }
   }
  ]
 }
