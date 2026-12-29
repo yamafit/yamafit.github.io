@@ -1451,5 +1451,58 @@
   "date": "2026-12-28",
   "plain": true,
   "alt": "ザ・ノース・フェイス ライトヒートジャケットのイメージ画像（AI生成）"
+ },
+ "finetrack-everbreath-acro-jacket-m": {
+  "image": "img/articles/2026-12-30-finetrack-everbreath-acro-jacket-m.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "2026-12-30-finetrack-everbreath-acro-jacket-m",
+  "date": "2026-12-30",
+  "alt": "ファイントラック エバーブレスアクロジャケット MEN'Sの特徴をまとめたイメージ画像（AI生成）"
+ },
+ "millet-mis01303": {
+  "image": "img/products/millet-mis01303.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-30",
+  "noon": "2026-12-30",
+  "alt": "ミレー GRX 22の特徴をまとめたイメージ画像（AI生成）"
+ },
+ "tnf-thunder-jacket-m": {
+  "image": "img/products/tnf-thunder-jacket-m.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-29",
+  "plain": true,
+  "alt": "ザ・ノース・フェイス サンダージャケットのイメージ画像（AI生成）"
+ },
+ "tnf-nuptse-vest-w": {
+  "image": "img/products/tnf-nuptse-vest-w.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-29",
+  "plain": true,
+  "alt": "ザ・ノース・フェイス ヌプシベストのイメージ画像（AI生成）"
+ },
+ "tnf-ascent-peak-cloud-down-hoodie": {
+  "image": "img/products/tnf-ascent-peak-cloud-down-hoodie.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-29",
+  "plain": true,
+  "alt": "ザ・ノース・フェイス アセントピーククラウドダウンフーディのイメージ画像（AI生成）"
+ },
+ "tnf-baltro-jacket": {
+  "image": "img/products/tnf-baltro-jacket.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-29",
+  "plain": true,
+  "alt": "ザ・ノース・フェイス バルトロジャケットのイメージ画像（AI生成）"
  }
 }
