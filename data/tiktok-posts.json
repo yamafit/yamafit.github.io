@@ -151,5 +151,14 @@
   "post_ids": [],
   "posted_at": "2026-12-28T22:02:53.957Z",
   "video": "out/tiktok/tiktok-2026-12-29-mammut-trion-38.mp4"
+ },
+ "tiktok:tiktok-18117665932886148.mp4": {
+  "publish_id": "v_inbox_file~v2.7724769663535646740",
+  "status": "SEND_TO_USER_INBOX",
+  "mode": "inbox",
+  "privacy": "",
+  "post_ids": [],
+  "posted_at": "2026-12-29T16:53:53.667Z",
+  "video": "out/muse/tiktok-18117665932886148.mp4"
  }
 }
