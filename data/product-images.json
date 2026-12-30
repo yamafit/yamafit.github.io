@@ -1504,5 +1504,58 @@
   "date": "2026-12-29",
   "plain": true,
   "alt": "ザ・ノース・フェイス バルトロジャケットのイメージ画像（AI生成）"
+ },
+ "montbell-1129765": {
+  "image": "img/articles/2026-12-31-montbell-1129765.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "2026-12-31-montbell-1129765",
+  "date": "2026-12-31",
+  "alt": "モンベル トレールウォーカー BOA Men'sの特徴をまとめたイメージ画像（AI生成）"
+ },
+ "millet-miv03126": {
+  "image": "img/products/millet-miv03126.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-31",
+  "noon": "2026-12-31",
+  "alt": "ミレー ブリーズバリヤー トイ II ジャケットの特徴をまとめたイメージ画像（AI生成）"
+ },
+ "tnf-offtrail-hike-gtx": {
+  "image": "img/products/tnf-offtrail-hike-gtx.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-30",
+  "plain": true,
+  "alt": "ザ・ノース・フェイス オフトレイル ハイク ゴアテックスのイメージ画像（AI生成）"
+ },
+ "tnf-offtrail-hike-mid-gtx": {
+  "image": "img/products/tnf-offtrail-hike-mid-gtx.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-30",
+  "plain": true,
+  "alt": "ザ・ノース・フェイス オフトレイル ハイク ミッド ゴアテックスのイメージ画像（AI生成）"
+ },
+ "tnf-summit-fastpack-gtx": {
+  "image": "img/products/tnf-summit-fastpack-gtx.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-30",
+  "plain": true,
+  "alt": "ザ・ノース・フェイス サミット ファストパック ゴアテックスのイメージ画像（AI生成）"
+ },
+ "tnf-fastpack-ultra-gtx": {
+  "image": "img/products/tnf-fastpack-ultra-gtx.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-30",
+  "plain": true,
+  "alt": "ザ・ノース・フェイス ファストパック ウルトラ ゴアテックスのイメージ画像（AI生成）"
  }
 }
