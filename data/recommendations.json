@@ -1,13 +1,8 @@
 {
-  "updated": "2026-12-29T03:27:33.497Z",
+  "updated": "2026-12-30T01:45:25.482Z",
   "season": "winter",
   "categories": {
     "rain": [
-      {
-        "id": "arcteryx-euler-insulated-jacket-m",
-        "source": "rule",
-        "reason": "冬の山行に合うため。フードを襟にしまえる中綿入りのGORE-TEXジャケット"
-      },
       {
         "id": "millet-miv10031",
         "source": "rule",
@@ -17,23 +12,28 @@
         "id": "nanga-aurora-tex-stand-collar-down-vest",
         "source": "rule",
         "reason": "冬の山行に合うため。レインウェア・シェル。重ね着しやすく、3シーズン活躍する万能ダウンベスト 防水透湿素材「AURORA TEX®」と760FPダックダウンを採用。"
+      },
+      {
+        "id": "arcteryx-squamish-hoody-m",
+        "source": "rule",
+        "reason": "冬の山行に合うため。レインウェア・シェル。Tシャツの上に羽織ったり、フリースと重ね着したり。"
       }
     ],
     "wear": [
       {
-        "id": "arcteryx-cronin-insulated-overshirt-m",
+        "id": "millet-miv10558",
         "source": "rule",
-        "reason": "冬の山行に合うため。ウェア。耐候性に優れたヘビーウェイトナイロン平織素材と、薄手のCoreloft™インサレーションを組み合わせたジップフロントのオーバーシャツ。"
+        "reason": "冬の山行に合うため。ウェア。冬山登山などの厳しい寒さに対応するためにデザインされた、軽量コンパクトで非常に暖かいダウンジャケット。"
       },
       {
-        "id": "millet-miv02123",
+        "id": "montbell-1101529",
         "source": "rule",
-        "reason": "冬の山行に合うため。ウェア。保温性と通気性に優れた中綿、ポーラテック アルファ™を採用したベスト。"
+        "reason": "冬の山行に合うため。1000フィルパワーのEXダウンを使った、平均重量約120〜140gの超軽量ダウンジャケットです。"
       },
       {
-        "id": "snowpeak-snp0126a3876",
+        "id": "finetrack-polygon-ul-jacket-m",
         "source": "rule",
-        "reason": "冬の山行に合うため。ウェア。これまで韓国およびアジアの一部でしか展開していなかった、海外限定アパレルアイテムの2026年秋冬コレクション。"
+        "reason": "冬の山行に合うため。化繊保温材ファインポリゴン®を2枚封入した、185gの化繊インサレーションジャケットです。"
       }
     ],
     "pack": [
@@ -106,11 +106,6 @@
     ],
     "poles": [
       {
-        "id": "montbell-1140265",
-        "source": "rule",
-        "reason": "冬の山行に合うため。バックパックの中に収納できる、軽量コンパクトな折りたたみ式ポールです。"
-      },
-      {
         "id": "montbell-1140266",
         "source": "rule",
         "reason": "冬の山行に合うため。バックパックの中に収納できる、軽量コンパクトな折りたたみ式ポールです。"
@@ -119,6 +114,11 @@
         "id": "montbell-1140271",
         "source": "rule",
         "reason": "冬の山行に合うため。バックパックの中に収納できる、軽量コンパクトな折りたたみ式ポールです。"
+      },
+      {
+        "id": "montbell-1140189",
+        "source": "rule",
+        "reason": "冬の山行に合うため。軽さと強度を両立した、I型グリップのカーボンポールです（1本売り）。"
       }
     ]
   }
