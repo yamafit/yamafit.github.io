@@ -1323,5 +1323,19 @@
   "day": 2,
   "slot": "outer",
   "image": "img/articles/2026-12-30-finetrack-everbreath-acro-jacket-m.jpg"
+ },
+ {
+  "slug": "2026-12-31-montbell-1129765",
+  "title": "トレールウォーカー BOA：ダイヤルで締める低山向け防水靴",
+  "category": "登山靴",
+  "date": "2026-12-31",
+  "desc": "モンベル「トレールウォーカー BOA Men's」は、BOAダイヤルで締め具合を手早く整えられる低山向けの軽量シューズ。ゴアテックス ファブリクスのライニングで濡れに備え、片足343g（25.5cm）。",
+  "cats": [
+   "boots"
+  ],
+  "pid": "montbell-1129765",
+  "week": "2026-12-28",
+  "day": 3,
+  "slot": "shoes"
  }
 ]
