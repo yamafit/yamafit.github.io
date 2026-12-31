@@ -317,6 +317,7 @@
   }
  },
  "millet-miv10209": {
+  "gender": "mens",
   "material": "ゴアテックス ePE 2層、リサイクルポリエステル100%",
   "evaluation": {
    "season": [
@@ -599,6 +600,7 @@
   "weight_g": 500
  },
  "millet-miv10693": {
+  "gender": "mens",
   "evaluation": {
    "summary": "ソフトな肌触りと高い保温性を兼ね備えた、冬の山の中間着向けフリースジャケット。",
    "pros": [
@@ -795,5 +797,323 @@
     "sweat": "通気・透湿・ベンチレーションに関する記載があります。"
    }
   }
+ },
+ "millet-miv10538": {
+  "gender": "mens"
+ },
+ "millet-miv10555": {
+  "gender": "mens"
+ },
+ "millet-miv02119": {
+  "gender": "mens"
+ },
+ "millet-miv03176": {
+  "gender": "mens"
+ },
+ "millet-miv02152": {
+  "gender": "mens"
+ },
+ "millet-miv02168": {
+  "gender": "mens"
+ },
+ "millet-miv11012": {
+  "gender": "mens"
+ },
+ "millet-miv10539": {
+  "gender": "mens"
+ },
+ "millet-miv02120": {
+  "gender": "mens"
+ },
+ "millet-miv10359": {
+  "gender": "mens"
+ },
+ "millet-miv10926": {
+  "gender": "mens"
+ },
+ "millet-miv03262": {
+  "gender": "mens"
+ },
+ "millet-miv02121": {
+  "gender": "mens"
+ },
+ "millet-miv02122": {
+  "gender": "mens"
+ },
+ "millet-miv02123": {
+  "gender": "mens"
+ },
+ "millet-miv03453": {
+  "gender": "mens"
+ },
+ "millet-miv03452": {
+  "gender": "mens"
+ },
+ "millet-miv9882": {
+  "gender": "mens"
+ },
+ "millet-miv10915": {
+  "gender": "mens"
+ },
+ "millet-miv9619": {
+  "gender": "mens"
+ },
+ "millet-24fw-miv9872": {
+  "gender": "mens"
+ },
+ "millet-miv9725": {
+  "gender": "mens"
+ },
+ "millet-25ss-miv03179": {
+  "gender": "mens"
+ },
+ "millet-miv10729": {
+  "gender": "mens"
+ },
+ "millet-miv11076": {
+  "gender": "mens"
+ },
+ "millet-miv10529": {
+  "gender": "mens"
+ },
+ "millet-miv10530": {
+  "gender": "mens"
+ },
+ "millet-miv03302": {
+  "gender": "mens"
+ },
+ "millet-miv9896": {
+  "gender": "mens"
+ },
+ "millet-miv02194": {
+  "gender": "mens"
+ },
+ "millet-miv02171": {
+  "gender": "mens"
+ },
+ "millet-miv10358": {
+  "gender": "mens"
+ },
+ "millet-miv10813": {
+  "gender": "mens"
+ },
+ "millet-miv10357": {
+  "gender": "mens"
+ },
+ "millet-miv10372": {
+  "gender": "mens"
+ },
+ "millet-miv10956": {
+  "gender": "mens"
+ },
+ "millet-miv11100": {
+  "gender": "mens"
+ },
+ "millet-miv11104": {
+  "gender": "mens"
+ },
+ "millet-miv11105": {
+  "gender": "mens"
+ },
+ "millet-miv10221": {
+  "gender": "mens"
+ },
+ "millet-miv10222": {
+  "gender": "mens"
+ },
+ "millet-miv02173": {
+  "gender": "mens"
+ },
+ "millet-miv10931": {
+  "gender": "mens"
+ },
+ "millet-miv10932": {
+  "gender": "mens"
+ },
+ "millet-miv10431": {
+  "gender": "mens"
+ },
+ "millet-miv10430": {
+  "gender": "mens"
+ },
+ "millet-miv10429": {
+  "gender": "mens"
+ },
+ "millet-miv10448": {
+  "gender": "mens"
+ },
+ "millet-miv9772": {
+  "gender": "mens"
+ },
+ "millet-miv9771": {
+  "gender": "mens"
+ },
+ "millet-miv9873": {
+  "gender": "mens"
+ },
+ "millet-miv10776": {
+  "gender": "mens"
+ },
+ "millet-miv10778": {
+  "gender": "mens"
+ },
+ "millet-miv10964": {
+  "gender": "mens"
+ },
+ "millet-miv10965": {
+  "gender": "mens"
+ },
+ "millet-miv10558": {
+  "gender": "mens"
+ },
+ "millet-miv10720": {
+  "gender": "mens"
+ },
+ "millet-miv10979": {
+  "gender": "mens"
+ },
+ "millet-miv11010": {
+  "gender": "mens"
+ },
+ "millet-miv02231": {
+  "gender": "mens"
+ },
+ "millet-miv02230": {
+  "gender": "mens"
+ },
+ "millet-miv02135": {
+  "gender": "mens"
+ },
+ "millet-miv11042": {
+  "gender": "mens"
+ },
+ "millet-miv10598": {
+  "gender": "mens"
+ },
+ "millet-miv10597": {
+  "gender": "mens"
+ },
+ "millet-miv10595": {
+  "gender": "mens"
+ },
+ "millet-miv10596j": {
+  "gender": "mens"
+ },
+ "millet-miv10202": {
+  "gender": "mens"
+ },
+ "millet-miv10200": {
+  "gender": "mens"
+ },
+ "millet-miv10201": {
+  "gender": "mens"
+ },
+ "millet-miv9894": {
+  "gender": "mens"
+ },
+ "millet-miv9895": {
+  "gender": "mens"
+ },
+ "millet-miv03132": {
+  "gender": "mens"
+ },
+ "millet-miv10758": {
+  "gender": "mens"
+ },
+ "millet-miv10425": {
+  "gender": "mens"
+ },
+ "millet-miv10259": {
+  "gender": "mens"
+ },
+ "millet-miv10258": {
+  "gender": "mens"
+ },
+ "millet-miv10828": {
+  "gender": "mens"
+ },
+ "millet-miv10103": {
+  "gender": "mens"
+ },
+ "millet-miv10449": {
+  "gender": "mens"
+ },
+ "millet-miv11028": {
+  "gender": "mens"
+ },
+ "millet-miv11033": {
+  "gender": "mens"
+ },
+ "millet-miv10315": {
+  "gender": "mens"
+ },
+ "millet-miv10846": {
+  "gender": "mens"
+ },
+ "millet-miv10847": {
+  "gender": "mens"
+ },
+ "millet-miv10618": {
+  "gender": "mens"
+ },
+ "millet-miv10210": {
+  "gender": "mens"
+ },
+ "millet-miv10331": {
+  "gender": "mens"
+ },
+ "millet-miv10648": {
+  "gender": "mens"
+ },
+ "millet-miv10730": {
+  "gender": "mens"
+ },
+ "millet-miv02228": {
+  "gender": "mens"
+ },
+ "millet-miv03304": {
+  "gender": "mens"
+ },
+ "millet-miv03121": {
+  "gender": "mens"
+ },
+ "millet-miv03120": {
+  "gender": "mens"
+ },
+ "millet-miv03257": {
+  "gender": "mens"
+ },
+ "millet-miv03170": {
+  "gender": "mens"
+ },
+ "millet-miv03169": {
+  "gender": "mens"
+ },
+ "millet-miv02164": {
+  "gender": "mens"
+ },
+ "millet-miv02195": {
+  "gender": "mens"
+ },
+ "millet-miv7830": {
+  "gender": "mens"
+ },
+ "millet-miv10440": {
+  "gender": "mens"
+ },
+ "millet-miv10563": {
+  "gender": "mens"
+ },
+ "millet-miv10691": {
+  "gender": "mens"
+ },
+ "millet-miv10690": {
+  "gender": "mens"
+ },
+ "millet-miv10031": {
+  "gender": "mens"
+ },
+ "millet-miv10032": {
+  "gender": "mens"
  }
 }
