@@ -283,7 +283,7 @@ const tagify = (s) => "#" + String(s).replace(/[\s・'’.&＆/／()（）\-－_
 
 export function hashtags(a, p) {
   const brandJa = tagify(p.brand), en = BRAND_EN[p.brand] || (/^[A-Za-z0-9 ]+$/.test(p.brand) ? p.brand.toLowerCase() : "");
-  const name = p.name.replace(/\s*(Men's|Women's|メンズ|レディース|ユニセックス|ウィメンズ)\s*/gi, " ").replace(/[（(][^）)]*[）)]/g, "").trim();
+  const name = p.name.replace(/\s*(Men's|Women's|メンズ|レディース|ユニセックス|ウィメンズ)\s*・?\s*/gi, " ").replace(/[（(][^）)]*[）)]/g, "").trim();
   const slot = a.slot || CAT_SLOT[p.category] || "outer";
   // 特集期間中は、テーマに合う商品に特集のタグを入れる（ダウンジャケット特集：2026-11-02〜2027-02-28）
   const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
@@ -327,7 +327,7 @@ export function catKeyword(p) {
 }
 export function keywordLine(p) {
   const g = { mens: "（メンズ）", womens: "（レディース）" }[p.gender] || "";
-  const name = p.name.replace(/\s*(Men's|Women's|メンズ|レディース|ウィメンズ)\s*/gi, " ").trim();
+  const name = p.name.replace(/\s*(Men's|Women's|メンズ|レディース|ウィメンズ)\s*・?\s*/gi, " ").trim();
   return `【PR】${catKeyword(p)}${g}｜${p.brand} ${name}`;
 }
 

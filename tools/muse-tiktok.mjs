@@ -35,7 +35,7 @@ async function ig(path, params) {
 const norm = (s) => String(s || "").normalize("NFKC").replace(/\s|・|　/g, "").toLowerCase();
 function matchProducts(text) {
   const t = norm(text);
-  const nameOf = (p) => norm(p.name.replace(/(Men's|Women's|メンズ|レディース|ウィメンズ|ユニセックス|MEN'S|WOMEN'S)/gi, ""));
+  const nameOf = (p) => norm(p.name.replace(/(Men's|Women's|メンズ|レディース|ウィメンズ|ユニセックス|MEN'S|WOMEN'S)\s*・?/gi, ""));
   return products.filter((p) => { const n = nameOf(p); return n.length >= 5 && t.includes(n) && t.includes(norm(p.brand)); }).map((p) => p.id).slice(0, 3);
 }
 
