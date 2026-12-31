@@ -1557,5 +1557,49 @@
   "date": "2026-12-30",
   "plain": true,
   "alt": "ザ・ノース・フェイス ファストパック ウルトラ ゴアテックスのイメージ画像（AI生成）"
+ },
+ "patagonia-classic-retro-x-jacket-m": {
+  "image": "img/articles/2027-01-01-patagonia-classic-retro-x-jacket-m.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "2027-01-01-patagonia-classic-retro-x-jacket-m",
+  "date": "2027-01-01",
+  "alt": "パタゴニア メンズ・クラシック・レトロX・ジャケットの特徴をまとめたイメージ画像（AI生成）"
+ },
+ "millet-miv10925": {
+  "image": "img/products/millet-miv10925.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2027-01-01",
+  "noon": "2027-01-01",
+  "alt": "ミレー トリロジー アイコン アドバンスド パンツの特徴をまとめたイメージ画像（AI生成）"
+ },
+ "mhw-kazam-60l": {
+  "image": "img/products/mhw-kazam-60l.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-31",
+  "plain": true,
+  "alt": "マウンテンハードウェア カザム60Lバックパックのイメージ画像（AI生成）"
+ },
+ "mhw-dyatissima-55l": {
+  "image": "img/products/mhw-dyatissima-55l.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-31",
+  "plain": true,
+  "alt": "マウンテンハードウェア ディアティッシマ55Lバックパックのイメージ画像（AI生成）"
+ },
+ "karrimor-501287": {
+  "image": "img/products/karrimor-501287.jpg",
+  "w": 1280,
+  "h": 1600,
+  "article": "",
+  "date": "2026-12-31",
+  "plain": true,
+  "alt": "カリマー thrush 25のイメージ画像（AI生成）"
  }
 }
