@@ -8,7 +8,7 @@ import { verify, buildQueue, expectedA8mat } from "./a8-issue/a8-issue.mjs";
 const file = process.argv[2];
 if (!file) { console.log("使い方: node tools/build-a8-issued.mjs 発行済みのファイル.jsonl"); process.exit(1); }
 const exp = expectedA8mat();
-const queue = new Map(buildQueue().map((it) => [`${it.shop}|${it.dest}`, it]));
+const queue = new Map(buildQueue({ includeHidden: true }).map((it) => [`${it.shop}|${it.dest}`, it]));
 // 今のサイトの組み立て（js/site.js）。発行されたリンクと同じかを見る
 const src = fs.readFileSync("js/site.js", "utf8");
 const pick = (re) => { const m = src.match(re); return m ? (0, eval)(m[1]) : null; };

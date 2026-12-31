@@ -84,7 +84,8 @@ function expectedA8mat() {
 // 女性用などの言葉を外した検索の言葉（js/shop.js と同じ）
 const kwOf = (p) => `${p.brand} ${p.name}`.replace(/\s*(Men's|Women's|ウィメンズ|メンズ|レディース|ユニセックス)\s*/g, " ").trim();
 
-function buildQueue() {
+// includeHidden: data/hide-shops.json でボタンを出さない店の分も入れる（build-a8-issued が使う。発行済みは残しておくため）
+function buildQueue({ includeHidden = false } = {}) {
   const products = readJSON(path.join(REPO, "data/products.json"), {}).products || [];
   if (!products.length) throw new Error("data/products.json が読めません。リポジトリのフォルダで動かしてください。");
   // InstagramとTikTokで出した商品
@@ -94,7 +95,9 @@ function buildQueue() {
   for (const v of (readJSON(path.join(REPO, "data/tiktok-videos.json"), {}).videos || [])) for (const id of v.products || []) featured.add(id);
 
   const map = new Map();
+  const byId = new Map(products.map((p) => [p.id, p]));
   const add = (it) => {
+    if (!includeHidden && it.ids.length === 1) { const p = byId.get(it.ids[0]); if (p && (p.hide_shops || []).includes(it.shop)) return; } // 店に無い商品は作らない
     const key = `${it.shop}|${it.dest}`;
     const had = map.get(key);
     if (had) { for (const id of it.ids) if (!had.ids.includes(id)) had.ids.push(id); had.featured ||= it.featured; return; }
