@@ -55717,6 +55717,83 @@
    }
   },
   {
+   "id": "patagonia-classic-retro-x-jacket-m",
+   "category": "wear",
+   "brand": "パタゴニア",
+   "name": "メンズ・クラシック・レトロX・ジャケット",
+   "gender": "mens",
+   "spec": "裏地とトリムにDWR（耐久性撥水）加工／726g（メンズ）",
+   "price": 38500,
+   "capacity_l": null,
+   "weight_g": 726,
+   "weight_note": "メンズ",
+   "material": "6mm厚のパイル・フリース（リサイクル・ポリエステル100％）。裏地はリサイクル・ポリエステル100％のタフタ（DWR撥水加工済み）",
+   "waterproof": "裏地とトリムにDWR（耐久性撥水）加工",
+   "wp": "撥水",
+   "warmth": "6mm厚のパイル・フリースで保温",
+   "size_note": "XXS〜XXL（日本で販売のないサイズあり）",
+   "season": [
+    "autumn",
+    "winter"
+   ],
+   "features": [
+    "6mm厚のパイル・フリースと防風性のある裏地で、風を防ぎながら保温すると記載",
+    "フロントジッパー内側の風よけフラップ",
+    "フリース裏地付きのスタンドアップカラー",
+    "Yジョイント袖で腕を動かしやすい",
+    "胸ポケット1つとハンドウォーマーポケット2つ"
+   ],
+   "cons": [
+    "726g（メンズ）と重め",
+    "防水をうたう生地ではない",
+    "フードがない"
+   ],
+   "for_whom": "冬晴れの低山で風を防ぐ防寒着がほしい人・街でも着られるフリースを探す人",
+   "not_for": "軽さを最優先する人・雨具の代わりを探している人",
+   "terrain": [
+    "low"
+   ],
+   "uses": [
+    "low",
+    "town"
+   ],
+   "concerns": [
+    "cold"
+   ],
+   "reasons": {
+    "cold": "6mm厚のパイル・フリースと防風性のある裏地で、風を防ぎながら保温すると記載されています。"
+   },
+   "default_reason": "6mm厚のパイル・フリースに防風性のあるタフタ裏地を重ねた、風を防ぐ防寒フリースジャケットです。",
+   "fit": "レギュラーフィット",
+   "image": "",
+   "image_src": "",
+   "rakuten_url": "",
+   "ai_image": "",
+   "ai_article": "",
+   "icon": "jacket",
+   "sources": [
+    {
+     "url": "https://www.patagonia.jp/product/mens-classic-retro-x-fleece-jacket/23057.html",
+     "checked_at": "2026-12-31"
+    }
+   ],
+   "offers": [
+    {
+     "shop": "official",
+     "url": "https://www.patagonia.jp/product/mens-classic-retro-x-fleece-jacket/23057.html",
+     "affiliate_url": "",
+     "in_stock": null,
+     "checked_at": "2026-12-31"
+    }
+   ],
+   "related": [],
+   "affiliate": {
+    "amazon": "",
+    "rakuten": "",
+    "yahoo": ""
+   }
+  },
+  {
    "id": "salomon-x-ultra-5-mid-gore-tex-m",
    "category": "boots",
    "brand": "サロモン",

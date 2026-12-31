@@ -367,5 +367,18 @@
   "price_min": 25300,
   "price_max": 25300,
   "checked_at": "2026-12-17"
+ },
+ "https://www.patagonia.jp/product/mens-classic-retro-x-fleece-jacket/23057.html": {
+  "status": 200,
+  "price_text": [],
+  "availability": [],
+  "image": "https://dis.patagonia.jp/dw/image/v2/BDJB_PRD/on/demandware.static/-/Sites-patagonia-master/default/dw67e321a2/images/hi-res/23057_BLK.jpg",
+  "url": "https://www.patagonia.jp/product/mens-classic-retro-x-fleece-jacket/23057.html",
+  "category": "wear",
+  "name": "メンズ・クラシック・レトロX・ジャケット",
+  "title": "メンズ・クラシック・レトロX・ジャケット - パタゴニア公式オンラインショップ",
+  "price_min": 38500,
+  "price_max": 38500,
+  "checked_at": "2026-12-31"
  }
 }

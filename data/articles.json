@@ -1338,5 +1338,19 @@
   "day": 3,
   "slot": "shoes",
   "image": "img/articles/2026-12-31-montbell-1129765.jpg"
+ },
+ {
+  "slug": "2027-01-01-patagonia-classic-retro-x-jacket-m",
+  "title": "クラシック・レトロX・ジャケット：風を防ぐ6mmパイルの防寒フリース",
+  "category": "ウェア",
+  "date": "2027-01-01",
+  "desc": "パタゴニアのメンズ・クラシック・レトロX・ジャケットを紹介。6mm厚のパイル・フリースに防風性のあるタフタ裏地を重ね、風を防ぎながら保温します。冬晴れの低山と年始の街歩き、両方での使い方と注意点をまとめました。",
+  "cats": [
+   "wear"
+  ],
+  "pid": "patagonia-classic-retro-x-jacket-m",
+  "week": "2026-12-28",
+  "day": 4,
+  "slot": "outer"
  }
 ]
