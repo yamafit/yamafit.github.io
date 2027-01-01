@@ -1045,9 +1045,9 @@
    "weight_g": null,
    "weight_note": null,
    "capacity_l": null,
-   "material": "素材について",
-   "waterproof": "防水（公式記載）",
-   "waterproof_level": "waterproof",
+   "material": "300デニールの生地にTPUラミネート",
+   "waterproof": "耐水性の高い生地・縫い目のない溶着仕様（公式記載）",
+   "waterproof_level": null,
    "warmth": null,
    "size_note": null,
    "sources": [
@@ -1074,7 +1074,7 @@
    ],
    "evaluation": {
     "by": "claude",
-    "at": "2026-10-12",
+    "at": "2027-01-02",
     "season": [
      "spring",
      "summer",
@@ -1085,10 +1085,10 @@
     "fit": "不明（公式にサイズ感の記載なし）",
     "summary": "ザック・バッグ。【在庫取り寄せあり】耐水性の高い生地とディテールを採用したバックパック。",
     "pros": [
-     "防水・撥水：防水（公式記載）（公式記載）"
+     "TPUラミネートの生地と縫い目のない溶着仕様で、耐水性を高めた作り"
     ],
     "cons": [
-     "不明（公式の記載から読み取れる弱点は限られます）"
+     "公式の記載は「耐水性」：水に沈めるような使い方には向かない"
     ],
     "good_for": [
      "荷物を整理して背負いたい人"

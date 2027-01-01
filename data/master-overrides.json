@@ -1378,5 +1378,189 @@
     "light": "25Lで770gと記載されています。"
    }
   }
+ },
+ "arcteryx-rhoam-hybrid-jacket-m": {
+  "waterproof": "一部に防水ハードシェル素材（公式記載）",
+  "waterproof_level": null,
+  "evaluation": {
+   "by": "claude",
+   "at": "2027-01-02",
+   "season": [
+    "spring",
+    "autumn",
+    "summer"
+   ],
+   "uses": [
+    "low",
+    "mid",
+    "hut"
+   ],
+   "concerns": [
+    "sweat"
+   ],
+   "fit": "不明（公式にサイズ感の記載なし）",
+   "summary": "レインウェア・シェル。雨や泥を弾きながら颯爽と急斜面を走れる、起伏に富んだ山での走行に適したマウンテンバイク用のハイブリットハードシェル。",
+   "pros": [
+    "雨風を受ける部分に防水ハードシェル素材、ほかは伸縮性と透湿性のあるソフトシェル"
+   ],
+   "cons": [
+    "全体が防水ではない：防水の素材は一部分だけ",
+    "価格が7万円台と高め"
+   ],
+   "good_for": [
+    "雨や風に備えたい人"
+   ],
+   "not_for": [],
+   "concern_reasons": {
+    "sweat": "通気・透湿・ベンチレーションに関する記載があります。"
+   }
+  }
+ },
+ "arcteryx-atom-sl-hoody-m": {
+  "waterproof": "通気性と撥水性（公式記載）",
+  "waterproof_level": "water_repellent",
+  "evaluation": {
+   "by": "claude",
+   "at": "2027-01-02",
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "uses": [
+    "low",
+    "mid",
+    "hut"
+   ],
+   "concerns": [
+    "cold",
+    "sweat"
+   ],
+   "fit": "不明（公式にサイズ感の記載なし）",
+   "summary": "ウェア。オリジナルより軽くなったアトム SL フーディは、最も頼りになり、コンパクトに収納できるアイテム。",
+   "pros": [
+    "通気性と撥水性を備えると記載",
+    "ストレッチ性の記載あり",
+    "コンパクトに収納できると記載"
+   ],
+   "cons": [
+    "防水ではない：雨の日は上に防水の上着が必要"
+   ],
+   "good_for": [
+    "季節に合わせて重ね着をしたい人"
+   ],
+   "not_for": [],
+   "concern_reasons": {
+    "cold": "保温材やフリースなど、保温を目的とした素材が記載されています。",
+    "sweat": "通気・透湿・ベンチレーションに関する記載があります。"
+   }
+  }
+ },
+ "arcteryx-atom-sl-jacket-w": {
+  "waterproof": "通気性と耐候性（公式記載）",
+  "waterproof_level": null,
+  "evaluation": {
+   "by": "claude",
+   "at": "2027-01-02",
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "uses": [
+    "low",
+    "mid",
+    "hut"
+   ],
+   "concerns": [
+    "sweat"
+   ],
+   "fit": "不明（公式にサイズ感の記載なし）",
+   "summary": "ウェア。オリジナルよりも軽く、同名のフーディと同じ性能を備えてフードをなくしたアトム SL ジャケットは、最も頼りになりコンパクトに収納できるアイテム。",
+   "pros": [
+    "通気性と耐候性を備えると記載",
+    "ストレッチ性の記載あり",
+    "コンパクトに収納できると記載"
+   ],
+   "cons": [
+    "防水の記載はない：雨の日は上に防水の上着が必要"
+   ],
+   "good_for": [
+    "季節に合わせて重ね着をしたい人"
+   ],
+   "not_for": [],
+   "concern_reasons": {
+    "sweat": "通気・透湿・ベンチレーションに関する記載があります。"
+   }
+  }
+ },
+ "arcteryx-atom-sl-hoody-w": {
+  "waterproof": "通気性と撥水性（公式記載）",
+  "waterproof_level": "water_repellent",
+  "evaluation": {
+   "by": "claude",
+   "at": "2027-01-02",
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "uses": [
+    "low",
+    "mid",
+    "hut"
+   ],
+   "concerns": [
+    "cold",
+    "sweat"
+   ],
+   "fit": "不明（公式にサイズ感の記載なし）",
+   "summary": "ウェア。オリジナルより軽くなったアトム SL フーディは、最も頼りになりコンパクトに収納できるアイテム。",
+   "pros": [
+    "通気性と撥水性を備えると記載",
+    "ストレッチ性の記載あり",
+    "コンパクトに収納できると記載"
+   ],
+   "cons": [
+    "防水ではない：雨の日は上に防水の上着が必要"
+   ],
+   "good_for": [
+    "季節に合わせて重ね着をしたい人"
+   ],
+   "not_for": [],
+   "concern_reasons": {
+    "cold": "保温材やフリースなど、保温を目的とした素材が記載されています。",
+    "sweat": "通気・透湿・ベンチレーションに関する記載があります。"
+   }
+  }
+ },
+ "hellyhansen-hy92471": {
+  "waterproof": "耐水性の高い生地・縫い目のない溶着仕様（公式記載）",
+  "waterproof_level": null,
+  "evaluation": {
+   "by": "claude",
+   "at": "2027-01-02",
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "uses": [],
+   "concerns": [],
+   "fit": "不明（公式にサイズ感の記載なし）",
+   "summary": "ザック・バッグ。【在庫取り寄せあり】耐水性の高い生地とディテールを採用したバックパック。",
+   "pros": [
+    "TPUラミネートの生地と縫い目のない溶着仕様で、耐水性を高めた作り"
+   ],
+   "cons": [
+    "公式の記載は「耐水性」：水に沈めるような使い方には向かない"
+   ],
+   "good_for": [
+    "荷物を整理して背負いたい人"
+   ],
+   "not_for": [],
+   "concern_reasons": {}
+  },
+  "material": "300デニールの生地にTPUラミネート"
  }
 }
