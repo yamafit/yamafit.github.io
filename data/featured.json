@@ -275,6 +275,32 @@
      "image": "https://cdn.shopify.com/s/files/1/0765/0541/5912/files/WT26130AD_DUSKPURPLE_product_1.jpg?v=1789707468"
     }
    ]
+  },
+  {
+   "from": "2027-01-03",
+   "title": "フリース特集",
+   "until": "2027-02-28",
+   "page": "tokushu/fleece.html",
+   "items": [
+    {
+     "id": "marmot-alpinist-tech-sweater-m",
+     "label": "歩きながら着る中間着に",
+     "comment": "1990年代のモデルをもとにした、POLARTEC 100のフリースジャケット。軽さと保温性、通気性を備え、秋冬は行動着に、寒さの厳しい冬は中間着に（454g）。",
+     "image": "https://cdn.shopify.com/s/files/1/0683/2963/6160/files/MTFW25MFL032_1_8f97c75c-5688-451f-a0b1-04798b140b5d.jpg?v=1789626570"
+    },
+    {
+     "id": "hellyhansen-hh52473",
+     "label": "寒い日の重ね着に",
+     "comment": "毛足の長いシャギーフリースが空気をため込む、男女兼用のジャケット。首まわりまで暖かいスタンドネックで、対応する防水アウターと連結できる。",
+     "image": "https://itemimg.goldwin.co.jp/itemimg/GDW02/A0GDW0001E59/01_001.jpg"
+    },
+    {
+     "id": "kavu-19822529",
+     "label": "街と山のふもとの上着に",
+     "comment": "もこもこのボアにナイロンの裏地を合わせた、風を通しにくいウィメンズの上着。フードは取り外しでき、ニットを重ねても袖を通しやすい。",
+     "image": "https://cdn.shopify.com/s/files/1/0689/0766/3647/files/19822529023.jpg?v=1787734316"
+    }
+   ]
   }
  ]
 }
