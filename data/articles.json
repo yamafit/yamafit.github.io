@@ -1353,5 +1353,19 @@
   "day": 4,
   "slot": "outer",
   "image": "img/articles/2027-01-01-patagonia-classic-retro-x-jacket-m.jpg"
+ },
+ {
+  "slug": "2027-01-02-millet-mis01334",
+  "title": "ミレー セムノ 25：冬の低山も帰省の移動も、PCが入る770gの25Lザック",
+  "category": "ザック",
+  "date": "2027-01-02",
+  "desc": "ミレーのセムノ 25は、通気性のある背面パッドと取り外しできるヒップベルト、16インチ対応のPCスリーブを備えた770gの25Lザック。冬の低山と帰省・旅行を1つで済ませたい人に。",
+  "cats": [
+   "pack"
+  ],
+  "pid": "millet-mis01334",
+  "week": "2026-12-28",
+  "day": 5,
+  "slot": "pack"
  }
 ]
