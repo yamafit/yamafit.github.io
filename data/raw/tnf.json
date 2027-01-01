@@ -1448,5 +1448,27 @@
    },
    "size_cols": "着丈・身幅・肩幅・袖丈・袖口幅（cm）"
   }
+ },
+ "/ap/item/i/m/NM72302": {
+  "url": "https://www.goldwin.co.jp/ap/item/i/m/NM72302",
+  "category": "pack",
+  "status": 403,
+  "name": "Goldwin Online Store - ゴールドウインオンラインストア",
+  "title": "Goldwin Online Store - ゴールドウインオンラインストア",
+  "price_min": null,
+  "price_max": null,
+  "price_text": [],
+  "availability": null,
+  "image": null,
+  "og_image": null,
+  "desc": "",
+  "weight_labeled": null,
+  "weight": [],
+  "material": [],
+  "waterproof": [],
+  "warmth": [],
+  "stock_lines": [],
+  "size": [],
+  "checked_at": "2027-01-01"
  }
 }
