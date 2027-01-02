@@ -1368,5 +1368,19 @@
   "day": 5,
   "slot": "pack",
   "image": "img/articles/2027-01-02-millet-mis01334.jpg"
+ },
+ {
+  "slug": "2027-01-03-lasportiva-aequilibrium-st-gtx",
+  "title": "エクイリビウム ST GTX：セミワンタッチアイゼン対応の雪山靴",
+  "category": "登山靴",
+  "date": "2027-01-03",
+  "desc": "セミワンタッチアイゼンに対応するラ・スポルティバの雪山用ブーツ「エクイリビウム ST GTX」。ゲイター一体の防水アッパーとGORE-TEXライニング、ダブルヒール、3DFlexの特長と注意点、向き不向きを紹介します。",
+  "cats": [
+   "boots"
+  ],
+  "pid": "lasportiva-aequilibrium-st-gtx",
+  "week": "2026-12-28",
+  "day": 6,
+  "slot": "shoes"
  }
 ]

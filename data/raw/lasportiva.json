@@ -24,5 +24,18 @@
   "price_min": 33000,
   "price_max": 33000,
   "checked_at": "2026-12-19"
+ },
+ "https://lasportiva.jp/product.html?color_id=7e2cddfd-3735-4fb5-a3ed-3460e5297a63": {
+  "status": 200,
+  "price_text": [],
+  "availability": [],
+  "image": "https://www.lasportiva.jp/admin/_uploads/products/20260915_151443_a127335ea3.jpg",
+  "url": "https://lasportiva.jp/product.html?color_id=7e2cddfd-3735-4fb5-a3ed-3460e5297a63",
+  "category": "boots",
+  "name": "エクイリビウム ST GTX",
+  "title": "エクイリビウム ST GTX（ZFMS098）",
+  "price_min": 62700,
+  "price_max": 62700,
+  "checked_at": "2027-01-02"
  }
 }

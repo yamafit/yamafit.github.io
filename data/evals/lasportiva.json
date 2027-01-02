@@ -89,5 +89,51 @@
    "concern_reasons": {}
   },
   "key": "https://lasportiva.jp/product.html?color_id=2777e7ea-a5f4-4860-b217-3650b94d7b30"
+ },
+ {
+  "id": "aequilibrium-st-gtx",
+  "name": "エクイリビウム ST GTX",
+  "gender": "mens",
+  "category": "boots",
+  "price": 62700,
+  "in_stock_unknown": true,
+  "weight_g": 630,
+  "weight_note": "630g（1/2ペア。公式記載）",
+  "capacity_l": null,
+  "material": "アッパー/ゲイター：高強度防水6.6ナイロン＋ハニカムガード、ライニング：GORE-TEX Performance Comfort、アウトソール：Vibram SPRINGLUG TECH搭載 DURA STEP",
+  "waterproof": "GORE-TEX Performance Comfort",
+  "waterproof_level": "waterproof",
+  "warmth": null,
+  "size_note": "EU38〜48",
+  "eval": {
+   "season": [
+    "winter"
+   ],
+   "uses": [
+    "winter"
+   ],
+   "concerns": [],
+   "fit": null,
+   "summary": "セミワンタッチアイゼンに対応し、ゲイター一体の防水アッパーとGORE-TEXライニングを備えたマウンテニアリング向けのブーツです。",
+   "pros": [
+    "セミワンタッチアイゼンに対応",
+    "ゲイター一体の防水6.6ナイロンアッパーで雪の入り込みを抑える",
+    "GORE-TEX Performance Comfortライニングで防水透湿",
+    "Vibram SPRINGLUG TECH搭載のDURA STEPアウトソール"
+   ],
+   "cons": [
+    "630g（1/2ペア）と軽くはない",
+    "保温材の記載がない",
+    "カラーはBlack/Yellowの1色のみ"
+   ],
+   "good_for": [
+    "アイゼンを付けて雪の一般ルートを歩く人"
+   ],
+   "not_for": [
+    "雪のない低山を軽い靴で歩きたい人"
+   ],
+   "concern_reasons": {}
+  },
+  "key": "https://lasportiva.jp/product.html?color_id=7e2cddfd-3735-4fb5-a3ed-3460e5297a63"
  }
 ]
